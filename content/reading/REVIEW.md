@@ -1122,3 +1122,153 @@ under the same grade 7 and 8 themes. No name from grades 3 to 7 is used again.
 - **For the parent's review:** Visiting Hours (leukemia) is the most serious; it ends with Rafe
   home and recovering. Drifting and The Mill Girl (8.5) are the hardest; The Answer Key, Where the
   Creek Bends and Visiting Hours (7.2) are the easiest.
+
+---
+
+## Grade 9
+
+Fifteen passages: eleven stories and four nonfiction passages. Reviewed by Claude, 2026-11-28.
+The first grade under the grade 9 to 12 themes (PLAN.md Phase 12): war, injustice, a death and
+moral dilemmas may now be the subject, as in school literature. Nothing is described graphically:
+deaths happen off the page and are told in a sentence, and violence is reported, not shown. No
+name from grades 3 to 8 is used again.
+
+### the-box-of-letters: The Box of Letters
+
+- **Holds together:** yes. Walt is introduced as a friend in the early letters, and the short
+  letter after the two-month gap says only that he "was gone".
+- **Answers:** Q3 (what happened to Walt): killed, inferred from the gap and "could not write
+  about it yet". Q4 (the garden): his way of carrying what he could not say.
+- **Grade:** war in the Pacific, entirely through letters; the death of a friend is one sentence.
+- **Changed:** Q2 became a stated question so the story has two.
+
+### the-eulogy: The Eulogy
+
+- **Holds together:** yes. The question at the end of every postcard is what the eulogy, the
+  strangers at the funeral and the last paragraph all turn on.
+- **Answers:** Q2 (why the templates hurt): they made him generic. Q4 (what the postcards taught):
+  to notice things.
+- **Grade:** the sudden death of an uncle, and a funeral; grief without anything frightening.
+- **Changed:** the reading level (7.6 to 9.3).
+
+### the-allergen-label: The Allergen Label
+
+- **Facts checked:** shared bowls and shelves mean a product cannot honestly be called nut-free;
+  "may contain traces" is the usual warning.
+- **Answers:** Q2 (why it mattered to him): his cousin's reaction. Q4 (what made it hard): he
+  liked his boss.
+- **Grade:** a workplace moral dilemma; the owner is wrong but not a villain.
+- **Changed:** the reading level (7.0 to 8.3).
+
+### the-lunch-counter: The Lunch Counter
+
+- **Facts checked:** the Nashville sit-ins from February 1960; the nonviolence workshops led by a
+  young minister (James Lawson); the boycott; the bombing of the defense lawyer's home in April
+  (Z. Alexander Looby), the silent march to City Hall and the mayor's answer to a student leader
+  (Diane Nash); counters served Black customers from May 1960. Loretta and Augustus are invented.
+- **Grade:** injustice and a hostile crowd; the worst shown is soda poured down a jacket.
+- **Changed:** Loretta's surname (too close to a grade 7 name); the reading level (6.9 to 8.2).
+
+### the-empty-seat: The Empty Seat
+
+- **Holds together:** yes. The kitchen in Homs is the essay, the apricots return at lunch, and
+  the last paragraph mirrors the first.
+- **Answers:** Q4 (what Annika realized): Yusra is more than the war. Q5 (main idea), likewise.
+- **Grade:** a refugee classmate; the war is two sentences in her essay.
+- **Changed:** Q5 replaced an inference with a main-idea question; the reading level (7.4 to 8.0).
+
+### the-diary-in-german: The Diary in German
+
+- **Facts checked:** Kristallnacht in November 1938 (the breaking glass); Jewish families losing
+  jobs in Vienna; the Kindertransport from December 1938, with parents kept off the platforms and
+  children sent to foster families in Britain; letters stopping during the war.
+- **Grade:** the Holocaust, told through an eleven-year-old's diary. The parents' deaths are one
+  sentence ("had not survived"), learned after the war. This is the heaviest subject in grade 9;
+  it is handled the way school literature for this age handles it.
+- **Changed:** the id; the reading level (7.8 to 8.3).
+
+### what-we-could-carry: What We Could Carry
+
+- **Facts checked:** Executive Order 9066 (February 1942); evacuation notices and "only what they
+  could carry"; forced sales at a fraction of their value; the Puyallup assembly center at a
+  fairground, with families in horse stalls; Minidoka in Idaho; camp schools and newspapers; the
+  Civil Liberties Act of 1988, the apology letter and $20,000 for each survivor, paid from 1990.
+- **Grade:** injustice against American citizens, told without violence.
+- **Changed:** the apology now says Congress passed the law in 1988 and the payment came later.
+
+### the-interpreter: The Interpreter
+
+- **Facts checked:** clinics offer free telephone interpreters in hundreds of languages, Zulu
+  among them; "benign" means not dangerous.
+- **Grade:** a frightening test result that turns out fine.
+- **Changed:** nothing.
+
+### the-fair-algorithm: The Fair Algorithm
+
+- **Holds together:** yes. The app never sees income; it learns the pattern from where the
+  experienced tutors used to volunteer, which is how this kind of bias really happens.
+- **Changed:** a teammate renamed (the name was used in another grade 9 story).
+
+### the-drill: The Drill
+
+- **Facts checked:** freezing is a common first reaction to an emergency; real drowning is often
+  quiet, without splashing or shouting; a crying child is breathing.
+- **Grade:** a child in trouble in a pool, rescued unhurt within seconds.
+- **Changed:** the reading level (7.1 to 8.1).
+
+### the-borrowed-story: The Borrowed Story
+
+- **Holds together:** yes. Cyrus knows the essay is false because he was at Lorcan's house in
+  those years; the real hardship (his sister's illness) is new to Cyrus too.
+- **Answers:** Q4 (what troubled Cyrus): principle or jealousy.
+- **Changed:** the reading level (7.3 to 8.7).
+
+### the-christmas-truce: The Christmas Truce
+
+- **Facts checked:** December 1914 in Flanders; candlelit trees on the German trenches and "Stille
+  Nacht"; gifts, buttons and photographs; burying the dead together; football recorded in
+  soldiers' letters; tens of thousands taking part; orders against it in later years.
+- **Grade:** war, without combat scenes.
+- **Changed:** Q5 became a stated question so the passage has two.
+
+### ruby-bridges: Six Years Old and Walking In
+
+- **Facts checked:** 14 November 1960, William Frantz Elementary; four federal marshals; the
+  entrance test; Mardi Gras; Barbara Henry from Boston teaching her alone; her father's job, the
+  grocery and her grandparents' farm; Rockwell's 1964 painting, shown in the White House in 2011.
+- **Grade:** a hostile crowd around a six-year-old; the slur in the painting is called "a hateful
+  word".
+- **Changed:** nothing.
+
+### the-mold-that-saved-millions: The Mold That Saved Millions
+
+- **Facts checked:** September 1928 at St Mary's; Florey, Chain and Heatley at Oxford from 1939;
+  the eight mice in 1940; the police officer in 1941 who improved and then died when the drug ran
+  out; Peoria and Mary Hunt's cantaloupe; enough for D-Day; the 1945 Nobel Prize and Fleming's
+  warning about resistance.
+- **Grade:** one death, one sentence.
+- **Changed:** nothing.
+
+### the-deepest-dive: The Deepest Dive
+
+- **Facts checked:** the Challenger Deep at about 10.9 km; over a thousand times surface pressure;
+  the Trieste, 23 January 1960, Piccard and Walsh, a float of gasoline, iron shot as ballast, the
+  cracked window, about twenty minutes on the bottom and the doubted fish; Cameron in 2012; Vescovo
+  from 2019, and the plastic bag.
+- **Changed:** "more people have walked on the Moon" was true until 2019 but no longer is; it now
+  says a few dozen people have been to the bottom. Q2 asked something the text states; it now asks
+  why the vessel needed its float.
+
+### Grade 9 as a whole
+
+- **Balance:** 15 passages, each with 5 questions: 30 stated, 30 inferred, and 15 others
+  (3 vocabulary, 4 sequence, 8 main idea). Four passages are nonfiction (the Christmas truce, Ruby
+  Bridges, penicillin, the Challenger Deep).
+- **Length and level:** 515 to 626 words each, reading between grade 8.0 and 9.9.
+- **Themes:** war remembered through letters, a death in the family, a dilemma at work, the civil
+  rights movement, a refugee classmate, the Holocaust, the incarceration of Japanese Americans,
+  translating for a parent, unfairness built into software, freezing in an emergency, and an
+  invented hardship.
+- **For the parent's review:** The Diary in German (the Holocaust) and What We Could Carry are the
+  heaviest; read those first. The Eulogy is about the sudden death of an uncle. The Mold That
+  Saved Millions (9.9) is the hardest; The Empty Seat (8.0) is the easiest.

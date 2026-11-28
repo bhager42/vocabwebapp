@@ -1,0 +1,1279 @@
+{
+	"grade": 9,
+	"stories": [
+		{
+			"id": "the-box-of-letters",
+			"title": "The Box of Letters",
+			"paragraphs": [
+				"Emrys had always known that his great-grandfather, Gwilym, had served in the Second World War, but he had never known anything more specific than that. Gwilym had died before Emrys was born, and the family's stories about him were mostly about his garden, his terrible singing voice, and his habit of feeding every stray cat in the neighborhood. When Emrys's grandmother moved into a smaller apartment and asked him to help sort her belongings, he found a shoebox labeled, in faded pencil, \"Pacific, 1943 to 1945.\"",
+				"Inside were nearly two hundred letters, written on thin, yellowed paper and arranged by date. Most were addressed to a woman named Margaret, who Emrys realized with a jolt was his great-grandmother. His grandmother, watching him from across the room, said quietly that she had never read them. Her father had never spoken about the war, not once in her entire childhood, and after he died she had not felt she had the right to look.",
+				"With her permission, Emrys began reading them that evening. The early letters were almost cheerful. Gwilym described the heat, the enormous insects, the terrible food, and a friendship with a farm boy from Iowa named Walt who taught him to play poker and lost every hand. He asked about the garden and made Margaret promise to save him some seeds. He drew small, comic sketches in the margins: a lizard wearing a helmet, a cook stirring an enormous pot.",
+				"As the dates moved forward, the letters changed. They grew shorter and more careful. Gwilym mentioned \"the push\" and \"a hard week\" without explaining either. Then, in the spring of 1945, there was a gap of almost two months. The next letter was only a few lines long. It said that Walt was gone, that Gwilym could not write about it yet, and that he was thinking about the garden every day because it was the only thing that made sense to him.",
+				"Emrys read that letter several times. He thought about the stories his family told, about a gentle old man who spent hours in his garden and fed every hungry animal he found, and he began to understand them differently. The garden had not simply been a hobby. It had been the way his great-grandfather carried something he could never put into words.",
+				"The following week, Emrys brought his grandmother a typed list of the letters, with a short summary of each, and asked whether she wanted to read any of them. She chose the last one, written in the autumn of 1945, a few weeks before Gwilym came home. In it, he told Margaret that he had kept every seed packet she had sent, and that he wanted to plant all of them together in a single row, \"so that something will grow from all of this.\"",
+				"That spring, Emrys and his grandmother planted a row of sunflowers along the fence outside her new apartment. It was not the same garden, and it was not the same seeds. But when they bloomed in August, his grandmother stood looking at them for a long time, and she said it felt like her father had finally told her something."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why had Emrys's grandmother never read the letters?",
+					"correct": "Her father never spoke of the war, so she felt she had no right.",
+					"wrong": [
+						"She did not know the box existed.",
+						"The letters were written in another language.",
+						"Her mother had asked her to burn them."
+					],
+					"explanation": "Her father had never spoken about the war, and after he died she did not feel she had the right to look.",
+					"evidence": [
+						"she had not felt she had the right to look"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Gwilym draw in the margins of his early letters?",
+					"correct": "Small, comic sketches",
+					"wrong": [
+						"Maps of the islands",
+						"Pictures of Margaret's garden",
+						"Portraits of his officers"
+					],
+					"explanation": "He drew small, comic sketches in the margins, such as a lizard wearing a helmet.",
+					"evidence": [
+						"He drew small, comic sketches in the margins"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What had most likely happened to Walt?",
+					"correct": "He had been killed in the fighting.",
+					"wrong": [
+						"He had been sent home to Iowa.",
+						"He had been moved to a different ship.",
+						"He had stopped being Gwilym's friend."
+					],
+					"explanation": "After a long gap, Gwilym wrote only that Walt was gone and that he could not write about it yet, which suggests his friend had died.",
+					"evidence": [
+						"It said that Walt was gone"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How does Emrys come to understand his great-grandfather's garden?",
+					"correct": "As a way to cope with memories he could not share",
+					"wrong": [
+						"As a business he ran after the war",
+						"As a hobby he picked up from Walt",
+						"As a place he went to avoid his family"
+					],
+					"explanation": "Emrys realizes the garden was how Gwilym carried something he could never put into words.",
+					"evidence": [
+						"It had been the way his great-grandfather carried something he could never put into words"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Discovering a hidden past can change how we understand someone.",
+					"wrong": [
+						"Gardens are the best way to remember the dead.",
+						"Soldiers should always write about their experiences.",
+						"Old letters should be kept private forever."
+					],
+					"explanation": "Reading the letters changes how Emrys and his grandmother see Gwilym, and she feels he finally told her something.",
+					"evidence": [
+						"it felt like her father had finally told her something"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-eulogy",
+			"title": "The Eulogy",
+			"paragraphs": [
+				"When Saskia's uncle Bram died suddenly of a heart attack at the age of fifty-two, the shock seemed to drain the color out of everything. Bram had been the family's loudest laugh, the uncle who taught her to ride a bicycle by running behind her for an entire afternoon, who sent postcards from every city he visited for work, and who never once forgot her birthday. Three days after the phone call, her mother asked whether Saskia would be willing to say a few words at the funeral. Bram had no children of his own, her mother explained, and he had always considered Saskia the closest thing to a daughter.",
+				"Saskia agreed before she had fully understood what she was accepting. That evening, she sat at her desk with a blank document open on her laptop and discovered that she could not produce a single sentence. Everything she typed sounded either hollow or ridiculous, and \"Uncle Bram was a wonderful person,\" though perfectly true, could have described practically anyone. She deleted it, typed it again, and deleted it again. Eventually she closed the laptop and cried for the first time since the phone call.",
+				"The next morning, she searched online for advice about writing a eulogy. The websites offered templates and lists of appropriate quotations, but reading them made her feel worse, as though her uncle were being converted into a form to be filled out. She shut the laptop again and, almost without deciding to, went to the closet where she kept the shoebox of postcards he had sent her. There were forty-three of them, from Lisbon, Osaka, Nairobi, Montreal, and dozens of other places.",
+				"She spread them across her bedroom floor and began reading them in chronological order. They were not elegant; most were only a few lines long, crowded with exclamation points and unforgivable puns. But every single one ended the same way: \"Tell me something you noticed this week.\" She had completely forgotten that. For years, she had written back to him with tiny observations, such as a hawk perched on a stop sign, a teacher who wore mismatched shoes, or the exact greenish color of the sky before a thunderstorm.",
+				"Suddenly she understood what she needed to say. Instead of describing how wonderful he was, she wrote about the postcards and the question at the end of each one, and about how her uncle had spent years teaching her, without ever announcing it, to pay attention to the world. She included three of his most outrageous puns and the hawk on the stop sign. The finished eulogy was barely two minutes long, but every sentence in it belonged unmistakably to him.",
+				"At the funeral, her hands shook so badly that she could hardly read the page. But when she reached the part about the puns, she heard a ripple of laughter move through the room, and she saw her mother laughing and crying at the same time. Afterward, a dozen people she had never met came up to tell her that Bram had asked them the same question. One woman, a colleague from his office, said he had sent her a postcard every month for eleven years.",
+				"That night, Saskia took a blank postcard from her desk drawer. She wrote down something she had noticed that day, the way her grandmother had held two cups of coffee for a long time without drinking either, and then she put it in the shoebox with the others."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did Saskia's mother ask her to speak at the funeral?",
+					"correct": "Bram considered Saskia almost a daughter.",
+					"wrong": [
+						"Saskia was the oldest person in the family.",
+						"Nobody else wanted to speak at all.",
+						"Saskia had written postcards to everyone."
+					],
+					"explanation": "Her mother explained that Bram had no children and had always considered Saskia the closest thing to a daughter.",
+					"evidence": [
+						"he had always considered Saskia the closest thing to a daughter"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the online eulogy templates make Saskia feel worse?",
+					"correct": "They made her uncle seem ordinary and impersonal.",
+					"wrong": [
+						"They were written in a different language.",
+						"They told her the eulogy had to be long.",
+						"They said only adults should give eulogies."
+					],
+					"explanation": "Reading them felt like her uncle was being turned into a form to fill out, rather than remembered as himself.",
+					"evidence": [
+						"as though her uncle were being converted into a form to be filled out"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did every one of Bram's postcards end?",
+					"correct": "With a request to tell him something she noticed",
+					"wrong": [
+						"With a joke about the city he was visiting",
+						"With a reminder about her birthday",
+						"With a drawing of a bicycle"
+					],
+					"explanation": "Every postcard ended the same way: \"Tell me something you noticed this week.\"",
+					"evidence": [
+						"Tell me something you noticed this week"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What had Bram been teaching Saskia through the postcards?",
+					"correct": "To notice small details in the world around her",
+					"wrong": [
+						"To travel to as many cities as possible",
+						"To write long and careful letters",
+						"To tell better jokes than he did"
+					],
+					"explanation": "By asking what she noticed each week, he taught her to pay attention to the world.",
+					"evidence": [
+						"to pay attention to the world"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Saskia do on the night after the funeral?",
+					"correct": "She wrote down something she noticed and put it in the box.",
+					"wrong": [
+						"She searched online for advice on eulogies.",
+						"She spread the postcards across her floor.",
+						"She closed her laptop and cried."
+					],
+					"explanation": "That night, she wrote on a blank postcard something she had noticed and put it in the shoebox.",
+					"evidence": [
+						"she put it in the shoebox with the others"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-allergen-label",
+			"title": "The Allergen Label",
+			"paragraphs": [
+				"Bastian's summer job at the Copper Kettle, a popular café near the lake, was mostly unremarkable. He washed dishes, bused tables, and occasionally helped in the kitchen during the lunch rush, chopping vegetables or plating desserts. The owner, a cheerful, energetic man named Mr. Quillan, paid fairly, remembered everyone's birthday, and let the staff take home leftover pastries at the end of each day. Bastian liked him.",
+				"In July, the café began selling a new line of packaged granola bars made in its own kitchen. Each wrapper had a printed label listing the ingredients and stating, in bold capital letters, that the bars were made in a nut-free facility. One afternoon, while restocking the pantry, Bastian noticed something that made him stop. The same shelves that held the oats and honey for the granola bars also held large tubs of almond flour and chopped walnuts, which the kitchen used for its weekend pastries. The same mixing bowls were used for everything.",
+				"Bastian's younger cousin, Livvy, had a severe nut allergy. He had once watched her face swell within minutes after she accidentally ate a cookie containing a trace of almond, and he had seen his aunt use an emergency injection to stop the reaction. He knew that for someone like Livvy, a label that said \"nut-free\" was not a minor detail. It was a promise that she could eat something without risking her life.",
+				"He spent two days trying to persuade himself that he was mistaken. Perhaps the kitchen cleaned the bowls thoroughly between recipes, or perhaps there was a separate preparation area he had simply never noticed. But when he finally questioned one of the cooks, she shrugged and explained that the bowls were rinsed between batches, and that the label had been Mr. Quillan's idea because nut-free products sold better.",
+				"Bastian lay awake that night, considering his options. He enjoyed his job and genuinely admired Mr. Quillan, and at sixteen, he did not want to be the employee who caused trouble. He also suspected, uncomfortably, that several of his coworkers already knew about the label and had decided it was not their responsibility. But every time he imagined remaining silent, he thought about Livvy's swollen face and his aunt's trembling hands.",
+				"The next morning, he requested a private conversation with Mr. Quillan. He explained what he had observed, carefully and without accusing anyone, and described what had happened to his cousin. Mr. Quillan's expression shifted several times, beginning with obvious irritation. Then he was silent for an uncomfortably long moment. Finally, he admitted that he had not thought the decision through, and that Bastian was absolutely right.",
+				"By that afternoon, every granola bar had been pulled from the shelves. Mr. Quillan printed new labels warning that the bars might contain traces of nuts, and he posted a notice by the register explaining the change. He also bought a separate set of mixing bowls, marked with green tape, for any recipe that was supposed to be nut-free. A week later, he asked Bastian to help him write a simple checklist of allergy rules for the kitchen staff, and he taped it to the wall beside the sink, where everyone would see it every day."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What problem did Bastian notice in the pantry?",
+					"correct": "Nuts were stored and mixed alongside the granola ingredients.",
+					"wrong": [
+						"The granola bars were past their expiration date.",
+						"The oats had been left uncovered overnight.",
+						"The labels listed the wrong price."
+					],
+					"explanation": "The same shelves held almond flour and walnuts, and the same mixing bowls were used for everything.",
+					"evidence": [
+						"The same mixing bowls were used for everything"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Bastian take the \"nut-free\" label so seriously?",
+					"correct": "He had seen how dangerous nuts could be for his cousin.",
+					"wrong": [
+						"He did not like the taste of nuts himself.",
+						"He wanted Mr. Quillan to fire the cook.",
+						"He hoped to get a raise for noticing it."
+					],
+					"explanation": "He had watched Livvy have a severe reaction and knew the label was a promise of safety.",
+					"evidence": [
+						"It was a promise that she could eat something without risking her life"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why had Mr. Quillan put the nut-free label on the bars?",
+					"correct": "Nut-free products sold better.",
+					"wrong": [
+						"A health inspector required it.",
+						"Livvy's family had asked for it.",
+						"The bars had always been nut-free."
+					],
+					"explanation": "The cook said the label had been Mr. Quillan's idea because nut-free products sold better.",
+					"evidence": [
+						"because nut-free products sold better"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What made Bastian's decision to speak up difficult?",
+					"correct": "He liked his boss and did not want to cause trouble.",
+					"wrong": [
+						"He was afraid of getting a nut allergy.",
+						"He did not know who owned the café.",
+						"He thought the label was probably accurate."
+					],
+					"explanation": "He liked his job and Mr. Quillan, and as a sixteen-year-old he did not want to be the one causing trouble.",
+					"evidence": [
+						"he did not want to be the employee who caused trouble"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what does \"traces\" mean?",
+					"correct": "Very small amounts",
+					"wrong": [
+						"Large portions",
+						"Strong flavors",
+						"Written warnings"
+					],
+					"explanation": "The new labels warned that the bars might contain traces of nuts, meaning tiny amounts that could still cause a reaction.",
+					"evidence": [
+						"might contain traces of nuts"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-lunch-counter",
+			"title": "The Lunch Counter",
+			"paragraphs": [
+				"On a cold morning in February 1960, Loretta Pruitt sat in her dormitory room at a college in Nashville, Tennessee, and tried to decide whether she was brave enough to order a cup of coffee. She was eighteen years old. In Nashville, as in much of the South, Black customers could shop in the downtown department stores, but they were forbidden by law and custom from sitting at the stores' lunch counters. Loretta had spent her whole life obeying rules like that one. Today, she and a group of other students planned to break it.",
+				"For weeks, they had prepared in workshops led by a young minister who taught the principles of nonviolent protest. The students practiced sitting calmly while classmates pretended to shout insults at them, blew smoke in their faces, and pulled at their sleeves. The rules were strict: dress neatly, bring a book to study, never strike back, never respond to insults, and if arrested, go quietly. Loretta had found the role-playing exercises harder than she expected. Even pretend cruelty made her want to stand up and leave.",
+				"At noon, the students walked downtown in small, orderly groups and took seats at the lunch counters of several department stores. Loretta sat beside a quiet engineering student named Augustus, whom she barely knew. When she politely asked the waitress for a cup of coffee, the waitress stared at her and then turned away without a word. The manager hurried over and announced that the counter was closed. But the students did not leave; instead, they opened their books and began to read.",
+				"For the first hour, almost nothing happened. Then a crowd began to gather behind them, growing larger and louder as the afternoon continued. Some people simply watched, while others shouted insults and told the students to go back where they belonged. A young man poured a cup of soda down the back of Augustus's jacket. Loretta felt her hands trembling around the edges of her textbook, and she reread the same paragraph of chemistry perhaps a dozen times without absorbing a single word. Beside her, Augustus kept his eyes fixed on his own book and turned each page with remarkably steady fingers.",
+				"Later, when Loretta asked him how he had stayed so calm, he admitted that he had not been calm at all. He had been terrified. But he had decided, before they sat down, that the people in the crowd were not the ones he needed to answer to. The ones he needed to answer to were the children who would someday be able to walk into any store in Nashville and order whatever they wanted.",
+				"The sit-ins continued for weeks. Students returned again and again, and whenever some were arrested, others immediately took their places. Black residents of Nashville organized a boycott of the downtown stores, which began losing significant amounts of money. In April, after the home of a lawyer who had defended the students was bombed, thousands of people marched silently to City Hall. There, a student leader asked the mayor directly whether he believed it was wrong to refuse service to people because of their race. He acknowledged that he did.",
+				"In May, several Nashville lunch counters served Black customers for the first time. Loretta was not among the first group, but a week later she walked into the same department store, sat at the same counter, and ordered a cup of coffee. The waitress brought it without comment. Loretta did not particularly enjoy coffee. She drank the entire cup anyway, slowly, savoring every bitter mouthful."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did the students practice in their workshops?",
+					"correct": "Staying calm while others insulted and provoked them",
+					"wrong": [
+						"Writing speeches for the city council",
+						"Running a lunch counter of their own",
+						"Studying chemistry for their exams"
+					],
+					"explanation": "In the workshops, they practiced sitting calmly while classmates pretended to shout insults and pull at their sleeves.",
+					"evidence": [
+						"The students practiced sitting calmly while classmates pretended to shout insults at them"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the students bring books to study at the counter?",
+					"correct": "To show they were calm, orderly, and not there to fight",
+					"wrong": [
+						"Because they had exams later that afternoon",
+						"Because the stores sold textbooks downstairs",
+						"Because the waitress asked them to read quietly"
+					],
+					"explanation": "Studying quietly matched the rules of nonviolent protest: dress neatly, never strike back, and stay peaceful.",
+					"evidence": [
+						"bring a book to study, never strike back"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Loretta read the same paragraph a dozen times?",
+					"correct": "She was too frightened to concentrate.",
+					"wrong": [
+						"The chemistry was very difficult.",
+						"She was trying to memorize it.",
+						"Augustus kept interrupting her."
+					],
+					"explanation": "With the crowd shouting behind her, her hands trembled and she could not absorb a single word.",
+					"evidence": [
+						"Loretta felt her hands trembling around the edges of her textbook"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Who did Augustus say he needed to answer to?",
+					"correct": "Children who would someday be served anywhere",
+					"wrong": [
+						"The angry crowd behind the counter",
+						"The store manager and the waitress",
+						"His engineering professors"
+					],
+					"explanation": "He said the ones he needed to answer to were the children who would someday be able to order in any store.",
+					"evidence": [
+						"the children who would someday be able to walk into any store in Nashville"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after the march to City Hall?",
+					"correct": "Several lunch counters began serving Black customers.",
+					"wrong": [
+						"The students began their nonviolent workshops.",
+						"Loretta first sat at the lunch counter.",
+						"A crowd began to gather behind the students."
+					],
+					"explanation": "After the march in April, several Nashville lunch counters served Black customers for the first time in May.",
+					"evidence": [
+						"In May, several Nashville lunch counters served Black customers for the first time"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-empty-seat",
+			"title": "The Empty Seat",
+			"paragraphs": [
+				"The new student arrived in Annika's ninth-grade English class in the middle of October. Her name was Yusra, and the counselor who brought her in explained briefly that she and her family had come from Syria, by way of two years in a refugee camp in Jordan. Ms. Okwuosa, the English teacher, assigned Yusra the empty seat beside Annika and asked Annika to help her find her way around the school for the first week.",
+				"Annika agreed, but privately she felt nervous. She had no idea what to say to someone who had lived through a war. During the first few days, she found herself speaking slowly and carefully, explaining things Yusra obviously already understood, and avoiding any question that might lead to something painful. Yusra answered politely and said very little. At lunch she ate quickly and spent the rest of the period in the library.",
+				"On Friday, Ms. Okwuosa assigned a short personal essay describing a place that was important to them, and Annika wrote about her grandparents' cabin beside a lake in Wisconsin. When the essays were returned the following week, Ms. Okwuosa asked whether anyone would be willing to read theirs aloud. To Annika's astonishment, Yusra raised her hand.",
+				"Her essay was about her grandmother's kitchen in Homs. She described the apricot tree outside the window, the enormous copper pot used for cooking rice, the radio that only received one station, and the way her grandmother sang along to it, always slightly off key. She described the smell of cardamom and the sound of the call to prayer drifting across the rooftops in the evening. She did not mention the war until the final paragraph. There, in two short sentences, she wrote that the kitchen no longer existed, and that her grandmother now lived with an aunt in Germany. She said that she kept the kitchen whole in her memory, so that it would still exist somewhere.",
+				"The classroom was completely silent when she finished. Annika realized, with a rush of embarrassment, that she had been treating Yusra as though she were fragile, as though the war were the only interesting thing about her. But the essay had been full of humor, vivid detail, and stubborn affection. The war was part of Yusra's story. It was not all of it.",
+				"At lunch that day, Annika followed Yusra to the library and asked, a little awkwardly, whether she could hear more about the apricot tree. Yusra looked at her for a moment, as if deciding something, and then laughed. She said the apricots had been so sour that only her grandmother could eat them without making a face. They talked for the entire period. Yusra turned out to be funny, opinionated about music, and fiercely competitive at chess. She also mentioned, almost in passing, that she wanted to become an architect, because she wanted to build things that lasted.",
+				"By December, Yusra was eating lunch at Annika's table with three other friends. Sometimes she talked about Syria, and sometimes she did not, and Annika learned to follow her lead. In the spring, when Ms. Okwuosa asked the class to write about someone who had changed the way they saw the world, Annika wrote about the girl in the seat beside her."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Where had Yusra's family lived before coming to Annika's school?",
+					"correct": "In a refugee camp in Jordan",
+					"wrong": [
+						"In Germany with her grandmother",
+						"At a lake cabin with relatives",
+						"In a library near Homs"
+					],
+					"explanation": "The counselor explained that the family came from Syria by way of two years in a refugee camp in Jordan.",
+					"evidence": [
+						"two years in a refugee camp in Jordan"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Annika speak slowly and avoid certain questions at first?",
+					"correct": "She was afraid of upsetting Yusra.",
+					"wrong": [
+						"She thought Yusra could not speak English.",
+						"Ms. Okwuosa told her not to talk.",
+						"She did not want to be Yusra's friend."
+					],
+					"explanation": "Annika did not know what to say to someone who had lived through a war and avoided anything that might be painful.",
+					"evidence": [
+						"avoiding any question that might lead to something painful"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Yusra say she kept the kitchen whole in her memory?",
+					"correct": "So that it would still exist somewhere",
+					"wrong": [
+						"So she could describe it to her teacher",
+						"So her aunt could rebuild it in Germany",
+						"So she could cook her grandmother's recipes"
+					],
+					"explanation": "She wrote that she kept the kitchen whole in her memory, so that it would still exist somewhere.",
+					"evidence": [
+						"so that it would still exist somewhere"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Annika realize after hearing Yusra's essay?",
+					"correct": "Yusra was much more than her experience of war.",
+					"wrong": [
+						"Yusra wanted to move back to Syria soon.",
+						"Yusra did not like her English class.",
+						"Yusra's grandmother had become a famous cook."
+					],
+					"explanation": "The essay was full of humor and love, so Annika saw that the war was part of Yusra's story but not all of it.",
+					"evidence": [
+						"The war was part of Yusra's story. It was not all of it"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "A person is more than the hardest thing they have lived through.",
+					"wrong": [
+						"Refugees should not talk about their past.",
+						"Essays are the best way to make friends.",
+						"Moving to a new school is always easy."
+					],
+					"explanation": "Annika learns that the war is part of Yusra's story but not all of it, and comes to know her as a whole person.",
+					"evidence": [
+						"The war was part of Yusra's story. It was not all of it"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-diary-in-german",
+			"title": "The Diary in German",
+			"paragraphs": [
+				"After Ottilie's grandmother died in March, at the age of ninety-one, the family discovered that she had left Ottilie one specific item in her will: a small leather diary, its cover cracked, its pages filled with tiny, slanted handwriting in German. Ottilie had studied German for two years at school, mostly because her grandmother had asked her to. Now she understood that the request had been a kind of preparation.",
+				"Her grandmother, whom everyone called Omi, had rarely spoken about her childhood. Ottilie knew only the outline: that Omi had been born in Vienna, that she had come to England as a young girl, and that she had never seen her parents again. Whenever anyone asked for details, Omi changed the subject, usually by offering more cake.",
+				"The diary began in November 1938, when Omi was eleven. With a dictionary open beside her, Ottilie translated slowly, sometimes managing only a page an evening. The early entries described ordinary things, a school friend, a new winter coat, a quarrel with a cousin, but they were increasingly interrupted by changes Omi did not fully understand. Her father lost his job because the family was Jewish. Her best friend's parents told her daughter she could no longer play with Omi. Signs appeared on shop windows. One night, Omi wrote, she heard glass breaking all over the city and her mother held her until morning.",
+				"In December, the entries became urgent. Omi's parents had secured a place for her on one of the Kindertransport trains, a rescue effort that carried thousands of Jewish children from Germany and Austria to safety in Britain. Parents were not permitted to come. Omi wrote that her mother was sewing her name into every piece of clothing, and that her father had taught her to say \"thank you\" and \"I am well\" in English, over and over, until she could say them without thinking.",
+				"The entry describing her departure was only a few lines long. Because parents were not permitted onto the platform, the family said goodbye at the station gate. Her father pressed his pocket watch into her hand, and her mother instructed her to behave well, to study diligently, and to write every week. Omi wrote that she did not cry until the train had left the city, because she had promised her mother she would be brave.",
+				"The remainder of the diary described her arrival in England, a foster family in Leeds who were kind but spoke no German, and then a long, terrible silence. Her parents' letters arrived regularly at first, then less frequently, and in 1942 they stopped altogether. The final entry, written years later in a more mature hand, stated simply that after the war she had learned that her parents had not survived. Beneath it she had written: \"I have kept my promise. I studied hard. I was good. I have tried to be brave.\"",
+				"Ottilie closed the diary and sat for a long time without moving. Then she went to her mother and asked whether Omi's father's watch still existed. It did. It sat in a velvet box in her mother's dresser drawer, and it had not been wound in decades. Ottilie wound it carefully, and the two of them listened to it tick, and her mother cried in a way Ottilie had never seen before. Later that spring, Ottilie's German teacher asked whether she would consider translating the entire diary properly, so that it could be donated to a museum in London that collects the stories of the children who came to Britain that way. She said yes."
+			],
+			"questions": [
+				{
+					"kind": "inference",
+					"prompt": "Why had Omi asked Ottilie to study German?",
+					"correct": "She wanted Ottilie to be able to read her diary one day.",
+					"wrong": [
+						"She planned to move back to Vienna together.",
+						"She wanted help writing letters to relatives.",
+						"She thought German would help Ottilie get a job."
+					],
+					"explanation": "Ottilie realized that the request had been a kind of preparation for reading the diary left to her.",
+					"evidence": [
+						"Now she understood that the request had been a kind of preparation"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What was the Kindertransport?",
+					"correct": "A rescue effort that brought Jewish children to Britain",
+					"wrong": [
+						"A train that took families to new homes in Vienna",
+						"A school for children who had lost their parents",
+						"A ship that carried soldiers to England"
+					],
+					"explanation": "The Kindertransport carried thousands of Jewish children from Germany and Austria to safety in Britain.",
+					"evidence": [
+						"a rescue effort that carried thousands of Jewish children from Germany and Austria to safety in Britain"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Omi's father teach her to say \"I am well\" in English?",
+					"correct": "So she could reassure people and manage on her own.",
+					"wrong": [
+						"So she could pass an English test on the train.",
+						"So she could translate for her mother later.",
+						"So she could sing English songs at school."
+					],
+					"explanation": "Sending her alone to a new country, her parents wanted her able to say the most important things in English.",
+					"evidence": [
+						"her father had taught her to say \"thank you\" and \"I am well\" in English"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Omi wait to cry until the train had left the city?",
+					"correct": "She had promised her mother she would be brave.",
+					"wrong": [
+						"She did not understand where she was going.",
+						"Her father told her crying was not allowed.",
+						"She was too busy talking with other children."
+					],
+					"explanation": "Omi wrote that she did not cry until the train had left, because she had promised her mother she would be brave.",
+					"evidence": [
+						"she had promised her mother she would be brave"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the story mostly about?",
+					"correct": "Keeping a family's painful history alive for others",
+					"wrong": [
+						"Learning German in order to travel",
+						"Repairing an old pocket watch",
+						"Choosing a career in history"
+					],
+					"explanation": "Ottilie translates Omi's diary, and the story ends with it being prepared for a museum so others can know it.",
+					"evidence": [
+						"so that it could be donated to a museum in London"
+					]
+				}
+			]
+		},
+		{
+			"id": "what-we-could-carry",
+			"title": "What We Could Carry",
+			"paragraphs": [
+				"In the spring of 1942, Haruko Tanabe was fourteen years old and lived above her family's small grocery store in Seattle, where her parents had worked for nearly twenty years. Her father had been born in Japan, but Haruko and her two younger brothers had been born in Washington State, which made them American citizens. She had always considered herself completely, unremarkably American, the kind of girl who argued about baseball, memorized radio comedy programs, and recited the Pledge of Allegiance every morning without thinking about the words.",
+				"That changed after Japan attacked Pearl Harbor in December 1941. Within weeks, Haruko noticed that some customers no longer came into the store, and that a few neighbors who had once waved now looked away when she passed. In February, the president signed an order that allowed the military to remove people of Japanese ancestry from the West Coast. By the end of April, notices appeared on telephone poles throughout the neighborhood, instructing every Japanese American family to report for evacuation within a week. Each person could bring only what they could carry.",
+				"The week that followed was the most bewildering of Haruko's life. Her parents had to sell the store, its shelves, and nearly all of its stock in a matter of days, and the buyers who arrived knew perfectly well that the family had no choice. A man offered her father forty dollars for a delivery truck worth many times that amount. Her father accepted without arguing, his face expressionless, and afterward he sat in the empty store for a long time with his hands folded on the counter.",
+				"Haruko's mother instructed each child to choose carefully. Clothing came first, then bedding, then dishes, and only after that anything personal. Haruko packed and repacked her single suitcase a dozen times. In the end, she left behind her bicycle, her collection of movie magazines, and the piano she had practiced on since she was six. She brought her school diploma, a photograph of her grandmother, and a small American flag she had received at a Fourth of July parade. Her younger brother asked why she wanted the flag. She found that she could not answer him.",
+				"The family was sent first to a temporary assembly center at a fairground, where they lived in a converted horse stall that still smelled of animals, and later to a camp in the Idaho desert surrounded by barbed wire and guard towers. The barracks were hastily built and drafty, and dust storms blew through the gaps in the walls. Families shared communal bathrooms and ate in crowded mess halls. Yet, slowly, the people inside began building a community. They organized schools, newspapers, baseball leagues, and gardens that somehow coaxed vegetables from the dry soil.",
+				"Haruko finished high school in the camp, in a classroom with too few books and a teacher who had volunteered from Ohio. For her graduation essay, the teacher asked students to write about what citizenship meant to them. Haruko sat for a long time with a blank sheet of paper. Finally, she wrote about the small flag in her suitcase. She wrote that she still believed in the promises the flag represented, and that the country had broken those promises to her family. She wrote that believing in a promise and being angry that it was broken were not opposites. They belonged together.",
+				"Decades later, in 1988, Congress passed a law formally apologizing to Japanese Americans who had been incarcerated during the war, and each surviving person was eventually paid twenty thousand dollars. Haruko, by then a retired schoolteacher, received the signed letter of apology on an ordinary afternoon. She read it twice, then placed it in a frame beside the small flag, which she had kept all those years."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What could each person bring when the family was removed?",
+					"correct": "Only what they could carry",
+					"wrong": [
+						"One truck full of belongings",
+						"Everything from the grocery store",
+						"Their bicycles and pianos"
+					],
+					"explanation": "The notices said each person could bring only what they could carry.",
+					"evidence": [
+						"Each person could bring only what they could carry"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the man offer only forty dollars for the delivery truck?",
+					"correct": "He knew the family was forced to sell quickly.",
+					"wrong": [
+						"The truck was old and badly damaged.",
+						"Forty dollars was a fair price then.",
+						"Haruko's father asked for that amount."
+					],
+					"explanation": "The buyers knew the family had no choice, so they could offer far less than things were worth.",
+					"evidence": [
+						"the buyers who arrived knew perfectly well that the family had no choice"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why couldn't Haruko explain why she wanted to bring the flag?",
+					"correct": "Her country was treating her unjustly, and her feelings were confused.",
+					"wrong": [
+						"She had forgotten where the flag came from.",
+						"She planned to give it to her teacher.",
+						"She was not allowed to speak in English."
+					],
+					"explanation": "She loved the country but was being removed by it, a contradiction she later writes about in her essay.",
+					"evidence": [
+						"the country had broken those promises to her family"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Where did the family live at the temporary assembly center?",
+					"correct": "In a converted horse stall",
+					"wrong": [
+						"In a tent beside a river",
+						"In a hotel near Seattle",
+						"In their grandmother's house"
+					],
+					"explanation": "At the fairground assembly center, they lived in a converted horse stall that still smelled of animals.",
+					"evidence": [
+						"they lived in a converted horse stall that still smelled of animals"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does Haruko's graduation essay say about citizenship?",
+					"correct": "One can believe in a country's ideals and still be angry when they are betrayed.",
+					"wrong": [
+						"Citizens should never question their government.",
+						"She no longer believed in the flag at all.",
+						"Citizenship matters less than having a home."
+					],
+					"explanation": "She wrote that believing in a promise and being angry that it was broken were not opposites but belonged together.",
+					"evidence": [
+						"believing in a promise and being angry that it was broken were not opposites"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-interpreter",
+			"title": "The Interpreter",
+			"paragraphs": [
+				"Thandiwe had been translating for her mother since she was nine years old. Her family had moved from Johannesburg to Ohio when she was seven, and while Thandiwe had absorbed English with the effortless speed of a child, her mother, who spoke Zulu and some Afrikaans, still found English conversations exhausting, especially when people spoke quickly or used unfamiliar terms. So Thandiwe became the family's interpreter at the bank, the grocery store, parent-teacher conferences, and, most often, at the doctor's office.",
+				"Most of the time she did not mind. She was proud of being useful, and she enjoyed the small authority of being the one who understood. But as she grew older, some appointments became difficult. At fourteen, she found herself explaining to her mother, in a doctor's crowded examination room, that a lump the doctor had found needed further tests. She had to translate words she barely understood herself, such as biopsy and benign, and she had to keep her voice steady so her mother would not be frightened, even though she was frightened herself.",
+				"The tests showed that the lump was not dangerous. But on the bus ride home, Thandiwe's mother was quiet for a long time, and then she said something unexpected. She said she was sorry. She explained that a child should not have to carry adult news, and that she had relied on Thandiwe because it was easier than admitting how lost she sometimes felt. Thandiwe did not know how to respond. She had never thought of it as a burden, exactly. But she realized, sitting on the bus, how tightly she had been holding herself together all afternoon.",
+				"The following week, Thandiwe's mother asked the clinic whether they provided professional interpreters. They did, it turned out, for free, through a telephone service that connected patients with trained interpreters in more than two hundred languages, including Zulu. Thandiwe's mother had never known, and no one had ever offered. When she used the service for the first time, she came home looking relieved, almost lighter. She said that it was wonderful to hear medical words explained in her own language by someone who was not her daughter.",
+				"At first, Thandiwe felt strangely hurt, as though she had been replaced. Then she felt something else: curiosity. She began to wonder how many other families were relying on their children the way hers had, and how many did not know that free interpreters existed. She asked her school's guidance counselor, who did not know either. So, with her mother's help, Thandiwe made a simple flyer explaining the service, translated it into five languages with the help of classmates, and asked the clinic, the library, and the school office to post it.",
+				"Over the next year, the clinic's office manager told her, requests for interpreters nearly doubled. Thandiwe kept the newspaper article that the local paper eventually wrote about the flyer, although she was embarrassed by the photograph. More importantly, she discovered something about herself. She was fascinated by the moment when a confusing idea suddenly became clear to someone, in their own language, and she wanted to understand the medical words she had once struggled to translate. When her guidance counselor asked about her plans, she said she was thinking about becoming a doctor, the kind who makes sure every patient understands."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What languages did Thandiwe's mother speak before learning English?",
+					"correct": "Zulu and some Afrikaans",
+					"wrong": [
+						"Only Afrikaans",
+						"French and Zulu",
+						"Spanish and some English"
+					],
+					"explanation": "Her mother spoke Zulu and some Afrikaans and still found English conversations exhausting.",
+					"evidence": [
+						"her mother, who spoke Zulu and some Afrikaans"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Thandiwe keep her voice steady at the appointment?",
+					"correct": "She wanted to protect her mother from fear.",
+					"wrong": [
+						"She did not understand what the doctor said.",
+						"The doctor told her to stay calm.",
+						"She was bored by the appointment."
+					],
+					"explanation": "She kept her voice steady so her mother would not be frightened, even though she was frightened herself.",
+					"evidence": [
+						"she had to keep her voice steady so her mother would not be frightened"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Thandiwe's mother apologize on the bus?",
+					"correct": "She realized she had asked too much of her daughter.",
+					"wrong": [
+						"She had forgotten the doctor's name.",
+						"She had missed an earlier appointment.",
+						"She wanted to move back to Johannesburg."
+					],
+					"explanation": "She said a child should not have to carry adult news and that she had relied on Thandiwe too heavily.",
+					"evidence": [
+						"a child should not have to carry adult news"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Thandiwe make to help other families?",
+					"correct": "A flyer about free interpreters in five languages",
+					"wrong": [
+						"A website for the local newspaper",
+						"A phone app for translating words",
+						"A class teaching English to parents"
+					],
+					"explanation": "She made a flyer explaining the service and translated it into five languages with classmates' help.",
+					"evidence": [
+						"translated it into five languages with the help of classmates"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what does \"benign\" most likely mean, describing the lump?",
+					"correct": "Not dangerous",
+					"wrong": [
+						"Very large",
+						"Getting worse",
+						"Painful to touch"
+					],
+					"explanation": "Thandiwe had to translate the word, and the tests later showed the lump was not dangerous.",
+					"evidence": [
+						"The tests showed that the lump was not dangerous"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-fair-algorithm",
+			"title": "The Fair Algorithm",
+			"paragraphs": [
+				"Mireille and her two teammates had forty-eight hours to build something useful at the regional student hackathon, and by the end of the first night they were sure they had a winner. Their app helped the city's volunteer tutoring program match students with tutors. Families entered information about a student's needs and schedule, and the app recommended the tutor most likely to be a good fit, based on years of records about which past matches had produced the greatest improvement in grades.",
+				"The program's coordinator had given them the records, with names removed, and Mireille had written the code that learned patterns from them. The results looked impressive. When they tested the app on past cases, its recommendations matched the most successful real pairings far more often than chance. Her teammates, Teodor and Wendeline, were already rehearsing their presentation for the judges.",
+				"At three in the morning, unable to sleep, Mireille began examining the recommendations more closely, and she noticed something uncomfortable. Students from two particular zip codes, both in the poorest part of the city, were almost always matched with the same handful of tutors, who happened to be the least experienced volunteers. Students from wealthier neighborhoods were matched with the most experienced. Her code had not been told anyone's income. It had simply learned from the past.",
+				"She stared at the screen until she understood. For years, the most experienced tutors had volunteered at the library branch closest to their own homes, which were mostly in wealthier neighborhoods. Students from poorer areas had been paired with whoever was left. Their grades had still improved, but by less, partly because their tutors were new. The app had looked at those results and concluded that this was how matches should be made. It was faithfully repeating an unfairness that already existed, and making it look like science.",
+				"When Teodor and Wendeline woke up, Mireille showed them what she had found. Wendeline's first reaction was frustration. The deadline was in eleven hours, the app worked, and the judges would probably never notice. Teodor pointed out that the coordinator would actually use the app if they won, which meant real students would be affected. They argued for nearly half an hour. Finally, they agreed that they could not present something they knew would treat students unfairly, even if no one else ever discovered it.",
+				"They spent the remaining hours rebuilding the matching system. The new version still learned from past results, but it was prevented from assigning any group of students consistently less experienced tutors, and it displayed a short explanation for every recommendation so the coordinator could see why it had been made. The app was less impressive in a demonstration, and they finished with only minutes to spare.",
+				"They did not win first place. But during the presentation, Mireille described the problem they had discovered and explained how they had addressed it. Afterward, one of the judges, an engineer from a local software company, found them in the hallway. She told them that the problem they had uncovered was one that large companies struggled with constantly, and that many professional teams never noticed it at all. She gave Mireille her business card and asked her to get in touch about a summer internship. The program's coordinator, meanwhile, asked whether she could use their app anyway, the fair version."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What was the app designed to do?",
+					"correct": "Match students with tutors in a tutoring program",
+					"wrong": [
+						"Grade students' homework automatically",
+						"Find the cheapest tutors in the city",
+						"Help judges score hackathon projects"
+					],
+					"explanation": "The app helped the volunteer tutoring program match students with tutors.",
+					"evidence": [
+						"Their app helped the city's volunteer tutoring program match students with tutors"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why had the app learned to give poorer students less experienced tutors?",
+					"correct": "Past records already showed that unfair pattern.",
+					"wrong": [
+						"Mireille had programmed it to use income.",
+						"The poorer students asked for new tutors.",
+						"Experienced tutors refused to teach there."
+					],
+					"explanation": "The app learned from years of records in which experienced tutors stayed near wealthier homes, so it repeated that pattern.",
+					"evidence": [
+						"It had simply learned from the past"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Wendeline first want to leave the app as it was?",
+					"correct": "The deadline was close and the judges might not notice.",
+					"wrong": [
+						"She thought the unfair matches were correct.",
+						"She did not understand Mireille's code.",
+						"She wanted Teodor to present instead."
+					],
+					"explanation": "Wendeline was frustrated: the deadline was in eleven hours, the app worked, and the judges would probably never notice.",
+					"evidence": [
+						"the judges would probably never notice"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Teodor think the problem mattered even if the judges never noticed?",
+					"correct": "Real students would be affected if the app were used.",
+					"wrong": [
+						"He wanted to beat another team's score.",
+						"He thought the coordinator would be angry at them.",
+						"He believed the code had a dangerous virus."
+					],
+					"explanation": "Teodor pointed out that the coordinator would actually use the app, so the unfairness would reach real students.",
+					"evidence": [
+						"which meant real students would be affected"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main lesson of the story?",
+					"correct": "Technology can repeat old unfairness unless people check it.",
+					"wrong": [
+						"Computers are always more fair than people.",
+						"Hackathons should last longer than two days.",
+						"Winning first place is the most important goal."
+					],
+					"explanation": "Mireille's app copied an existing unfairness from its data until the team examined and changed it.",
+					"evidence": [
+						"It was faithfully repeating an unfairness that already existed"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-drill",
+			"title": "The Drill",
+			"paragraphs": [
+				"Rasmus had trained for six weeks to become a lifeguard at the municipal pool, and he had passed every test: the timed swim, the underwater brick retrieval, the first-aid exam, and the written certification. So he was stunned when, during his very first unannounced emergency drill in June, he froze completely. The head guard, a calm, sunburned woman named Ingeborg, dropped a weighted training dummy into the deep end without warning and blew her whistle. Rasmus saw it sink. He knew exactly what to do. And for nearly ten seconds, which felt like an hour, his body simply would not move.",
+				"Another guard reached the dummy first. Afterward, Ingeborg did not shout at him; she simply wrote something on her clipboard and informed him that they would talk at the end of the shift. Rasmus spent the remainder of the afternoon in an agony of embarrassment, convinced that he would be dismissed and that everyone at the pool had witnessed his humiliating failure. When he finally sat down across from her in the cramped guard office, he apologized before she could speak and said he would understand completely if she replaced him.",
+				"Ingeborg listened, then explained something he had not expected. Freezing, she said, was one of the most common reactions to sudden emergencies, even among experienced professionals. Under shock, the brain sometimes pauses while it tries to make sense of what is happening. The answer was not to feel ashamed. It was to practice the first few seconds so many times that the body learned to move before the mind had finished deciding. She told him that she had frozen during her own first drill, eleven years earlier.",
+				"For the next month, Rasmus practiced the first moves of a rescue until they became automatic. At the start of every shift, he rehearsed them in his mind: scan, whistle, point, enter, swim. Ingeborg ran surprise drills more often than usual, and each time he reached the dummy faster. He also learned to narrate his actions silently, a trick she had taught him, because naming each step kept the panic from flooding in.",
+				"In late July, on a crowded Saturday afternoon, Rasmus noticed a small boy in the shallow end slip off the edge of an inflatable ring and drift toward the deeper water. The boy was not splashing or shouting. He simply slipped beneath the surface, his arms moving weakly, the way Ingeborg had said real drowning often looked. Rasmus's heart lurched. For a single instant, he felt the old paralysis begin. Then the words arrived in his head, scan, whistle, point, enter, swim, and his body was already moving.",
+				"He reached the boy within seconds and lifted him to the surface. The boy coughed, spluttered, and began to cry, which Rasmus had learned during training was an encouraging sign, since a child who is crying is also breathing. His mother rushed frantically to the edge of the pool, where Ingeborg was already waiting with a towel and a first-aid kit. The boy was frightened but completely unhurt, and within an hour he was contentedly eating a frozen treat on his mother's lap.",
+				"That evening, Ingeborg discovered Rasmus sitting alone on the bleachers, staring at the motionless water. She did not mention the rescue. Instead, she handed him a clipboard and asked whether he would be willing to help her train the new guards beginning the following week. Rasmus understood exactly what she meant. The thing he was most ashamed of in June was now the thing he could teach best."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What happened to Rasmus during his first emergency drill?",
+					"correct": "He froze and could not move for several seconds.",
+					"wrong": [
+						"He swam to the wrong end of the pool.",
+						"He forgot how to use his whistle.",
+						"He lifted the dummy too slowly."
+					],
+					"explanation": "During his first drill, his body would not move for nearly ten seconds.",
+					"evidence": [
+						"his body simply would not move"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Ingeborg tell Rasmus about her own first drill?",
+					"correct": "To show him that freezing did not make him a failure",
+					"wrong": [
+						"To prove that she was a better lifeguard",
+						"To explain why she would fire him",
+						"To remind him of the pool's safety rules"
+					],
+					"explanation": "Sharing that she had frozen too helped him see his reaction as common rather than shameful.",
+					"evidence": [
+						"she had frozen during her own first drill"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What was Ingeborg's answer to freezing?",
+					"correct": "Practice the first steps until the body moves automatically",
+					"wrong": [
+						"Avoid working on the busiest days",
+						"Let other guards handle emergencies",
+						"Read the safety manual every night"
+					],
+					"explanation": "She said to practice the first few seconds so many times that the body learned to move before the mind decided.",
+					"evidence": [
+						"practice the first few seconds so many times"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How did Rasmus know the boy was in real trouble even though he was quiet?",
+					"correct": "He had learned that real drowning is often silent.",
+					"wrong": [
+						"The boy's mother shouted for help.",
+						"Another guard blew a whistle first.",
+						"The boy waved his arms and yelled."
+					],
+					"explanation": "The boy slipped under without splashing, the way Ingeborg had said real drowning often looked.",
+					"evidence": [
+						"the way Ingeborg had said real drowning often looked"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does the ending suggest about Rasmus's mistake?",
+					"correct": "A weakness that is worked on can become a strength to share.",
+					"wrong": [
+						"Mistakes should be kept secret from others.",
+						"Some people are simply born to be lifeguards.",
+						"Drills are less important than real rescues."
+					],
+					"explanation": "Ingeborg asks him to train new guards, because what he was most ashamed of became what he could teach best.",
+					"evidence": [
+						"The thing he was most ashamed of in June was now the thing he could teach best"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-borrowed-story",
+			"title": "The Borrowed Story",
+			"paragraphs": [
+				"Cyrus and Lorcan had been best friends since the third grade, and in the fall of their junior year they were both applying for the same scholarship: a community award that paid a significant portion of college tuition for one student from their high school. Each applicant had to submit an essay describing a challenge they had overcome. Cyrus wrote about learning English after his family moved from Iran when he was ten. Lorcan, who rarely spoke about his feelings, said only that his essay was about his father.",
+				"Two weeks before the deadline, Lorcan asked Cyrus to proofread his essay. It was beautifully written, describing how Lorcan's father had lost his job, how the family had spent months living in their car, and how Lorcan had maintained his grades by doing homework with a flashlight in a supermarket parking lot. Cyrus read it twice, deeply moved, until a cold, sinking feeling began spreading through him. He had been to Lorcan's house dozens of times during those years. The family had never lost their home; Lorcan's father had changed jobs once, but there had been no interruption, no car, and certainly no parking lot.",
+				"When Cyrus cautiously raised the question, Lorcan's face turned crimson. He admitted that he had invented most of it, explaining that he had read online that scholarship committees preferred dramatic hardships, and that his real life seemed too ordinary to compete. His parents could not afford college without assistance, and he was terrified of falling behind. He begged Cyrus not to say anything. \"It's just a story,\" he insisted. \"Nobody gets hurt.\"",
+				"Cyrus thought about it for days. He did not want to betray his best friend, and he understood Lorcan's fear better than he wanted to admit. He also could not stop thinking about the families who had genuinely lived in their cars, and about the other applicants whose real experiences might be dismissed in favor of an invented one. There was another uncomfortable thought too: if Lorcan won, Cyrus would lose, and he was not sure whether his discomfort came from principle or from jealousy. That uncertainty bothered him most of all.",
+				"In the end, he did not go to the scholarship committee. Instead, he went back to Lorcan. He told him that he would not report him, but that he could not pretend he had not read it. He said that he thought Lorcan's real story was better than he believed, and he asked him one question: what had actually been hard? Lorcan was silent for a long time. Then he admitted that the hardest thing was his younger sister's illness, a chronic condition that had filled his childhood with hospital visits, missed holidays, and a constant, quiet fear that he had never told anyone about.",
+				"Lorcan rewrote the essay over the next week. It was less dramatic than the first version and far more honest, full of small, specific moments: reading to his sister in a waiting room, learning to cook because his parents were at the hospital, the guilt of feeling relieved when he could escape to school. Cyrus proofread it again and told him it was the best thing he had ever written.",
+				"Neither of them won the scholarship; it went to a quiet girl from their chemistry class whom they barely knew. But Lorcan's essay helped him earn a different award from a foundation that supported families of children with long-term illnesses, and in the spring he confessed to Cyrus that writing the truthful version had been strangely liberating. For years, he explained, he had believed that his real life did not count. Now he understood that it did."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Cyrus write about in his scholarship essay?",
+					"correct": "Learning English after moving from Iran",
+					"wrong": [
+						"His father losing his job",
+						"His sister's long illness",
+						"Living in a car for months"
+					],
+					"explanation": "Cyrus wrote about learning English after his family moved from Iran when he was ten.",
+					"evidence": [
+						"Cyrus wrote about learning English after his family moved from Iran"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How did Cyrus know Lorcan's essay was not true?",
+					"correct": "He had visited Lorcan's house throughout those years.",
+					"wrong": [
+						"Lorcan's father told him the truth.",
+						"A teacher warned him about the essay.",
+						"He found the story copied online."
+					],
+					"explanation": "Cyrus had been to Lorcan's house dozens of times and knew the family had never lost their home.",
+					"evidence": [
+						"He had been to Lorcan's house dozens of times during those years"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why had Lorcan invented his hardship?",
+					"correct": "He thought his real life was too ordinary to compete.",
+					"wrong": [
+						"His parents told him to exaggerate.",
+						"Cyrus suggested a dramatic story.",
+						"He wanted to become a novelist."
+					],
+					"explanation": "He had read that committees wanted dramatic hardships, and his real life seemed too ordinary to compete.",
+					"evidence": [
+						"his real life seemed too ordinary to compete"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What troubled Cyrus most about his own reaction?",
+					"correct": "He was not sure if he was acting on principle or jealousy.",
+					"wrong": [
+						"He was afraid Lorcan would tell on him.",
+						"He thought his own essay was too short.",
+						"He did not believe the scholarship was real."
+					],
+					"explanation": "Since both were applying, Cyrus could not tell whether his discomfort was about honesty or about wanting to win.",
+					"evidence": [
+						"That uncertainty bothered him most of all"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Lorcan do after admitting his real hardship to Cyrus?",
+					"correct": "He rewrote the essay honestly over the next week.",
+					"wrong": [
+						"He reported himself to the committee.",
+						"He won the community scholarship.",
+						"He asked Cyrus to write it for him."
+					],
+					"explanation": "Lorcan rewrote the essay over the next week, making it less dramatic and far more honest.",
+					"evidence": [
+						"Lorcan rewrote the essay over the next week"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-christmas-truce",
+			"title": "The Christmas Truce",
+			"paragraphs": [
+				"By December 1914, the First World War had been raging for less than five months, yet it had already settled into a grim and deadly stalemate. Along the Western Front, a line of trenches stretched hundreds of miles across Belgium and France. British and German soldiers faced each other across a narrow strip of churned mud and barbed wire known as no man's land, sometimes only a few dozen meters wide. Many of the young men in those trenches had enlisted believing the war would be over by Christmas. Instead, they were cold, wet, exhausted, and surrounded by danger.",
+				"On Christmas Eve, along several stretches of the front in Belgium, something extraordinary happened. British soldiers peering over their trench walls noticed small lights appearing along the German lines. The Germans had placed tiny Christmas trees, decorated with candles, on top of their trenches. Then, across the darkness, the British heard singing. It was the German carol \"Stille Nacht,\" known in English as \"Silent Night.\" After a moment of astonished silence, some British soldiers began singing carols in return.",
+				"The next morning, cautiously at first, soldiers from both sides climbed out of their trenches and walked into no man's land, unarmed. They shook hands, exchanged cigarettes, chocolate, and buttons from their uniforms as souvenirs, and showed each other photographs of their families. Some men discovered that their enemies had worked in the same cities, or supported the same professional football clubs. In letters written afterward, several soldiers described informal games of football played with improvised balls on the frozen ground.",
+				"The truce also had a solemn purpose. Since the fighting began, the bodies of soldiers killed in no man's land had lain where they fell, because recovering them was too dangerous. On Christmas Day, men from both armies worked side by side to bury their dead, and in a few places they held shared services, with chaplains reading prayers in both English and German.",
+				"The truce was never official. It began spontaneously among ordinary soldiers, without permission from their commanders, and it did not happen everywhere along the front. In many sectors, fighting continued as usual. Historians estimate that tens of thousands of soldiers took part. In some places the peace lasted only a few hours; in others, it continued for several days, with soldiers on both sides deliberately firing high over each other's heads when ordered to resume shooting.",
+				"Military leaders were alarmed. They worried that soldiers who had shaken hands with the enemy would find it harder to fight. In the following years, commanders issued strict orders forbidding any friendly contact with the other side, and artillery bombardments were sometimes scheduled for Christmas to prevent it. The war continued for nearly four more years, and millions more soldiers were killed. Nothing like the Christmas truce of 1914 ever happened on the same scale again.",
+				"Yet the truce has never been forgotten. It is remembered not because it changed the course of the war, which it did not, but because it revealed something the war tried to hide: that the soldiers on opposite sides of no man's land were not so different. For a single winter night, they chose to see each other as people."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did British soldiers first notice along the German lines on Christmas Eve?",
+					"correct": "Small Christmas trees decorated with candles",
+					"wrong": [
+						"Flags of surrender on the trenches",
+						"Soldiers walking into no man's land",
+						"Footballs thrown over the barbed wire"
+					],
+					"explanation": "The Germans had placed tiny Christmas trees decorated with candles on top of their trenches.",
+					"evidence": [
+						"The Germans had placed tiny Christmas trees, decorated with candles, on top of their trenches"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the passage, what does \"stalemate\" mean?",
+					"correct": "A situation where neither side can win or advance",
+					"wrong": [
+						"A short break in the fighting for a holiday",
+						"An agreement signed between two armies",
+						"A trench dug along a long front line"
+					],
+					"explanation": "Both sides were stuck in trenches facing each other, with neither able to move forward.",
+					"evidence": [
+						"it had already settled into a grim and deadly stalemate"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did some soldiers fire high over each other's heads after the truce?",
+					"correct": "They did not want to harm men they had just met.",
+					"wrong": [
+						"They were running short of bullets.",
+						"Their officers ordered them to miss.",
+						"The fog made it impossible to aim."
+					],
+					"explanation": "Having shaken hands and shared gifts, some soldiers were unwilling to shoot at their new acquaintances.",
+					"evidence": [
+						"deliberately firing high over each other's heads when ordered to resume shooting"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did military leaders forbid friendly contact in later years?",
+					"correct": "They feared soldiers would no longer want to fight.",
+					"wrong": [
+						"They wanted soldiers to rest at Christmas.",
+						"They believed the enemy was spreading illness.",
+						"They planned to end the war by New Year."
+					],
+					"explanation": "Leaders worried that soldiers who had shaken hands with the enemy would find it harder to fight.",
+					"evidence": [
+						"soldiers who had shaken hands with the enemy would find it harder to fight"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What solemn task did soldiers from both armies do together on Christmas Day?",
+					"correct": "They buried their dead.",
+					"wrong": [
+						"They repaired the barbed wire.",
+						"They dug new trenches.",
+						"They carried the wounded to hospitals."
+					],
+					"explanation": "Men from both armies worked side by side to bury their dead, and some held shared services.",
+					"evidence": [
+						"men from both armies worked side by side to bury their dead"
+					]
+				}
+			]
+		},
+		{
+			"id": "ruby-bridges",
+			"title": "Six Years Old and Walking In",
+			"paragraphs": [
+				"On the morning of November 14, 1960, a six-year-old girl named Ruby Bridges put on a starched white dress, picked up her school bag, and climbed into a car with four federal marshals. She was about to become one of the first Black children to attend a previously all-white elementary school in New Orleans, Louisiana. Six years earlier, the United States Supreme Court had ruled that segregated public schools were unconstitutional. But in much of the South, officials had found ways to delay obeying that decision for years.",
+				"Ruby had been chosen after passing a difficult entrance test that the school district gave to Black kindergarteners, a test many believed was designed to keep the number of qualifying children as small as possible. Her parents disagreed about whether she should go. Her father worried about her safety. Her mother believed that the opportunity was too important to refuse, both for Ruby and for the children who would come after her.",
+				"When the car arrived at William Frantz Elementary School, a large crowd was waiting outside. People shouted, waved signs, and threw objects. The marshals surrounded Ruby and walked her up the steps. Years later, she said that she had at first thought the noise was a Mardi Gras celebration, because she had never seen anything like it. She spent that entire first day in the principal's office, watching as white parents arrived and removed their children from the building.",
+				"By the end of the week, nearly every white family had withdrawn. Only one teacher, Barbara Henry, who had recently moved to New Orleans from Boston, agreed to teach Ruby. For the rest of the school year, the two of them worked alone together in an otherwise empty classroom. Mrs. Henry taught Ruby reading and arithmetic and played games with her during recess, since Ruby was not allowed to play outside for her own protection. The marshals continued to escort her every day.",
+				"The Bridges family paid a heavy price. Ruby's father lost his job. The grocery store where the family shopped refused to serve them. Her grandparents, who were sharecroppers in Mississippi, were forced off the land they had farmed for many years. Yet other people offered quiet support. Neighbors watched the house, a family friend gave Ruby's father a new job, and strangers mailed letters and small gifts from across the country.",
+				"Gradually, the protests faded. When Ruby returned for second grade the following year, the crowds were gone, and other children, both Black and white, were in her class. She completed elementary school there, went on to graduate from a desegregated high school, and later worked as a travel agent before devoting herself to speaking about tolerance and education.",
+				"In 1964, the artist Norman Rockwell painted a famous image of a small girl in a white dress walking between faceless marshals, past a wall marked with a hateful word and a splattered tomato. Decades later, the painting hung for several months in the White House. Ruby, by then an adult, stood in front of it beside the president. When asked about her experience, she has often said that the lesson she learned that year was simple: people must be taught to hate, and so they can be taught not to."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Who walked Ruby into the school on her first day?",
+					"correct": "Four federal marshals",
+					"wrong": [
+						"Her father and mother",
+						"The school principal",
+						"Barbara Henry"
+					],
+					"explanation": "Ruby climbed into a car with four federal marshals, who surrounded her and walked her up the steps.",
+					"evidence": [
+						"climbed into a car with four federal marshals"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did many believe the entrance test was unfair?",
+					"correct": "It seemed meant to let very few Black children qualify.",
+					"wrong": [
+						"It was given only in a foreign language.",
+						"It tested children much older than Ruby.",
+						"It was written by the federal marshals."
+					],
+					"explanation": "Many believed the test was designed to keep the number of qualifying children as small as possible.",
+					"evidence": [
+						"designed to keep the number of qualifying children as small as possible"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Ruby spend her first year alone with one teacher?",
+					"correct": "White families withdrew their children, and only one teacher agreed to teach her.",
+					"wrong": [
+						"She was too advanced for the other students.",
+						"Her parents asked for a private class.",
+						"The school was closed for repairs."
+					],
+					"explanation": "Nearly every white family withdrew, and only Barbara Henry agreed to teach Ruby.",
+					"evidence": [
+						"nearly every white family had withdrawn"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the grocery store refuse to serve the Bridges family?",
+					"correct": "To punish them for Ruby attending the school",
+					"wrong": [
+						"Because they owed money to the owner",
+						"Because the store had run out of food",
+						"Because they lived too far away"
+					],
+					"explanation": "It was one of several ways the family paid a heavy price for Ruby's enrollment, along with job loss and eviction.",
+					"evidence": [
+						"The Bridges family paid a heavy price"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What lesson does Ruby say she learned that year?",
+					"correct": "Hatred is taught, so it can be unlearned.",
+					"wrong": [
+						"Children should avoid dangerous places.",
+						"Paintings can change the law.",
+						"Schools should be smaller and quieter."
+					],
+					"explanation": "Ruby has often said people must be taught to hate, and so they can be taught not to.",
+					"evidence": [
+						"people must be taught to hate, and so they can be taught not to"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-mold-that-saved-millions",
+			"title": "The Mold That Saved Millions",
+			"paragraphs": [
+				"In September 1928, the Scottish scientist Alexander Fleming returned to his laboratory at St Mary's Hospital in London after a summer vacation. Fleming was a brilliant researcher, but he was not known for tidiness, and before leaving he had stacked a number of glass dishes containing cultures of bacteria on a bench without cleaning them. Sorting through them, he noticed something peculiar. One dish had been contaminated by a fuzzy blue-green mold. Around the mold, there was a clear ring where the bacteria had died.",
+				"Fleming realized that the mold was producing a substance that killed bacteria. He identified the mold as a species of Penicillium and named the mysterious substance penicillin. He published his findings in 1929, noting that penicillin killed many dangerous bacteria without harming human cells. But he struggled to produce it in useful quantities or to purify it, and after several years he largely turned his attention to other work. For nearly a decade, penicillin remained a laboratory curiosity.",
+				"The breakthrough came at the University of Oxford, where a team led by Howard Florey and Ernst Chain began studying penicillin in 1939. Producing even tiny amounts was painstaking. The team grew the mold in bedpans, milk churns, and bathtubs, and a biochemist named Norman Heatley invented ingenious equipment to extract and purify it. In 1940, they injected eight mice with a deadly dose of bacteria and treated four of them with penicillin. By the next morning, the four untreated mice had died. The four treated mice were alive.",
+				"In 1941, the team treated their first human patient, a police officer who had developed a severe infection from a scratch. Within days, his condition improved dramatically. Tragically, the team ran out of penicillin before he was fully cured; they had even recovered the drug from his own urine to reuse it. The infection returned, and he did not survive. The case proved two things at once: that penicillin worked in people, and that the world desperately needed far more of it.",
+				"With Britain under attack during the Second World War, Florey traveled to the United States to seek help with mass production. At a government laboratory in Peoria, Illinois, scientists developed better methods for growing the mold in huge tanks. They also searched for more productive strains. One of the best was found on a moldy cantaloupe from a local market, brought in by a laboratory assistant named Mary Hunt. Its descendants were used to produce much of the world's penicillin.",
+				"Production rose astonishingly fast. By the time Allied forces landed in Normandy in June 1944, millions of doses were available, and penicillin saved countless soldiers from infected wounds that would once have been fatal. After the war, it became widely available to civilians, transforming the treatment of pneumonia, blood infections, and many other diseases.",
+				"In 1945, Fleming, Florey, and Chain shared the Nobel Prize. In his acceptance lecture, Fleming offered a warning. If people used penicillin carelessly, he said, bacteria could learn to resist it. Today, his warning has come true: antibiotic resistance is one of the most serious challenges in modern medicine, and scientists continue searching, as Fleming once did, for the next accidental discovery."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Fleming notice around the mold in the dish?",
+					"correct": "A clear ring where the bacteria had died",
+					"wrong": [
+						"A new kind of bacteria growing faster",
+						"A blue liquid leaking from the dish",
+						"Crystals forming on the glass"
+					],
+					"explanation": "Around the mold, there was a clear ring where the bacteria had died.",
+					"evidence": [
+						"there was a clear ring where the bacteria had died"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did penicillin remain a curiosity for nearly ten years?",
+					"correct": "No one could yet produce or purify enough of it.",
+					"wrong": [
+						"Doctors did not believe bacteria caused illness.",
+						"Fleming kept his discovery a secret.",
+						"The mold was illegal to grow in London."
+					],
+					"explanation": "Fleming struggled to produce it in useful amounts or purify it, so it could not yet be used as medicine.",
+					"evidence": [
+						"he struggled to produce it in useful quantities or to purify it"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after the Oxford team treated the four mice?",
+					"correct": "By morning, only the treated mice were alive.",
+					"wrong": [
+						"Fleming published his findings.",
+						"Mary Hunt brought in a cantaloupe.",
+						"The team treated a police officer."
+					],
+					"explanation": "By the next morning, the four untreated mice had died and the four treated mice were alive.",
+					"evidence": [
+						"The four treated mice were alive"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was the first patient's case described as proving two things at once?",
+					"correct": "He improved on penicillin but relapsed when it ran out.",
+					"wrong": [
+						"He was both a policeman and a scientist.",
+						"He was cured by two different drugs.",
+						"He recovered fully and returned to work."
+					],
+					"explanation": "His dramatic improvement showed penicillin worked, and his relapse when supplies ran out showed more was needed.",
+					"evidence": [
+						"the world desperately needed far more of it"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What warning did Fleming give in his Nobel lecture?",
+					"correct": "Careless use could let bacteria resist penicillin.",
+					"wrong": [
+						"Penicillin would soon run out completely.",
+						"Mold could make people seriously ill.",
+						"Only soldiers should receive penicillin."
+					],
+					"explanation": "He warned that if people used penicillin carelessly, bacteria could learn to resist it.",
+					"evidence": [
+						"bacteria could learn to resist it"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-deepest-dive",
+			"title": "The Deepest Dive",
+			"paragraphs": [
+				"Far beneath the western Pacific Ocean, east of the Philippines, lies the deepest place on Earth: a narrow slot in the sea floor called the Challenger Deep, at the southern end of the Mariana Trench. Its bottom lies nearly eleven kilometers below the surface. If Mount Everest were placed inside it, the peak would still be covered by more than two kilometers of water. For most of human history, the bottom of the trench was as unreachable as the surface of the Moon.",
+				"The greatest obstacle is pressure. At sea level, the air presses on every square centimeter of the body with a force we never notice. Every ten meters of water adds roughly the same pressure again. At the bottom of the Challenger Deep, the water pushes with more than a thousand times the pressure at the surface, enough to crush an ordinary submarine instantly. Any vessel attempting to reach it needs walls of extraordinary strength.",
+				"On January 23, 1960, two men attempted it anyway. The Swiss engineer Jacques Piccard and the United States Navy lieutenant Don Walsh climbed into the Trieste, a strange vessel called a bathyscaphe. Its crew sat inside a small steel sphere with walls about thirteen centimeters thick, hanging beneath a huge float filled with gasoline, which is lighter than water and resists being squeezed. To descend, the Trieste carried tons of iron pellets as weight. To return, it would release them.",
+				"The descent took nearly five hours. As the Trieste sank into total darkness, the temperature inside the sphere dropped, and the men put on dry clothes and ate chocolate bars to stay warm. At around nine thousand meters, they heard a loud crack that shook the entire vessel. One of the outer windows had split. They decided to keep going.",
+				"When the Trieste finally settled onto the bottom, it stirred up a thick cloud of fine sediment that made it nearly impossible to see. The men spent only about twenty minutes on the sea floor. Piccard later reported glimpsing a flat fish, although many scientists doubt it, since fish are not thought to survive at such depths. Then they released their weights and began the slow, three-hour journey back to the surface, where they were greeted by cheering crews.",
+				"No one returned for more than half a century. In 2012, the filmmaker and explorer James Cameron made a solo dive to the Challenger Deep in a narrow, bright green submersible he had helped design, collecting samples and filming with specially built cameras. In 2019, the explorer Victor Vescovo reached the bottom in a vessel built to dive there repeatedly, and he returned several times with scientists and other passengers.",
+				"These later expeditions discovered that the deepest trench is not empty. Tiny shrimp-like creatures, worms, and colonies of microbes live there in complete darkness. Disturbingly, researchers also found a plastic bag on the sea floor, a reminder that human activity reaches even the most remote corner of the planet. Only a few dozen people have ever visited the bottom of the Challenger Deep, and much of the deep ocean remains unexplored."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What made the bottom of the Challenger Deep so hard to reach?",
+					"correct": "The enormous pressure of the water",
+					"wrong": [
+						"The extreme heat near the sea floor",
+						"The strong currents near the Philippines",
+						"The lack of light for navigation"
+					],
+					"explanation": "The greatest obstacle is pressure, more than a thousand times that at the surface.",
+					"evidence": [
+						"The greatest obstacle is pressure"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the Trieste need its huge float at all?",
+					"correct": "To keep the heavy steel sphere from sinking for good",
+					"wrong": [
+						"To carry extra passengers to the bottom",
+						"To store fresh air for the long dive",
+						"To light up the dark water below"
+					],
+					"explanation": "The heavy sphere hung beneath a float lighter than water, so once the weights were dropped, the float could lift the crew back up.",
+					"evidence": [
+						"hanging beneath a huge float filled with gasoline"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What happened at about nine thousand meters during the descent?",
+					"correct": "An outer window cracked loudly.",
+					"wrong": [
+						"The Trieste touched the sea floor.",
+						"The crew released the iron pellets.",
+						"A fish swam past the window."
+					],
+					"explanation": "At around nine thousand meters, they heard a loud crack: one of the outer windows had split.",
+					"evidence": [
+						"One of the outer windows had split"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why do scientists doubt Piccard saw a fish?",
+					"correct": "Fish are not thought to live that deep.",
+					"wrong": [
+						"Piccard was not wearing his glasses.",
+						"The window was too small to see out.",
+						"Fish only live near the surface at night."
+					],
+					"explanation": "Many scientists doubt it because fish are not thought to survive at such depths, and the sediment hid the view.",
+					"evidence": [
+						"fish are not thought to survive at such depths"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the last paragraph?",
+					"correct": "The deepest ocean holds life and is affected by people.",
+					"wrong": [
+						"The trench is completely empty and lifeless.",
+						"More people should travel to the Moon.",
+						"Plastic bags help creatures survive the deep."
+					],
+					"explanation": "Later expeditions found living creatures and also plastic, showing life there and human impact even so deep.",
+					"evidence": [
+						"human activity reaches even the most remote corner of the planet"
+					]
+				}
+			]
+		}
+	]
+}
