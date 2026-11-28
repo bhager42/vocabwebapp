@@ -1272,3 +1272,132 @@ name from grades 3 to 8 is used again.
 - **For the parent's review:** The Diary in German (the Holocaust) and What We Could Carry are the
   heaviest; read those first. The Eulogy is about the sudden death of an uncle. The Mold That
   Saved Millions (9.9) is the hardest; The Empty Seat (8.0) is the easiest.
+
+---
+
+## Grade 10
+
+Fifteen passages: eleven stories and four nonfiction passages. Reviewed by Claude, 2026-11-28,
+under the grade 9 to 12 themes. No name from grades 3 to 9 is used again.
+
+### the-last-assignment: The Last Assignment
+
+- **Holds together:** yes. The river investigation is mentioned in paragraph 3 and becomes the
+  article; the note at the end of the file is set up by his failing handwriting.
+- **Answers:** Q2 (why nothing uplifting): he refused to be pitied. Q4 (the note): trust.
+- **Grade:** a hospice and a death, told in one sentence ("peacefully, with his daughter beside
+  him").
+- **Changed:** the journalist's name (too close to a grade 7 teacher's) and Seraphina's surname
+  (used in an earlier grade).
+
+### the-wall-on-bernauer-strasse: The Wall on Bernauer Strasse
+
+- **Facts checked:** 13 August 1961; Bernauer Strasse, where the houses were in the East and the
+  pavement in the West; people jumping into firefighters' nets; bricked-up windows and the
+  evacuations; West Berlin viewing platforms; the death strip; 9 November 1989.
+- **Grade:** division and a grandmother's death, without violence on the page.
+- **Changed:** phone lines between East and West Berlin had been cut in 1952, so the story no
+  longer says they were cut after the wall went up. Q5 became a stated question.
+
+### the-sea-wall: The Sea Wall
+
+- **Holds together:** yes. The grandfather's question ("would anyone remember?") becomes Tamsin's
+  archive, which is the "better wall" of the last line.
+- **Answers:** Q4 (knowing and accepting): he knew but could not let go.
+- **Changed:** nothing.
+
+### the-portables: The Portables
+
+- **Facts checked:** public records requests; several states have laws protecting student
+  journalists unless an article is false, defamatory or likely to incite unlawful acts.
+- **Answers:** Q4 (why the principal hesitated): the records showed nothing had been done.
+- **Changed:** nothing.
+
+### the-hut-at-bletchley: The Hut at Bletchley
+
+- **Facts checked:** Bletchley Park and the Official Secrets Act; Enigma's rotors and enormous
+  number of settings; Hut 8 and naval messages; bombes; Atlantic convoys rerouted around U-boat
+  packs; the story allowed to be told from the mid-1970s.
+- **Answers:** Q5 (why Leonard took her hand): her work may have saved him.
+- **Changed:** Q2 is now a stated question, so the passage has two.
+
+### the-quiet-brother: The Quiet Brother
+
+- **Facts checked:** post-traumatic stress described plainly and accurately, including that it is
+  not weakness and often improves with time and treatment.
+- **Grade:** a soldier's return; nothing about what happened overseas is described.
+- **Changed:** nothing.
+
+### overtime: Overtime
+
+- **Facts checked:** farmworker overtime rules vary by state; the story says only that its state
+  required overtime, and that under-recording hours is illegal.
+- **Answers:** Q2 (why no complaints): fear of not being hired again.
+- **Changed:** the uncle's name (used in an earlier grade); the reading level (8.8 to 9.7).
+
+### the-scrape: The Scrape
+
+- **Holds together:** yes. Ximena reports what she saw, not what she guessed, which is why the
+  ending (a distracted driver, not a dishonest one) works.
+- **Changed:** the reading level (7.2 to 9.3).
+
+### the-picket-line: The Picket Line
+
+- **Facts checked:** in the United States, unions at health care facilities must give ten days'
+  notice before a strike; nurses often keep critical units staffed.
+- **Changed:** nothing.
+
+### two-flags: Two Flags
+
+- **Facts checked:** dual nationals can choose which country to represent, and playing for one in
+  certain senior matches generally fixes the choice; youth matches do not.
+- **Changed:** nothing.
+
+### turning-back: Turning Back
+
+- **Facts checked:** a rapid drop in pressure and a greenish sky are classic signs of a severe
+  squall.
+- **Changed:** the ferry's and captain's names (used in earlier grades).
+
+### the-radium-girls: The Radium Girls
+
+- **Facts checked:** the Curies, 1898; the U.S. Radium Corporation in Orange, New Jersey, from
+  1917; "lip, dip, paint"; scientists using lead screens and tongs; radium stored like calcium in
+  bone; "radium jaw"; Grace Fryer's suit in 1927 and the 1928 settlement; the Ottawa, Illinois case
+  in 1938; the first radiation exposure standards.
+- **Grade:** several deaths, stated without detail.
+- **Changed:** nothing.
+
+### the-rosetta-stone: The Key to the Hieroglyphs
+
+- **Facts checked:** July 1799 near Rashid; hieroglyphs, Demotic and Greek; the 196 BCE decree for
+  Ptolemy V; the British Museum since 1802; Young and the cartouches; Champollion, Coptic, and
+  September 1822; the fainting story given as a story.
+- **Changed:** the reading level (11.9 to 10.6); Q5's answer was shortened.
+
+### the-day-the-cod-ran-out: The Day the Cod Ran Out
+
+- **Facts checked:** Cabot in 1497; factory trawlers from the 1950s; the 200-mile limit in 1977;
+  over-optimistic estimates from catch data; the moratorium of 2 July 1992; about one percent of
+  the historical stock; about 30,000 jobs; only partial recovery since.
+- **Changed:** nothing.
+
+### the-end-of-smallpox: The End of Smallpox
+
+- **Facts checked:** about 30% fatality; about 300 million deaths in the 20th century; Jenner and
+  James Phipps in 1796; the 1967 intensified campaign; ring vaccination; the bifurcated needle;
+  Ali Maow Maalin in Merca, October 1977; eradication declared 8 May 1980; stocks in two labs.
+- **Changed:** one sentence added for length.
+
+### Grade 10 as a whole
+
+- **Balance:** 15 passages, each with 5 questions: 30 stated, 30 inferred, and 15 others
+  (5 vocabulary, 2 sequence, 8 main idea). Four passages are nonfiction (the Radium Girls, the
+  Rosetta Stone, the Newfoundland cod, smallpox).
+- **Length and level:** 553 to 692 words each, reading between grade 9.1 and 10.6.
+- **Themes:** a hospice friendship and a death, the Berlin Wall, a town lost to the sea, a censored
+  student article, codebreaking and secrecy, a soldier's return, wage theft, a teacher's mistake, a
+  nurses' strike, dual identity, and a captain's judgment.
+- **For the parent's review:** The Last Assignment (a death in a hospice) and The Quiet Brother
+  (post-traumatic stress) are the most serious. The Key to the Hieroglyphs (10.6) is the hardest;
+  The Picket Line (9.1) is the easiest.

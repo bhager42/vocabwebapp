@@ -1,0 +1,1281 @@
+{
+	"grade": 10,
+	"stories": [
+		{
+			"id": "the-last-assignment",
+			"title": "The Last Assignment",
+			"paragraphs": [
+				"Seraphina began volunteering at the hospice on Linden Avenue because her school required forty hours of community service, and because the hospice, unlike the animal shelter, still had openings on weekday afternoons. She had assumed, with the vague apprehension of someone who had never spent time around serious illness, that the work would be unbearably sad. The volunteer coordinator explained that her responsibilities would be modest: bringing tea, reading aloud, sitting with residents whose families lived far away, and occasionally simply being a quiet, attentive presence in a room.",
+				"Her first regular visit was to Mr. Greaves, a retired newspaper journalist with an incurable lung disease, a formidable vocabulary, and no patience whatsoever for sentimentality. On their first afternoon, when Seraphina offered to read him something uplifting, he fixed her with a withering look and asked whether she could instead read him the editorial page, preferably the most infuriating column available, so that he could argue with it. She did, and he argued with it for forty minutes, pausing occasionally to catch his breath, then dictating corrections to the author's logic as though the man were sitting in front of him.",
+				"Over the following weeks, their visits developed a pattern. Seraphina read the newspaper aloud, Mr. Greaves criticized it with tremendous energy, and gradually he began asking her opinions, then challenging them, then insisting that she defend them with evidence. He told her stories about his career: covering a mining disaster when he was barely twenty-three, interviewing a governor who had lied to him, and spending three years investigating a factory that had been secretly dumping chemicals into a river. He said the investigation had been the most important work of his life, and the most exhausting.",
+				"In February, he told her that there was one more article he had always intended to write, an account of the river investigation describing what had happened to the town in the decades since. He had the notes, he said, but no longer had the strength to type, and his handwriting had deteriorated into something even he could not read. He asked whether she would be willing to serve as his typist. Seraphina, who had never written anything longer than a five-page history essay, agreed before she could reconsider.",
+				"They worked on it every afternoon for six weeks. Mr. Greaves dictated in short, deliberate bursts, often stopping to rest, and Seraphina typed, read passages back, and accepted his ruthless revisions. Some days he could manage only a single paragraph. Occasionally, after reading a draft aloud, she ventured a suggestion of her own, and to her astonishment he sometimes accepted it, grumbling that she was becoming impossible. By late March, the article was nearly complete. Only the conclusion remained.",
+				"Mr. Greaves died in early April, peacefully, the coordinator told her, with his daughter beside him. Seraphina had known it was coming; everyone at the hospice had known. Still, the news left her unexpectedly hollow, and for several days she could not bring herself to open the unfinished document. When she finally did, she found that he had left her a note, typed by a nurse and saved at the very end of the file. It said: \"You know what the conclusion should say. You were listening. Write it, and then send it to the paper.\"",
+				"It took her two weeks. She rewrote the final paragraph eleven times, hearing his objections to every sentence. When she submitted the article to the newspaper where he had worked for thirty years, she included a short note explaining how it had been written. The editor published it on a Sunday, under Mr. Greaves's name, with a line at the bottom that read: \"Completed by Seraphina Adeyemi-Holt.\" She kept a copy in her desk drawer, and on the margin, in pencil, she wrote the one correction he would undoubtedly have made."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Mr. Greaves ask Seraphina to read to him on their first afternoon?",
+					"correct": "The most infuriating column on the editorial page",
+					"wrong": [
+						"A collection of uplifting poems",
+						"His own old newspaper articles",
+						"A novel about a mining town"
+					],
+					"explanation": "He asked for the editorial page, preferably the most infuriating column, so he could argue with it.",
+					"evidence": [
+						"preferably the most infuriating column available"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mr. Greaves refuse something uplifting?",
+					"correct": "He did not want to be treated as fragile or pitied.",
+					"wrong": [
+						"He could no longer hear very well.",
+						"He thought Seraphina read too slowly.",
+						"He was too tired to listen to anything."
+					],
+					"explanation": "He had no patience for sentimentality and wanted to argue, as he always had, rather than be comforted.",
+					"evidence": [
+						"no patience whatsoever for sentimentality"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Mr. Greaves need Seraphina's help with the article?",
+					"correct": "He could no longer type, and his handwriting was unreadable.",
+					"wrong": [
+						"He had lost all of his old notes.",
+						"The newspaper refused to publish him.",
+						"He had forgotten the details of the case."
+					],
+					"explanation": "He had the notes but no longer had the strength to type, and his handwriting had deteriorated.",
+					"evidence": [
+						"no longer had the strength to type"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does his final note suggest he thought of Seraphina?",
+					"correct": "He trusted her to finish his work well.",
+					"wrong": [
+						"He was disappointed in her writing.",
+						"He wanted his daughter to finish it.",
+						"He had forgotten she was helping him."
+					],
+					"explanation": "By telling her she knew what the conclusion should say because she had been listening, he showed his trust in her.",
+					"evidence": [
+						"You know what the conclusion should say. You were listening"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what does \"ruthless\" mean when describing his revisions?",
+					"correct": "Harsh and showing no mercy",
+					"wrong": [
+						"Slow and very careful",
+						"Gentle and encouraging",
+						"Confusing and unclear"
+					],
+					"explanation": "Seraphina accepted his ruthless revisions, meaning severe changes made without softening them.",
+					"evidence": [
+						"accepted his ruthless revisions"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-wall-on-bernauer-strasse",
+			"title": "The Wall on Bernauer Strasse",
+			"paragraphs": [
+				"Sigrid Hoffmann was fifteen years old on the morning of August 13, 1961, when she woke in her family's apartment in East Berlin to the sound of trucks and the unfamiliar, rhythmic clanging of hammers. From the window she could see soldiers and workers unrolling enormous coils of barbed wire along the middle of Bernauer Strasse, the street where she had lived her entire life. The buildings on her side of the street stood in the Soviet-controlled East. The pavement in front of them belonged to the American-controlled West. Overnight, without warning, the government of East Germany had decided to seal the border completely.",
+				"Before that morning, Berlin had been a divided city, but a porous one. Sigrid had crossed into the West dozens of times to visit her grandmother, who lived only four streets away, to buy oranges and magazines unavailable in the East, and to see films at a cinema near the Wedding district. Thousands of East Germans had been leaving for the West every month, many of them young and educated, and the government, alarmed at losing so many of its citizens, had resolved to stop them by force.",
+				"Within days, the barbed wire was reinforced with concrete blocks, and the doors and ground-floor windows of the buildings along the street were bricked shut. People living in the upper floors, desperate to escape before they too were sealed in, began jumping from their windows into nets held by West Berlin firefighters on the sidewalk below. Sigrid watched one elderly woman hesitate at a third-floor window for nearly an hour while a crowd on the western side shouted encouragement. Finally, she let go. The firefighters caught her.",
+				"Sigrid's parents did not try to leave. Her father, a schoolteacher, believed the border would reopen within weeks, once the government had made its point. Her mother was frightened of what might happen to the family if they were caught. And so the Hoffmanns stayed, and as the weeks became months, the barrier grew more permanent: a double wall, with a strip of raked sand between, watchtowers, floodlights, and guards with orders to shoot anyone attempting to cross.",
+				"Sigrid's grandmother remained on the other side, four streets and an entire political system away. There had been no telephone connection between the two halves of the city for years, and letters arrived irregularly, having obviously been opened. For a while, Sigrid and her grandmother developed a ritual: on Sunday afternoons at three o'clock, Sigrid would stand at a particular window on the top floor of a neighbor's building, and her grandmother would stand on an observation platform that West Berliners had built so they could look over the wall. They could not speak or hear each other. They simply waved, and waited, and waved again.",
+				"The ritual ended in 1963, when the authorities evacuated the building and bricked up the window. Sigrid's grandmother died in 1971, and Sigrid was not permitted to attend the funeral. She grew up, became an engineer, married, and raised two children in East Berlin, and for most of her adult life she assumed that the wall would outlast her.",
+				"It did not. On the night of November 9, 1989, after weeks of mass protests, the East German government unexpectedly opened the border crossings, and crowds poured through. Sigrid, by then forty-three years old, walked with her teenage daughter to Bernauer Strasse, where people were already chipping fragments from the concrete with hammers and chisels. She walked across the former death strip and then four streets farther, to the building where her grandmother had lived, and stood outside it for a long time. Her daughter asked why she was crying. Sigrid tried to explain, and found that there was too much to say."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Sigrid see from her window on August 13, 1961?",
+					"correct": "Soldiers unrolling barbed wire along the street",
+					"wrong": [
+						"Crowds tearing down a concrete wall",
+						"Firefighters holding nets below",
+						"Her grandmother waving from a platform"
+					],
+					"explanation": "From the window she saw soldiers and workers unrolling enormous coils of barbed wire along Bernauer Strasse.",
+					"evidence": [
+						"unrolling enormous coils of barbed wire along the middle of Bernauer Strasse"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the East German government decide to seal the border?",
+					"correct": "Too many of its citizens were leaving for the West.",
+					"wrong": [
+						"The West was planning to attack East Berlin.",
+						"People in the West wanted the wall built.",
+						"Bernauer Strasse needed to be repaired."
+					],
+					"explanation": "Thousands were leaving every month, and the government, alarmed at losing so many, resolved to stop them.",
+					"evidence": [
+						"alarmed at losing so many of its citizens"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what does \"porous\" mean, describing the divided city before 1961?",
+					"correct": "Easy to pass through",
+					"wrong": [
+						"Completely closed off",
+						"Dangerous and violent",
+						"Crowded with buildings"
+					],
+					"explanation": "Before the wall, Sigrid crossed into the West dozens of times, so the division let people through.",
+					"evidence": [
+						"Sigrid had crossed into the West dozens of times"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Sigrid and her grandmother wave from a distance every Sunday?",
+					"correct": "It was the only way left to see each other.",
+					"wrong": [
+						"They had argued and would not speak.",
+						"The grandmother could not walk four streets.",
+						"Waving was a signal for an escape plan."
+					],
+					"explanation": "With phone lines cut and letters opened, seeing each other across the wall was the only contact they had.",
+					"evidence": [
+						"They could not speak or hear each other"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did some people in the upper floors escape in the first days?",
+					"correct": "They jumped into nets held by firefighters.",
+					"wrong": [
+						"They climbed down ropes at night.",
+						"They dug tunnels under the street.",
+						"They hid in trucks crossing the border."
+					],
+					"explanation": "People in the upper floors jumped from their windows into nets held by West Berlin firefighters.",
+					"evidence": [
+						"jumping from their windows into nets held by West Berlin firefighters"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-sea-wall",
+			"title": "The Sea Wall",
+			"paragraphs": [
+				"Tamsin's family had lived on Pellow Island for six generations. Her great-great-great-grandfather had built the gray-shingled house on the eastern shore, and every generation since had added something: a porch, a second story, a workshop for mending fishing nets, a garden enclosed by a low stone wall to shelter the vegetables from the salt wind. The island was small enough to walk across in an hour, and Tamsin knew every path, every tide pool, and practically every one of its four hundred residents by name.",
+				"For most of her childhood, the occasional flooding had been treated as an inconvenience rather than a threat. During exceptionally high tides, seawater crept across the low road near the harbor, and people simply waited for it to recede. But over the past decade, the flooding had grown both more frequent and more severe. The sea level was gradually rising, and the storms that swept up the coast each autumn seemed to arrive with increasing ferocity. Twice in three years, the water had reached the steps of Tamsin's house. Once, it had swept the garden wall away entirely.",
+				"In the spring of her sophomore year, engineers from the state presented the islanders with their findings at a packed meeting in the community hall. They offered two options. The first was to construct an enormous concrete sea wall around the most vulnerable stretches of shoreline, a project so expensive that it would require a substantial tax increase and might protect the island for only thirty or forty years. The second was a voluntary buyout program, in which the government would purchase threatened homes at fair prices, allowing families to relocate to the mainland before disaster forced them to.",
+				"The meeting quickly became heated. Older residents, including Tamsin's grandfather, argued passionately for the wall. To them, the island was not merely a place but an identity, and abandoning it felt like a betrayal of every generation that had endured hardship there. Younger families, many of them anxious about their children's safety and their own financial survival, were more inclined toward the buyout. Tamsin listened to her grandfather's voice tremble as he spoke and realized, with a jolt, that she had never before seen him afraid.",
+				"Over the following weeks, the debate divided the island. Neighbors who had shared boats and holiday dinners for decades stopped speaking to each other. Tamsin's parents, who privately favored the buyout, avoided the subject at home to spare her grandfather's feelings. Tamsin herself felt torn in a way she found almost physically painful. She loved the island with an intensity that surprised her, yet she had studied the engineers' projections in her science class, and she understood that the wall would merely postpone an outcome that no wall could prevent.",
+				"One evening, she found her grandfather in his workshop, mending a net he no longer had any practical use for. She sat beside him and, haltingly, told him what she had learned. She expected him to be angry. Instead, he was silent for a long time. Then he said that he had known, really, but that knowing a thing and accepting it were entirely different. He asked her whether, if they left, anyone would remember what the island had been.",
+				"That question became Tamsin's project. Over the following year, she recorded interviews with dozens of islanders, photographed every house and path, and collected letters, recipes, and fishing logs. When the island voted, narrowly, to accept the buyout, she donated the entire collection to the mainland library, which created a permanent exhibit. Her grandfather was the last member of the family to leave the gray-shingled house. On the morning of the move, he locked the door, handed Tamsin the key, and told her that she had built a better wall than the engineers ever could."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What were the two options the engineers offered?",
+					"correct": "A costly sea wall or a voluntary buyout",
+					"wrong": [
+						"A new ferry or a bridge to the mainland",
+						"Raising every house or building a dam",
+						"A fishing ban or a new harbor"
+					],
+					"explanation": "The engineers offered a concrete sea wall or a voluntary buyout program for threatened homes.",
+					"evidence": [
+						"The first was to construct an enormous concrete sea wall"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did older residents like Tamsin's grandfather favor the wall?",
+					"correct": "Leaving felt like betraying generations of their family.",
+					"wrong": [
+						"They did not trust the mainland government.",
+						"They wanted the tax increase to pass.",
+						"They thought the sea level was falling."
+					],
+					"explanation": "To them, the island was an identity, and abandoning it felt like a betrayal of those who endured hardship there.",
+					"evidence": [
+						"abandoning it felt like a betrayal of every generation"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Tamsin's parents avoid discussing the buyout at home?",
+					"correct": "To spare her grandfather's feelings",
+					"wrong": [
+						"Because they had not decided yet",
+						"Because Tamsin asked them to stop",
+						"Because the meeting had been canceled"
+					],
+					"explanation": "Her parents privately favored the buyout but avoided the subject to spare her grandfather's feelings.",
+					"evidence": [
+						"to spare her grandfather's feelings"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did her grandfather mean that knowing and accepting were different?",
+					"correct": "He understood the facts but was not ready to let go.",
+					"wrong": [
+						"He did not believe the engineers at all.",
+						"He had already accepted leaving long ago.",
+						"He wanted Tamsin to study engineering."
+					],
+					"explanation": "He admitted he had known the wall would not save the island, but accepting the loss was much harder.",
+					"evidence": [
+						"knowing a thing and accepting it were entirely different"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does the grandfather mean when he says Tamsin built a better wall?",
+					"correct": "Her collection would protect the island's memory.",
+					"wrong": [
+						"She had designed a stronger sea wall.",
+						"She convinced the island to stay.",
+						"She rebuilt the garden wall herself."
+					],
+					"explanation": "Tamsin's archive preserved the island's history, protecting what the sea would take in a way concrete could not.",
+					"evidence": [
+						"she had built a better wall than the engineers ever could"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-portables",
+			"title": "The Portables",
+			"paragraphs": [
+				"Rohan had been editor of the Westfield High Herald for only three weeks when he stumbled onto the story. The school's overflow classrooms, four aging portable buildings behind the gymnasium, had always been unpleasant: cramped, poorly ventilated, freezing in winter and stifling in September. But in October, several students in his chemistry class, which met in Portable C, began complaining of persistent headaches and coughs. One girl developed an asthma flare serious enough to require an emergency room visit. When Rohan visited the portable after school, he noticed a dark, irregular stain spreading across a ceiling tile above the back row, and a faint, musty odor he recognized from his grandmother's damp basement.",
+				"He spent the following two weeks investigating with the methodical intensity of someone who suspected he was onto something important. He requested the district's maintenance records through a formal public records request, a process his journalism teacher, Ms. Valderrama, helped him navigate. The records revealed that a roof leak in Portable C had been reported four times over two years, and that a contractor's inspection the previous spring had recommended replacing the ceiling and testing for mold. Neither recommendation had been carried out. Rohan also interviewed eleven students and two teachers, all of whom described similar symptoms.",
+				"His article was factual, carefully sourced, and, Ms. Valderrama told him, the best piece of student journalism she had read in years. Two days before publication, however, the principal, Dr. Fairbairn, called Rohan into his office. He was courteous but firm. He said that the article would alarm parents unnecessarily, that the district was already aware of the issue, and that publishing it would damage the school's reputation. He informed Rohan that he would not permit the Herald to run it.",
+				"Rohan left the office shaking with anger. His first impulse was to post the entire article online that evening, along with the maintenance records, and let the consequences fall wherever they might. Ms. Valderrama urged him to wait. She explained that their state had passed a law protecting student journalists from censorship unless an article was false, defamatory, or likely to incite unlawful acts, and that his article was none of those things. But she also pointed out that the goal was not simply to publish. It was to get the problem fixed.",
+				"So Rohan tried a different approach. He requested a second meeting, this time bringing Ms. Valderrama, a copy of the state law, and a single question: if the district was already aware of the problem, as Dr. Fairbairn had said, what was it doing about it? The principal hesitated. Over the next hour, the conversation shifted from whether the article could run to what it would say. Dr. Fairbairn agreed to provide an official response for publication and, after making several telephone calls, announced that Portable C would be closed immediately for testing.",
+				"The article appeared the following week, accompanied by the district's statement and a timeline for repairs. The tests confirmed significant mold growth, and the portable was ultimately demolished. Several parents wrote letters thanking the Herald, and the local newspaper reprinted the story. Dr. Fairbairn never entirely warmed to Rohan, but at the end of the year he quietly approved the Herald's request for a larger budget. Rohan concluded that the most powerful thing about the article had not been its publication, but the pressure of the possibility that it might be published."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What had a contractor recommended the previous spring?",
+					"correct": "Replacing the ceiling and testing for mold",
+					"wrong": [
+						"Closing all four portables permanently",
+						"Moving the chemistry class to the gym",
+						"Painting over the stained ceiling tiles"
+					],
+					"explanation": "The inspection recommended replacing the ceiling and testing for mold, but neither was done.",
+					"evidence": [
+						"recommended replacing the ceiling and testing for mold"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Ms. Valderrama urge Rohan not to post the article online that night?",
+					"correct": "She wanted the problem fixed, not just exposed.",
+					"wrong": [
+						"She thought the article was false.",
+						"She agreed with the principal's decision.",
+						"She wanted to publish it herself."
+					],
+					"explanation": "She pointed out that the goal was not simply to publish but to get the problem fixed.",
+					"evidence": [
+						"It was to get the problem fixed"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "When could the state law allow a student article to be stopped?",
+					"correct": "If it was false, defamatory, or likely to incite unlawful acts",
+					"wrong": [
+						"If it embarrassed the principal or the school",
+						"If it was written by a sophomore",
+						"If parents had not approved it first"
+					],
+					"explanation": "The law protected student journalists unless an article was false, defamatory, or likely to incite unlawful acts.",
+					"evidence": [
+						"unless an article was false, defamatory, or likely to incite unlawful acts"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Rohan's question make the principal hesitate?",
+					"correct": "It exposed that little had been done about the problem.",
+					"wrong": [
+						"The principal did not understand the question.",
+						"The principal had forgotten the portables existed.",
+						"Ms. Valderrama had answered it already."
+					],
+					"explanation": "The records showed the leak had been reported four times without repair, so asking what the district was doing put him on the spot.",
+					"evidence": [
+						"Neither recommendation had been carried out"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What did Rohan conclude was most powerful about his article?",
+					"correct": "The pressure created by the chance it would be published",
+					"wrong": [
+						"The thanks it received from parents",
+						"The larger budget the Herald received",
+						"The reprint in the local newspaper"
+					],
+					"explanation": "He concluded that the possibility of publication, more than the publication itself, created the pressure for change.",
+					"evidence": [
+						"the pressure of the possibility that it might be published"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-hut-at-bletchley",
+			"title": "The Hut at Bletchley",
+			"paragraphs": [
+				"In the spring of 1943, Winifred Cole was nineteen years old and had never told a single lie to her mother. That changed on the day she arrived at Bletchley Park, a sprawling Victorian estate in the English countryside, and signed a document called the Official Secrets Act. An officer explained, with unsettling seriousness, that she must never reveal what she did there to anyone: not to her parents, not to her friends, not to her brother serving in the navy, not ever. If her family asked, she was to say that she did clerical work for the Foreign Office. It was, he said, a matter of life and death.",
+				"Bletchley Park was the secret center of Britain's codebreaking operation. The German military transmitted its messages by radio, encrypted by machines such as Enigma, which scrambled each letter through a series of rotating wheels so that the possible combinations numbered in the trillions. Germany's commanders believed the system was unbreakable. At Bletchley, thousands of people, most of them young women, worked around the clock in drafty wooden huts to prove them wrong.",
+				"Winifred was assigned to Hut 8, which handled naval messages. Her work was painstaking and largely monotonous: copying intercepted signals, checking possible solutions against them, and operating the enormous electromechanical machines, called bombes, that tested thousands of rotor settings at extraordinary speed. She worked shifts that rotated between day and night, slept in a cramped room in a nearby village, and gradually learned to answer her mother's curious letters with descriptions of filing so dull that her mother stopped asking.",
+				"The secrecy weighed on her more than the work. Her brother, Leonard, served on a destroyer escorting supply convoys across the Atlantic, the most dangerous route of the war, where German submarines hunted merchant ships in coordinated groups. Winifred understood, in a way that she could never tell her family, exactly how much depended on whether the codebreakers could read the submarines' messages and steer the convoys away from them. On nights when Hut 8 could not crack the day's settings, she lay awake imagining the dark water and the ships moving blindly across it.",
+				"One night in the autumn of 1943, Winifred was operating a bombe when it stopped on a possible solution. The settings were checked, confirmed, and the decrypted messages began flowing to the next hut for translation and analysis. Within hours, she later learned, a convoy had been rerouted around a waiting group of submarines. She would never know which convoy it had been. But for the rest of her life, she wondered whether her brother's ship had been among them.",
+				"Leonard survived the war. Winifred married, raised three children, and worked for many years as a bookkeeper, and she kept her promise. When her children asked what she had done during the war, she told them she had done clerical work. It was not until the 1970s, when the British government began to allow the story of Bletchley Park to be told, that she could speak about it at all, and even then she found the habit of silence difficult to break.",
+				"Her brother learned the truth in 1975, at a family dinner, when Winifred finally explained what she had done. He was quiet for a long time. Then he told her about a night in 1943 when his convoy had suddenly changed course in the middle of the Atlantic, for no reason anyone aboard could understand, and how they had heard, days later, that submarines had been waiting along their original route. He reached across the table and took her hand. Neither of them could say anything more."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What was Winifred told to say if her family asked about her work?",
+					"correct": "That she did clerical work for the Foreign Office",
+					"wrong": [
+						"That she was a nurse in a hospital",
+						"That she worked on a navy destroyer",
+						"That she taught at a village school"
+					],
+					"explanation": "If her family asked, she was to say she did clerical work for the Foreign Office.",
+					"evidence": [
+						"she did clerical work for the Foreign Office"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did German commanders believe Enigma was unbreakable?",
+					"correct": "The number of possible settings was enormous.",
+					"wrong": [
+						"Only one person knew how to use it.",
+						"It sent messages by carrier pigeon.",
+						"Britain had no machines of its own."
+					],
+					"explanation": "Enigma scrambled letters through rotating wheels with possible combinations in the trillions.",
+					"evidence": [
+						"the possible combinations numbered in the trillions"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the secrecy weigh on Winifred more than the work itself?",
+					"correct": "She could not share her worry or her purpose with her family.",
+					"wrong": [
+						"She was afraid of being fired for lying.",
+						"Her mother kept asking her the same questions.",
+						"The work was too difficult to understand."
+					],
+					"explanation": "Her brother was in danger at sea, and she understood how much depended on her work but could never tell anyone.",
+					"evidence": [
+						"in a way that she could never tell her family"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened within hours after Winifred's bombe stopped on a solution?",
+					"correct": "A convoy was rerouted around waiting submarines.",
+					"wrong": [
+						"Leonard learned the truth about her work.",
+						"She signed the Official Secrets Act.",
+						"She was assigned to Hut 8."
+					],
+					"explanation": "Within hours of the decrypted messages flowing on, a convoy was rerouted around submarines.",
+					"evidence": [
+						"a convoy had been rerouted around a waiting group of submarines"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Leonard take Winifred's hand at the dinner?",
+					"correct": "He realized her work may have saved his life.",
+					"wrong": [
+						"He was angry that she had lied to him.",
+						"He wanted to change the subject quickly.",
+						"He was congratulating her on her marriage."
+					],
+					"explanation": "His convoy had mysteriously changed course to avoid submarines, which he now connected to his sister's codebreaking.",
+					"evidence": [
+						"his convoy had suddenly changed course in the middle of the Atlantic"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-quiet-brother",
+			"title": "The Quiet Brother",
+			"paragraphs": [
+				"Elodie had imagined her brother's homecoming so many times that the real version felt slightly unreal, like a photograph that had been printed in the wrong colors. Julien had been deployed overseas with the army for eleven months, and the family had prepared obsessively for his return: a banner across the porch, his favorite lasagna, his room exactly as he had left it, down to the half-finished model ship on his desk. When he walked through the airport gate in his uniform, Elodie ran to him, and he hugged her so tightly that her feet left the ground. For one perfect moment, everything was the way she had pictured it.",
+				"In the weeks that followed, however, she gradually realized that the brother who had come home was not entirely the brother who had left. Julien had always been the loudest presence in any room, quick to joke, eager to argue about sports, impossible to keep indoors. Now he was quiet. He slept at strange hours, startled at sudden noises, and avoided crowded places, declining invitations from friends he had once seen constantly. When a car backfired on their street one evening, he dropped instantly to the floor, then rose slowly, his face pale and blank, and left the room without a word.",
+				"Elodie did not know what to do. She tried to fill the silences with chatter about school and her friends, and when that failed, she tried asking him questions about where he had been and what had happened. He answered briefly or not at all. Once, when she pressed him, he snapped at her with a harshness she had never heard from him, and then immediately apologized, looking so stricken that she felt guilty for having asked. She retreated to her room and cried, feeling that she had lost him even though he was sitting downstairs.",
+				"Their mother, noticing, sat down with Elodie one evening and explained something she had learned from the support group for military families she had quietly begun attending. Many people who returned from war, she said, carried experiences they could not easily describe, and some developed a condition called post-traumatic stress, in which the brain remains on high alert long after the danger has passed. It was not weakness, and it was not something Julien could simply decide to stop. It often improved with time, patience, and professional help, which, their mother added, Julien had recently agreed to seek.",
+				"That conversation changed the way Elodie understood the silences. She stopped trying to fill them or force them open. Instead, she looked for ways to be near her brother without demanding anything from him. One rainy afternoon, she found him sitting at his desk, staring at the half-finished model ship. Without asking, she sat down beside him, picked up a tiny piece of rigging, and began threading it according to the instructions. After several minutes, Julien silently handed her the glue.",
+				"They worked on the ship together most evenings for the next two months, often without exchanging more than a few words. Gradually, the silences became more comfortable, and occasionally, Julien began to talk, not about the war, but about smaller things: a friend from his unit who told terrible jokes, the strange beauty of the desert stars, a stray dog the soldiers had secretly adopted. Elodie listened without interrupting.",
+				"When the ship was finally finished, Julien placed it on the windowsill, where the afternoon light caught its sails. He was still quieter than he had been before, and some days were harder than others. But that evening, at dinner, he told a joke, a truly terrible one, and when everyone groaned, he laughed. Elodie realized she had not heard that sound in a very long time."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Julien do when a car backfired on their street?",
+					"correct": "Dropped to the floor and then left the room",
+					"wrong": [
+						"Ran outside to see what had happened",
+						"Laughed and made a joke about it",
+						"Called the police from his phone"
+					],
+					"explanation": "When a car backfired, he dropped instantly to the floor, then rose and left the room without a word.",
+					"evidence": [
+						"he dropped instantly to the floor"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Julien react so strongly to the sound of the car?",
+					"correct": "His brain was still on alert for danger from the war.",
+					"wrong": [
+						"He thought the car belonged to a friend.",
+						"He was annoyed that someone woke him.",
+						"He had never heard a car backfire before."
+					],
+					"explanation": "Their mother explains that with post-traumatic stress the brain stays on high alert long after danger has passed.",
+					"evidence": [
+						"the brain remains on high alert long after the danger has passed"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Elodie feel she had lost Julien even though he was home?",
+					"correct": "He had become distant and unlike his old self.",
+					"wrong": [
+						"He had moved to a different city.",
+						"He had stopped speaking to their mother.",
+						"He had gone back to the army."
+					],
+					"explanation": "The loud, joking brother she knew had become quiet and withdrawn, so he felt far away even downstairs.",
+					"evidence": [
+						"the brother who had come home was not entirely the brother who had left"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Julien hand Elodie while they worked on the ship?",
+					"correct": "The glue",
+					"wrong": [
+						"A piece of rigging",
+						"The instructions",
+						"A photograph of the desert"
+					],
+					"explanation": "After several minutes of her working beside him, Julien silently handed her the glue.",
+					"evidence": [
+						"Julien silently handed her the glue"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does Elodie learn about helping her brother?",
+					"correct": "Quiet, patient company can help more than questions.",
+					"wrong": [
+						"Asking many questions helps people heal.",
+						"Soldiers should forget their experiences.",
+						"Model ships are a cure for stress."
+					],
+					"explanation": "When she stopped forcing conversation and simply sat with him, Julien gradually began to open up.",
+					"evidence": [
+						"she looked for ways to be near her brother without demanding anything from him"
+					]
+				}
+			]
+		},
+		{
+			"id": "overtime",
+			"title": "Overtime",
+			"paragraphs": [
+				"Dashiell spent the summer before his junior year working on his uncle's orchard in the eastern part of the state, where the apple harvest began in late August and continued, at an exhausting pace, well into October. His uncle, Wendell Thorne, was a respected figure in the valley: a third-generation grower, a member of the county agricultural board, and a generous donor to the local high school's scholarship fund. Dashiell's parents had arranged the job partly so that he would earn some money and partly, he suspected, so that he would learn what hard physical work actually felt like.",
+				"He learned quickly. The work began at dawn and ended in the late afternoon, and by the end of the first week his shoulders ached constantly from hauling ladders and canvas picking bags. Most of the pickers were seasonal workers who followed the harvest from region to region, many of them experienced, fast, and patient with the clumsy teenager who could fill barely half as many bins as they did. One of them, a soft-spoken man named Esteban, took Dashiell under his wing, teaching him how to twist each apple upward so the stem stayed attached and how to work a tree from the top down.",
+				"In September, Dashiell was asked to help in the orchard office, entering the daily bin counts into a spreadsheet so that the crew supervisor could calculate wages. That was when he noticed the discrepancy. The crew had been working ten- and eleven-hour days during the peak weeks, but the timesheets he was entering consistently recorded no more than eight. When he mentioned it to the supervisor, a brisk woman named Mrs. Coyle, she told him, without looking up, that it was simply how the paperwork was done, and that the pickers understood the arrangement.",
+				"That evening, Dashiell researched the state's labor regulations. Agricultural workers were entitled to overtime compensation after a certain number of hours each week, and recording fewer hours than employees had actually worked was not an administrative convenience; it was illegal. He sat on the edge of the bed in his uncle's guest room, feeling sick. He liked his uncle and genuinely admired him, and he had no idea whether his uncle was even aware of what was happening in his own office.",
+				"Over the next few days, Dashiell cautiously asked Esteban about the hours. Esteban hesitated, then admitted that the crew knew perfectly well they were being underpaid, but that complaining was risky. Some of them depended on returning to the same orchards year after year, and a reputation for causing trouble could mean not being hired anywhere in the valley. \"It is not only this farm,\" Esteban said quietly. \"It is how it is.\"",
+				"Dashiell spent a sleepless weekend deciding what to do. He considered quitting quietly. He considered calling the state labor department anonymously. In the end, he chose to speak to his uncle first, partly out of loyalty and partly because he wanted to believe his uncle would want to know. On Sunday evening, he brought the spreadsheet to the kitchen table and explained what he had found, carefully and without accusation.",
+				"His uncle listened in silence, his expression gradually darkening. When Dashiell finished, he asked several precise questions, then disappeared into the office and spent two hours comparing records. He returned looking noticeably older. He acknowledged that he had not known, that he should have known, and that both of those failures were his responsibility. The following week, he hired an independent accountant to calculate every hour that had been underreported during the previous two seasons, and every worker on the crew received back pay. Mrs. Coyle no longer handled payroll.",
+				"Not everything changed. Esteban warned Dashiell that some growers in the valley were annoyed with his uncle for setting an uncomfortable example, and that the larger problem was far bigger than one orchard. But on the last day of the harvest, the crew presented Dashiell with a small wooden apple that one of them had carved, and Esteban shook his hand. Dashiell realized that he had learned more that summer than how to pick apples."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Dashiell notice about the timesheets?",
+					"correct": "They recorded fewer hours than the crew actually worked.",
+					"wrong": [
+						"They listed workers who had already left.",
+						"They counted bins from the wrong orchard.",
+						"They paid the pickers twice for each day."
+					],
+					"explanation": "The crew worked ten- and eleven-hour days, but the timesheets recorded no more than eight.",
+					"evidence": [
+						"the timesheets he was entering consistently recorded no more than eight"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the pickers not complain about being underpaid?",
+					"correct": "They feared losing future work in the valley.",
+					"wrong": [
+						"They did not know they were underpaid.",
+						"They were paid extra in apples instead.",
+						"They had signed contracts agreeing to it."
+					],
+					"explanation": "Esteban explained that a reputation for causing trouble could mean not being hired anywhere in the valley.",
+					"evidence": [
+						"a reputation for causing trouble could mean not being hired anywhere in the valley"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Dashiell choose to speak to his uncle before anyone else?",
+					"correct": "He was loyal and hoped his uncle would want to fix it.",
+					"wrong": [
+						"He wanted his uncle to give him a raise.",
+						"The labor department told him to.",
+						"He planned to take over the orchard."
+					],
+					"explanation": "He chose to speak to his uncle first, partly out of loyalty and partly hoping his uncle would want to know.",
+					"evidence": [
+						"partly out of loyalty and partly because he wanted to believe his uncle would want to know"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Dashiell's uncle do to correct the problem?",
+					"correct": "Hired an accountant and paid every worker what they were owed",
+					"wrong": [
+						"Fired the entire picking crew",
+						"Asked Dashiell to keep it a secret",
+						"Sold the orchard to another grower"
+					],
+					"explanation": "He hired an independent accountant to calculate underreported hours, and every worker received back pay.",
+					"evidence": [
+						"every worker on the crew received back pay"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what does \"discrepancy\" mean?",
+					"correct": "A difference between things that should match",
+					"wrong": [
+						"A mistake in picking the apples",
+						"A rule written in the state law",
+						"A payment made at the end of the season"
+					],
+					"explanation": "The hours worked and the hours recorded did not match; that mismatch was the discrepancy.",
+					"evidence": [
+						"That was when he noticed the discrepancy"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-scrape",
+			"title": "The Scrape",
+			"paragraphs": [
+				"Ximena witnessed it from the second-floor window of the school library, where she was supposed to be researching her history paper but was instead gazing at the parking lot in a state of pleasant distraction. It was a Tuesday afternoon in March, and the lot was almost deserted. A silver sedan reversed out of a space too quickly, swung wide, and scraped along the entire side of a small, rusting hatchback parked beside it, leaving a long, jagged gouge from the front bumper to the rear door. The sedan paused for perhaps two seconds. Then it accelerated away.",
+				"Ximena recognized the sedan immediately: it belonged to Mr. Pemberton, the biology teacher, who was arguably the most universally beloved adult in the entire school. He coached the debate team, ran a weekend program teaching younger students about local wetlands, and had once spent an entire lunch period helping Ximena understand cellular respiration after she had failed a quiz. He was humorous, patient, and unfailingly considerate, and she had never once heard a student say anything negative about him.",
+				"The hatchback belonged to Mrs. Ferreira, one of the school's custodians, who worked the afternoon and evening shift. Ximena knew this because she had frequently watched Mrs. Ferreira arriving in it, and because the car was unmistakable: faded blue, with a cracked side mirror held together by tape and a child's drawing of a sun displayed inside the rear window. Ximena knew something else, too. Mrs. Ferreira had once mentioned, while emptying the library's recycling bins, that she worked a second job on weekends and was saving to replace the car's failing transmission.",
+				"For the remainder of the afternoon, Ximena found it impossible to concentrate. She told herself that perhaps Mr. Pemberton had not noticed the impact, but she had heard the grinding scrape through the closed window, and she had distinctly seen the car hesitate. She reminded herself that it was not her business, that she might be mistaken, and that accusing a popular teacher of something so dishonorable could make her deeply unpopular. But every argument for remaining silent eventually collided with the image of the child's drawing in the rear window.",
+				"That evening, she confided in her father. He did not instruct her what to do; instead, he asked what she was most afraid of, and she admitted that she was afraid of being wrong, and even more afraid of being right. He observed that there was a difference between accusing someone and reporting what she had witnessed. She could describe precisely what she had observed, without speculating about Mr. Pemberton's intentions, and allow the responsible adults to determine what had actually happened.",
+				"The following morning, Ximena visited the assistant principal and described what she had seen: the time, the vehicles, the grinding sound, and the momentary pause. She deliberately avoided speculating about why Mr. Pemberton had driven away. The assistant principal thanked her, recorded everything carefully, and promised to handle the matter discreetly. Ximena spent the remainder of the day feeling vaguely nauseated.",
+				"Two days later, Mr. Pemberton asked her to remain after class, and her stomach dropped. But he did not seem angry. He explained that he had been distracted that afternoon by a phone call about his father, who had been taken to the hospital, and that he had genuinely not realized he had struck anything until the assistant principal showed him the scrape on his own bumper. He had already paid for the repairs to Mrs. Ferreira's car and apologized to her personally. Then, to Ximena's astonishment, he thanked her. He said that he would have been far more ashamed to learn about it years later, from no one, than to learn about it now from someone with the courage to say so.",
+				"Ximena left the classroom feeling as though she had been carrying something unbearably heavy and had finally been permitted to set it down. A week later, she noticed that Mrs. Ferreira's hatchback had acquired a smooth, freshly painted door, and that the child's drawing of the sun was still taped, slightly crooked, inside the rear window."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Whose car was damaged in the parking lot?",
+					"correct": "Mrs. Ferreira's, a school custodian",
+					"wrong": [
+						"Mr. Pemberton's, the biology teacher",
+						"Ximena's father's",
+						"The assistant principal's"
+					],
+					"explanation": "The hatchback belonged to Mrs. Ferreira, one of the school's custodians.",
+					"evidence": [
+						"The hatchback belonged to Mrs. Ferreira"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the child's drawing keep coming back to Ximena?",
+					"correct": "It reminded her of the real person who was harmed.",
+					"wrong": [
+						"She thought she recognized the artist.",
+						"It looked like one of her own drawings.",
+						"It was the only clue to the driver."
+					],
+					"explanation": "The drawing and Mrs. Ferreira's struggle to afford repairs made the harm feel real and personal to Ximena.",
+					"evidence": [
+						"collided with the image of the child's drawing in the rear window"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What difference did Ximena's father point out?",
+					"correct": "Between accusing someone and reporting what she saw",
+					"wrong": [
+						"Between teachers and custodians at school",
+						"Between new cars and old cars",
+						"Between telling a parent and telling a friend"
+					],
+					"explanation": "He pointed out that there was a difference between accusing someone and reporting what she had witnessed.",
+					"evidence": [
+						"there was a difference between accusing someone and reporting what she had witnessed"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why didn't Mr. Pemberton notice he had hit the car?",
+					"correct": "He was distracted by news about his father.",
+					"wrong": [
+						"He was driving with his eyes closed.",
+						"His car's mirrors were broken.",
+						"He thought Mrs. Ferreira had hit him."
+					],
+					"explanation": "He explained that a phone call about his father being taken to the hospital had distracted him.",
+					"evidence": [
+						"he had been distracted that afternoon by a phone call about his father"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "Why did Mr. Pemberton thank Ximena?",
+					"correct": "She gave him the chance to make things right.",
+					"wrong": [
+						"She helped him win a debate competition.",
+						"She found a mistake on his quiz.",
+						"She promised not to tell anyone else."
+					],
+					"explanation": "He said he would have been more ashamed to learn about it years later than to learn now and fix it.",
+					"evidence": [
+						"far more ashamed to learn about it years later, from no one"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-picket-line",
+			"title": "The Picket Line",
+			"paragraphs": [
+				"Kwabena's mother had worked as a nurse at St. Columba's Hospital for nineteen years, most recently in the pediatric intensive care unit, and she was, by every account, extraordinarily good at it. So when the hospital's nurses voted overwhelmingly to go on strike in November, and Kwabena learned that his mother had helped organize the vote, he felt a mixture of pride and bewilderment. The mother he knew rarely complained about anything, and she spoke about her patients with a fierce devotion that sometimes made him faintly jealous.",
+				"At dinner the night before the strike began, she explained her reasons with the careful precision she brought to everything. The hospital had been short-staffed for years, and nurses on her unit were routinely assigned more critically ill children than they could safely monitor. Several experienced colleagues had quit from exhaustion and had not been replaced. Management had promised improvements repeatedly, she said, but nothing had changed. The nurses were not striking primarily for higher wages, although wages were part of the dispute. They were striking for safe staffing ratios, because overworked nurses made mistakes, and in her unit mistakes could be catastrophic.",
+				"The strike divided Kwabena's school almost as sharply as it divided the town. Some classmates' parents were nurses on the picket line; others were hospital administrators, or worked for companies that did business with the hospital. A boy in his history class, whose father served on the hospital's board, told Kwabena loudly that the nurses were abandoning sick children for money. Kwabena, who had never been in a serious argument at school, felt his face grow hot. He wanted to shout back. Instead, he said nothing, and spent the rest of the day furious with himself.",
+				"That weekend, he joined his mother on the picket line outside the hospital. It was freezing, and the nurses took turns warming their hands over cups of coffee donated by a nearby bakery. Kwabena was surprised by how carefully the strike had been organized. The union had given the hospital ten days' notice, as the law required, so that temporary replacement nurses could be arranged. A group of nurses had agreed to remain on duty in the neonatal unit throughout the strike, because, his mother explained, some patients could not safely be transferred to anyone else.",
+				"Kwabena spent the afternoon talking with nurses he had known for years only as names in his mother's stories. One described working a twenty-hour shift because no replacement had arrived. Another, a man near retirement, said he had never imagined striking in his life, and that doing so felt like a kind of grief. A younger nurse told him she loved her job and was afraid she would have to leave it. None of them sounded like people abandoning anyone.",
+				"On Monday, Kwabena found the boy from his history class in the hallway. He had prepared a speech, but he did not deliver it. Instead, he described what he had seen on the picket line, especially the nurses who had stayed inside the neonatal unit, and asked the boy whether his father had ever spent an afternoon talking to them. The boy shrugged and walked away. Kwabena was not sure whether he had changed anything at all.",
+				"The strike lasted nine days. The final agreement included modest raises and, more importantly, new rules limiting how many patients each nurse could be assigned, along with commitments to hire additional staff. Kwabena's mother returned to work exhausted but quietly satisfied. Several weeks later, the boy from history class sat next to Kwabena at lunch and mentioned, without looking at him, that he had asked his father some questions. He did not say what the answers had been. But he did not mention the strike again, and Kwabena decided that was its own kind of answer."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What were the nurses mainly striking for?",
+					"correct": "Safe staffing ratios",
+					"wrong": [
+						"Longer vacations",
+						"A new hospital building",
+						"Shorter school days for their children"
+					],
+					"explanation": "His mother explained they were striking primarily for safe staffing ratios, not mainly wages.",
+					"evidence": [
+						"They were striking for safe staffing ratios"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Kwabena furious with himself after the argument?",
+					"correct": "He had stayed silent instead of defending his mother.",
+					"wrong": [
+						"He had shouted at a teacher by mistake.",
+						"He agreed with the boy's opinion.",
+						"He had forgotten his history homework."
+					],
+					"explanation": "He wanted to shout back when the boy accused the nurses, but said nothing, and regretted it all day.",
+					"evidence": [
+						"he said nothing, and spent the rest of the day furious with himself"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did some nurses stay on duty in the neonatal unit?",
+					"correct": "Some patients could not safely be moved to anyone else.",
+					"wrong": [
+						"They did not agree with the strike.",
+						"They were paid triple during the strike.",
+						"The judge ordered them back to work."
+					],
+					"explanation": "His mother explained that some patients in the neonatal unit could not safely be transferred.",
+					"evidence": [
+						"some patients could not safely be transferred to anyone else"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Kwabena ask whether the boy's father had talked to the nurses?",
+					"correct": "He wanted the boy to question his assumptions.",
+					"wrong": [
+						"He hoped the father would hire his mother.",
+						"He wanted to get the boy in trouble.",
+						"He was asking for a ride home."
+					],
+					"explanation": "Having met the nurses himself, Kwabena hoped the boy would see they were not abandoning anyone.",
+					"evidence": [
+						"None of them sounded like people abandoning anyone"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does Kwabena decide about the boy's silence at the end?",
+					"correct": "It suggests the boy's views may have shifted.",
+					"wrong": [
+						"It proves the boy still hated the nurses.",
+						"It means the boy forgot about the strike.",
+						"It shows the boy's father was angry."
+					],
+					"explanation": "The boy had asked his father questions and stopped mentioning the strike, which Kwabena took as a quiet change.",
+					"evidence": [
+						"Kwabena decided that was its own kind of answer"
+					]
+				}
+			]
+		},
+		{
+			"id": "two-flags",
+			"title": "Two Flags",
+			"paragraphs": [
+				"Isidore had been playing soccer since before he could reliably tie his own shoes, and by the age of sixteen he was the best young midfielder anyone in his Toronto league could remember. He had been born in Canada to parents who had emigrated from Ghana, and he held citizenship in both countries. For most of his life, this had been a simple biographical fact, mentioned occasionally when relatives visited or when his grandmother called from Kumasi. Then, in the spring of his junior year, two letters arrived within a week of each other.",
+				"The first invited him to train with Canada's national under-seventeen team. The second, forwarded through a Ghanaian coach who had watched him play in a tournament, invited him to join Ghana's youth squad for a series of international matches. Isidore read both letters at the kitchen table while his parents watched, and for a long moment no one said anything. He knew enough about the sport's rules to understand the implications. Players with dual citizenship could choose which nation to represent, but once they played for one country in certain senior competitions, the choice became essentially permanent.",
+				"At first, the decision seemed obvious. Canada was where he had been born, where his friends lived, where he had learned the game. He spoke English with a Toronto accent and only a little Twi, the language his parents used with each other when they did not want him to understand. But when he mentioned to his father that he was leaning toward Canada, his father's face changed in a way that Isidore found difficult to interpret. His father said only that it was Isidore's choice, and that he would be proud either way. Then he went outside and stood in the backyard for a long time.",
+				"Isidore's mother explained later. When his father had left Ghana as a young man, he had promised his own father that his children would never forget where they came from. Over the years, as Isidore grew up speaking English and supporting Canadian teams, his father had quietly wondered whether that promise had been kept. The letter from Ghana had stirred something in him that he had not expected and did not want to burden his son with.",
+				"Troubled, Isidore did something he had never done before: he called his grandmother in Kumasi and asked her what she thought. She laughed for a long time, then told him a story about his grandfather, who had played soccer barefoot in the streets and had once scored a goal against a team of British schoolboys that people in their neighborhood still talked about. She said that representing Ghana would make her proud, but that it would not make Isidore any more or any less Ghanaian. Where he belonged, she said, was not decided by a jersey.",
+				"The conversation did not make the decision for him, but it changed the question he was asking. He realized that he had been treating the choice as a test of loyalty, as though choosing one country meant rejecting the other. That summer, he accepted Ghana's invitation for the youth matches, which did not yet commit him permanently, and he traveled to Kumasi for the first time since he was four. He met cousins he knew only from photographs, practiced his Twi until it improved from terrible to merely clumsy, and played in front of crowds so loud that he could barely hear his own thoughts.",
+				"He has not yet made the final decision. He knows he eventually will have to, and that whichever team he chooses, part of him will wonder about the other. But he has stopped thinking of it as a choice between two identities. When people ask where he is from, he now gives the same answer every time, and it takes a little longer than it used to."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What two invitations did Isidore receive?",
+					"correct": "To train with Canada's and Ghana's youth teams",
+					"wrong": [
+						"To attend two universities in Toronto",
+						"To coach two teams in his local league",
+						"To visit relatives in two different cities"
+					],
+					"explanation": "One letter invited him to train with Canada's under-seventeen team; the other invited him to Ghana's youth squad.",
+					"evidence": [
+						"The first invited him to train with Canada's national under-seventeen team"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Isidore's father stand alone in the backyard?",
+					"correct": "He was quietly saddened that his son might choose Canada.",
+					"wrong": [
+						"He was angry that Isidore played soccer.",
+						"He was waiting for a phone call from Ghana.",
+						"He wanted to practice soccer by himself."
+					],
+					"explanation": "His promise that his children would not forget Ghana made Isidore's leaning toward Canada painful, though he hid it.",
+					"evidence": [
+						"he had promised his own father that his children would never forget where they came from"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Isidore's grandmother say about where he belonged?",
+					"correct": "It was not decided by a jersey.",
+					"wrong": [
+						"It was wherever his parents were born.",
+						"It was wherever he could play the most.",
+						"It was in Kumasi with his cousins."
+					],
+					"explanation": "She said where he belonged was not decided by a jersey.",
+					"evidence": [
+						"Where he belonged, she said, was not decided by a jersey"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How did the conversation with his grandmother change Isidore's thinking?",
+					"correct": "He stopped seeing the choice as a test of loyalty.",
+					"wrong": [
+						"He decided to quit soccer entirely.",
+						"He chose Canada right away.",
+						"He stopped speaking to his father."
+					],
+					"explanation": "He realized he had treated choosing one country as rejecting the other, and that view changed.",
+					"evidence": [
+						"he had been treating the choice as a test of loyalty"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does the last sentence suggest about Isidore?",
+					"correct": "He now describes himself as belonging to both places.",
+					"wrong": [
+						"He has forgotten where he was born.",
+						"He refuses to answer the question at all.",
+						"He has decided to live only in Ghana."
+					],
+					"explanation": "His answer to where he is from takes longer now, suggesting it includes both Canada and Ghana.",
+					"evidence": [
+						"it takes a little longer than it used to"
+					]
+				}
+			]
+		},
+		{
+			"id": "turning-back",
+			"title": "Turning Back",
+			"paragraphs": [
+				"For the summer between his sophomore and junior years, Ambrose worked as a deckhand on the Celandine, a small ferry that carried passengers and cars between the mainland and three islands scattered across a wide, shallow bay. The captain, Lachlan Brandt, had operated the route for twenty-six years. He was a gruff, economical man who spoke in short sentences, rarely smiled, and seemed to regard the weather with the same wary respect most people reserved for dangerous animals.",
+				"Ambrose's duties were mostly routine: guiding cars onto the deck, securing them with chocks and straps, collecting tickets, coiling ropes, and scrubbing salt from every surface that would hold still. Between crossings, Captain Brandt taught him things in his abrupt, unsentimental way: how to read the color of the water for shallows, why a sudden drop in barometric pressure mattered more than any forecast, and how to recognize the particular greenish tint of the sky that often preceded a summer squall.",
+				"On a humid afternoon in late July, the ferry was loaded for the final crossing of the day, the most profitable of the week, carrying a wedding party bound for the largest island. The cars were packed bumper to bumper, the passenger deck was crowded with guests in formal clothes, and the bride's father, a wealthy man who owned a hotel on the island, had arranged with the ferry company for the boat to depart precisely on time. Ten minutes before departure, Ambrose noticed Captain Brandt studying the barometer in the wheelhouse with an expression he had not seen before.",
+				"The forecast called for scattered thunderstorms later in the evening, nothing unusual for the season. But the pressure was falling unusually fast, and to the southwest, low on the horizon, the sky had taken on the greenish tint Brandt had taught Ambrose to recognize. The captain made a telephone call to the harbor office, then another. Then he walked down to the car deck and announced that the crossing was delayed until further notice.",
+				"The reaction was immediate and furious. The bride's father demanded to know why a perfectly sunny afternoon was too dangerous for a forty-minute crossing. Guests complained loudly that the ceremony would be ruined. Someone threatened to report Brandt to the ferry company. A company manager called the captain twice, reminding him of the contract and the revenue at stake. Ambrose watched Brandt absorb all of it without raising his voice. He explained, again and again, that he would not take passengers onto open water ahead of a squall, and that the decision was his to make.",
+				"Forty minutes later, the squall arrived. It came across the bay as a dark, churning wall, with winds strong enough to flatten the beach grass and rain so heavy that the island on the horizon vanished completely. The harbor's anemometer recorded gusts above sixty miles per hour. A small sailboat that had ignored the warning capsized near the channel, and its crew was rescued by the coast guard. When the storm had passed, nearly an hour later, the bay lay strangely calm, scattered with broken branches and debris.",
+				"The ferry departed ninety minutes late. The wedding was delayed but not ruined, and at the dock on the island, the bride's father, who had been the loudest voice of protest, walked up to the wheelhouse and shook the captain's hand without saying a word. That night, Ambrose asked Brandt how he had been so certain. The captain shrugged. He said he had not been certain at all. But he said that being wrong in one direction cost money, and being wrong in the other could cost lives, and that the hardest part of the job was being willing to look foolish for the sake of the second."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What sign in the sky had Captain Brandt taught Ambrose to recognize?",
+					"correct": "A greenish tint that often comes before a squall",
+					"wrong": [
+						"Red clouds that mean a calm evening",
+						"A rainbow that signals clearing weather",
+						"Gray fog that rolls in at sunset"
+					],
+					"explanation": "Brandt taught him to recognize the greenish tint of the sky that often preceded a summer squall.",
+					"evidence": [
+						"the particular greenish tint of the sky that often preceded a summer squall"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was this crossing especially hard to delay?",
+					"correct": "It was crowded, profitable, and carrying an important wedding party.",
+					"wrong": [
+						"It was the captain's last day on the job.",
+						"The ferry was running low on fuel.",
+						"The coast guard had ordered it to leave."
+					],
+					"explanation": "It was the most profitable crossing of the week, carrying a wedding party whose wealthy host demanded it leave on time.",
+					"evidence": [
+						"the most profitable of the week, carrying a wedding party"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What happened to the small sailboat during the squall?",
+					"correct": "It capsized, and its crew was rescued.",
+					"wrong": [
+						"It sailed safely to the island.",
+						"It crashed into the ferry dock.",
+						"It was towed away by the ferry."
+					],
+					"explanation": "A small sailboat that ignored the warning capsized near the channel, and its crew was rescued by the coast guard.",
+					"evidence": [
+						"A small sailboat that had ignored the warning capsized near the channel"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the bride's father shake the captain's hand without a word?",
+					"correct": "He realized the delay had protected his guests.",
+					"wrong": [
+						"He wanted to complain to the company later.",
+						"He was too tired to speak after the wedding.",
+						"He was greeting the captain for the first time."
+					],
+					"explanation": "After seeing the dangerous squall, the man who had protested loudest understood the captain had been right.",
+					"evidence": [
+						"who had been the loudest voice of protest"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What lesson does Captain Brandt share at the end?",
+					"correct": "Sometimes safety requires accepting the risk of looking foolish.",
+					"wrong": [
+						"Captains should always follow the forecast.",
+						"Wealthy passengers deserve special treatment.",
+						"Storms in summer are never dangerous."
+					],
+					"explanation": "He explains that being wrong could cost money or lives, and he chose to risk looking foolish to avoid the second.",
+					"evidence": [
+						"being willing to look foolish for the sake of the second"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-radium-girls",
+			"title": "The Radium Girls",
+			"paragraphs": [
+				"In the years around the First World War, radium was one of the most fashionable substances in the world. Discovered by Marie and Pierre Curie in 1898, the element glowed with a faint, eerie light and released energy continuously, and many people believed it possessed almost magical health benefits. Companies sold radium-laced tonics, face creams, and even toothpaste. Its most practical use, however, was in luminous paint, which allowed the numbers on watches, clocks, and military instruments to be read in the dark.",
+				"Beginning in 1917, the United States Radium Corporation employed hundreds of young women at its factory in Orange, New Jersey, to paint those glowing numbers by hand. Many were teenagers, and the work was considered desirable: it paid well, the studio was clean and bright, and the painters were admired for their delicate precision. To paint the tiny numerals accurately, workers were instructed to shape their brushes into a fine point using their lips, a technique supervisors summarized as \"lip, dip, paint.\" Each time they did so, they swallowed a small amount of radium.",
+				"The workers were repeatedly assured that the paint was harmless. Some even painted their nails and teeth with it for fun, delighting in the glow. Yet the company's own scientists, who handled radium in the laboratory, used lead screens and tongs to protect themselves. Radium, it turned out, behaves chemically somewhat like calcium, which meant that the body deposited it in the bones, where it continued to emit radiation for years, destroying tissue from within.",
+				"By the early 1920s, former dial painters began falling seriously ill. Some suffered from severe anemia. Others developed a condition in which their jawbones deteriorated so badly that pieces broke away, a disease doctors came to call \"radium jaw.\" Several died. For years, the company denied any connection, and some doctors, including some paid by the company, attributed the illnesses to other causes. Proving otherwise was extraordinarily difficult, because occupational disease was poorly understood, and the legal deadline for filing claims often expired before symptoms appeared.",
+				"In 1927, five former workers, led by a woman named Grace Fryer, sued the corporation. Their case attracted national newspaper coverage, partly because the women were so obviously suffering, and partly because they were so determined. Several were too weak to raise their arms to take the courtroom oath. In 1928, before the trial could conclude, the company agreed to a settlement providing each woman with a lump sum, an annual payment, and coverage of medical expenses. A decade later, dial painters from a similar factory in Ottawa, Illinois, won a court case that established, for the first time, that companies could be held responsible for the health of their workers.",
+				"The consequences extended far beyond the courtroom. The cases helped persuade lawmakers to strengthen laws allowing workers to seek compensation for illnesses caused by their jobs. Scientists studying the dial painters developed the first standards for safe levels of radiation exposure, and those standards were later used to protect workers during the development of nuclear technology in the 1940s.",
+				"The women did not live to see most of these changes. But their persistence transformed the relationship between employers and the people who worked for them. Today, the principle that a company bears responsibility for dangers in its workplace seems obvious. It was not obvious in 1917. It was established, in large part, by young women who glowed in the dark and refused to be silent."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What were the dial painters told to do to shape their brushes?",
+					"correct": "Point them with their lips",
+					"wrong": [
+						"Dip them in water between strokes",
+						"Roll them on a lead screen",
+						"Trim them with small scissors"
+					],
+					"explanation": "Workers were instructed to shape their brushes using their lips, summarized as \"lip, dip, paint.\"",
+					"evidence": [
+						"shape their brushes into a fine point using their lips"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does it suggest that company scientists used lead screens and tongs?",
+					"correct": "The company knew radium could be dangerous.",
+					"wrong": [
+						"Radium was too heavy to lift by hand.",
+						"The scientists were allergic to the paint.",
+						"Lead screens made the radium glow brighter."
+					],
+					"explanation": "While painters were told the paint was harmless, the scientists protected themselves, showing awareness of the danger.",
+					"evidence": [
+						"used lead screens and tongs to protect themselves"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did radium stay in the body for so long?",
+					"correct": "It acts like calcium, so the body stored it in bones.",
+					"wrong": [
+						"It was trapped in the stomach and could not escape.",
+						"The workers' skin absorbed it every night.",
+						"Doctors gave them more radium as medicine."
+					],
+					"explanation": "Radium behaves chemically like calcium, so the body deposited it in the bones.",
+					"evidence": [
+						"the body deposited it in the bones"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why were the women's illnesses hard to prove in court?",
+					"correct": "The disease was poorly understood, and deadlines passed before symptoms appeared.",
+					"wrong": [
+						"The women refused to see any doctors.",
+						"Radium could not be detected in bones.",
+						"The company had closed its factory."
+					],
+					"explanation": "Occupational disease was poorly understood, and legal deadlines often expired before symptoms showed.",
+					"evidence": [
+						"the legal deadline for filing claims often expired before symptoms appeared"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "The dial painters' fight helped establish workplace safety protections.",
+					"wrong": [
+						"Radium is a useful and safe health product.",
+						"Watches should not have glowing numbers.",
+						"Marie Curie invented luminous paint."
+					],
+					"explanation": "Their lawsuits led to compensation laws and radiation safety standards, transforming employer responsibility.",
+					"evidence": [
+						"their persistence transformed the relationship between employers and the people who worked for them"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-rosetta-stone",
+			"title": "The Key to the Hieroglyphs",
+			"paragraphs": [
+				"For nearly fifteen hundred years, no one on Earth could read Egyptian hieroglyphs. The script of birds, eyes, reeds, and snakes carved on temples and tombs had once recorded the history, religion, and daily business of one of the world's greatest civilizations. But after the fourth century, as the old Egyptian religion faded and Greek and later Arabic became the dominant languages of Egypt, knowledge of the script disappeared. Later scholars mostly assumed the symbols were mystical pictures of ideas rather than sounds. Their attempts at translation were almost entirely imaginary.",
+				"In July 1799, during Napoleon Bonaparte's military campaign in Egypt, French soldiers rebuilding a fort near the town of Rashid, which Europeans called Rosetta, uncovered a large slab of dark stone covered in writing. An officer recognized its potential significance immediately and had it sent to scholars in Cairo for study. The stone contained the same text written three times, in three different scripts: hieroglyphs at the top, a cursive Egyptian script called Demotic in the middle, and ancient Greek at the bottom. Scholars could read the Greek. If the three sections truly said the same thing, the Greek might unlock the other two.",
+				"The Greek text revealed that the inscription was a decree issued in 196 BCE by a council of priests honoring the young king Ptolemy V. Egypt was then ruled by a family of Greek kings, so official decrees were published in both Greek and Egyptian. After British forces defeated the French in Egypt, the stone was claimed by Britain under the terms of surrender, and since 1802 it has been displayed in the British Museum in London, where it remains one of the most visited objects in the world.",
+				"Deciphering the hieroglyphs proved far more difficult than anyone expected. The English scientist Thomas Young made important early progress. He noticed that certain hieroglyphs were enclosed in oval rings, now called cartouches, and correctly guessed that these contained royal names, such as Ptolemy, spelled out phonetically. But Young believed that only foreign names were written with sounds, and that ordinary Egyptian words were represented purely by symbols for ideas.",
+				"The real breakthrough came from the French scholar Jean-François Champollion. He had loved Egypt since childhood and had studied many languages, including Coptic, a later form of Egyptian that is still used in some church services. Comparing cartouches from the Rosetta Stone and other monuments, Champollion realized that hieroglyphs were a complex combination of both systems. Some symbols represented sounds, others represented whole words or ideas, and many did both. His knowledge of Coptic allowed him to recognize Egyptian words once their sounds were revealed.",
+				"In September 1822, Champollion announced his discovery. According to a famous story, he rushed into his brother's office shouting, \"I've got it!\" and then fainted from excitement and exhaustion. Whether or not the story is true, his work transformed the study of the ancient world. Within decades, scholars were reading temple inscriptions, royal decrees, love poems, medical texts, and letters that had been silent for millennia.",
+				"The Rosetta Stone itself is not especially beautiful, and its text, a fairly routine decree by priests, is not very remarkable. Its importance lies in what it made possible. It became so famous as the key to an unknown language that its name is now used for any clue that unlocks a difficult problem."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What three scripts appear on the Rosetta Stone?",
+					"correct": "Hieroglyphs, Demotic, and ancient Greek",
+					"wrong": [
+						"Hieroglyphs, Arabic, and Latin",
+						"Coptic, Greek, and French",
+						"Demotic, Coptic, and English"
+					],
+					"explanation": "The stone has hieroglyphs at the top, Demotic in the middle, and ancient Greek at the bottom.",
+					"evidence": [
+						"hieroglyphs at the top, a cursive Egyptian script called Demotic in the middle, and ancient Greek at the bottom"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was the Greek section so important to scholars?",
+					"correct": "They could read it and compare it with the other two.",
+					"wrong": [
+						"It was carved more neatly than the others.",
+						"It revealed where the stone had been buried.",
+						"It contained a map to Egyptian tombs."
+					],
+					"explanation": "Scholars could read Greek, so if the three texts matched, the Greek could unlock the unknown scripts.",
+					"evidence": [
+						"Scholars could read the Greek"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Thomas Young discover about cartouches?",
+					"correct": "They contained royal names spelled out with sounds.",
+					"wrong": [
+						"They held the prices of goods in markets.",
+						"They marked the end of each sentence.",
+						"They were drawings of Egyptian gods."
+					],
+					"explanation": "Young guessed that cartouches contained royal names, such as Ptolemy, spelled out phonetically.",
+					"evidence": [
+						"correctly guessed that these contained royal names"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Champollion succeed where Young had not?",
+					"correct": "He saw that hieroglyphs mixed sounds and ideas and knew Coptic.",
+					"wrong": [
+						"He had a clearer photograph of the stone.",
+						"He found a second stone with English text.",
+						"He was given the answers by Egyptian priests."
+					],
+					"explanation": "Champollion realized symbols could stand for sounds and ideas, and Coptic let him recognize the words.",
+					"evidence": [
+						"hieroglyphs were a complex combination of both systems"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the passage, what does \"deciphering\" mean?",
+					"correct": "Working out how to read a script",
+					"wrong": [
+						"Carving symbols into stone",
+						"Moving a heavy stone slab",
+						"Turning speech into music"
+					],
+					"explanation": "Deciphering the hieroglyphs meant figuring out how to read them, which proved difficult.",
+					"evidence": [
+						"Deciphering the hieroglyphs proved far more difficult than anyone expected"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-day-the-cod-ran-out",
+			"title": "The Day the Cod Ran Out",
+			"paragraphs": [
+				"When the explorer John Cabot sailed to the coast of Newfoundland in 1497, his crew reported that codfish were so abundant they could be caught simply by lowering baskets into the sea. For the next five centuries, the cod of the Grand Banks, a vast area of shallow ocean off Canada's eastern coast, seemed inexhaustible. Generations of fishing families built their lives around them. Entire villages existed for no other reason than their proximity to the fish, and salted cod from Newfoundland fed people across Europe, Africa, and the Caribbean.",
+				"For most of that history, fishing was limited by technology. Fishermen worked from small boats with hooks, lines, and modest nets, and the cod population could replenish itself faster than people could remove it. That balance changed dramatically after the 1950s. Enormous factory trawlers, some longer than a football field, arrived from Europe and elsewhere. They dragged massive nets across the sea floor, processed and froze their catch on board, and could remain at sea for months. In a single hour, one trawler could catch as many fish as a sixteenth-century vessel caught in an entire season.",
+				"Catches soared and then began to fall. In 1977, Canada extended its control over fishing to two hundred nautical miles from its coast, excluding most foreign fleets, and many Newfoundlanders hoped this would allow the cod to recover. Instead, Canadian fleets expanded to fill the gap. Government scientists produced estimates of the cod population that, in hindsight, were far too optimistic, partly because they relied heavily on data from commercial catches. As the fish grew scarce, trawlers simply became better at finding the remaining schools, which made the catches look healthier than the population actually was.",
+				"Some inshore fishermen, who had worked the waters for decades, warned that the fish were disappearing and that the cod they did catch were smaller and younger every year. Their observations were largely dismissed as anecdotal. Politicians, aware that the industry employed tens of thousands of people, were reluctant to impose severe limits that would cost jobs and votes.",
+				"By the early 1990s, the evidence was impossible to ignore. On July 2, 1992, Canada's fisheries minister announced a moratorium, a complete ban on commercial fishing for northern cod. Scientists estimated that the population had fallen to roughly one percent of its historical level. Almost overnight, about thirty thousand people lost their jobs, the largest single layoff in Canadian history. Fishing towns that had existed for centuries emptied as families moved away in search of work.",
+				"The moratorium was expected to last two years. It lasted far longer. Decades later, the northern cod had recovered only partially, and scientists continue to debate why. One explanation is that the collapse changed the ecosystem itself: with the cod gone, other species that once served as their prey, or that competed with young cod, flourished, making it harder for cod to reestablish themselves.",
+				"The collapse of the Newfoundland cod fishery is now studied around the world as a warning. It demonstrated that even an apparently limitless resource can be exhausted, that data must be interpreted critically rather than conveniently, and that the people closest to a problem sometimes notice it before the experts do. Above all, it showed that a natural system pushed past a tipping point may not simply bounce back once the pressure is removed."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "How did factory trawlers change fishing after the 1950s?",
+					"correct": "They caught and processed huge amounts and stayed at sea for months.",
+					"wrong": [
+						"They used hooks and lines from small boats.",
+						"They fished only close to shore in summer.",
+						"They released most fish back into the sea."
+					],
+					"explanation": "Trawlers dragged massive nets, processed and froze catches on board, and could stay at sea for months.",
+					"evidence": [
+						"could remain at sea for months"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did catches look healthier than the cod population really was?",
+					"correct": "Trawlers kept finding the shrinking schools that remained.",
+					"wrong": [
+						"Fishermen exaggerated their catches for money.",
+						"Scientists counted each fish twice.",
+						"Foreign fleets added fish to the Grand Banks."
+					],
+					"explanation": "As fish grew scarce, trawlers got better at finding the remaining schools, hiding how low the population had fallen.",
+					"evidence": [
+						"trawlers simply became better at finding the remaining schools"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the passage, what does \"moratorium\" mean?",
+					"correct": "An official stop on an activity",
+					"wrong": [
+						"A large fishing boat",
+						"A rise in fish prices",
+						"A study of ocean currents"
+					],
+					"explanation": "The passage defines the moratorium as a complete ban on commercial fishing for northern cod.",
+					"evidence": [
+						"a complete ban on commercial fishing for northern cod"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why were politicians slow to limit fishing?",
+					"correct": "They feared losing jobs and voters.",
+					"wrong": [
+						"They did not believe cod existed.",
+						"They wanted foreign fleets to fish more.",
+						"They had been told the cod had moved south."
+					],
+					"explanation": "The industry employed tens of thousands, so strict limits would cost jobs and votes.",
+					"evidence": [
+						"reluctant to impose severe limits that would cost jobs and votes"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why might the cod have struggled to recover after the ban?",
+					"correct": "Other species flourished and changed the ecosystem.",
+					"wrong": [
+						"The water became too warm for any fish.",
+						"Fishermen continued catching them secretly.",
+						"The ban lasted only two years."
+					],
+					"explanation": "With cod gone, prey and competing species flourished, making it harder for cod to reestablish themselves.",
+					"evidence": [
+						"the collapse changed the ecosystem itself"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-end-of-smallpox",
+			"title": "The End of Smallpox",
+			"paragraphs": [
+				"For thousands of years, smallpox was one of the most feared diseases on Earth. Caused by a virus that spread easily from person to person, it produced high fever and a painful rash of fluid-filled blisters that often left survivors scarred and sometimes blind. Roughly three in ten people who caught the most common form died. In the twentieth century alone, smallpox is estimated to have killed around three hundred million people, more than all of that century's wars combined.",
+				"The first step toward defeating it came in 1796, when the English doctor Edward Jenner tested a piece of local folk wisdom. Milkmaids who had caught cowpox, a mild disease of cattle, seemed never to catch smallpox. Jenner took material from a cowpox sore on a milkmaid's hand and introduced it into a scratch on the arm of an eight-year-old boy named James Phipps. Weeks later, he exposed the boy to smallpox. James did not become ill. Jenner called his technique vaccination, from the Latin word for cow. Other doctors were skeptical at first, but the method spread quickly once its results became known.",
+				"Vaccination spread across the world during the nineteenth century, and by the 1950s smallpox had been eliminated from Europe and North America. But it remained common in much of Africa, Asia, and South America, where millions still caught it every year. In 1967, the World Health Organization launched an intensified campaign with an extraordinarily ambitious goal: not merely to control smallpox, but to eliminate it from the entire planet.",
+				"Vaccinating everyone in the world was impossible. Instead, the campaign developed a strategy called surveillance and containment, often described as ring vaccination. Health workers searched systematically for cases, sometimes offering rewards to anyone who reported one. When they found an infected person, they isolated the patient and vaccinated everyone around them: family members, neighbors, and anyone else who might have been exposed. This formed a protective ring of immunity that prevented the virus from spreading further.",
+				"Several features of smallpox made this approach possible. Unlike many diseases, it spread only between humans, with no animal hiding place where the virus could survive. Its distinctive rash made cases easy to recognize. And the vaccine was highly effective and stable enough to survive without refrigeration in hot climates. A simple new tool, the bifurcated needle, which held a precise drop of vaccine between two prongs, allowed health workers with minimal training to vaccinate hundreds of people a day.",
+				"The campaign required tens of thousands of health workers, who traveled by truck, boat, camel, and on foot to reach remote villages, often in regions affected by poverty, flooding, or conflict. Country by country, the virus retreated. The last person known to catch smallpox naturally was a hospital cook named Ali Maow Maalin, in the town of Merca, Somalia, in October 1977. He recovered, and later worked as a health volunteer in campaigns against polio.",
+				"After two more years of careful searching found no further cases, the World Health Organization formally declared on May 8, 1980, that smallpox had been eradicated. It remains the only human disease ever completely eliminated. Small samples of the virus are still kept in two high-security laboratories, one in the United States and one in Russia, a subject of ongoing debate. But for the first time in history, no child anywhere is born at risk of catching smallpox."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Jenner notice about milkmaids who had caught cowpox?",
+					"correct": "They seemed never to catch smallpox.",
+					"wrong": [
+						"They became very sick with smallpox.",
+						"They could not work with cattle again.",
+						"They spread cowpox to their families."
+					],
+					"explanation": "Milkmaids who had caught cowpox seemed never to catch smallpox.",
+					"evidence": [
+						"seemed never to catch smallpox"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did health workers do when they found a person with smallpox?",
+					"correct": "Isolated the patient and vaccinated everyone nearby",
+					"wrong": [
+						"Vaccinated the whole country at once",
+						"Sent the patient to another country",
+						"Waited to see whether others got sick"
+					],
+					"explanation": "They isolated the patient and vaccinated everyone around them, forming a protective ring.",
+					"evidence": [
+						"they isolated the patient and vaccinated everyone around them"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did it matter that smallpox spread only between humans?",
+					"correct": "The virus had nowhere else to hide and survive.",
+					"wrong": [
+						"Animals could be vaccinated more easily.",
+						"It made the rash easier to recognize.",
+						"Humans recovered from it more quickly."
+					],
+					"explanation": "With no animal hiding place, stopping it in people could end it completely.",
+					"evidence": [
+						"with no animal hiding place where the virus could survive"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was the bifurcated needle important to the campaign?",
+					"correct": "Workers with little training could vaccinate many people quickly.",
+					"wrong": [
+						"It kept the vaccine frozen in hot climates.",
+						"It allowed doctors to find hidden cases.",
+						"It made the vaccine work against polio too."
+					],
+					"explanation": "Holding a precise drop between two prongs, it let lightly trained workers vaccinate hundreds a day.",
+					"evidence": [
+						"allowed health workers with minimal training to vaccinate hundreds of people a day"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after two more years without new cases?",
+					"correct": "Smallpox was declared eradicated.",
+					"wrong": [
+						"Jenner tested cowpox on James Phipps.",
+						"The intensified campaign was launched.",
+						"Ali Maow Maalin caught smallpox."
+					],
+					"explanation": "After two more years of searching found no cases, the WHO declared smallpox eradicated on May 8, 1980.",
+					"evidence": [
+						"formally declared on May 8, 1980, that smallpox had been eradicated"
+					]
+				}
+			]
+		}
+	]
+}
