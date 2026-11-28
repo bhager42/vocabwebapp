@@ -9,7 +9,8 @@ mechanical rules; this file records the checks a script cannot make:
    one best answer the story supports, without being written out in it.
 3. **No second right answer:** each wrong answer was checked against the story on its own.
 4. **Needs the story:** no question can be answered from general knowledge alone.
-5. **Suits the grade:** words, sentence length and themes; nothing frightening or mature.
+5. **Suits the grade:** words, sentence length and themes. Grades 3 to 6: nothing frightening or
+   mature. Grades 7 to 12: the wider themes in PLAN.md Phase 12, never graphic.
 6. **Original:** not a retelling of a known book, film or game.
 
 Each entry lists anything that was changed. The parent's review comes after this one.
@@ -804,3 +805,170 @@ something. No name from grades 3 to 5 is used again.
   say if grade 6 should allow more. Finding the Way (6.9) is the hardest; The Trade (5.1) and The
   Experiment That Failed (5.2) are the easiest. The glacier and ocean-floor questions can partly
   be answered by a child who already knows some earth science.
+
+---
+
+## Grade 7
+
+Fifteen passages: eleven stories and four nonfiction passages. Reviewed by Claude, 2026-11-28.
+The first grade under the wider themes the parent chose for grades 7 and 8 (PLAN.md Phase 12):
+loss, illness, moving, a friendship falling apart and historical hardship, handled gently. Nothing
+is graphic, there is no romance, and a death happens only off the page or long ago. No name from
+grades 3 to 6 is used again.
+
+### the-recipe-box: The Recipe Box
+
+- **Holds together:** yes. Nana's illness is shown through repeated questions and confusion, not
+  named. She cannot follow the card but her hands remember; Hannah's loaf improves over four
+  Sundays, and Nana never remembers the earlier ones.
+- **Answers:** Q2 (why her heart sank): Nana could not read the card, so Hannah feared the baking
+  was gone too. Q3 (Nana's memory): her hands kept what her mind lost.
+- **Wrong answers:** Q3's "remembered recent events best" is the opposite of what the story shows.
+- **Grade:** illness of a grandparent, handled warmly. Read at 5.9 at first; now 7.8.
+- **Changed:** the reading level; Q2's wording.
+
+### new-kid-old-map: New Kid, Old Map
+
+- **Holds together:** yes. The boy who laughed in paragraph 1 is Lalo in paragraph 5.
+- **Answers:** Q2 defines orienteering from the story itself. Q4 (why Lalo asked): respect after
+  being helped, not orders.
+- **Wrong answers:** Q5's "no longer missed his old home" is ruled out by the last paragraph.
+- **Grade:** moving and homesickness. Read at 6.0, the very bottom of the range; now 6.6.
+- **Changed:** the reading level.
+
+### the-screenshot: The Screenshot
+
+- **Holds together:** yes. The screenshot reaches Wren through a cousin on the theater crew, which
+  is set up in paragraph 1 (Wren joined theater).
+- **Answers:** Q2 (why she posted): to belong; she admits it at the stage door. Q3 (why she
+  deleted her excuse): it would not undo the hurt.
+- **Wrong answers:** Q2's "thought Wren would find it funny" is not supported: Wren was not in the
+  chat.
+- **Grade:** a friendship damaged by something shared online; repaired slowly, not completely.
+- **Changed:** the reading level (4.8 to 7.8).
+
+### from-the-dugout: From the Dugout
+
+- **Holds together:** yes. The chart is set up in paragraph 3, used in paragraph 4, and pays off in
+  the semifinal.
+- **Answers:** Q3 (why the team piled around him): his chart placed Tobias. Q5: studying the game.
+- **Changed:** the reading level (4.9 to 7.1); a stray draft phrase in paragraph 4 was removed
+  before the check.
+
+### brambles-spot: Bramble's Spot
+
+- **Holds together:** yes. The sunny spot, the collar and the tags carry through to the dogwood.
+- **Answers:** Q2 (why Wes left the room): his own grief. Q3 (why he did not correct Pilar):
+  talking was helping her.
+- **Grade:** the death of an old family dog, at the vet, described only as saying goodbye. This
+  is the gentlest kind of loss the grade 7 themes allow.
+- **Changed:** the reading level (5.2 to 6.9).
+
+### the-dust-summer: The Dust Summer
+
+- **Facts checked:** the Oklahoma Panhandle in the Dust Bowl, the great dust storm on a Sunday in
+  April 1935 (Black Sunday was 14 April), families going west on Route 66 to pick fruit in
+  California.
+- **Answers:** Q2 (why her father was silent): weighing whether to leave. Q3 (the hidden notice):
+  money trouble, alongside the carefully measured flour.
+- **Wrong answers:** Q3's "Amos needed a doctor" is tempting because of his cough, but the notice
+  came from the bank.
+- **Grade:** historical hardship; no one dies.
+- **Changed:** an evidence phrase.
+
+### arguing-the-other-side: Arguing the Other Side
+
+- **Holds together:** yes. The three charging cables come from the librarian's interview and
+  return in the rebuttal.
+- **Answers:** Q4 (why the judge underlined): his point landed; the room went quiet. Q5: the
+  question has more than one side.
+- **Changed:** the id (`the-other-side` was already used in grade 5); a stray draft phrase in
+  paragraph 2 was removed before the check.
+
+### the-team-list: The Team List
+
+- **Holds together:** yes. Freya makes the team the following year, but the ending says she would
+  have been all right either way, so the story does not depend on it.
+- **Answers:** Q2 (why Marguerite fell silent): she saw Freya's face. Q3 (the prickly feeling):
+  jealousy, named later by Freya and by Anders.
+- **Grade:** jealousy between friends.
+- **Changed:** nothing.
+
+### the-night-shift: The Night Shift
+
+- **Holds together:** yes. The schedule (6:30 pm to 7:30 am) explains why Dev only sees his mother
+  on Saturday mornings.
+- **Answers:** Q3 (why the speech dissolved): her tiredness. Q4 (why the notes): so she would not
+  miss the twins' week.
+- **Grade:** a parent laid off and another working nights; the hospital details are kept gentle.
+- **Changed:** nothing.
+
+### the-watchmaker: The Watchmaker
+
+- **Holds together:** yes. The watch went into the lake more than thirty years ago and was fixed
+  then; it stopped again before Mattias was born, and the grandfather's Saturday visits went on
+  for years, until about when Mattias was born.
+- **Answers:** Q4 (the newborn grandson): Mattias. Q5: knowing someone through others' memories.
+- **Grade:** a grandparent who died years ago; the mother's grief is brief and gentle.
+- **Changed:** Q1 asked what stopped the watch "long ago", which the lake did not do (it was
+  repaired); it now asks why he first brought it in.
+
+### reading-lessons: Reading Lessons
+
+- **Holds together:** yes. Mr. Abara speaks English well but reads it with difficulty, which is
+  why the letter-sounds lesson is too easy. "Through" closes the story.
+- **Answers:** Q2 (why he closed the book): he already knew the sounds. Q4 (why she kept coming):
+  she enjoyed it.
+- **Grade:** a widower who has moved in with his daughter; the loss is mentioned once.
+- **Changed:** an evidence phrase.
+
+### the-year-without-a-summer: The Year Without a Summer
+
+- **Facts checked:** Tambora erupted in April 1815 on Sumbawa, the largest eruption in recorded
+  history; snow fell in New England in June 1816; sulfur haze in the stratosphere reflected
+  sunlight; harvests failed in New England and Europe; Mary Shelley, then eighteen, began
+  Frankenstein at Lake Geneva that summer. "About one degree" is for parts of the Northern
+  Hemisphere; the global average fell less, which is why the passage says "in parts".
+- **Grade:** deaths on Sumbawa are not mentioned; the hardship is hunger and moving west.
+- **Changed:** the reading level (8.2 to 6.9).
+
+### the-doctor-who-washed-his-hands: The Doctor Who Washed His Hands
+
+- **Facts checked:** Semmelweis at the Vienna General Hospital from 1846; two maternity clinics,
+  doctors and students in one, midwives in the other; Kolletschka's cut in 1847; chlorinated lime;
+  rejection by senior doctors; Pasteur's later work; "savior of mothers".
+- **Grade:** the mothers' illness is described as a fever and "seriously ill"; no deaths are
+  described.
+- **Changed:** the reading level (8.8 to 7.7).
+
+### eight-arms-many-minds: Eight Arms, Many Minds
+
+- **Facts checked:** Inky's escape from the National Aquarium of New Zealand in 2016; about 500
+  million neurons, two-thirds in the arms; veined octopuses and coconut shells off Indonesia; most
+  octopuses thought to be colorblind; lifespans of one or two years.
+- **Answers:** Q3 defines "solitary" from the next sentences. Q4: matching colors they probably
+  cannot see.
+- **Changed:** the reading level (9.0 to 7.1).
+
+### trapped-in-the-ice: Trapped in the Ice
+
+- **Facts checked:** 28 men in all; the Endurance trapped in January 1915 and sunk in November;
+  Elephant Island in April 1916; the James Caird (6.9 m) and about 1,300 km to South Georgia in
+  sixteen days; the 36-hour crossing to Stromness; rescue on the fourth attempt in August 1916,
+  with every man alive; the wreck found in 2022 at about 3,000 m.
+- **Answers:** Q2 (why sail): no one would look for them on Elephant Island. Q5: he would not give
+  up.
+- **Changed:** the reading level (8.6 to 7.2).
+
+### Grade 7 as a whole
+
+- **Balance:** 15 passages, each with 5 questions: 30 stated, 30 inferred, and 15 others
+  (4 vocabulary, 6 sequence, 5 main idea). Four passages are nonfiction (Tambora, Semmelweis,
+  octopuses, Shackleton).
+- **Length and level:** 417 to 493 words each, reading between grade 6.3 and 7.8.
+- **Themes:** a grandparent's memory loss, moving, a friendship hurt online, an injury, a pet's
+  death, the Dust Bowl, arguing a side you disagree with, jealousy, a parent on night shifts, a
+  grandparent's memory kept alive, and helping an adult learn to read.
+- **For the parent's review:** Bramble's Spot (a dog's death) and The Recipe Box (dementia) are
+  the most emotional; read those first if any are a concern. The Recipe Box and The Screenshot
+  (7.8) are the hardest; The Watchmaker (6.3) is the easiest.

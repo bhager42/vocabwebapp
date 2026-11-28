@@ -1,0 +1,1267 @@
+{
+	"grade": 7,
+	"stories": [
+		{
+			"id": "the-recipe-box",
+			"title": "The Recipe Box",
+			"paragraphs": [
+				"Every Sunday for as long as Hannah could remember, her grandmother had made bread. The kitchen would fill with the smell of yeast and warm butter, and Nana would hum while she worked the dough with her strong, floury hands. So when Hannah's mother explained that Nana had an illness that was slowly taking away her memory, Hannah thought first, a little guiltily, about the bread.",
+				"Nana moved in with them in October. Some days she seemed almost like herself, telling stories about the bakery her parents had owned. Other days she called Hannah by her mother's name, or asked the same question three times in an hour. Once she stood in the hallway for a long while, holding a coat, unable to remember where she had meant to go. Hannah learned to answer the repeated questions as if she were hearing them for the first time. It was harder than it sounded.",
+				"In November, while looking for a roll of tape, Hannah found a tin box at the back of a kitchen drawer. Inside were dozens of index cards covered in Nana's slanted handwriting: recipes for rye bread, cinnamon twists, and something called \"Papa's Saturday loaf.\" Many of the cards had notes in the margins, like \"Hannah's favorite\" and \"too much salt, try less.\" Hannah sat on the kitchen floor and read every single one.",
+				"That Sunday, she propped the card for the Saturday loaf against the sugar canister and asked Nana to help her. Nana frowned at the card as though it had been written in another language, and Hannah's heart sank. But when Hannah tipped the sticky dough onto the floured board, something remarkable happened. Nana's hands reached for it on their own, pressing, folding, and turning in a steady rhythm, while her eyes rested peacefully on the window. \"Not too much flour,\" she murmured. \"It should feel like a baby's cheek.\"",
+				"Hannah watched carefully and tried to imitate every movement. Her first loaf came out flat and dense, and the second was hardly an improvement. Nana did not remember the previous Sundays, but each week her hands remembered the bread. By the fourth Sunday, Hannah's loaf rose high and golden, and Nana applauded enthusiastically, as if her granddaughter had won a championship.",
+				"That evening, Hannah took out a blank index card and wrote \"Nana's Sunday bread\" across the top. Underneath, in her most careful handwriting, she recorded everything she had learned: the ingredients and temperatures, the rhythm of the folding, and the particular softness of a baby's cheek. Then, imitating her grandmother, she added a note in the margin. It said, \"Make this with someone you love.\" She slipped the card into the tin box, right at the front, where it would be the first thing anyone discovered."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Hannah find in the tin box?",
+					"correct": "Recipe cards in Nana's handwriting",
+					"wrong": [
+						"Old photographs of the bakery",
+						"Letters from Nana's parents",
+						"A roll of tape and some string"
+					],
+					"explanation": "The box held dozens of index cards covered in Nana's slanted handwriting, with recipes and notes.",
+					"evidence": [
+						"dozens of index cards covered in Nana's slanted handwriting"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Hannah's heart sink when Nana frowned at the card?",
+					"correct": "She feared Nana could no longer bake at all.",
+					"wrong": [
+						"She thought Nana was angry with her.",
+						"She realized the recipe was missing a step.",
+						"She worried the bread would taste too salty."
+					],
+					"explanation": "Nana looked at the card as if it were in another language, which made Hannah think the illness had taken away the baking too.",
+					"evidence": [
+						"Nana frowned at the card as though it had been written in another language"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does the story suggest about Nana's memory?",
+					"correct": "Her hands kept skills her mind had lost.",
+					"wrong": [
+						"She was pretending to forget things.",
+						"She remembered recent events best.",
+						"She could still read every recipe easily."
+					],
+					"explanation": "Nana could not follow the card or remember earlier Sundays, but her hands knew how to work the dough.",
+					"evidence": [
+						"Nana's hands reached for it on their own",
+						"each week her hands remembered the bread"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Nana say the dough should feel like?",
+					"correct": "A baby's cheek",
+					"wrong": [
+						"Warm butter",
+						"A soft pillow",
+						"Wet sand"
+					],
+					"explanation": "While folding the dough, Nana murmured that it should feel like a baby's cheek.",
+					"evidence": [
+						"It should feel like a baby's cheek"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the story mostly about?",
+					"correct": "Keeping a family tradition alive through illness",
+					"wrong": [
+						"Learning to bake bread for a contest",
+						"Finding a lost box of old recipes",
+						"Moving to a new house in October"
+					],
+					"explanation": "Hannah learns Nana's bread from Nana's hands and writes it down so the tradition continues.",
+					"evidence": [
+						"Make this with someone you love"
+					]
+				}
+			]
+		},
+		{
+			"id": "new-kid-old-map",
+			"title": "New Kid, Old Map",
+			"paragraphs": [
+				"Ezra's family moved from Duluth, Minnesota, to a small town on the Texas coast in the middle of seventh grade. Everything was wrong. The air was thick and wet even in January. The trees were short and twisted, bent by the wind off the Gulf. Nobody at school had ever heard of curling or ice fishing, and when Ezra mentioned that he missed snow, a boy in his science class laughed so hard he had to put his head on the desk.",
+				"For the first three weeks, Ezra ate lunch in the library, telling himself that he appreciated the quiet. In the evenings, he video-called his best friend Gideon, who described the enormous snowball fight they had all had without him and the unfamiliar kid who had claimed Ezra's seat on the bus. After each conversation, Ezra felt more miserable than before.",
+				"Back in Minnesota, Ezra had belonged to an orienteering club. Orienteering is a sport in which you race through unfamiliar ground using only a map and a compass, finding a series of checkpoints in order. Ezra had been good at it. One Saturday, bored and restless, he printed a map of the wildlife refuge outside town and spent the whole day exploring it. He found a heron rookery, an old fire tower, and a boardwalk that disappeared into the marsh.",
+				"On Monday, his science teacher, Mr. Okonkwo, announced a unit on coastal habitats and asked whether anyone had been to the refuge. Ezra hesitated, then raised his hand. He described the rookery and the boardwalk, and he mentioned that he had marked them on a map. After class, Mr. Okonkwo asked if Ezra would be willing to design a short orienteering course for the class field trip. Ezra said yes before he could talk himself out of it.",
+				"He spent two weekends placing checkpoints and drawing the course. On the day of the trip, he taught his classmates how to hold the compass flat and turn the map to match the land. Teams raced along the boardwalk and through the sea oats, shouting when they found each orange flag. The boy who had laughed at him, whose name turned out to be Lalo, got hopelessly lost and had to be rescued by Ezra, who walked him back to the trail. Lalo was embarrassed for about a minute, and then he asked whether Ezra would teach him to read the map properly.",
+				"That night, Ezra called Gideon and told him about the course. Halfway through the story, he realized he had not thought about snow all day. It did not mean he had stopped missing home. It meant, he decided, that a place could start to become home slowly, one checkpoint at a time."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Where did Ezra eat lunch during his first three weeks?",
+					"correct": "In the library",
+					"wrong": [
+						"In the cafeteria with Lalo",
+						"In Mr. Okonkwo's classroom",
+						"Outside by the bus stop"
+					],
+					"explanation": "The story says that for the first three weeks, Ezra ate lunch in the library.",
+					"evidence": [
+						"Ezra ate lunch in the library"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what is orienteering?",
+					"correct": "A race using a map and compass to find checkpoints",
+					"wrong": [
+						"A kind of fishing done through holes in ice",
+						"A way of counting birds in a marsh",
+						"A game played on a frozen lake with stones"
+					],
+					"explanation": "The story explains that in orienteering you race through unfamiliar ground with a map and compass, finding checkpoints in order.",
+					"evidence": [
+						"you race through unfamiliar ground using only a map and a compass"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Ezra feel worse after his calls with Gideon?",
+					"correct": "They reminded him of all he was missing back home.",
+					"wrong": [
+						"Gideon had stopped wanting to be his friend.",
+						"The calls kept him from doing his homework.",
+						"Gideon teased him about his new town."
+					],
+					"explanation": "Gideon described fun events Ezra had missed and a new kid in his old seat, which made Ezra more homesick.",
+					"evidence": [
+						"the enormous snowball fight they had all had without him"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Lalo ask Ezra to teach him to read the map?",
+					"correct": "He had come to respect Ezra's skill.",
+					"wrong": [
+						"He wanted to make fun of Ezra again.",
+						"Mr. Okonkwo told him he had to ask.",
+						"He was planning to win next year's race."
+					],
+					"explanation": "After getting lost and being helped back to the trail, Lalo saw Ezra's skill and wanted to learn it.",
+					"evidence": [
+						"asked whether Ezra would teach him to read the map properly"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Ezra realize when he called Gideon at the end?",
+					"correct": "He had not thought about snow all day.",
+					"wrong": [
+						"He wanted to move back to Minnesota.",
+						"He no longer missed his old home.",
+						"He should join a new orienteering club."
+					],
+					"explanation": "Halfway through telling Gideon about the course, Ezra realized he had not thought about snow all day.",
+					"evidence": [
+						"he had not thought about snow all day"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-screenshot",
+			"title": "The Screenshot",
+			"paragraphs": [
+				"Talia and Wren had been best friends since second grade, when they had both refused to eat the cafeteria's green beans and been sent to the same table to think about it. They had a secret handshake, matching notebooks, and a running joke about a substitute teacher who pronounced \"library\" without the first r. By seventh grade, though, Wren had joined the theater crew, and Talia had joined the robotics team, and their schedules no longer lined up the way they used to.",
+				"One evening, in a group chat with three girls from the robotics team, Talia shared a video of Wren singing in the school hallway. Wren was not a particularly strong singer, and in the video her voice cracked embarrassingly on a high note. Talia typed, \"Broadway, here she comes,\" and added a crying-laughing face. When the other girls responded with laughing faces of their own, Talia felt a quick, warm rush of belonging, and she did not think about the video again.",
+				"Two days later, Wren walked past Talia's locker without stopping, and at lunch she sat with the theater crew instead of at their usual table. When Talia sent her a message asking what was wrong, Wren replied with a single image: a screenshot of the group chat. One of the robotics girls had sent it to her cousin, who happened to be on the theater crew. Underneath, Wren had written, \"I thought you were the one person who would never do this.\"",
+				"Talia's first instinct was to defend herself. It was just a joke, she typed, and everyone teases their friends occasionally. She stared at the message for a long time without sending it. Then she deleted it, one letter at a time. She remembered the green beans, and the handshake, and the afternoon in fourth grade when Wren had defended her against a boy who was ridiculing her glasses. She also remembered the warm rush she had experienced in the group chat, and for the first time she wondered what she had sacrificed in exchange for it.",
+				"The next morning, Talia waited beside the auditorium's stage door before school. When Wren arrived, Talia did not offer excuses or explanations. She admitted that what she had posted was cruel, that she had done it to look funny in front of people she barely knew, and that she was genuinely sorry. Wren listened without interrupting. Finally she said quietly, \"I need some time,\" and disappeared inside.",
+				"It took almost a month, and Talia was careful not to pressure her. She left the group chat, and she attended the spring play and sat in the front row, even though Wren was only responsible for moving scenery between scenes. Afterward, Wren found her in the crowded lobby. She did not announce that everything was forgiven. But she held out her hand, and after a moment of hesitation, Talia recognized the handshake."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "How did Wren find out about the video?",
+					"correct": "Someone sent a screenshot to a cousin on her crew.",
+					"wrong": [
+						"Talia showed her the video at lunch.",
+						"A teacher saw it and told her.",
+						"She was in the robotics group chat."
+					],
+					"explanation": "One of the robotics girls sent the screenshot to her cousin, who was on the theater crew.",
+					"evidence": [
+						"One of the robotics girls had sent it to her cousin"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Talia post the joke about Wren?",
+					"correct": "She wanted the robotics girls to like her.",
+					"wrong": [
+						"She was angry that Wren had joined theater.",
+						"She thought Wren would find it funny too.",
+						"She wanted Wren to practice her singing."
+					],
+					"explanation": "Talia felt a rush of belonging when the girls laughed, and later admits she did it to look funny in front of people she barely knew.",
+					"evidence": [
+						"she had done it to look funny in front of people she barely knew"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Talia delete the message defending herself?",
+					"correct": "She realized her excuse would not undo the hurt.",
+					"wrong": [
+						"Her phone was about to run out of battery.",
+						"She wanted to call Wren instead of texting.",
+						"She decided Wren was the one at fault."
+					],
+					"explanation": "Remembering how loyal Wren had been, Talia saw that calling it just a joke would not fix what she had done.",
+					"evidence": [
+						"Then she deleted it, one letter at a time"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Talia do right after Wren said she needed time?",
+					"correct": "She left the group chat and waited.",
+					"wrong": [
+						"She sent Wren a long apology message.",
+						"She asked the robotics girls to apologize.",
+						"She joined the theater crew herself."
+					],
+					"explanation": "After the apology at the stage door, Talia did not push: she left the group chat and went to the spring play.",
+					"evidence": [
+						"She left the group chat"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Wren do in the lobby after the play?",
+					"correct": "Held out her hand for their handshake",
+					"wrong": [
+						"Told Talia that everything was fine",
+						"Introduced Talia to the theater crew",
+						"Asked Talia to join the next play"
+					],
+					"explanation": "Wren did not say everything was fine, but she held out her hand, and Talia recognized the handshake.",
+					"evidence": [
+						"she held out her hand"
+					]
+				}
+			]
+		},
+		{
+			"id": "from-the-dugout",
+			"title": "From the Dugout",
+			"paragraphs": [
+				"Rubén had been the starting shortstop for the Eagles since he was nine years old. He had quick feet, a strong arm, and a habit of talking to the ball before every pitch, which his teammates found either hilarious or lucky depending on the score. So when he landed badly on second base in the third game of the season and heard something pop in his ankle, the first thing he felt was not pain. It was disbelief.",
+				"The doctor said it was a torn ligament. Rubén would need a boot for six weeks and physical therapy after that. The season would be over before he could run again. He spent the next few days on the couch, scrolling through videos of professional shortstops and refusing to answer his teammates' messages. When his mother asked whether he wanted to go to Saturday's game, he said there was no point in watching a game he could not play.",
+				"Coach Whitaker visited the house on Thursday afternoon. He did not spend long discussing the injury; instead, he asked Rubén an unexpected question. \"Who on this team understands where every player should be positioned on every pitch?\" When Rubén only shrugged, Coach answered for him. \"You do. I need somebody in the dugout keeping a chart of the other team's hitters, recording where they hit the ball and which pitches they chase. Can you handle that?\"",
+				"At first Rubén kept the chart only because Coach had asked him to. He sat at the end of the bench with a clipboard, his boot propped on an overturned bucket, making small marks on a diagram of the field. After several games, however, he began to recognize patterns. One hitter consistently pulled the ball toward the left side, while another swung at practically anything thrown high. Before each inning, Rubén would lean over to the replacement shortstop, a nervous fifth grader named Tobias, and quietly advise him to take two steps toward third.",
+				"In the semifinal, with runners on second and third and two outs, the opposing team's most dangerous hitter stepped up to the plate. Rubén checked his chart and waved Tobias toward the gap between shortstop and third base. Tobias shifted over, looking uncertain. On the very next pitch, the batter smashed a ground ball directly to that spot, and Tobias fielded it cleanly and fired to first for the final out. The entire team sprinted to the dugout and, to Rubén's astonishment, celebrated around him instead of Tobias.",
+				"The Eagles lost the championship game by a single run. Rubén's ankle healed in time for the fall league, and he returned to his position at shortstop. But from then on he carried a small notebook in his back pocket, and before every game he spent several minutes studying the opposing team. He still talked to the ball. Now he also listened to what the game was telling him."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What job did Coach Whitaker give Rubén?",
+					"correct": "Keeping a chart of the other team's hitters",
+					"wrong": [
+						"Coaching first base during games",
+						"Teaching Tobias how to throw",
+						"Keeping the score for the league"
+					],
+					"explanation": "Coach asked Rubén to sit in the dugout and keep a chart of where the other team's hitters hit the ball.",
+					"evidence": [
+						"keeping a chart of the other team's hitters"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Rubén first refuse to go to Saturday's game?",
+					"correct": "Watching without playing felt too painful.",
+					"wrong": [
+						"His doctor told him he had to stay home.",
+						"He was angry at Coach Whitaker.",
+						"He had too much physical therapy that day."
+					],
+					"explanation": "He said there was no point in watching a game he could not play, showing how upset he was about the injury.",
+					"evidence": [
+						"there was no point in watching a game he could not play"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the team pile around Rubén after the final out of the semifinal?",
+					"correct": "They knew his chart had set up the play.",
+					"wrong": [
+						"He had hit the winning run.",
+						"It was his birthday that day.",
+						"Tobias had asked them to thank him."
+					],
+					"explanation": "Rubén had used his chart to move Tobias to exactly where the ball was hit.",
+					"evidence": [
+						"Rubén checked his chart and waved Tobias toward the gap"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How long did Rubén need to wear a boot?",
+					"correct": "Six weeks",
+					"wrong": [
+						"Three games",
+						"Two weeks",
+						"The whole fall league"
+					],
+					"explanation": "The doctor said he would need a boot for six weeks.",
+					"evidence": [
+						"Rubén would need a boot for six weeks"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What lesson does Rubén learn by the end of the story?",
+					"correct": "Studying the game can be as useful as playing it.",
+					"wrong": [
+						"Injuries mean the end of a sports career.",
+						"Talking to the ball brings good luck.",
+						"Younger players should replace older ones."
+					],
+					"explanation": "Rubén keeps studying the other team even after he can play again, because watching taught him so much.",
+					"evidence": [
+						"Now he also listened to what the game was telling him"
+					]
+				}
+			]
+		},
+		{
+			"id": "brambles-spot",
+			"title": "Bramble's Spot",
+			"paragraphs": [
+				"Bramble had been part of the Castellano family for longer than Wes had been alive. She was a large, shaggy, gray dog of no particular breed, with one ear that stood up and one that never quite did. When Wes was a baby, his parents said, Bramble had slept under his crib every night. When his little sister, Pilar, learned to walk, she did it by holding on to Bramble's fur.",
+				"By the time Wes was thirteen, Bramble was fifteen, which the veterinarian said was remarkably old for a dog her size. She slept most of the day in a patch of sunlight by the back door. She could no longer manage the stairs, so Wes's father carried her up each night. In the spring, she stopped eating her breakfast, and then her dinner. The veterinarian was gentle when she explained that Bramble's body was gradually wearing out and that she was not going to recover.",
+				"The family said goodbye to Bramble on a quiet Tuesday afternoon, with all four of them sitting on the floor of the vet's office and stroking her ears. Wes had expected to cry, and he did. What he had not expected was how strange the house would feel afterward. He kept stepping over the sunny spot by the back door, even though nothing was there. Pilar, who was seven, kept asking when Bramble was coming home, and every time she asked, Wes had to leave the room.",
+				"A week later, Wes discovered Pilar sitting in the sunny spot, holding Bramble's old blue collar in both hands. She was not crying; she was talking to the collar in a low, serious voice, describing her day at school in careful detail. Wes started to explain that Bramble could not hear her. Then he stopped, sat down beside his sister, and listened instead. When she had finished, she handed him the collar and looked at him expectantly.",
+				"Wes felt ridiculous at first. Then, haltingly, he told the collar about the math test he had failed, the friend who had moved to another state, and how unbearably quiet the house seemed at night without the familiar jingle of tags. By the time he finished, his eyes were wet, but his chest felt lighter than it had in days. Pilar patted his arm gently, exactly the way she used to pat Bramble.",
+				"It gradually became a kind of ritual. Every few days, one of them would settle into the sunny spot and say a few things out loud, and occasionally their parents participated too. In the fall, the family planted a dogwood tree in the backyard, and Pilar hung the blue collar on its lowest branch. Wes still missed Bramble every single day. But the missing had changed. It was no longer an empty space he stepped over; it had become a place where the family sat down together."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Where did Bramble like to sleep when she was old?",
+					"correct": "In a patch of sunlight by the back door",
+					"wrong": [
+						"Under Wes's bed upstairs",
+						"Under the dogwood tree",
+						"On the couch in the living room"
+					],
+					"explanation": "The story says she slept most of the day in a patch of sunlight by the back door.",
+					"evidence": [
+						"She slept most of the day in a patch of sunlight by the back door"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Wes have to leave the room when Pilar asked about Bramble?",
+					"correct": "Her question made his own sadness hard to bear.",
+					"wrong": [
+						"He was annoyed that she kept interrupting him.",
+						"He did not know the answer himself.",
+						"He wanted to look for Bramble outside."
+					],
+					"explanation": "Pilar's repeated question reminded Wes of the loss, and his grief made it hard to stay.",
+					"evidence": [
+						"every time she asked, Wes had to leave the room"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Wes decide not to tell Pilar that Bramble could not hear her?",
+					"correct": "He saw that talking was helping her grieve.",
+					"wrong": [
+						"He was afraid Pilar would tell their parents.",
+						"He believed Bramble really could hear her.",
+						"He did not want to miss his favorite show."
+					],
+					"explanation": "Pilar was calm, not crying, as she talked to the collar, so Wes listened instead of correcting her.",
+					"evidence": [
+						"Then he stopped, sat down beside his sister, and listened instead"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened in the fall?",
+					"correct": "The family planted a dogwood tree.",
+					"wrong": [
+						"Bramble stopped eating her dinner.",
+						"Wes failed a math test.",
+						"Pilar first found the blue collar."
+					],
+					"explanation": "In the fall, the family planted a dogwood tree and Pilar hung the collar on it.",
+					"evidence": [
+						"In the fall, the family planted a dogwood tree"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Pilar hang on the tree's lowest branch?",
+					"correct": "Bramble's old blue collar",
+					"wrong": [
+						"A picture of Bramble",
+						"A wind chime with tags",
+						"A sign with Bramble's name"
+					],
+					"explanation": "Pilar hung the blue collar on the dogwood's lowest branch.",
+					"evidence": [
+						"Pilar hung the blue collar on its lowest branch"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-dust-summer",
+			"title": "The Dust Summer",
+			"paragraphs": [
+				"In the spring of 1935, Opal Haskins was twelve years old and had not seen a proper rain in almost four years. Her family's wheat farm in the Oklahoma Panhandle had once stretched green and gold to the horizon. Now the fields were cracked and gray, and whenever the wind blew, which was nearly always, the dry soil lifted into the air and drifted against the fences like brown snow.",
+				"The worst storms arrived without much warning. On a Sunday afternoon in April, Opal was hanging laundry when the sky to the north turned black, as though a mountain were rolling toward the farm. Her mother shouted for her to come inside. They stuffed wet rags under the doors and around the windows, but the dust crept in anyway, coating the table, the beds, and the inside of Opal's mouth. When the storm finally passed, it was so dark that her father lit a lantern at four in the afternoon.",
+				"After that storm, her father sat at the kitchen table for a long time, studying a letter from Opal's uncle in California. The uncle wrote that there was work picking fruit in the valleys there, and that the air smelled of oranges instead of dust. Her father read the letter aloud twice. Then he folded it carefully and said nothing at all.",
+				"Opal did not want to leave. Her grandmother was buried in the small cemetery behind the church, and her best friend, Lorena, lived two farms away. But she also noticed things her parents tried to hide: the way her mother measured the flour more carefully each week, the cough that her little brother, Amos, could not shake, and the bank's notice that had arrived and then disappeared into a drawer.",
+				"In June, her father sold the mules and most of the furniture. They loaded what was left into the old truck, tying the mattress on top and the washtub to the side. On the morning they departed, Lorena walked over to say goodbye and pressed a small cloth bag into Opal's hand. Inside was a handful of seed wheat from the Haskins' own field, saved from a better year. \"For when you have land again,\" Lorena said.",
+				"The truck rattled west along Route 66 for nine days. Opal kept the cloth bag in her pocket the whole way, and at night, when she could not sleep, she held it and thought about green fields. She did not know whether she would ever plant those seeds. But carrying them made her feel that she had not left everything behind."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Opal's family use to try to keep the dust out?",
+					"correct": "Wet rags under the doors and windows",
+					"wrong": [
+						"Wooden boards nailed over the windows",
+						"Sheets hung across every doorway",
+						"Buckets of water set by the doors"
+					],
+					"explanation": "During the storm, they stuffed wet rags under the doors and around the windows, though the dust still got in.",
+					"evidence": [
+						"They stuffed wet rags under the doors and around the windows"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Opal's father say nothing after reading the letter twice?",
+					"correct": "He was seriously thinking about leaving the farm.",
+					"wrong": [
+						"He was angry with Opal's uncle.",
+						"He could not read the uncle's handwriting.",
+						"He had already decided never to leave."
+					],
+					"explanation": "He studied the letter for a long time and read it twice, which suggests he was weighing whether the family should go.",
+					"evidence": [
+						"read the letter aloud twice"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did the notice hidden in a drawer most likely show?",
+					"correct": "The family was in trouble with money.",
+					"wrong": [
+						"Amos needed to see a doctor.",
+						"The church needed new members.",
+						"Lorena's family was moving away."
+					],
+					"explanation": "Opal lists it with other signs her parents tried to hide, like measuring flour carefully, which point to money worries.",
+					"evidence": [
+						"the bank's notice that had arrived and then disappeared into a drawer"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What was inside the cloth bag Lorena gave Opal?",
+					"correct": "Seed wheat from the Haskins' field",
+					"wrong": [
+						"Dried orange peel from California",
+						"A letter from Opal's grandmother",
+						"Coins saved for the long trip"
+					],
+					"explanation": "Inside the bag was a handful of seed wheat from the Haskins' own field.",
+					"evidence": [
+						"Inside was a handful of seed wheat from the Haskins' own field"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what does \"departed\" mean?",
+					"correct": "Left to go somewhere else",
+					"wrong": [
+						"Arrived after a trip",
+						"Waited for a long time",
+						"Argued with each other"
+					],
+					"explanation": "On the morning they departed, the family set off west in the truck.",
+					"evidence": [
+						"On the morning they departed"
+					]
+				}
+			]
+		},
+		{
+			"id": "arguing-the-other-side",
+			"title": "The Other Side",
+			"paragraphs": [
+				"When Ms. Abernathy announced the topics for the seventh-grade debate tournament, Ji-ho was delighted. The resolution was \"Schools should replace printed textbooks with tablets,\" and Ji-ho had opinions about that. His backpack weighed nearly as much as his little sister, and every textbook he owned smelled faintly of somebody else's lunch. He began composing his opening argument in his head before Ms. Abernathy had finished reading the instructions.",
+				"Then she explained how the sides would be assigned: by drawing names from a jar. Ji-ho drew the card that said \"Against.\" He stared at it, convinced there had been a mistake. When he asked to trade with his partner, a quiet girl named Beatriz, Ms. Abernathy smiled and said that arguing for a position you disagreed with was the whole point of the exercise.",
+				"For the first few days, Ji-ho did the minimum. He scribbled a few weak arguments about tablets being expensive and left it at that. Beatriz, meanwhile, arrived at their first practice with a binder full of research. She had read articles about how students remembered more from printed pages than from screens. She had found out that dozens of families in their own district did not have reliable internet at home. She had even interviewed the school librarian, who described students arguing over the three working charging cables in the library.",
+				"Ji-ho read through the binder twice. Somewhere in the middle of the second reading, he realized that he no longer felt entirely certain about his original opinion. The research did not prove that tablets were a bad idea, but it showed that the question was more complicated than a heavy backpack. That evening, he asked his grandmother, who had immigrated from Korea and still read the newspaper on paper every morning, which she preferred. She considered the question seriously and said that she liked being able to fold a page and come back to it.",
+				"At the tournament, Ji-ho and Beatriz faced a team that had prepared mostly jokes about heavy backpacks. Ji-ho recognized every one of them, because he had once planned to use them himself. When it was his turn for rebuttal, he acknowledged that backpacks were heavy, and then he asked the judges what would happen to students who could not charge a tablet at home. The room grew quiet. He described the library's three cables, and he saw one judge write something down and underline it.",
+				"They did not win the tournament, but they reached the semifinal. On the bus ride home, Beatriz asked whether he had changed his mind about tablets. Ji-ho thought about it for a long time. Then he said he still liked the idea, but now he wanted to know how a school would make it fair for everyone. Beatriz said that sounded like a much better argument than either side they had been assigned."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "How were the debate sides assigned?",
+					"correct": "By drawing names from a jar",
+					"wrong": [
+						"By a vote of the whole class",
+						"By the students' own choice",
+						"By last year's tournament results"
+					],
+					"explanation": "Ms. Abernathy explained that sides would be assigned by drawing names from a jar.",
+					"evidence": [
+						"by drawing names from a jar"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Ji-ho do only the minimum at first?",
+					"correct": "He did not believe in the side he had to argue.",
+					"wrong": [
+						"He was too busy with his other homework.",
+						"He thought Beatriz would do all the work.",
+						"He was sick during the first practices."
+					],
+					"explanation": "Ji-ho wanted to argue for tablets, so he put little effort into arguing against them.",
+					"evidence": [
+						"He scribbled a few weak arguments"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did the librarian describe to Beatriz?",
+					"correct": "Students arguing over three working charging cables",
+					"wrong": [
+						"Students losing their printed textbooks",
+						"Families without any books at home",
+						"A new shipment of tablets for the library"
+					],
+					"explanation": "The librarian described students arguing over the three working charging cables in the library.",
+					"evidence": [
+						"students arguing over the three working charging cables in the library"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did a judge underline something during Ji-ho's rebuttal?",
+					"correct": "His point about charging at home was strong.",
+					"wrong": [
+						"The judge disagreed with everything he said.",
+						"The judge was correcting his grammar.",
+						"His jokes about backpacks were very funny."
+					],
+					"explanation": "The room grew quiet at his question about students who could not charge tablets, and the judge marked it as important.",
+					"evidence": [
+						"The room grew quiet"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does Ji-ho learn from the debate?",
+					"correct": "A hard question often has more than one side.",
+					"wrong": [
+						"Tablets are always better than textbooks.",
+						"Debates are won by telling jokes.",
+						"Research is a waste of time."
+					],
+					"explanation": "Studying the side he disagreed with showed Ji-ho the question was more complicated than he had thought.",
+					"evidence": [
+						"the question was more complicated than a heavy backpack"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-team-list",
+			"title": "The Team List",
+			"paragraphs": [
+				"Freya and her best friend, Marguerite, had practiced soccer together every afternoon since the end of sixth grade. They ran sprints in Marguerite's backyard, juggled the ball until it was too dark to see it, and talked constantly about the day they would both make the school's competitive team. When tryouts finally arrived in August, they stood side by side through three exhausting days of drills, scrimmages, and timed runs.",
+				"The team list was posted on the gym door the following Monday. Freya saw Marguerite's name almost immediately, near the top. She read the list three times, slowly, searching for her own. It was not there. Behind her, Marguerite let out a shriek of happiness, and then, catching sight of Freya's face, abruptly fell silent.",
+				"For the next week, Freya avoided her. It was not that she was angry with Marguerite, exactly. It was that every time she saw her friend in the new team jacket, she felt a hot, prickly sensation in her chest that she did not want to examine too closely. When Marguerite texted to ask whether they could still practice together, Freya replied that she was busy, which was not true.",
+				"Her older brother, Anders, found her sitting on the porch steps one evening. He had been cut from the basketball team twice before finally making it as a junior. He did not lecture her. He simply told her that the worst part of being cut, for him, had not been missing the games. It had been realizing how jealous he felt of his friends, and how much that jealousy made him want to push them away. \"It goes away faster,\" he said, \"if you say it out loud to the person.\"",
+				"The next afternoon, Freya walked to Marguerite's house and knocked on the back door. When Marguerite answered, Freya said it all in a rush: that she was proud of her and jealous of her at the same time, and that she was sorry for disappearing. Marguerite admitted that she had felt guilty for being happy, and that she had nearly quit the team so things would go back to normal. Freya was horrified. She told Marguerite she would never forgive her if she did that.",
+				"They practiced in the backyard again that evening, and nearly every evening that fall. Freya joined a club team that played on weekends, and Marguerite came to watch whenever her own schedule allowed. The following August, when the new team list appeared on the gym door, they read it together. Both names were on it this time. But Freya realized, somewhat to her surprise, that she would have been all right either way."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Where was the team list posted?",
+					"correct": "On the gym door",
+					"wrong": [
+						"On the school's website",
+						"In the principal's office",
+						"On Marguerite's back door"
+					],
+					"explanation": "The team list was posted on the gym door the following Monday.",
+					"evidence": [
+						"The team list was posted on the gym door"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Marguerite fall silent after shrieking with happiness?",
+					"correct": "She saw that Freya had not made the team.",
+					"wrong": [
+						"She realized she had misread the list.",
+						"A teacher told her to be quiet.",
+						"She was out of breath from the tryouts."
+					],
+					"explanation": "Catching sight of Freya's face, Marguerite understood that Freya's name was not on the list.",
+					"evidence": [
+						"catching sight of Freya's face, abruptly fell silent"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What was the hot, prickly feeling in Freya's chest?",
+					"correct": "Jealousy of her friend",
+					"wrong": [
+						"Anger at the coach",
+						"Pride in her own effort",
+						"A cold coming on"
+					],
+					"explanation": "Freya later tells Marguerite she is jealous of her, and Anders describes the same feeling when he was cut.",
+					"evidence": [
+						"she was proud of her and jealous of her at the same time"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Freya do right after talking with Anders on the porch?",
+					"correct": "She went to Marguerite's house to talk to her.",
+					"wrong": [
+						"She joined a club team that played on weekends.",
+						"She texted Marguerite that she was busy.",
+						"She read the team list three more times."
+					],
+					"explanation": "The next afternoon, Freya walked to Marguerite's house and told her how she felt.",
+					"evidence": [
+						"The next afternoon, Freya walked to Marguerite's house"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What had Marguerite nearly done?",
+					"correct": "Quit the team so things would go back to normal",
+					"wrong": [
+						"Told the coach to put Freya on the team",
+						"Joined Freya's club team instead",
+						"Moved to a different school"
+					],
+					"explanation": "Marguerite admitted that she had nearly quit the team so things would go back to normal.",
+					"evidence": [
+						"she had nearly quit the team so things would go back to normal"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-night-shift",
+			"title": "The Night Shift",
+			"paragraphs": [
+				"Dev's mother worked as a nurse in the intensive care unit at Mercy General, and in September she switched to the night shift. The hospital needed more nurses at night, and the night shift paid more, which mattered since Dev's father had been laid off from the factory in the summer and was now driving a delivery van on weekends. Dev understood all of this. He still did not like it.",
+				"The new schedule changed everything. His mother left the house at six thirty in the evening, just as dinner was finished, and returned at seven thirty in the morning, just as Dev was leaving for school. On weekdays, his father worked an evening job stocking shelves, so Dev, who was thirteen, was responsible for his twin sisters, Asha and Kiran, from dinner until bedtime. He supervised their homework, settled their arguments about the bathroom, and read the same chapter book aloud so many times that he could recite parts of it from memory.",
+				"Some nights it felt unfair. His friends were playing online games together while he was negotiating with two eight-year-olds about toothpaste. One evening, when Kiran refused to go to bed and Asha spilled juice on his science project, he lost his temper and shouted at both of them. Kiran started to cry. Afterward, sitting alone in the kitchen, Dev felt worse than he had all week.",
+				"On Saturday morning, he heard his mother come home and went downstairs to complain. He had a whole speech prepared. But she was sitting at the kitchen table, still in her blue scrubs, with her eyes closed and a cup of tea going cold in front of her. When she opened her eyes and saw him, she smiled with such obvious tiredness that the speech dissolved. She told him a little about her night: a patient who had been very sick and had finally started breathing on his own, and a family she had stayed with while they waited for news.",
+				"Dev made her a fresh cup of tea. Then, instead of complaining, he asked whether there was anything about the evenings that would make things easier. His mother thought for a moment. She suggested that the twins might get ready for bed faster if it felt like a game, and that it was all right for him to ask his father to call home during his break if things got difficult.",
+				"That week, Dev invented a race called the Bedtime Olympics, with points for brushing teeth, finding pajamas, and choosing a book without arguing. The twins loved it. The evenings were not always easy after that, and some nights he still wished he could simply be thirteen. But on Saturday mornings, he started leaving a note on the kitchen table for his mother, describing what the twins had done that week, so she would not miss it all."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did Dev's mother switch to the night shift?",
+					"correct": "The hospital needed nurses, and it paid more.",
+					"wrong": [
+						"She wanted to see the twins at bedtime.",
+						"Her daytime patients had all gone home.",
+						"Dev's father asked her to switch."
+					],
+					"explanation": "The hospital needed more nurses at night, and the night shift paid more.",
+					"evidence": [
+						"the night shift paid more"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Who did Dev take care of in the evenings?",
+					"correct": "His twin sisters, Asha and Kiran",
+					"wrong": [
+						"His grandparents",
+						"A neighbor's children",
+						"Patients at the hospital"
+					],
+					"explanation": "Dev was responsible for his twin sisters, Asha and Kiran, from dinner until bedtime.",
+					"evidence": [
+						"responsible for his twin sisters, Asha and Kiran"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Dev's prepared speech dissolve?",
+					"correct": "He saw how exhausted his mother was.",
+					"wrong": [
+						"He forgot what he wanted to say.",
+						"His father interrupted him.",
+						"The twins woke up and needed him."
+					],
+					"explanation": "Seeing his mother still in her scrubs with tea going cold, so obviously tired, made him drop his complaints.",
+					"evidence": [
+						"she smiled with such obvious tiredness that the speech dissolved"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Dev start leaving notes for his mother?",
+					"correct": "He wanted her to share in the twins' week.",
+					"wrong": [
+						"He was too tired to talk to her in person.",
+						"His teacher asked him to keep a journal.",
+						"He wanted her to know when he was angry."
+					],
+					"explanation": "The notes described what the twins had done, so his mother, who worked nights, would not miss everything.",
+					"evidence": [
+						"so she would not miss it all"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what does \"supervised\" mean?",
+					"correct": "Watched over and was in charge of",
+					"wrong": [
+						"Finished quickly by himself",
+						"Complained loudly about",
+						"Forgot to check on"
+					],
+					"explanation": "Dev supervised his sisters' homework, meaning he watched over it and made sure it was done.",
+					"evidence": [
+						"He supervised their homework"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-watchmaker",
+			"title": "The Watchmaker",
+			"paragraphs": [
+				"Mattias was eight when his grandfather died, and the only thing he inherited was a pocket watch. It was silver, scratched, and heavy in his hand, with a lid that snapped open to reveal a cream-colored face and delicate black hands. It had stopped working years before Mattias was born. For a long time it lived in a drawer beside his bed, and he took it out only occasionally, when he wanted to feel close to a grandfather he could barely remember.",
+				"When he was thirteen, Mattias decided to have it repaired. He found a watch repair shop in an old brick building downtown, wedged between a shoe store and a bakery. The shop was narrow and crowded with clocks, all ticking slightly out of time with one another. Behind the counter sat an elderly woman wearing a magnifying lens over one eye. A small sign on the counter read \"E. Lindqvist, Watchmaker.\"",
+				"Mrs. Lindqvist opened the watch with a tiny tool and studied the inside for a long time. Then she asked where he had gotten it. When Mattias told her it had belonged to his grandfather, Henrik Sundberg, she set down her tool and looked at him properly for the first time. She said that she had known his grandfather. He had brought this very watch to her shop more than thirty years ago, after dropping it in a lake while fishing.",
+				"As she worked over the next two weeks, cleaning each gear and replacing a broken spring, Mrs. Lindqvist told Mattias about the man who had owned the watch. His grandfather, she said, had been a terrible fisherman and a wonderful storyteller. He had come into the shop every Saturday for years, not because his watch needed fixing, but because he liked to sit and talk while she worked. He had talked about his family constantly, especially about a grandson who had just been born.",
+				"Mattias had never heard any of this. His mother rarely spoke about her father, because remembering him still made her sad. Listening to Mrs. Lindqvist, Mattias felt as though someone were slowly filling in a drawing that had only ever been an outline. When she finally closed the lid and handed the watch back to him, it was ticking steadily, a small, confident sound in the noisy shop.",
+				"That evening, Mattias showed the watch to his mother and repeated some of Mrs. Lindqvist's stories. At first his mother was quiet. Then she laughed, and then she cried a little, and then she began telling stories of her own: about the fishing trips, the terrible jokes, the way her father whistled while he cooked. They stayed up much later than usual. After that, on some Saturdays, Mattias went downtown to sit in the narrow shop and talk while Mrs. Lindqvist worked."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why had the grandfather first brought the watch to the shop?",
+					"correct": "He had dropped it in a lake while fishing.",
+					"wrong": [
+						"It had been left out in the rain.",
+						"Mattias had wound it too tightly.",
+						"A gear had been lost in the move."
+					],
+					"explanation": "Mrs. Lindqvist said his grandfather brought the watch in after dropping it in a lake while fishing.",
+					"evidence": [
+						"after dropping it in a lake while fishing"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mrs. Lindqvist look at Mattias properly for the first time?",
+					"correct": "She realized he was her old friend's grandson.",
+					"wrong": [
+						"She thought he might have stolen the watch.",
+						"She noticed he looked unwell.",
+						"She wanted to charge him more money."
+					],
+					"explanation": "Her reaction changed when she heard his grandfather's name, because she had known Henrik Sundberg.",
+					"evidence": [
+						"she set down her tool and looked at him properly for the first time"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Mattias's grandfather visit the shop every Saturday?",
+					"correct": "He liked to sit and talk while she worked.",
+					"wrong": [
+						"His watch broke again every week.",
+						"He was learning to repair watches.",
+						"He delivered bread from the bakery."
+					],
+					"explanation": "He came every Saturday not because his watch needed fixing, but because he liked to sit and talk.",
+					"evidence": [
+						"he liked to sit and talk while she worked"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Who was the grandson that had just been born in the grandfather's stories?",
+					"correct": "Mattias himself",
+					"wrong": [
+						"Mrs. Lindqvist's grandson",
+						"Mattias's younger cousin",
+						"A boy from the bakery"
+					],
+					"explanation": "Mattias was born after the watch stopped, and he is the grandson who inherited it.",
+					"evidence": [
+						"a grandson who had just been born"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the story mostly about?",
+					"correct": "Getting to know someone through others' memories",
+					"wrong": [
+						"Learning how to repair old watches",
+						"Finding a lost watch in a lake",
+						"Choosing a job as a watchmaker"
+					],
+					"explanation": "Through Mrs. Lindqvist's and his mother's stories, Mattias comes to know the grandfather he barely remembered.",
+					"evidence": [
+						"someone were slowly filling in a drawing that had only ever been an outline"
+					]
+				}
+			]
+		},
+		{
+			"id": "reading-lessons",
+			"title": "Reading Lessons",
+			"paragraphs": [
+				"Esme signed up to volunteer at the community center because her school required twenty hours of service, and the community center was the closest place to her apartment. She expected to sort donated clothes or wipe down tables. Instead, the coordinator, a brisk woman named Mrs. Delacroix, paired her with a man named Mr. Abara, who was sixty-one years old and was learning to read English.",
+				"Mr. Abara had been an engineer in Nigeria. He spoke English fluently, with a deep voice and careful pronunciation, but he had learned it mostly by listening, and he struggled with written words, especially the ones that were not spelled the way they sounded. He had moved to the city to live with his daughter after his wife died, and he wanted to be able to read his grandchildren's school notices and the labels on his medicine without asking for help.",
+				"At their first session, Esme was nervous. She had never taught anyone anything, and Mr. Abara was older than her grandfather. She opened the workbook Mrs. Delacroix had given her and began with the first lesson, which was about the sounds of letters. After a few minutes, Mr. Abara gently closed the book. He explained that he already knew the sounds. What confused him were words like \"enough\" and \"though\" and \"island,\" which seemed to break every rule.",
+				"Esme laughed, then apologized for laughing. Mr. Abara laughed too. He said that English spelling had clearly been invented by someone who wanted to cause trouble. For the rest of the session, they made a list of what they called \"troublemaker words,\" and Esme explained the strange histories behind a few of them that she remembered from language arts class. Mr. Abara wrote each one in a small notebook, in neat, square capital letters.",
+				"Over the following weeks, their lessons became the part of Esme's week she looked forward to most. Mr. Abara brought things he wanted to read: a recipe from his daughter, a letter from the electric company, a picture book his granddaughter loved. In return, he taught Esme how a bridge carries weight, sketching diagrams on the back of the worksheets. She began to notice bridges everywhere and found herself explaining them to her friends, who were mostly not interested.",
+				"Esme completed her twenty required hours in November. She kept coming anyway. In March, Mr. Abara arrived at the community center holding a folded paper and grinning. It was a note from his granddaughter's teacher, inviting families to a reading celebration. He had read the whole thing on his own, including the word \"through,\" which he announced was the worst troublemaker of them all."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did Esme first sign up to volunteer?",
+					"correct": "Her school required twenty hours of service.",
+					"wrong": [
+						"Mr. Abara asked her to help him.",
+						"She wanted to become a teacher.",
+						"Her grandfather worked at the center."
+					],
+					"explanation": "Esme signed up because her school required twenty hours of service.",
+					"evidence": [
+						"her school required twenty hours of service"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mr. Abara gently close the workbook?",
+					"correct": "The lesson was too easy for what he needed.",
+					"wrong": [
+						"He was tired and wanted to go home.",
+						"He did not trust Esme as a teacher.",
+						"He had left his glasses at home."
+					],
+					"explanation": "He already knew letter sounds; his trouble was with words that break the spelling rules.",
+					"evidence": [
+						"He explained that he already knew the sounds"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Esme and Mr. Abara call the confusing words?",
+					"correct": "Troublemaker words",
+					"wrong": [
+						"Rulebreaker words",
+						"Mystery words",
+						"Engineer words"
+					],
+					"explanation": "They made a list of what they called troublemaker words.",
+					"evidence": [
+						"they made a list of what they called"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Esme keep coming after her required hours were done?",
+					"correct": "She had come to enjoy their lessons together.",
+					"wrong": [
+						"She was paid to keep volunteering.",
+						"Mrs. Delacroix would not let her stop.",
+						"She needed more hours for a prize."
+					],
+					"explanation": "The lessons had become the part of her week she looked forward to most.",
+					"evidence": [
+						"the part of Esme's week she looked forward to most"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened in March?",
+					"correct": "Mr. Abara read a teacher's note on his own.",
+					"wrong": [
+						"Esme finished her twenty required hours.",
+						"Mr. Abara moved in with his daughter.",
+						"Esme first met Mrs. Delacroix."
+					],
+					"explanation": "In March, Mr. Abara arrived with a note from his granddaughter's teacher that he had read on his own.",
+					"evidence": [
+						"In March, Mr. Abara arrived at the community center"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-year-without-a-summer",
+			"title": "The Year Without a Summer",
+			"paragraphs": [
+				"In June 1816, farmers in Vermont woke to find snow covering their freshly planted fields. Frost returned in July and again in August, killing corn and beans before they could ripen. Across the Atlantic, cold rain fell on Europe for weeks at a time, rotting the wheat in the fields. People who lived through it called 1816 \"the year without a summer,\" and for a long time no one understood why it had happened.",
+				"The cause turned out to be on the other side of the world. In April 1815, a volcano called Mount Tambora, on the Indonesian island of Sumbawa, erupted with enormous force. It was the largest volcanic eruption in recorded history. The blast could be heard more than a thousand miles away. It wrecked the island and the land around it.",
+				"Tambora did more than destroy the land around it. The eruption blasted huge amounts of ash and sulfur gas high into the stratosphere, the layer of the atmosphere far above the clouds. There, the sulfur combined with water to form tiny droplets that spread around the globe on high winds. This thin haze reflected some of the sunlight back into space before it could warm the ground. In parts of the Northern Hemisphere, the average temperature dropped by about one degree Celsius. That may not sound like much, but it was enough to shorten the growing season dramatically.",
+				"The consequences were serious. Harvests failed across New England, Ireland, and much of central Europe. Food prices rose sharply, and in some places people went hungry. Many New England farmers gave up and moved west to Ohio and beyond, hoping to find better land. In Europe, hardship led to protests in several cities as families struggled to afford bread.",
+				"The strange weather also left a mark on art and literature. Painters recorded unusually vivid orange and red sunsets, caused by the haze in the sky. At a house near Lake Geneva in Switzerland, a group of young writers was stuck indoors by the constant storms. To pass the time, they challenged one another to write frightening stories. One of them, eighteen-year-old Mary Shelley, began the novel that would become Frankenstein.",
+				"Today, scientists still study the year without a summer. It helps them learn how the air and the climate work together. It shows how a single event in one place can affect people on the opposite side of the planet. It also explains why scientists keep a close watch on large eruptions. What goes up into the sky can change the weather for everyone."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What caused the year without a summer?",
+					"correct": "The eruption of Mount Tambora",
+					"wrong": [
+						"A very large earthquake in Europe",
+						"An unusually cold ocean current",
+						"A comet passing close to Earth"
+					],
+					"explanation": "The passage explains that the cause was the eruption of Mount Tambora in Indonesia in 1815.",
+					"evidence": [
+						"a volcano called Mount Tambora",
+						"The cause turned out to be on the other side of the world"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did the haze in the stratosphere make the weather colder?",
+					"correct": "It reflected some sunlight back into space.",
+					"wrong": [
+						"It trapped cold air near the ground.",
+						"It blocked warm winds from the south.",
+						"It made rain clouds grow larger."
+					],
+					"explanation": "The haze of tiny droplets reflected some of the sunlight back into space before it could warm the ground.",
+					"evidence": [
+						"This thin haze reflected some of the sunlight back into space"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did a drop of about one degree matter so much?",
+					"correct": "Crops had less time to grow before the frost.",
+					"wrong": [
+						"People did not own warm enough clothes.",
+						"Rivers froze and stopped all travel.",
+						"The cold made the volcano erupt again."
+					],
+					"explanation": "The passage says the small drop shortened the growing season, so crops were killed by frost before they ripened.",
+					"evidence": [
+						"it was enough to shorten the growing season dramatically"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did many New England farmers move west?",
+					"correct": "Their crops had failed and they wanted better land.",
+					"wrong": [
+						"They were following the vivid sunsets.",
+						"The government ordered them to leave.",
+						"Europe was sending them new seeds."
+					],
+					"explanation": "Harvests failed across New England, and the farmers left hoping to find better land in Ohio and beyond.",
+					"evidence": [
+						"hoping to find better land"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "One volcano changed weather and lives around the world.",
+					"wrong": [
+						"Mary Shelley wrote Frankenstein during a storm.",
+						"Farmers in Vermont grew corn and beans.",
+						"Volcanoes in Indonesia erupt every year."
+					],
+					"explanation": "The passage traces how Tambora's eruption cooled the climate and affected farms, prices, art and writing far away.",
+					"evidence": [
+						"a single event in one place can affect people on the opposite side of the planet"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-doctor-who-washed-his-hands",
+			"title": "The Doctor Who Washed His Hands",
+			"paragraphs": [
+				"Today, washing your hands before eating or after using the bathroom seems like common sense. But less than two hundred years ago, even doctors did not wash their hands between patients. One of the first people to prove that they should was a Hungarian doctor named Ignaz Semmelweis. His discovery was met not with thanks but with anger.",
+				"In 1846, Semmelweis began working at the General Hospital in Vienna, Austria, in a department where women came to give birth. The hospital had two maternity clinics. The first was staffed by doctors and medical students; the second was run by midwives. Semmelweis noticed something deeply troubling. Far more mothers became seriously ill with a fever after giving birth in the first clinic than in the second. The difference was so well known that some women begged to be admitted to the second clinic instead.",
+				"Semmelweis was determined to discover why. He compared everything about the two clinics. He looked at the food, the crowding, and how the women gave birth. Nothing explained the difference. Then, in 1847, a colleague of his cut his finger during an examination of a body in the hospital's laboratory. The colleague soon developed an illness with the same symptoms as the mothers' fever.",
+				"This gave Semmelweis an important idea. The doctors and students in the first clinic often went straight from the laboratory to their patients, without washing. The midwives in the second clinic never worked in the laboratory at all. Semmelweis decided that the doctors were carrying something invisible on their hands from one room to the other. Nobody yet knew about germs. But he was sure that something harmful was being passed along.",
+				"He ordered every doctor and student to wash their hands in a solution of chlorinated lime before examining patients. The results were dramatic. Within months, the rate of illness in the first clinic fell sharply, until it was about the same as in the second clinic. It seemed like a triumph.",
+				"Yet many senior doctors refused to accept his conclusions. Some were insulted by the idea that they themselves had been making patients sick. Semmelweis also had trouble explaining why handwashing worked, since he could not see what he was washing away. He lost his position in Vienna and spent years arguing for his ideas with little success. It was only later, after scientists such as Louis Pasteur showed that germs cause disease, that doctors recognized how right Semmelweis had been. Today he is sometimes called the \"savior of mothers.\""
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Who ran the second maternity clinic?",
+					"correct": "Midwives",
+					"wrong": [
+						"Doctors and medical students",
+						"Semmelweis himself",
+						"Nurses from the laboratory"
+					],
+					"explanation": "The passage says the first clinic was staffed by doctors and students and the second was run by midwives.",
+					"evidence": [
+						"the second was run by midwives"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did some women beg to go to the second clinic?",
+					"correct": "Mothers there were less likely to get sick.",
+					"wrong": [
+						"It had better food and more space.",
+						"It was closer to their homes.",
+						"Semmelweis worked only in that clinic."
+					],
+					"explanation": "Far more mothers became ill in the first clinic, and this difference was well known.",
+					"evidence": [
+						"Far more mothers became seriously ill with a fever after giving birth in the first clinic"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened just before Semmelweis had his important idea?",
+					"correct": "A colleague cut his finger and became ill.",
+					"wrong": [
+						"The rate of illness fell sharply.",
+						"Semmelweis lost his job in Vienna.",
+						"Louis Pasteur showed that germs cause disease."
+					],
+					"explanation": "His colleague cut his finger in the laboratory and developed the same symptoms, which gave Semmelweis his idea.",
+					"evidence": [
+						"a colleague of his cut his finger during an examination"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Semmelweis order doctors and students to do?",
+					"correct": "Wash their hands in chlorinated lime",
+					"wrong": [
+						"Stop working in the laboratory",
+						"Move all mothers to the second clinic",
+						"Wear gloves when seeing every patient"
+					],
+					"explanation": "He ordered them to wash their hands in a solution of chlorinated lime before examining patients.",
+					"evidence": [
+						"wash their hands in a solution of chlorinated lime"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was it hard for Semmelweis to convince other doctors?",
+					"correct": "He could not show them what caused the illness.",
+					"wrong": [
+						"His handwashing did not lower the illness rate.",
+						"He refused to share his results with them.",
+						"The midwives disagreed with his idea."
+					],
+					"explanation": "Germs were not yet known, so he could not explain or show what handwashing removed.",
+					"evidence": [
+						"he could not see what he was washing away"
+					]
+				}
+			]
+		},
+		{
+			"id": "eight-arms-many-minds",
+			"title": "Eight Arms, Many Minds",
+			"paragraphs": [
+				"In 2016, staff at the National Aquarium of New Zealand arrived one morning to find that an octopus named Inky had disappeared. The lid of his tank had been left slightly open. Wet tracks across the floor showed what had happened. During the night, Inky had squeezed through the gap, crawled several meters to a drain, and slipped down a pipe that led to the ocean. He was never seen again, but he became famous around the world.",
+				"Stories like Inky's have made scientists more and more curious about how smart octopuses are. Octopuses are mollusks. That means they are related to snails and clams, which are not known for being clever. Yet in laboratories, octopuses have learned to unscrew jar lids to reach food inside, find their way through mazes, and recognize individual people. Some have even developed a habit of squirting water at particular researchers they appear to dislike.",
+				"One reason octopuses are so unusual is the way their nervous system is organized. An octopus has about five hundred million neurons, the cells that carry signals in the brain and body. That is roughly as many as a dog. But only about a third of those neurons are in the octopus's central brain. The remaining two-thirds are spread throughout its eight arms. Each arm can taste, touch, and respond to its surroundings with a surprising amount of independence, almost as if it had a small mind of its own.",
+				"Octopuses are also masters of disguise. Their skin holds thousands of special cells that can change color in a split second. Many kinds can also change the feel of their skin to look like rocks, coral, or seaweed. Strangely, most scientists believe octopuses cannot see color the way humans do. How they match their surroundings so precisely is still being studied.",
+				"In the wild, some octopuses even use tools. People once thought only humans and a few other animals could do that. Off the coast of Indonesia, researchers have filmed veined octopuses picking up empty coconut shells from the sea floor. The octopuses carry the shells awkwardly across the sand. Later, they put them together to make a shelter.",
+				"Perhaps the most puzzling thing about octopuses is that most species live only one or two years. Unlike many intelligent animals, they do not learn from parents or live in groups. Each octopus must figure out its world mostly on its own. Scientists are still trying to understand how such a short-lived, solitary creature came to be so clever."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "How did Inky escape from the aquarium?",
+					"correct": "He went down a drain pipe to the ocean.",
+					"wrong": [
+						"A staff member carried him outside.",
+						"He hid inside a coconut shell.",
+						"He climbed through an open window."
+					],
+					"explanation": "Inky squeezed through the gap in his tank, crawled to a drain, and slipped down a pipe that led to the ocean.",
+					"evidence": [
+						"slipped down a pipe that led to the ocean"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Where are most of an octopus's neurons?",
+					"correct": "In its eight arms",
+					"wrong": [
+						"In its central brain",
+						"In its skin cells",
+						"In its eyes"
+					],
+					"explanation": "Only about a third of the neurons are in the central brain; the remaining two-thirds are in the arms.",
+					"evidence": [
+						"The remaining two-thirds are spread throughout its eight arms"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the passage, what does \"solitary\" mean?",
+					"correct": "Living alone",
+					"wrong": [
+						"Very intelligent",
+						"Living a short time",
+						"Able to change color"
+					],
+					"explanation": "The passage describes octopuses as creatures that do not live in groups and figure out their world on their own.",
+					"evidence": [
+						"they do not learn from parents or live in groups"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why is it surprising that octopuses can match their surroundings?",
+					"correct": "They probably cannot see color.",
+					"wrong": [
+						"They live only in dark caves.",
+						"Their skin has no special cells.",
+						"They are related to snails."
+					],
+					"explanation": "Most scientists believe octopuses cannot see color as humans do, yet they match colors very precisely.",
+					"evidence": [
+						"most scientists believe octopuses cannot see color the way humans do"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the passage call octopus intelligence a puzzle?",
+					"correct": "They are clever without parents to teach them.",
+					"wrong": [
+						"They have fewer neurons than snails.",
+						"They never use tools in the wild.",
+						"They live much longer than dogs."
+					],
+					"explanation": "Many intelligent animals learn from parents or groups, but octopuses live short, solitary lives and still become clever.",
+					"evidence": [
+						"Each octopus must figure out its world mostly on its own"
+					]
+				}
+			]
+		},
+		{
+			"id": "trapped-in-the-ice",
+			"title": "Trapped in the Ice",
+			"paragraphs": [
+				"In 1914, the explorer Ernest Shackleton set out with a crew of twenty-seven men. They planned to do something no one had ever done: cross all of Antarctica on foot. Their ship, the Endurance, sailed south into the Weddell Sea, a frozen and dangerous stretch of ocean along the Antarctic coast. They never reached land.",
+				"In January 1915, the pack ice closed around the Endurance and held it fast. For ten months, the ship drifted slowly with the ice while the crew waited for it to break free. Instead, the ice gradually squeezed the wooden hull until the timbers groaned and split. In November, the Endurance was crushed and sank beneath the ice. The men were left camped on the frozen sea, hundreds of miles from the nearest human being, with three small lifeboats and whatever supplies they had rescued from the ship.",
+				"For five more months, they lived on the drifting ice, surviving largely on seals and penguins. In April 1916, the ice finally began to break apart. They launched the lifeboats and rowed for seven exhausting days through freezing spray. At last they reached Elephant Island, a rocky spot of land where no one lived. It was the first time they had stood on solid ground in well over a year.",
+				"But Elephant Island was far from any shipping route, and no one would think to look for them there. Shackleton made a daring decision. He chose five men to sail with him in the largest lifeboat, the James Caird, which was less than seven meters long. They would cross roughly 1,300 kilometers of the roughest ocean on Earth to reach a whaling station on the island of South Georgia. The remaining twenty-two men stayed behind, sheltering under the two other boats turned upside down.",
+				"The voyage took sixteen days through enormous waves and bitter cold. The six men reached South Georgia, but they had landed on the wrong side of the island. Shackleton and two companions then crossed its unmapped, icy mountains on foot, a journey of about thirty-six hours with almost no rest, before stumbling into the whaling station at Stromness.",
+				"Shackleton immediately began organizing a rescue. Ice blocked his first three attempts to reach Elephant Island. On the fourth try, in August 1916, a small ship finally got through. Every one of the men he had left behind was still alive. In 2022, more than a century later, explorers found the wreck of the Endurance resting on the floor of the Weddell Sea, three thousand meters down, remarkably well preserved in the cold, dark water."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What happened to the Endurance in November 1915?",
+					"correct": "It was crushed by the ice and sank.",
+					"wrong": [
+						"It broke free and sailed home.",
+						"It reached the coast of Antarctica.",
+						"It was found by a whaling ship."
+					],
+					"explanation": "In November, the Endurance was crushed and sank beneath the ice.",
+					"evidence": [
+						"In November, the Endurance was crushed and sank beneath the ice"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Shackleton decide to sail to South Georgia?",
+					"correct": "No one would find them on Elephant Island.",
+					"wrong": [
+						"Elephant Island had no seals to eat.",
+						"He wanted to finish crossing Antarctica.",
+						"The other boats had been lost at sea."
+					],
+					"explanation": "Elephant Island was far from shipping routes, so the men had to go and get help themselves.",
+					"evidence": [
+						"no one would think to look for them there"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did the men on Elephant Island shelter?",
+					"correct": "Under two boats turned upside down",
+					"wrong": [
+						"In tents saved from the ship",
+						"Inside a cave in the rocks",
+						"In huts at a whaling station"
+					],
+					"explanation": "The twenty-two men stayed behind, sheltering under the two other boats turned upside down.",
+					"evidence": [
+						"sheltering under the two other boats turned upside down"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Shackleton do right after landing on South Georgia?",
+					"correct": "He crossed the island's mountains on foot.",
+					"wrong": [
+						"He sailed back to Elephant Island.",
+						"He rowed for seven days through spray.",
+						"He searched for the wreck of his ship."
+					],
+					"explanation": "Because they landed on the wrong side, Shackleton and two companions crossed the mountains to reach the whaling station.",
+					"evidence": [
+						"crossed its unmapped, icy mountains on foot"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does the outcome of the rescue suggest about Shackleton?",
+					"correct": "He would not give up on his crew.",
+					"wrong": [
+						"He cared more about exploring than his men.",
+						"He was lucky to find help on the first try.",
+						"He planned to leave the men behind."
+					],
+					"explanation": "Ice blocked three rescue attempts, but he kept trying until a ship got through on the fourth.",
+					"evidence": [
+						"Ice blocked his first three attempts to reach Elephant Island"
+					]
+				}
+			]
+		}
+	]
+}

@@ -70,7 +70,13 @@ export const LIMITS: Record<number, GradeLimits> = {
 	3: { paragraphs: [3, 5], words: [200, 400], readability: [2, 4] },
 	4: { paragraphs: [3, 6], words: [250, 500], readability: [3, 5] },
 	5: { paragraphs: [4, 6], words: [300, 600], readability: [4, 6] },
-	6: { paragraphs: [4, 7], words: [350, 700], readability: [5, 7] }
+	6: { paragraphs: [4, 7], words: [350, 700], readability: [5, 7] },
+	7: { paragraphs: [4, 8], words: [400, 800], readability: [6, 8] },
+	8: { paragraphs: [5, 8], words: [450, 850], readability: [7, 9] },
+	9: { paragraphs: [5, 9], words: [500, 900], readability: [8, 10] },
+	10: { paragraphs: [5, 9], words: [550, 950], readability: [9, 11] },
+	11: { paragraphs: [6, 10], words: [600, 1000], readability: [10, 12] },
+	12: { paragraphs: [6, 10], words: [600, 1000], readability: [11, 13] }
 };
 
 export const QUESTIONS_PER_STORY = 5;

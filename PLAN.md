@@ -501,14 +501,20 @@ A second activity next to word practice: the child reads a short story of severa
 
 **Size and level per grade.** Checked by the script:
 
-| Grade | Paragraphs | Words   | Readability (Flesch-Kincaid grade) |
-| ----- | ---------- | ------- | ---------------------------------- |
-| 3     | 3–5        | 200–400 | 2.0–4.0                            |
-| 4     | 3–6        | 250–500 | 3.0–5.0                            |
-| 5     | 4–6        | 300–600 | 4.0–6.0                            |
-| 6     | 4–7        | 350–700 | 5.0–7.0                            |
+| Grade | Paragraphs | Words    | Readability (Flesch-Kincaid grade) |
+| ----- | ---------- | -------- | ---------------------------------- |
+| 3     | 3–5        | 200–400  | 2.0–4.0                            |
+| 4     | 3–6        | 250–500  | 3.0–5.0                            |
+| 5     | 4–6        | 300–600  | 4.0–6.0                            |
+| 6     | 4–7        | 350–700  | 5.0–7.0                            |
+| 7     | 4–8        | 400–800  | 6.0–8.0                            |
+| 8     | 5–8        | 450–850  | 7.0–9.0                            |
+| 9     | 5–9        | 500–900  | 8.0–10.0                           |
+| 10    | 5–9        | 550–950  | 9.0–11.0                           |
+| 11    | 6–10       | 600–1000 | 10.0–12.0                          |
+| 12    | 6–10       | 600–1000 | 11.0–13.0                          |
 
-Grades 7 to 12 follow the same pattern when they are written. Readability is computed by the check script itself (sentence and syllable counts), so no dependency is added. It is a guide that flags a story worth a second look, not a measure of quality.
+**Themes for grades 7 to 12** (the parent's choice, 2026-11-28). Grades 3 to 6 avoid anything frightening, violent, romantic, or about death, illness or family breakup. Grades 7 and 8 may also take on loss, illness, moving, a friendship falling apart and historical hardship, handled gently. Grades 9 to 12 may in addition deal with war, injustice, a death and moral dilemmas, as school literature does. At every grade: nothing graphic, no romance beyond a passing mention, and nothing about self-harm, drugs or abuse. Readability is computed by the check script itself (sentence and syllable counts), so no dependency is added. It is a guide that flags a story worth a second look, not a measure of quality.
 
 **`npm run reading:check`** enforces: every field present; unique ids; the paragraph, word and readability ranges above; five questions with the kinds above; four distinct choices per question; every question has at least one `evidence` phrase and each appears word for word in the story (whether the evidence really supports the answer is part of the review below); an `inference` question's correct answer does not appear word for word in the story; the right answer is not much longer than the longest wrong one (a long right answer gives itself away); and the same blocklist as the words.
 
