@@ -20,6 +20,8 @@ describe('measuring text', () => {
 	it('counts sentences, including ones ending in a quote', () => {
 		expect(countSentences('He ran. "Stop!" she said. Was it over?')).toBe(3);
 		expect(countSentences('no ending')).toBe(1);
+		// A title is not the end of a sentence.
+		expect(countSentences('Mr. Lee waved. Dr. Okafor and Mrs. Grant smiled.')).toBe(2);
 	});
 
 	it('counts syllables by rule of thumb', () => {

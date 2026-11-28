@@ -107,7 +107,9 @@ export function syllables(word: string): number {
  * starts a new sentence. In `"Stop!" she said.` the "!" does not end the sentence.
  */
 export function countSentences(text: string): number {
-	const ends = text.match(/[.!?]+["”’']?(?=\s+[^\sa-z]|\s*$)/g)?.length ?? 0;
+	// Titles such as "Mr." and "Dr." are not the end of a sentence.
+	const untitled = text.replace(/\b(?:Mr|Mrs|Ms|Dr|St)\./g, (title) => title.slice(0, -1));
+	const ends = untitled.match(/[.!?]+["”’']?(?=\s+[^\sa-z]|\s*$)/g)?.length ?? 0;
 	return Math.max(1, ends);
 }
 
