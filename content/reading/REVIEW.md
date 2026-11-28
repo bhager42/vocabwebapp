@@ -1534,7 +1534,7 @@ under the grade 9 to 12 themes. No name from grades 3 to 11 is used again. Each 
 `reading:check`; inference questions were each checked against the story for a second right
 answer, and every nonfiction fact was checked (Nuremberg verdicts and charter, Axelrod's
 tournaments and Tit for Tat, the Antikythera discovery and imaging, Gerry's 1812 map and Rucho v.
-Common Cause; in the stories, the Kindertransport-era objectors sent to France in 1916, the
+Common Cause; in the stories, the British conscientious objectors sent to France in 1916, the
 ice-core record, triage tags, blind auditions).
 
 - **Changed during review:** stray self-corrections in four drafts were removed; reused names
