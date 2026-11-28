@@ -40,9 +40,9 @@ describe('a new word', () => {
 describe('a correct answer to a word that is due', () => {
 	it.each([
 		[1, 2, 1],
-		[2, 3, 3],
-		[3, 4, 7],
-		[4, 5, 21]
+		[2, 3, 2],
+		[3, 4, 4],
+		[4, 5, 10]
 	])('moves box %i to box %i, due in %i day(s)', (from, to, days) => {
 		expect(applyAnswer(due(from), right)).toEqual({
 			box: to,
@@ -52,10 +52,10 @@ describe('a correct answer to a word that is due', () => {
 		});
 	});
 
-	it('masters the word out of box 5, and brings it back in 60 days', () => {
+	it('masters the word out of box 5, and brings it back in 30 days', () => {
 		expect(applyAnswer(due(5), right)).toEqual({
 			box: 5,
-			dueAt: new Date('2027-01-09T06:00:00Z'),
+			dueAt: new Date('2026-12-10T06:00:00Z'),
 			mastered: true,
 			change: 'mastered'
 		});
@@ -189,13 +189,14 @@ describe('due dates fall on local midnight', () => {
 	});
 
 	it('lands on local midnight across a clock change', () => {
-		// Friday 30 October, before US clocks go back on 1 November. Three days later is 2 November.
+		// Friday 30 October, before US clocks go back on 1 November. Box 3 to 4 waits four
+		// days: midnight on 3 November, which is in standard time (UTC-6).
 		const beforeChange = new Date('2026-10-30T20:00:00Z');
 
-		const state = { box: 2, dueAt: new Date('2026-10-30T05:00:00Z'), mastered: false };
+		const state = { box: 3, dueAt: new Date('2026-10-30T05:00:00Z'), mastered: false };
 
 		expect(applyAnswer(state, { ...right, now: beforeChange }).dueAt).toEqual(
-			new Date('2026-11-02T06:00:00Z')
+			new Date('2026-11-03T06:00:00Z')
 		);
 	});
 });

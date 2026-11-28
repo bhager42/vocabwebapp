@@ -379,7 +379,7 @@ describe('boxes', () => {
 			.all()[0].word;
 
 		const boxes = [progressOf(name)!.box];
-		for (const days of [1, 3, 7, 21]) {
+		for (const days of [1, 2, 4, 10]) {
 			tick(days * DAY);
 			playSession();
 			boxes.push(progressOf(name)!.box);
@@ -396,7 +396,7 @@ describe('boxes', () => {
 
 		// How the word is first asked in each later session.
 		const types: string[] = [];
-		for (const days of [1, 3, 7, 21]) {
+		for (const days of [1, 2, 4, 10]) {
 			tick(days * DAY);
 			startPractice(db, sam, clock());
 			let seen = false;
@@ -415,7 +415,7 @@ describe('boxes', () => {
 	it('does not bring a word back before it is due', () => {
 		playSession();
 		tick(DAY);
-		playSession(); // the four words are now in box 3, due in three days
+		playSession(); // the four words are now in box 3, due in two days
 		tick(DAY);
 		startPractice(db, sam, clock());
 

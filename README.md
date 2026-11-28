@@ -48,8 +48,9 @@ Sign-in allows 5 wrong attempts per network address in 15 minutes. A parent is s
 A child types their first name on the front page and presses Start. A session is ten questions
 by default: reviews that are due, then up to four new words, then extra looks at the same words
 asked in other ways. A right answer moves a word up one of five boxes and makes it wait longer
-before it returns (1, 3, 7, then 21 days); a wrong answer sends it back to the first box and
-asks it again a little later in the same session. The rules live in `src/lib/server/srs.ts`
+before it returns (1, 2, 4, then 10 days); a wrong answer sends it back to the first box and
+asks it again a little later in the same session. Spelling starts at the fourth box, and a
+misspelling sends the word back only to the third. The rules live in `src/lib/server/srs.ts`
 and `src/lib/server/questions.ts`, and section 2 of [PLAN.md](PLAN.md) explains them.
 
 Set `TZ` to your time zone: "due tomorrow", streaks and the daily limit all follow local days.

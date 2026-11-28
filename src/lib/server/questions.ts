@@ -33,7 +33,7 @@ export function shuffle<T>(items: readonly T[], rng: Rng): T[] {
 
 /**
  * Harder kinds of question as a word becomes familiar. Spelling starts at box 4, about
- * eleven days after a word is first met, so there is real spelling practice before a word
+ * three days after a word is first met, so there is real spelling practice before a word
  * can be mastered; with spelling off, boxes 4 and 5 fill in the blank instead.
  */
 export function typeForBox(box: number, spellingEnabled: boolean): QuestionType {

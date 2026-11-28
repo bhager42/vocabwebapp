@@ -178,7 +178,7 @@
 			<h2 id="words-heading">Words</h2>
 			<p class="muted">
 				Where every word stands today, whatever period is chosen above. A word is mastered once it
-				has been answered right at all five stages, which takes at least a month.
+				has been answered right at all five stages, which takes at least two and a half weeks.
 			</p>
 			{#each data.grades as grade (grade.grade)}
 				<div class="stack grade">

@@ -8,11 +8,16 @@ import { startOfLocalDay } from './time.ts';
 
 export const MAX_BOX = 5;
 
-/** Days a word waits after landing in each box. */
-export const BOX_INTERVAL_DAYS: Record<number, number> = { 1: 1, 2: 1, 3: 3, 4: 7, 5: 21 };
+/**
+ * Days a word waits after landing in each box. Shortened in 1.7.1 (from 1, 1, 3, 7, 21 and
+ * 60 for mastered): children practise often, and the old ladder kept a word from being
+ * spelled until about day 11 and mastered until about day 32. Now it is about day 3 and 17.
+ * The gaps still widen, which is what makes the words stick.
+ */
+export const BOX_INTERVAL_DAYS: Record<number, number> = { 1: 1, 2: 1, 3: 2, 4: 4, 5: 10 };
 
 /** Mastered words still come back now and then, so they are not forgotten. */
-export const MASTERED_INTERVAL_DAYS = 60;
+export const MASTERED_INTERVAL_DAYS = 30;
 
 /**
  * Where a missed spelling sends a word. A child who misspells a word usually still knows
