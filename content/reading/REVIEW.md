@@ -972,3 +972,153 @@ grades 3 to 6 is used again.
 - **For the parent's review:** Bramble's Spot (a dog's death) and The Recipe Box (dementia) are
   the most emotional; read those first if any are a concern. The Recipe Box and The Screenshot
   (7.8) are the hardest; The Watchmaker (6.3) is the easiest.
+
+---
+
+## Grade 8
+
+Fifteen passages: eleven stories and four nonfiction passages. Reviewed by Claude, 2026-11-28,
+under the same grade 7 and 8 themes. No name from grades 3 to 7 is used again.
+
+### the-last-shift-at-harmons: The Last Shift at Harmon's
+
+- **Holds together:** yes. The index cards in paragraph 4 are what the grandfather hands over at
+  the end, and the Okeke porch carries into the summer.
+- **Answers:** Q2 (the dark porch): quiet grief. Q4 (the cards): he looked after people, not sales.
+- **Grade:** a family business closing.
+- **Changed:** the reading level (9.0 to 8.2).
+
+### visiting-hours: Visiting Hours
+
+- **Holds together:** yes. The board game, the arguing about cheating, and "the railroad station"
+  carry from the hospital to the kitchen table.
+- **Answers:** Q2 (why they pretended): neither knew how to talk about it. Q4 (why he laughed): the
+  game brought back their old life.
+- **Grade:** a sibling with leukemia. The doctors are hopeful from the start, and Rafe comes home;
+  this is the most medical story in grade 8, but it ends well.
+- **Changed:** two sentences added (it was short of 450 words).
+
+### the-chalk-mark: The Chalk Mark
+
+- **Facts checked:** Ellis Island in 1907; doctors watched immigrants climb the stairs; chalk
+  letters on coats marked people for a closer examination; interpreters; trains on to the steel
+  towns of Pennsylvania. "Western Ukraine" was then part of Austria-Hungary; the story uses the
+  name a girl from there would use.
+- **Answers:** Q3 (why her heart stopped): a mark could mean being sent back.
+- **Changed:** nothing.
+
+### drifting: Drifting
+
+- **Holds together:** yes. The unfinished mystery novel is laughed at in paragraph 2 and turns up
+  under Juno's bed in paragraph 6.
+- **Answers:** Q3 (why no argument was hardest): nothing to fix. Q5: change does not erase the
+  past.
+- **Wrong answers:** Q5's "old friends always become close again" is ruled out: they do not.
+- **Changed:** the reading level (9.2 to 8.5).
+
+### the-better-design: The Better Design
+
+- **Facts checked:** triangles hold their shape unless a side breaks, which is why trusses are
+  strong; gussets reinforce joints. The test numbers (4, 11, 19 kg) are plausible for craft-stick
+  bridges.
+- **Answers:** Q2 (why he agreed to test): he expected to win. Q4 (embarrassed): he dismissed
+  Billie's idea untested.
+- **Changed:** a stray draft phrase in paragraph 2 was removed; one sentence added for length.
+
+### lolas-words: Lola's Words
+
+- **Facts checked:** the Bakunawa is a sea serpent of Philippine myth that swallows the moon;
+  "pinto" (door), "bintana" (window) and "kumain ka na?" (have you eaten?) are Tagalog.
+- **Answers:** Q2 (why frustrated): he wanted to understand her directly. Q3 (why his mother was
+  emotional): she regretted not teaching him.
+- **Changed:** the reading level (9.5 to 8.2).
+
+### seven-time-zones: Seven Time Zones
+
+- **Holds together:** yes. The ship is not in combat and the mother keeps the engines running,
+  which the story says plainly so the worry stays the child's, not the reader's.
+- **Answers:** Q2 (why she snapped): worry and poor sleep. Q4 (the log): it gave the weeks a shape.
+- **Grade:** a parent away on a navy deployment, kept well away from any fighting.
+- **Changed:** nothing.
+
+### the-mill-girl: The Mill Girl
+
+- **Facts checked:** Lowell's brick mills on the Merrimack; humid air to stop threads snapping;
+  bells before five and work until seven; boardinghouses with shared beds; the Lowell Offering, a
+  magazine by mill workers, published from 1840 to 1845.
+- **Answers:** Q2 (why three copies): pride in her friend. Q4 (why the letters told good things):
+  so her family would know there were good parts.
+- **Changed:** the year, from 1846 to 1842, because the Lowell Offering had stopped by 1846. Q2 was
+  an "inference" whose answer was written in the text; it is now a real inference.
+
+### the-answer-key: The Answer Key
+
+- **Holds together:** yes. Magnus warns Ms. Prendergast without naming anyone, which is why the
+  new version of the test makes sense and Soren is not punished.
+- **Answers:** Q2 (why he thought of the teacher): she had helped him. Q4 (new version): she had
+  been warned.
+- **Changed:** the teacher's name (it was too close to Mr. Varkonyi in another story); the reading
+  level (6.8 to 7.2).
+
+### where-the-creek-bends: Where the Creek Bends
+
+- **Facts checked:** willow and dogwood roots hold banks; riffles add oxygen; insects that need
+  clean water come back before fish; trout need cool, clean, oxygen-rich water.
+- **Grade:** a grandfather's stroke; he is recovering, and the last word is his.
+- **Changed:** the reading level (6.9 to 7.2).
+
+### the-chess-clock: The Chess Clock
+
+- **Holds together:** yes. The clock is a gift, then a loan "that had to come back every
+  Saturday", which is what keeps the games going.
+- **Grade:** an elderly friend moving into assisted living after a fall; not seriously hurt.
+- **Changed:** the reading level (6.0 to 7.3).
+
+### the-great-stink: The Great Stink
+
+- **Facts checked:** the hot summer of 1858; curtains in Parliament soaked in chloride of lime;
+  the miasma idea, and cholera actually spread by water; Bazalgette's intercepting sewers, about
+  82 miles of them and some 1,100 miles of street sewers; over 300 million bricks; the Victoria
+  Embankment; Abbey Mills, nicknamed the cathedral of sewage; pipes made twice the size needed.
+- **Changed:** the pumping station named was Crossness, whose nickname is "cathedral on the
+  marshes"; it is now Abbey Mills. "About two decades" is now "more than fifteen years". Q2's
+  answer was shortened.
+
+### how-gps-knows: How GPS Knows Where You Are
+
+- **Facts checked:** about 30 satellites at some 20,000 km, two orbits a day; fully working in
+  1995; four satellites needed because of the receiver's clock; 30 cm of light per nanosecond, so
+  a microsecond is about 300 m; relativity: about 7 microseconds a day lost to speed and 45 gained
+  from weaker gravity, a net 38, which would drift about 10 km a day.
+- **Changed:** "fully available to the public in the 1990s" is now "fully working in 1995"; two
+  sentences added for length.
+
+### the-harvard-computers: The Harvard Computers
+
+- **Facts checked:** Pickering, the glass plates, pay of 25 to 50 cents an hour; Fleming, once a
+  maid in his house, found over 300 variable stars and the Horsehead Nebula; Cannon's O B A F G K
+  M, about 350,000 stars, about three a minute; Leavitt's 1912 period-luminosity discovery; Hubble
+  using it to show other galaxies.
+- **Changed:** "a few seconds" per star is now "about three stars a minute"; the reading level
+  (9.8 to 7.7).
+
+### the-seed-vault: The Seed Vault
+
+- **Facts checked:** Spitsbergen, about 1,300 km from the North Pole; opened in 2008; minus 18
+  degrees; permafrost; about 500 seeds a sample, owned by the depositor; the 2015 withdrawal by the
+  research center that had left Aleppo; replanting in Lebanon and Morocco and returning seeds.
+- **Grade:** the war in Syria is mentioned once, as "fighting", with no detail.
+- **Changed:** two sentences added for length.
+
+### Grade 8 as a whole
+
+- **Balance:** 15 passages, each with 5 questions: 30 stated, 30 inferred, and 15 others
+  (5 vocabulary, 5 sequence, 5 main idea). Four passages are nonfiction (London's sewers, GPS, the
+  Harvard computers, the seed vault).
+- **Length and level:** 453 to 530 words each, reading between grade 7.2 and 8.5.
+- **Themes:** a business closing, a sibling's cancer, arriving at Ellis Island, a friendship
+  drifting, learning from a teammate, a grandparent's language, a parent deployed, mill work in
+  1842, a leaked answer key, a grandparent's stroke, and a friend moving into care.
+- **For the parent's review:** Visiting Hours (leukemia) is the most serious; it ends with Rafe
+  home and recovering. Drifting and The Mill Girl (8.5) are the hardest; The Answer Key, Where the
+  Creek Bends and Visiting Hours (7.2) are the easiest.

@@ -1,0 +1,1267 @@
+{
+	"grade": 8,
+	"stories": [
+		{
+			"id": "the-last-shift-at-harmons",
+			"title": "The Last Shift at Harmon's",
+			"paragraphs": [
+				"Harmon's Hardware had stood on the corner of Fifth and Locust for sixty-two years, and Joaquin's grandfather had worked behind its counter for forty-one of them. Joaquin had practically grown up in the narrow aisles. He sorted loose screws into their bins and learned which drawer held which size of washer. He listened as his grandfather patiently explained to customers why a leaky faucet probably needed a new part, not a whole new sink.",
+				"In January, an enormous home-improvement warehouse opened on the highway outside town, with forty aisles, a garden center, and prices that Harmon's could not possibly match. Business at the little store slowed from a steady stream to an occasional trickle. By April, Mr. Harmon's daughter, who had inherited the store, announced that it would close at the end of June. Joaquin's grandfather received the news calmly, but that evening he sat on the back porch for a long time without turning on the light.",
+				"Joaquin spent the final weeks working beside his grandfather, helping him mark down merchandise and pack up shelves that had been full for decades. The work was slow, partly because so many longtime customers stopped by to say goodbye. A retired schoolteacher brought a plate of lemon bars. A contractor who had bought his first hammer there as a teenager stood in the paint aisle and told stories for nearly an hour. Each visitor seemed to need his grandfather to know that the store had mattered.",
+				"One afternoon, Joaquin found a cardboard box beneath the counter filled with index cards, each covered in his grandfather's small, precise handwriting. They were notes about customers: which ones were restoring old houses, which ones always forgot to buy enough sandpaper, which elderly widow needed someone to change the batteries in her smoke detector every spring. Joaquin realized that his grandfather had not simply been selling tools. He had been looking after an entire neighborhood.",
+				"On the final day, after the last customer had left, his grandfather locked the front door and turned off the lights one row at a time. In the dim store, he handed Joaquin the box of index cards. He explained that the widow on Maple Court still needed her batteries changed, and that the Okeke family was halfway through rebuilding their porch and would need advice about stain. \"The store is closing,\" he said. \"That doesn't mean the neighborhood stops needing help.\"",
+				"That summer, Joaquin and his grandfather made house calls on Saturday mornings, carrying a toolbox and the box of cards. They changed batteries, fixed a sticking door, and stood on the Okekes' half-finished porch debating which stain would last longest. They did not charge anyone. By August, Joaquin had started writing cards of his own, in handwriting that was not yet as neat as his grandfather's but was getting closer."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did business at Harmon's slow down?",
+					"correct": "A large warehouse store opened outside town.",
+					"wrong": [
+						"Mr. Harmon's daughter raised the prices.",
+						"The store ran out of merchandise.",
+						"Joaquin's grandfather retired early."
+					],
+					"explanation": "In January, a huge home-improvement warehouse opened with prices Harmon's could not match.",
+					"evidence": [
+						"an enormous home-improvement warehouse opened on the highway outside town"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Joaquin's grandfather sit on the porch without turning on the light?",
+					"correct": "He was quietly sad about losing the store.",
+					"wrong": [
+						"He wanted to watch the stars that night.",
+						"The porch light had stopped working.",
+						"He was waiting for Mr. Harmon to call."
+					],
+					"explanation": "He received the news calmly, but sitting alone in the dark for a long time shows how deeply it affected him.",
+					"evidence": [
+						"he sat on the back porch for a long time without turning on the light"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What was written on the index cards under the counter?",
+					"correct": "Notes about customers and what they needed",
+					"wrong": [
+						"Prices for every item in the store",
+						"Recipes from the retired schoolteacher",
+						"Orders for the new warehouse"
+					],
+					"explanation": "The cards were notes about customers, such as who was restoring old houses and who needed batteries changed.",
+					"evidence": [
+						"They were notes about customers"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Joaquin realize when he read the cards?",
+					"correct": "His grandfather cared about people, not just sales.",
+					"wrong": [
+						"The store had been losing money for years.",
+						"His grandfather planned to open a new store.",
+						"The customers had never paid their bills."
+					],
+					"explanation": "The cards showed his grandfather keeping track of people's needs, so Joaquin saw he had been looking after the neighborhood.",
+					"evidence": [
+						"He had been looking after an entire neighborhood"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main message of the story?",
+					"correct": "Helping a community can go on after a business ends.",
+					"wrong": [
+						"Big stores are always better than small ones.",
+						"Hardware is difficult to learn about.",
+						"Families should never sell their businesses."
+					],
+					"explanation": "After the store closes, Joaquin and his grandfather keep helping neighbors, as his grandfather says the neighborhood still needs help.",
+					"evidence": [
+						"That doesn't mean the neighborhood stops needing help"
+					]
+				}
+			]
+		},
+		{
+			"id": "visiting-hours",
+			"title": "Visiting Hours",
+			"paragraphs": [
+				"Imogen's older brother, Rafe, was diagnosed with leukemia in October, three weeks after his sixteenth birthday. The word itself was terrifying, but the doctors were reassuring in a careful, measured way. The type of leukemia Rafe had, they explained, responded well to treatment in most young people. The treatment, however, would be long and exhausting, and for the first several weeks he would have to stay in the hospital.",
+				"Imogen visited every afternoon after school. At first she hardly knew what to say. Rafe had always been the loud one in the family, the brother who narrated basketball games from the couch and invented ridiculous nicknames for everyone. Now he was pale and tired, his hair was beginning to fall out, and some days he barely had the energy to lift the remote control. Imogen would sit beside the bed, doing her homework, and they would both pretend that everything was ordinary. They talked about the weather, the cafeteria food, and the shows on television. Neither of them mentioned the word that had changed everything.",
+				"One afternoon, a nurse named Mr. Feliciano pulled Imogen aside in the hallway. He told her that patients often worried about the people visiting them, and that sometimes the kindest thing a visitor could do was to stop pretending. \"He knows he's sick,\" Mr. Feliciano said gently. \"What he probably misses is being treated like himself.\"",
+				"The next day, Imogen arrived carrying the battered cardboard box of a board game the two of them had played obsessively when they were younger, a game involving railroads and an enormous amount of arguing. Rafe stared at it, then laughed for the first time in weeks. They played for two hours. He accused her of cheating, which she had not, and she accused him of stalling, which he had. When a nurse came to check his medication, Rafe insisted that she confirm the official rules.",
+				"The game became a daily ritual. Some afternoons Rafe was too tired to play more than a few turns, and on those days Imogen moved his pieces for him while he told her what to do. Other patients on the floor began to drift into the room to watch, and eventually a boy named Tobin from down the hall asked to join. The nurses began referring to the room as \"the railroad station.\"",
+				"Rafe came home in December, thinner and bald but grinning, with months of outpatient treatment still ahead of him. On his first evening back, he unpacked the board game and set it on the kitchen table. Then he looked at Imogen and asked, with complete seriousness, whether she was finally ready to admit that she had cheated. She was not. But she sat down to play anyway."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did the doctors say about Rafe's type of leukemia?",
+					"correct": "It responded well to treatment in most young people.",
+					"wrong": [
+						"It would need only a few days of treatment.",
+						"It could not be treated at all.",
+						"It was caused by a basketball injury."
+					],
+					"explanation": "The doctors explained that his type of leukemia responded well to treatment in most young people.",
+					"evidence": [
+						"responded well to treatment in most young people"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Imogen and Rafe pretend everything was ordinary at first?",
+					"correct": "Neither knew how to talk about his illness.",
+					"wrong": [
+						"The doctors had told them not to discuss it.",
+						"They were angry with each other.",
+						"Rafe did not know he was sick."
+					],
+					"explanation": "Imogen hardly knew what to say, and Mr. Feliciano later points out that pretending was not what Rafe needed.",
+					"evidence": [
+						"At first she hardly knew what to say"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What advice did Mr. Feliciano give Imogen?",
+					"correct": "To stop pretending and treat Rafe like himself",
+					"wrong": [
+						"To visit Rafe less often",
+						"To bring Rafe his homework",
+						"To talk only about his treatment"
+					],
+					"explanation": "He said the kindest thing could be to stop pretending, because Rafe probably missed being treated like himself.",
+					"evidence": [
+						"the kindest thing a visitor could do was to stop pretending"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Rafe laugh when Imogen brought the board game?",
+					"correct": "It reminded him of their old, normal life together.",
+					"wrong": [
+						"The box was broken and looked funny.",
+						"He thought she had bought the wrong game.",
+						"A nurse had told him a joke."
+					],
+					"explanation": "They had played the game obsessively when they were younger, so it brought back the brother he had been before he was sick.",
+					"evidence": [
+						"a board game the two of them had played obsessively when they were younger"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what does \"ritual\" mean?",
+					"correct": "Something done regularly in the same way",
+					"wrong": [
+						"A game played only in hospitals",
+						"A rule that nurses must follow",
+						"A treatment for an illness"
+					],
+					"explanation": "The game became a daily ritual: Imogen and Rafe played it every afternoon.",
+					"evidence": [
+						"The game became a daily ritual"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-chalk-mark",
+			"title": "The Chalk Mark",
+			"paragraphs": [
+				"In the spring of 1907, Oksana Hrytsenko stood at the railing of a crowded steamship and watched the Statue of Liberty rise out of the morning haze. She was fourteen years old. She had left her village in western Ukraine three weeks earlier with her nine-year-old brother, Pavlo, and a single cloth bag containing everything they owned. Their father had emigrated to Pennsylvania two years before and had saved enough from his job in a steel mill to send for them.",
+				"Before leaving home, Oksana had heard frightening stories about Ellis Island, the inspection station where immigrants arriving in New York were examined. People said that doctors watched you climb the stairs to see if you were too weak to work. They said that inspectors marked your coat with chalk if they suspected an illness, and that a chalk mark could mean being sent all the way back across the ocean. Oksana had memorized her father's address and practiced saying it in English until the unfamiliar words felt almost natural.",
+				"The great hall at Ellis Island was the largest room she had ever seen, filled with thousands of people speaking dozens of languages. As they climbed the long staircase, Oksana held Pavlo's hand firmly and tried to look strong. At the top, a doctor glanced at each person, and then, without a word, he drew a chalk letter on the shoulder of Pavlo's coat. Oksana's heart stopped. Pavlo had been coughing for several days on the ship.",
+				"They were separated from the main line and sent to a smaller room for a further examination. An interpreter who spoke Ukrainian explained that the doctor wanted to listen to Pavlo's lungs. Oksana answered every question as carefully as she could: how long the cough had lasted, whether anyone at home had been sick, whether Pavlo had a fever. Her voice shook. She kept thinking that if Pavlo were sent back, she would go with him, and they would never see their father again.",
+				"The doctor listened to Pavlo's chest for a long time. Then he said something to the interpreter, who smiled. The cough, she explained, was only a cold, probably caught from the damp air on the ship. Pavlo would be allowed to enter. The doctor took a cloth and wiped the chalk mark away himself.",
+				"That evening, Oksana and Pavlo boarded a train for Pennsylvania. Pavlo fell asleep almost immediately, his head on her shoulder, but Oksana stayed awake and watched the lights of unfamiliar towns slide past the window. She looked down at the faint white smudge still visible on her brother's coat. She decided she would never brush it off completely. She wanted to remember how close they had come, and how far they had traveled."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why had Oksana's father been able to send for them?",
+					"correct": "He had saved money from his job in a steel mill.",
+					"wrong": [
+						"He had won a prize in Pennsylvania.",
+						"A relative in New York paid for the trip.",
+						"He sold their farm in Ukraine."
+					],
+					"explanation": "Their father had saved enough from his steel mill job to send for them.",
+					"evidence": [
+						"had saved enough from his job in a steel mill to send for them"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why had Oksana practiced saying her father's address in English?",
+					"correct": "She wanted to be ready for the inspectors' questions.",
+					"wrong": [
+						"She planned to write him a letter on the ship.",
+						"Pavlo had asked her to teach him English.",
+						"She wanted to impress the other passengers."
+					],
+					"explanation": "She had heard Ellis Island was a frightening inspection, so she prepared to answer clearly in English.",
+					"evidence": [
+						"practiced saying it in English until the unfamiliar words felt almost natural"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Oksana's heart stop when the doctor marked Pavlo's coat?",
+					"correct": "She feared Pavlo would be sent back.",
+					"wrong": [
+						"She thought the chalk had ruined his coat.",
+						"She was afraid of the interpreter.",
+						"She realized she had lost their bag."
+					],
+					"explanation": "She had heard that a chalk mark could mean being sent back across the ocean, and Pavlo had been coughing.",
+					"evidence": [
+						"a chalk mark could mean being sent all the way back across the ocean"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after the doctor listened to Pavlo's chest?",
+					"correct": "The interpreter explained it was only a cold.",
+					"wrong": [
+						"They climbed the long staircase.",
+						"Oksana memorized the address.",
+						"They boarded the train to Pennsylvania."
+					],
+					"explanation": "After listening, the doctor spoke to the interpreter, who explained the cough was only a cold.",
+					"evidence": [
+						"The cough, she explained, was only a cold"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Oksana decide not to brush off the chalk completely?",
+					"correct": "She wanted to remember how close they had come.",
+					"wrong": [
+						"She had no brush to clean the coat.",
+						"The doctor told her to leave it.",
+						"She wanted to show it to the conductor."
+					],
+					"explanation": "She wanted to remember how close they had come, and how far they had traveled.",
+					"evidence": [
+						"She wanted to remember how close they had come"
+					]
+				}
+			]
+		},
+		{
+			"id": "drifting",
+			"title": "Drifting",
+			"paragraphs": [
+				"Callista and Juno had been inseparable since kindergarten. That was when they discovered that they both owned the same purple raincoat and decided, with the perfect logic of five-year-olds, that this made them sisters. Through elementary school they built elaborate cardboard cities in Juno's basement. They wrote a twelve-chapter mystery novel that neither of them ever finished, and they spent summer afternoons at the public pool inventing complicated diving contests.",
+				"Eighth grade changed something, though Callista could not have said exactly when. Juno joined the volleyball team and started spending lunch with her teammates, who talked mainly about tournaments and a group of older girls Callista did not know. Callista tried sitting with them a few times, but the conversations moved too quickly, full of references she did not understand. When she mentioned the unfinished mystery novel, one of the girls laughed, not unkindly, and Juno laughed along a second later. Callista felt her face grow hot.",
+				"At first Callista assumed she had done something wrong. She replayed recent conversations in her head, searching for the moment she had offended Juno. She sent long messages that Juno answered briefly and cheerfully, as though nothing had changed. That was, in a way, the hardest part: there had been no argument, no betrayal, nothing Callista could point to. They were simply drifting apart, like two boats whose ropes had come untied.",
+				"Her aunt, who was visiting for the weekend, noticed that Callista seemed unusually quiet. When Callista finally explained, her aunt did not tell her that everything would return to normal. Instead, she described her own closest childhood friend, from whom she had slowly drifted in high school. They had not spoken in nearly fifteen years, and then had unexpectedly reconnected through a neighbor and now met for coffee every month. \"Sometimes people grow in different directions for a while,\" her aunt said. \"That doesn't erase what you had.\"",
+				"Callista thought about this for several days. She stopped sending long messages and stopped trying so hard to fit in at the volleyball table. Instead, she joined the school's creative writing club, where she met a quiet boy named Leander who was writing a science fiction novel and a seventh grader named Odette who drew comics in the margins of everything. For the first time in months, lunch was something she looked forward to.",
+				"In June, at the eighth-grade picnic, Juno came over and sat beside her on the grass. They talked awkwardly for a while about summer plans. Then Juno admitted that she still had the unfinished mystery novel in a box under her bed, and that she sometimes reread it. They did not become inseparable again. But when they said goodbye, Callista realized that the hurt had softened into something gentler, almost like gratitude."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did Callista and Juno decide they were sisters in kindergarten?",
+					"correct": "They owned the same purple raincoat.",
+					"wrong": [
+						"They had the same birthday.",
+						"Their mothers were sisters.",
+						"They wrote a mystery novel together."
+					],
+					"explanation": "They discovered they owned the same purple raincoat and concluded that this made them sisters.",
+					"evidence": [
+						"they both owned the same purple raincoat"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Callista's face grow hot at the volleyball table?",
+					"correct": "She felt embarrassed when Juno laughed along.",
+					"wrong": [
+						"The cafeteria was too warm that day.",
+						"She was angry that she lost a game.",
+						"She had a fever coming on."
+					],
+					"explanation": "When a girl laughed at the mystery novel, Juno laughed too, which embarrassed and hurt Callista.",
+					"evidence": [
+						"Juno laughed along a second later"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was the lack of an argument the hardest part for Callista?",
+					"correct": "There was nothing clear she could fix.",
+					"wrong": [
+						"She preferred arguing to talking.",
+						"Juno refused to answer her messages.",
+						"Her aunt had told her to argue."
+					],
+					"explanation": "With no fight or betrayal to point to, Callista had nothing she could apologize for or change.",
+					"evidence": [
+						"nothing Callista could point to"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Callista join after talking with her aunt?",
+					"correct": "The school's creative writing club",
+					"wrong": [
+						"The volleyball team",
+						"A summer swim team",
+						"A comic drawing class"
+					],
+					"explanation": "Callista joined the school's creative writing club, where she met Leander and Odette.",
+					"evidence": [
+						"she joined the school's creative writing club"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Friendships can change without erasing what was shared.",
+					"wrong": [
+						"Old friends always become close again.",
+						"Joining a sports team ruins friendships.",
+						"Writing clubs are better than sports."
+					],
+					"explanation": "Callista and Juno drift apart, but as her aunt says, that does not erase what they had, and the hurt softens.",
+					"evidence": [
+						"That doesn't erase what you had"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-better-design",
+			"title": "The Better Design",
+			"paragraphs": [
+				"Nikhil had wanted to win the regional bridge-building competition since he was in fifth grade, when he watched his older cousin's team carry home a trophy shaped like a golden suspension bridge. Each team received the same materials: two hundred wooden craft sticks, a bottle of glue, and a spool of string. The bridge had to span forty centimeters, and the winner would be the one that supported the most weight relative to its own mass.",
+				"Nikhil was certain he already knew what the winning design would look like. He had spent weeks studying photographs of famous bridges and had sketched an elegant arch with crisscrossing supports that he privately considered a small masterpiece. When the engineering club divided into teams, he was paired with two classmates he barely knew: a soft-spoken girl named Wilhelmina, who went by Billie, and a boy named Desh.",
+				"At their first meeting, Nikhil unrolled his sketch and began explaining his plan. Billie studied it for a long time. Then she asked, politely, whether she could show them an idea of her own. Her drawing was not elegant at all. It was a plain, boxy truss made entirely of triangles, the kind of design Nikhil associated with railroad bridges in old movies. He felt a flicker of irritation and started to say that it looked boring. Desh glanced from one drawing to the other and said nothing for a moment. Then he spoke up.",
+				"He suggested they build small test versions of both and find out. Nikhil agreed, mainly because he was confident his arch would win. Over the next week they constructed two miniature bridges and loaded each with textbooks until it collapsed. The arch failed under four kilograms, buckling suddenly at a joint where two sticks met at an awkward angle. Billie's plain truss held eleven kilograms before a single stick finally cracked.",
+				"Nikhil was quiet for most of the walk home that afternoon. He was disappointed, but he also felt something less comfortable: embarrassment at how quickly he had dismissed Billie's idea without examining it. That evening, he read about why triangles are so strong in construction. A triangle cannot change its shape unless one of its sides actually breaks, so it distributes weight evenly in a way that other shapes cannot.",
+				"At the next meeting, Nikhil apologized to Billie and asked her to explain the details of her design. Then he contributed something of his own: a way to reinforce the joints using small gussets cut from extra sticks, an idea he had seen in one of his photographs. Their combined bridge held nineteen kilograms at the regional competition and won second place. Nikhil decided that he did not mind at all that the trophy was silver instead of gold."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What materials did each team receive?",
+					"correct": "Craft sticks, glue, and string",
+					"wrong": [
+						"Metal rods and bolts",
+						"Cardboard and tape",
+						"Plastic straws and clay"
+					],
+					"explanation": "Each team received two hundred wooden craft sticks, a bottle of glue, and a spool of string.",
+					"evidence": [
+						"two hundred wooden craft sticks, a bottle of glue, and a spool of string"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Nikhil agree to test both designs?",
+					"correct": "He was sure his arch would prove better.",
+					"wrong": [
+						"He wanted to make Billie feel good.",
+						"The rules required two test bridges.",
+						"He had already lost interest in the contest."
+					],
+					"explanation": "Nikhil agreed mainly because he was confident his arch would win.",
+					"evidence": [
+						"mainly because he was confident his arch would win"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How much weight did Billie's truss hold in the test?",
+					"correct": "Eleven kilograms",
+					"wrong": [
+						"Four kilograms",
+						"Nineteen kilograms",
+						"Forty kilograms"
+					],
+					"explanation": "Billie's plain truss held eleven kilograms before a stick cracked.",
+					"evidence": [
+						"Billie's plain truss held eleven kilograms"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Nikhil feel embarrassed on the walk home?",
+					"correct": "He had judged Billie's idea before testing it.",
+					"wrong": [
+						"His friends had laughed at his arch.",
+						"He had broken the textbooks in the test.",
+						"He forgot to bring his sketch."
+					],
+					"explanation": "He was embarrassed at how quickly he had dismissed Billie's idea without examining it.",
+					"evidence": [
+						"how quickly he had dismissed Billie's idea without examining it"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what does \"distributes\" mean?",
+					"correct": "Spreads out over a larger area",
+					"wrong": [
+						"Breaks into many pieces",
+						"Holds tightly in one spot",
+						"Lifts up into the air"
+					],
+					"explanation": "A triangle distributes weight evenly, spreading it across all of its sides.",
+					"evidence": [
+						"it distributes weight evenly"
+					]
+				}
+			]
+		},
+		{
+			"id": "lolas-words",
+			"title": "Lola's Words",
+			"paragraphs": [
+				"When Paolo's grandmother came from the Philippines to live with his family, she brought two suitcases, a rice cooker she refused to replace, and almost no English. Paolo had been born in Chicago. He understood only a handful of Tagalog words, mostly the ones his parents used when they were annoyed with him. For the first few weeks, his talks with his grandmother, whom everyone called Lola, were mostly smiling, nodding, and pointing at food.",
+				"Paolo had not expected this to bother him as much as it did. Lola was funny; he could tell from the way his mother laughed at her stories in the kitchen, switching back and forth between languages faster than he could follow. Lola was also curious about him. She watched him draw at the kitchen table and asked his mother questions about his school, his friends, and the comic book he was creating. But by the time the questions and answers had been translated, the moment had usually passed.",
+				"One evening, Lola pointed at a drawing Paolo had made of a dragon and said a word he did not recognize: \"Bakunawa.\" His mother explained that it was the name of a giant sea serpent from Filipino folklore. In the old legend, it tried to swallow the moon. Lola began telling the story, and his mother translated as fast as she could. But Paolo felt frustrated that he was hearing it secondhand. He wanted to understand his grandmother directly.",
+				"The next day, he asked his mother to teach him Tagalog. She was surprised, and a little emotional, and admitted that she had always regretted not teaching him when he was small. They began with simple phrases. Paolo wrote new words on index cards and taped them around the house: \"pinto\" on the door, \"bintana\" on the window, \"kumain ka na?\" on the refrigerator, which meant \"Have you eaten?\" and which his mother said was the most important question in any Filipino household.",
+				"Progress was slow and often embarrassing. Paolo mixed up words and verb forms, and once he told Lola by mistake that her cooking was dangerous instead of delicious. Lola laughed until she had to sit down. But she also began teaching him herself, pointing at objects and saying their names slowly, correcting his pronunciation with surprising patience, and rewarding each new phrase with a piece of dried mango from a jar she kept hidden in her room.",
+				"By the end of the school year, Paolo could hold a simple conversation. It was clumsy and full of mistakes, and he still needed his mother's help with complicated stories. But one evening, when Lola told him the legend of the Bakunawa again, he understood most of it on his own. Afterward, he drew a new comic, a story about a boy who saves the moon from a sea serpent, and wrote the speech bubbles in two languages."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What is the Bakunawa?",
+					"correct": "A sea serpent from Filipino folklore",
+					"wrong": [
+						"A kind of rice cooker",
+						"Lola's favorite food",
+						"A dragon Paolo invented"
+					],
+					"explanation": "His mother explained that the Bakunawa was a giant sea serpent from Filipino folklore that tried to swallow the moon.",
+					"evidence": [
+						"it was the name of a giant sea serpent from Filipino folklore"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Paolo frustrated while listening to Lola's story?",
+					"correct": "He wanted to understand her without a translator.",
+					"wrong": [
+						"The story was too frightening for him.",
+						"His mother was telling it wrong on purpose.",
+						"He had already heard the story many times."
+					],
+					"explanation": "Hearing the story secondhand made him want to understand his grandmother directly.",
+					"evidence": [
+						"He wanted to understand his grandmother directly"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Paolo's mother emotional when he asked to learn Tagalog?",
+					"correct": "She had wished she had taught him sooner.",
+					"wrong": [
+						"She was worried he would fail at school.",
+						"She did not want Lola to stay.",
+						"She thought Tagalog was too hard for him."
+					],
+					"explanation": "She admitted she had always regretted not teaching him when he was small.",
+					"evidence": [
+						"she had always regretted not teaching him when he was small"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Lola give Paolo for each new phrase?",
+					"correct": "A piece of dried mango",
+					"wrong": [
+						"A new index card",
+						"A comic book",
+						"A bowl of rice"
+					],
+					"explanation": "Lola rewarded each new phrase with a piece of dried mango from a hidden jar.",
+					"evidence": [
+						"rewarding each new phrase with a piece of dried mango"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Paolo do after understanding the Bakunawa legend on his own?",
+					"correct": "He drew a comic with speech bubbles in two languages.",
+					"wrong": [
+						"He taped index cards around the house.",
+						"He asked his mother to teach him Tagalog.",
+						"He told Lola her cooking was dangerous."
+					],
+					"explanation": "Afterward, he drew a new comic about saving the moon and wrote the speech bubbles in two languages.",
+					"evidence": [
+						"wrote the speech bubbles in two languages"
+					]
+				}
+			]
+		},
+		{
+			"id": "seven-time-zones",
+			"title": "Seven Time Zones",
+			"paragraphs": [
+				"Delphine's mother was a navy engineer, and in February she left for a nine-month deployment aboard a ship in the Pacific. Delphine had known it was coming for almost a year. She had helped her mother pack, memorized the name of the ship, and promised to look after her younger brother, Theodore, and their aunt Corinne, who was moving in to care for them. Knowing about it in advance, she discovered, did not make the actual goodbye any easier.",
+				"The ship was seven time zones away, which meant that when Delphine was eating breakfast, her mother was finishing her evening shift. Video calls were rare and unpredictable, since the ship's internet connection was limited and often disappeared for days. Most of their communication happened through emails that arrived in bursts, sometimes three in a single afternoon and then nothing for a week. Delphine checked her inbox constantly, even in the middle of class, until her math teacher gently suggested she leave her phone in her backpack.",
+				"The silences were the hardest part. Delphine knew that her mother's ship was not in combat, and that her mother's job involved keeping the engines running rather than anything dangerous. Still, when a week passed without a message, her imagination filled the gap with possibilities she did not want to consider. She stopped sleeping well. She snapped at Theodore over small things and then felt terrible about it.",
+				"Aunt Corinne noticed. One evening she sat down with Delphine at the kitchen table and suggested a different approach. Instead of waiting anxiously for her mother's messages, Delphine could write something every day, whether or not anything had arrived, and send it all at once whenever the connection returned. \"That way,\" her aunt said, \"your mom gets to hear about your whole life, not just the parts you remember on the days she calls.\"",
+				"Delphine began keeping what she called a daily log. Some entries were long, describing a science experiment or an argument with a friend. Others were a single sentence: \"Theodore lost another tooth\" or \"It snowed and school was canceled.\" She included photographs, a recording of Theodore practicing the trumpet badly, and a drawing of their cat asleep inside a laundry basket. Writing every day gave the long weeks a shape. Instead of measuring time by the silences, she measured it by the entries.",
+				"In July, an email arrived from her mother that was longer than any before. She wrote that the daily logs had become famous on the ship. Several of her shipmates, who had children of their own back home, asked every week whether the next installment had arrived. One sailor had started keeping a log for his own daughter after reading Delphine's. Her mother wrote that reading them was like opening a window into home, seven time zones away.",
+				"Her mother returned in November, sunburned and thinner, and hugged Delphine for so long that Theodore complained. That night, she brought out a thick binder. She had printed every single entry and organized them by date. \"I wanted to keep the whole year,\" she said. Delphine turned the pages slowly and realized that, even apart, they had spent it together."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why were video calls with Delphine's mother rare?",
+					"correct": "The ship's internet was limited and unreliable.",
+					"wrong": [
+						"Her mother was not allowed to call home.",
+						"Delphine's family had no computer.",
+						"Her mother worked during every evening."
+					],
+					"explanation": "The ship's internet connection was limited and often disappeared for days.",
+					"evidence": [
+						"the ship's internet connection was limited and often disappeared for days"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Delphine snap at Theodore over small things?",
+					"correct": "Worry about her mother was wearing her down.",
+					"wrong": [
+						"Theodore had broken her phone.",
+						"She was jealous of his trumpet lessons.",
+						"Aunt Corinne had made her angry."
+					],
+					"explanation": "The silences filled her imagination with worries, she stopped sleeping well, and her stress came out at her brother.",
+					"evidence": [
+						"She stopped sleeping well"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Aunt Corinne suggest Delphine do?",
+					"correct": "Write something every day and send it later",
+					"wrong": [
+						"Call the ship every evening",
+						"Stop checking her email in class",
+						"Ask her teacher for extra homework"
+					],
+					"explanation": "Her aunt suggested she write something every day and send it all at once whenever the connection returned.",
+					"evidence": [
+						"Delphine could write something every day"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How did the daily log change the way Delphine felt about the long weeks?",
+					"correct": "It gave her something steady to focus on.",
+					"wrong": [
+						"It made her miss her mother even more.",
+						"It let her stop thinking about her mother.",
+						"It made the months seem longer than before."
+					],
+					"explanation": "Writing gave the weeks a shape, so she measured time by entries instead of anxious silences.",
+					"evidence": [
+						"Writing every day gave the long weeks a shape"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Delphine's mother do on the night she came home?",
+					"correct": "She showed a binder of every printed entry.",
+					"wrong": [
+						"She sent a long email from the ship.",
+						"She started her own daily log.",
+						"She took Theodore to the dentist."
+					],
+					"explanation": "That night, she brought out a thick binder with every entry printed and organized by date.",
+					"evidence": [
+						"That night, she brought out a thick binder"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-mill-girl",
+			"title": "The Mill Girl",
+			"paragraphs": [
+				"In the autumn of 1842, Lydia Pettengill left her family's farm in New Hampshire to work in the cotton mills of Lowell, Massachusetts. She was fifteen years old. Her father's crops had failed two summers in a row, and her younger brother, Josiah, was clever enough to attend the academy in town if someone could pay his tuition. Lydia had read advertisements promising good wages for young women in the mills, and she had persuaded her parents to let her go.",
+				"Lowell astonished her. The mills were enormous brick buildings, five stories tall, lined up along the Merrimack River, which powered the great wheels that drove the machinery. Inside, hundreds of looms clattered so loudly that the workers communicated mostly with gestures. The air was hot and humid, deliberately kept that way so the cotton threads would not snap, and it was thick with drifting white fibers that settled in Lydia's hair and made her cough.",
+				"The work was exhausting. A bell woke the workers before five in the morning, and they labored until seven in the evening, with brief breaks for breakfast and dinner. Lydia learned to tend two looms at once, watching for broken threads and repairing them quickly so the machine would not ruin the cloth. Her fingers grew sore and then calloused. On Saturday nights, she was often too tired to do anything except sleep in the crowded boardinghouse where she shared a bed with another girl.",
+				"Yet Lowell offered things her village never had. The boardinghouse had a small library, and some of the mill girls organized evening lectures and discussion groups. A girl from Maine named Hepzibah introduced Lydia to the Lowell Offering, a magazine written entirely by mill workers, filled with poems, stories, and essays about their lives. Lydia had always loved writing letters home. Hepzibah encouraged her to try writing something for the magazine.",
+				"Every week, Lydia sent most of her wages home. She kept only a little for herself, mostly to buy paper and ink. In her letters, she described the mills honestly, including the noise and the long hours, but she also described the lectures, the library, and the friends she had made. Her mother wrote back that Josiah had begun at the academy and was already at the top of his class.",
+				"In the spring, Lydia finally finished an essay about the morning bell, describing how it sounded to a girl who had grown up waking to birds instead. She hesitated for weeks before submitting it. When the Lowell Offering printed it in June, Hepzibah bought three copies and pinned one above their bed. Lydia mailed another to her family. She imagined her mother reading it aloud in the farmhouse kitchen, and for the first time since leaving home, the distance felt a little smaller."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did Lydia go to work in the mills?",
+					"correct": "Her family needed money, and her brother needed tuition.",
+					"wrong": [
+						"She wanted to become a famous writer.",
+						"Her parents sent her away from the farm.",
+						"Her friend Hepzibah asked her to come."
+					],
+					"explanation": "Her father's crops had failed, and her brother could attend the academy if someone paid his tuition.",
+					"evidence": [
+						"Her father's crops had failed two summers in a row"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Hepzibah buy three copies of the magazine?",
+					"correct": "She was proud of what her friend had written.",
+					"wrong": [
+						"She wanted to sell them to other workers.",
+						"The first two copies were damaged.",
+						"She had written an essay in it too."
+					],
+					"explanation": "Hepzibah had encouraged Lydia to write, and pinning a copy above their bed shows her pride in her friend.",
+					"evidence": [
+						"Hepzibah bought three copies and pinned one above their bed"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What was the Lowell Offering?",
+					"correct": "A magazine written by mill workers",
+					"wrong": [
+						"A type of loom in the mill",
+						"A prize for the best worker",
+						"The name of Lydia's boardinghouse"
+					],
+					"explanation": "Hepzibah showed Lydia the Lowell Offering, a magazine written entirely by mill workers.",
+					"evidence": [
+						"a magazine written entirely by mill workers"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Lydia describe the lectures and friends in her letters?",
+					"correct": "She wanted her family to know life there had good parts.",
+					"wrong": [
+						"She wanted to convince her brother to work there.",
+						"Her boss told her what to write.",
+						"She wanted to hide the long hours."
+					],
+					"explanation": "She described the mills honestly, including the hard parts, but also shared the good things so her family would not only worry.",
+					"evidence": [
+						"she also described the lectures, the library, and the friends she had made"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what does \"calloused\" mean?",
+					"correct": "Hardened from rough, repeated work",
+					"wrong": [
+						"Cut and bleeding",
+						"Soft and smooth",
+						"Too cold to move"
+					],
+					"explanation": "Her fingers grew sore and then calloused as she tended the looms day after day.",
+					"evidence": [
+						"Her fingers grew sore and then calloused"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-answer-key",
+			"title": "The Answer Key",
+			"paragraphs": [
+				"The photograph appeared in Magnus's messages at nine forty on Thursday night, the evening before the eighth-grade history exam. It was a slightly blurry picture of a printed page, taken at an angle, showing a list of numbers followed by letters: 1-C, 2-A, 3-D, and so on through forty. Underneath, his friend Soren had written, \"Don't ask how I got this. Delete after you memorize it.\"",
+				"Magnus stared at the screen. He had been studying for two hours, and he was worried about the exam. History was his weakest subject, and his grade was hovering just below a B, which mattered because his parents had promised that if he raised it, he could attend a summer robotics camp he had wanted to go to for years. Forty answers, he thought. Ten minutes of memorization, and the entire problem would simply disappear.",
+				"He did not open the picture any larger. Instead, he put his phone face down on the desk and tried to keep studying, but his concentration was gone. He kept thinking about the other students who had probably received the same message, and about Ms. Prendergast, the history teacher, who had stayed after school three times that month to help him understand the causes of the Civil War. He also thought, less nobly, about what would happen if someone got caught.",
+				"At eleven o'clock, he went downstairs, where his father was reading. Magnus did not mention Soren's name. He said only that some kids might have the answers to tomorrow's test, and asked what his father would do. His father closed his book and thought about it for a long time. Then he said that the decision belonged to Magnus, but that he should consider what he wanted to be able to say about himself afterward, regardless of whether anyone ever found out.",
+				"Magnus deleted the photograph without memorizing it. He also sent Soren a short message saying that he was not going to use it and that Soren probably should not either. Soren did not reply. In the morning, before the exam, Magnus stopped by Ms. Prendergast's classroom and told her, without naming anyone, that a copy of the answer key might be circulating. She thanked him quietly.",
+				"When the students sat down, Ms. Prendergast announced that she was distributing a different version of the exam, with the questions in a new order and several replaced. A few students exchanged panicked looks. Magnus found the examination genuinely difficult, and he was uncertain about at least eight answers. He earned a B-minus, which raised his grade just barely enough.",
+				"Soren did not speak to him for several days. Then, the following week, he sat down next to Magnus at lunch and admitted that he had been relieved when the test changed, because he had felt sick about the whole thing. They never discussed it again. That summer, Magnus attended robotics camp, and he decided that the B-minus was the grade he was proudest of in the entire year."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Magnus's parents promise if he raised his history grade?",
+					"correct": "He could go to a summer robotics camp.",
+					"wrong": [
+						"He could get a new phone.",
+						"He could skip summer school.",
+						"He could quit the history class."
+					],
+					"explanation": "His parents promised that if he raised the grade, he could attend a summer robotics camp.",
+					"evidence": [
+						"he could attend a summer robotics camp"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Magnus think about Ms. Prendergast after getting the picture?",
+					"correct": "Cheating would betray a teacher who had helped him.",
+					"wrong": [
+						"He wanted to ask her for the answers.",
+						"She had sent the picture to Soren.",
+						"He was afraid she would call his parents."
+					],
+					"explanation": "She had stayed after school three times to help him, so using the stolen key would betray her effort.",
+					"evidence": [
+						"had stayed after school three times that month to help him"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Magnus's father tell him to consider?",
+					"correct": "What he wanted to be able to say about himself",
+					"wrong": [
+						"Whether he would be caught cheating",
+						"How much the camp would cost",
+						"Which of his friends had the answers"
+					],
+					"explanation": "His father said he should consider what he wanted to be able to say about himself afterward.",
+					"evidence": [
+						"what he wanted to be able to say about himself afterward"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Ms. Prendergast hand out a different version of the exam?",
+					"correct": "She knew the answer key might be shared.",
+					"wrong": [
+						"She had lost the original copies.",
+						"The first version was too easy.",
+						"Soren asked her to change it."
+					],
+					"explanation": "Magnus warned her that morning that a copy of the answer key might be circulating.",
+					"evidence": [
+						"a copy of the answer key might be circulating"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "Why was Magnus proudest of his B-minus?",
+					"correct": "He earned it honestly when cheating was easy.",
+					"wrong": [
+						"It was the highest grade in the class.",
+						"It meant he never had to study again.",
+						"Soren had helped him earn it."
+					],
+					"explanation": "Magnus chose not to use the answer key, so the grade showed what he could do on his own.",
+					"evidence": [
+						"Magnus deleted the photograph without memorizing it"
+					]
+				}
+			]
+		},
+		{
+			"id": "where-the-creek-bends",
+			"title": "Where the Creek Bends",
+			"paragraphs": [
+				"For three summers, Bettina and her grandfather had been restoring the creek behind his farmhouse. When he bought the property, the creek had been a muddy ditch, its banks eroded and bare, its water warm and cloudy with silt washed down from the fields. Her grandfather, who had taught biology for thirty years before retiring, had a plan to bring it back to life, and Bettina had become his assistant, his student, and eventually his partner.",
+				"They planted willows and dogwoods along the banks, because their roots would hold the soil in place. They placed large rocks in the stream to create riffles, shallow stretches where the water tumbled and picked up oxygen. Each summer they measured the water's temperature and clarity and recorded everything in a waterproof notebook. Slowly, the creek began to change. The water cleared. Insects that needed clean water returned, and then the small fish that ate them.",
+				"In March of the fourth year, Bettina's grandfather had a stroke. He survived, and the doctors were hopeful about his recovery, but the left side of his body was weak, and his speech had become slow and effortful. He moved into a rehabilitation center two hours away, where therapists worked with him every day. Bettina visited with her mother on weekends. Her grandfather tried to smile when he saw her, but she could tell how frustrated he was by every word he struggled to say.",
+				"When summer came, Bettina's mother asked whether she wanted to skip the creek this year. Bettina considered the question seriously. Without her grandfather, the work seemed both harder and somehow pointless. But one evening, looking through the waterproof notebook, she found a page near the back that she had never noticed. In her grandfather's handwriting, it listed goals for the coming years. The last one, underlined twice, said: \"Trout. Bettina will see trout here.\"",
+				"She went to the creek the next morning. She worked through the summer, planting new willows where floods had torn out the old ones, measuring the water every week, and photographing everything. She learned which tasks she could manage alone and which required her mother's help. She sent the measurements to her grandfather in the rehabilitation center, and he studied them slowly, tapping each number with his good hand.",
+				"In August, Bettina waded into the deepest pool, where the creek bent beneath an overhanging willow, to check the temperature. She stood perfectly still. Something was moving beside her ankle: a narrow, speckled shape, holding itself steady against the current. She hardly dared to breathe. Then it darted away into the shadows beneath the roots. That evening, she telephoned her grandfather and described exactly what she had witnessed. There was a long pause on the line. Then, slowly and with enormous effort, he said a single word: \"Trout.\" She could hear him smiling."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did Bettina and her grandfather plant willows and dogwoods?",
+					"correct": "Their roots would hold the soil in place.",
+					"wrong": [
+						"They would give shade to the farmhouse.",
+						"Their flowers would attract trout.",
+						"They would block the wind from the fields."
+					],
+					"explanation": "They planted willows and dogwoods along the banks because their roots would hold the soil in place.",
+					"evidence": [
+						"because their roots would hold the soil in place"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what are \"riffles\"?",
+					"correct": "Shallow places where water tumbles over rocks",
+					"wrong": [
+						"Deep, still pools under trees",
+						"Small fish that live in creeks",
+						"Ditches dug beside a field"
+					],
+					"explanation": "The story defines riffles as shallow stretches where the water tumbled and picked up oxygen.",
+					"evidence": [
+						"shallow stretches where the water tumbled and picked up oxygen"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the creek work seem pointless to Bettina without her grandfather?",
+					"correct": "The project had always been something they shared.",
+					"wrong": [
+						"The creek had already dried up completely.",
+						"Her mother had sold the farmhouse.",
+						"She had lost the waterproof notebook."
+					],
+					"explanation": "She had been his assistant and partner, so working alone made the project feel empty at first.",
+					"evidence": [
+						"Without her grandfather, the work seemed both harder and somehow pointless"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What made Bettina decide to keep working on the creek?",
+					"correct": "Finding her grandfather's goal that she would see trout",
+					"wrong": [
+						"Her mother insisted she finish the work",
+						"A neighbor offered to pay her",
+						"The doctors asked her to keep busy"
+					],
+					"explanation": "After reading her grandfather's underlined goal, she went to the creek the next morning.",
+					"evidence": [
+						"Bettina will see trout here"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Where did Bettina see the trout?",
+					"correct": "In the deepest pool beneath a willow",
+					"wrong": [
+						"In a riffle near the farmhouse",
+						"In a tank at the rehabilitation center",
+						"In a photograph her grandfather sent"
+					],
+					"explanation": "She waded into the deepest pool, where the creek bent beneath an overhanging willow, and saw it there.",
+					"evidence": [
+						"the deepest pool, where the creek bent beneath an overhanging willow"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-chess-clock",
+			"title": "The Chess Clock",
+			"paragraphs": [
+				"Every Saturday morning for two years, Felipe played chess with Mr. Varkonyi at the concrete tables in Kessler Park. Mr. Varkonyi was eighty-three years old, wore a tweed cap in every season, and had once played in tournaments in Budapest before moving to the United States as a young man. He was patient with Felipe's mistakes, merciless with his carelessness, and fond of saying that a chess game was simply a long conversation in which nobody was allowed to talk.",
+				"Mr. Varkonyi always brought an old wooden chess clock, its brass buttons worn smooth by decades of use. Each player had a limited amount of time for all their moves, and after moving, you pressed your button to stop your own clock and start your opponent's. At first Felipe found the clock stressful. Gradually, however, he came to appreciate its steady ticking and the satisfying click of the button, which made every game feel significant.",
+				"In October, Mr. Varkonyi did not appear for two Saturdays in a row. On the third Saturday, a woman Felipe had never seen before was waiting at the chess tables. She introduced herself as Mr. Varkonyi's daughter. Her father had fallen at home, she explained, and although he had not been seriously injured, the family had decided he could no longer live alone safely. He had moved into an assisted living residence across town. He had asked her to find Felipe and give him something.",
+				"She handed him the wooden chess clock, and Felipe held it awkwardly, uncertain what he was supposed to say. It felt like a goodbye, and he did not want it to be. Hesitantly, he asked whether visitors were permitted at the residence. Mr. Varkonyi's daughter looked surprised, then visibly relieved, and she wrote the address on the back of a crumpled grocery receipt.",
+				"The residence was clean and brightly decorated, but it was unusually quiet. Mr. Varkonyi was sitting in a common room beside the window, looking smaller and frailer than Felipe remembered, with an aluminum walker positioned beside his chair. When he recognized Felipe, his entire expression transformed. Felipe set the chess clock on the table between them and pulled a folding board from his backpack. Mr. Varkonyi laughed and said that Felipe was making a serious mistake, because he had been practicing against a computer and had become extremely dangerous.",
+				"They played for an hour, and Felipe lost, as he usually did. Afterward, Mr. Varkonyi returned the clock to him, but this time he explained that it was a loan, not a gift. It had to come back every Saturday. Over the following months, other residents began gathering to observe their games, and Felipe started bringing a second board so that he could teach a retired nurse named Mrs. Ashworth, who turned out to be remarkably competitive. By spring, the quiet common room had become, as Mr. Varkonyi put it, the most dangerous chess club in the city."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "How did a chess clock work in the story?",
+					"correct": "Each player pressed a button after moving to start the other's time.",
+					"wrong": [
+						"It rang a bell when a player made a mistake.",
+						"It counted how many pieces each player had.",
+						"It showed which player was winning the game."
+					],
+					"explanation": "After moving, you pressed your button to stop your own clock and start your opponent's.",
+					"evidence": [
+						"you pressed your button to stop your own clock and start your opponent's"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Mr. Varkonyi move into an assisted living residence?",
+					"correct": "After a fall, his family decided living alone was unsafe.",
+					"wrong": [
+						"He wanted to be closer to the park.",
+						"He was moving back to Budapest.",
+						"He was tired of playing chess."
+					],
+					"explanation": "He had fallen at home, and the family decided he could no longer live alone safely.",
+					"evidence": [
+						"the family had decided he could no longer live alone safely"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the chess clock feel like a goodbye to Felipe?",
+					"correct": "He thought it meant their games were over.",
+					"wrong": [
+						"The clock had stopped working.",
+						"Mr. Varkonyi's daughter was rude to him.",
+						"He did not like the sound of the clock."
+					],
+					"explanation": "Mr. Varkonyi had always brought the clock to their games, so receiving it seemed to mean he would not come again.",
+					"evidence": [
+						"It felt like a goodbye, and he did not want it to be"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mr. Varkonyi call the clock a loan, not a gift, the second time?",
+					"correct": "He wanted Felipe to keep coming back.",
+					"wrong": [
+						"He needed the clock for a tournament.",
+						"He worried Felipe would break it.",
+						"His daughter wanted the clock back."
+					],
+					"explanation": "Saying it had to come back every Saturday was his way of making sure their games would continue.",
+					"evidence": [
+						"It had to come back every Saturday"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the story mostly about?",
+					"correct": "A friendship that continues through a hard change",
+					"wrong": [
+						"How to win at chess with a clock",
+						"A boy who becomes a chess champion",
+						"Why older people should move to new homes"
+					],
+					"explanation": "Felipe follows Mr. Varkonyi to his new home, and their games go on and even grow into a club.",
+					"evidence": [
+						"the most dangerous chess club in the city"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-great-stink",
+			"title": "The Great Stink",
+			"paragraphs": [
+				"In the summer of 1858, London smelled so terrible that people called it the Great Stink. For centuries, the city's waste had flowed through old drains and ditches directly into the River Thames. As the population grew past two million, the river became an open sewer. That June, a long spell of unusually hot weather made the problem impossible to ignore. The water grew warm, the waste in it began to rot, and a horrible smell rose over the entire city.",
+				"The stench was especially strong at the Houses of Parliament, which stand right on the riverbank. Workers soaked the building's curtains in a chemical called chloride of lime, hoping to cover the smell. It did not work. Some members of Parliament held handkerchiefs over their faces during debates, and there was serious talk of moving the government out of London altogether. For once, the people who made the laws could not escape a problem that ordinary Londoners had lived with for years.",
+				"At the time, many people believed that diseases such as cholera were spread by bad-smelling air. That idea was wrong. Cholera actually spreads through water polluted with sewage. But because Parliament feared the smell, it acted quickly. Within a few weeks, it passed a law giving money and power to an engineer named Joseph Bazalgette to build a new sewer system for the whole city.",
+				"Bazalgette's plan was enormous. He designed a network of large brick tunnels running alongside the river. These intercepting sewers caught the waste from smaller street sewers before it could reach the Thames and carried it several miles east, away from the center of London. Where the land was too flat for the waste to flow downhill, giant steam-powered pumping stations lifted it. One of them, at Abbey Mills, was decorated with so much fancy stonework and ironwork that people nicknamed it the cathedral of sewage.",
+				"The main work took more than fifteen years and used over three hundred million bricks. Workers built around eighty miles of main sewers and over a thousand miles of smaller street sewers. Part of the system was hidden beneath a new riverside road and garden called the Victoria Embankment. Bazalgette also made a famous decision about size. He calculated how wide the pipes needed to be for London's population, and then he doubled it. He reasoned that the city would keep growing, and that it was better to build the tunnels only once.",
+				"His caution proved wise. The sewers he designed are still in use today, serving a city far larger than he could have imagined. Outbreaks of cholera, which had killed many Londoners in earlier decades, became rare once the system was complete. In the end, a bad smell and a mistaken idea about disease led to one of the most important public health projects in history."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did the smell become so bad in June 1858?",
+					"correct": "Hot weather made the waste in the river rot.",
+					"wrong": [
+						"A new factory opened beside the river.",
+						"The river froze and trapped the waste.",
+						"Parliament closed the old city drains."
+					],
+					"explanation": "A long spell of unusually hot weather warmed the water, and the waste in it began to rot.",
+					"evidence": [
+						"the waste in it began to rot"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the passage say \"for once\" the lawmakers could not escape the problem?",
+					"correct": "It finally reached people with the power to fix it.",
+					"wrong": [
+						"Lawmakers usually lived far outside London.",
+						"Parliament had never met in summer before.",
+						"The curtains had always blocked the smell."
+					],
+					"explanation": "Ordinary Londoners had lived with the sewage for years, but now it reached Parliament, which had the power to act.",
+					"evidence": [
+						"a problem that ordinary Londoners had lived with for years"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How does cholera actually spread?",
+					"correct": "Through water polluted with sewage",
+					"wrong": [
+						"Through bad-smelling air",
+						"Through brick dust from tunnels",
+						"Through hot summer weather"
+					],
+					"explanation": "The passage says cholera actually spreads through water polluted with sewage.",
+					"evidence": [
+						"Cholera actually spreads through water polluted with sewage"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Bazalgette make the pipes twice as wide as needed?",
+					"correct": "He expected London to keep getting bigger.",
+					"wrong": [
+						"Bricks were cheaper in larger sizes.",
+						"Parliament ordered him to use extra bricks.",
+						"Wider pipes would make less noise."
+					],
+					"explanation": "He reasoned that the city would keep growing and that the tunnels should only have to be built once.",
+					"evidence": [
+						"He reasoned that the city would keep growing"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "A terrible smell led to a lasting sewer system.",
+					"wrong": [
+						"Cholera is spread through the air.",
+						"The Houses of Parliament moved out of London.",
+						"Bricks were the best material in 1858."
+					],
+					"explanation": "The Great Stink pushed Parliament to fund Bazalgette's sewers, which still serve London today.",
+					"evidence": [
+						"a bad smell and a mistaken idea about disease led to one of the most important public health projects in history"
+					]
+				}
+			]
+		},
+		{
+			"id": "how-gps-knows",
+			"title": "How GPS Knows Where You Are",
+			"paragraphs": [
+				"When a phone shows your location as a blue dot on a map, it is using satellites far above Earth. They orbit more than twenty thousand kilometers up. The Global Positioning System, or GPS, was built by the United States military and became fully working in 1995. Today, about thirty satellites circle the planet, each completing two orbits every day. They are arranged so that at least four are visible from almost anywhere on Earth at any moment.",
+				"Each satellite carries extremely accurate atomic clocks, and each one constantly broadcasts a radio signal announcing its position and the exact time the signal was sent. Your phone does not send anything back to the satellites. It simply listens, which is why GPS works even in places with no phone service, such as a remote hiking trail. When it receives a signal, it compares the time the signal was sent with the time it arrived. Because radio signals travel at the speed of light, that tiny delay reveals how far away the satellite is.",
+				"Knowing your distance from one satellite is not enough. It only tells you that you are somewhere on a huge imaginary ball around it. A second satellite narrows the choices to a circle where two of these balls overlap. A third narrows it to just two points. One of them is usually far out in space and can be ignored. A fourth satellite is needed because the clock in your phone is far less precise than the atomic clocks in orbit. Using four signals allows the phone to correct its own clock and calculate its position.",
+				"The timing has to be astonishingly exact. Light travels about thirty centimeters in a single nanosecond, which is one billionth of a second. If the timing were off by just one millionth of a second, your position could be wrong by about three hundred meters, enough to place you on the wrong street.",
+				"Surprisingly, GPS also depends on Albert Einstein's theories of relativity. Einstein showed that time does not pass at the same rate everywhere. Because the satellites move very fast, their clocks run slightly slow compared with clocks on the ground. But because they are farther from Earth's gravity, their clocks also run slightly fast. The second effect is larger. Together, the satellite clocks gain about thirty-eight millionths of a second every day.",
+				"That sounds trivial, but without a correction, GPS positions would drift by roughly ten kilometers each day. Engineers therefore set the satellite clocks to tick at a slightly adjusted rate before launch. Ground stations also check the satellites constantly and send them small corrections. Every time a map app guides someone to the right address, it is quietly proving that Einstein's strange ideas about time were correct."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What does each GPS satellite broadcast?",
+					"correct": "Its position and the exact time of the signal",
+					"wrong": [
+						"The location of every phone below it",
+						"Maps of the roads in each city",
+						"Messages from other satellites"
+					],
+					"explanation": "Each satellite broadcasts a radio signal announcing its position and the exact time the signal was sent.",
+					"evidence": [
+						"announcing its position and the exact time the signal was sent"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does a phone need a fourth satellite?",
+					"correct": "Its own clock is not accurate enough alone.",
+					"wrong": [
+						"Three satellites only work at night.",
+						"The fourth satellite sends the map.",
+						"One satellite is always broken."
+					],
+					"explanation": "The fourth signal lets the phone correct its own clock, which is far less precise than atomic clocks.",
+					"evidence": [
+						"the clock in your phone is far less precise than the atomic clocks in orbit"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How far does light travel in one nanosecond?",
+					"correct": "About thirty centimeters",
+					"wrong": [
+						"About three hundred meters",
+						"About ten kilometers",
+						"About twenty thousand kilometers"
+					],
+					"explanation": "The passage says light travels about thirty centimeters in a single nanosecond.",
+					"evidence": [
+						"Light travels about thirty centimeters in a single nanosecond"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why do the satellite clocks gain time overall instead of losing it?",
+					"correct": "The effect of weaker gravity is larger than the effect of speed.",
+					"wrong": [
+						"The satellites are set to the wrong time zone.",
+						"Atomic clocks always run fast in cold space.",
+						"The speed of the satellites makes clocks faster."
+					],
+					"explanation": "Speed slows the clocks, distance from gravity speeds them up, and the passage says the second effect is larger.",
+					"evidence": [
+						"The second effect is larger"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the passage, what does \"trivial\" mean?",
+					"correct": "Too small to matter",
+					"wrong": [
+						"Very difficult to measure",
+						"Proven by Einstein",
+						"Harmful to satellites"
+					],
+					"explanation": "Thirty-eight millionths of a second sounds trivial, but it would cause errors of kilometers each day.",
+					"evidence": [
+						"That sounds trivial"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-harvard-computers",
+			"title": "The Harvard Computers",
+			"paragraphs": [
+				"Long before the word \"computer\" meant a machine, it meant a person: someone whose job was to perform calculations. In the late 1800s, the Harvard College Observatory in Massachusetts employed a group of computers who would change astronomy forever. Nearly all of them were women. At the time, women were rarely allowed to study science at universities. Very few worked as astronomers.",
+				"The observatory's director, Edward Pickering, had a problem. His telescopes were producing thousands of glass photographic plates, each one showing hundreds of stars as tiny black dots. Someone needed to examine every plate, measure each star's brightness and position, and write down the results. The work took patience, sharp eyes, and careful math. Pickering hired women to do it. He believed they would be careful, and he could pay them far less than men, usually twenty-five to fifty cents an hour.",
+				"One of the first was Williamina Fleming. She was a Scottish immigrant who had been working as a maid in Pickering's home. She proved so capable that she was soon supervising the entire group. Over her career, she discovered more than three hundred stars whose brightness changes. She also found a dark cloud of gas and dust shaped like a horse's head, now called the Horsehead Nebula.",
+				"Annie Jump Cannon developed a system for sorting stars by the patterns in their light. Her categories, labeled with the letters O, B, A, F, G, K, and M, ranked stars from hottest to coolest. Astronomers still use her system today. Cannon became so skilled that she could classify about three stars a minute. Over her life, she sorted around three hundred and fifty thousand of them by herself.",
+				"Henrietta Swan Leavitt made perhaps the most important discovery of all. She studied a type of star whose brightness rises and falls in a regular rhythm. In 1912, she noticed that the brighter stars of this kind took longer to complete each cycle. This meant that by timing a star's rhythm, astronomers could work out how bright it truly was. Comparing that true brightness with how dim it looked from Earth revealed how far away it was. For the first time, scientists had a reliable way to measure enormous distances across space.",
+				"About a decade later, the astronomer Edwin Hubble used Leavitt's method to study some fuzzy patches of light in the sky. Many people believed they were clouds inside our own galaxy. Hubble showed that they were whole separate galaxies, far beyond our own. The universe was suddenly much larger than anyone had thought. Hubble's name became famous. The women whose patient work had made his discovery possible were mostly forgotten for decades, though historians and astronomers now recognize how much they achieved."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did the word \"computer\" originally mean?",
+					"correct": "A person who performed calculations",
+					"wrong": [
+						"A machine that took photographs",
+						"A type of telescope lens",
+						"A glass plate showing stars"
+					],
+					"explanation": "Long before it meant a machine, a computer was a person whose job was to perform calculations.",
+					"evidence": [
+						"it meant a person: someone whose job was to perform calculations"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does Pickering's choice to pay the women less suggest?",
+					"correct": "Their work was valued less because they were women.",
+					"wrong": [
+						"The women asked to be paid less.",
+						"The work was very easy to do.",
+						"The observatory had no money at all."
+					],
+					"explanation": "Pickering hired women partly because he could pay them far less than men, even though the work was skilled.",
+					"evidence": [
+						"he could pay them far less than men"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Annie Jump Cannon's letters O, B, A, F, G, K, and M show?",
+					"correct": "Stars ranked from hottest to coolest",
+					"wrong": [
+						"Stars ranked from closest to farthest",
+						"Stars listed by when they were found",
+						"Stars grouped by their size and shape"
+					],
+					"explanation": "Her categories ranked stars from hottest to coolest.",
+					"evidence": [
+						"ranked stars from hottest to coolest"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Leavitt's discovery so important for astronomers?",
+					"correct": "It gave them a way to measure distances in space.",
+					"wrong": [
+						"It proved that stars never change brightness.",
+						"It let them see colors in starlight.",
+						"It showed that all stars are the same age."
+					],
+					"explanation": "Timing a star's rhythm revealed its true brightness, which let astronomers work out how far away it was.",
+					"evidence": [
+						"scientists had a reliable way to measure enormous distances across space"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened about a decade after Leavitt's 1912 discovery?",
+					"correct": "Hubble used her method to find other galaxies.",
+					"wrong": [
+						"Pickering hired Williamina Fleming.",
+						"Cannon created her letter system.",
+						"Fleming found the Horsehead Nebula."
+					],
+					"explanation": "About a decade later, Hubble used Leavitt's method to show that some patches of light were separate galaxies.",
+					"evidence": [
+						"About a decade later, the astronomer Edwin Hubble used Leavitt's method"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-seed-vault",
+			"title": "The Seed Vault",
+			"paragraphs": [
+				"On a frozen island in the Arctic Ocean, about thirteen hundred kilometers from the North Pole, a narrow concrete entrance juts out of a snowy mountainside. Behind it, a tunnel leads more than one hundred meters into solid rock. At the end are three chambers filled with shelves of sealed boxes. Inside those boxes are seeds: more than a million samples of the crops that feed the world. This is the Svalbard Global Seed Vault, sometimes nicknamed the doomsday vault.",
+				"The vault opened in 2008 on the Norwegian island of Spitsbergen. Its purpose is to protect the genetic diversity of the world's crops. Farmers around the world grow thousands of varieties of rice, wheat, beans, and other plants. Some varieties resist particular diseases, while others survive drought, heat, or poor soil. If a variety disappears, the useful traits it carries may be lost forever, and future farmers may need exactly those traits to cope with new diseases or a changing climate.",
+				"Many countries already keep collections of seeds called gene banks. Some hold tens of thousands of samples, carefully dried, labeled, and stored in cold rooms. But gene banks can be damaged by floods, fires, power failures, equipment breakdowns, or fighting. The Svalbard vault serves as a backup for all of them. Gene banks send duplicate samples to be stored there, and each sample, usually about five hundred seeds, remains the property of the institution that sent it. Only that institution can ask for its seeds back.",
+				"The location was chosen carefully. The vault is kept at minus eighteen degrees Celsius, a temperature at which many seeds can survive for decades or even centuries. The surrounding rock is permafrost, ground that stays frozen all year. Even if the electricity failed, the permafrost would keep the seeds cold for a long time. The site is also high above sea level, so it would stay dry even if the polar ice melted. Few people work there, and the doors are opened only a few times a year.",
+				"For several years, the vault was simply a precaution. Then, in 2015, it received its first request to withdraw seeds. An agricultural research center had kept an important gene bank in Aleppo, Syria, with seeds of wheat, barley, and lentils adapted to dry regions. When fighting in Syria forced the researchers to leave, they could no longer reach their collection. Fortunately, they had sent duplicates to Svalbard.",
+				"The researchers withdrew their seeds and planted them in Lebanon and Morocco, growing new crops to rebuild the collection. Later, they returned fresh seeds to the vault to replace the ones they had taken. The withdrawal showed that the vault was not merely a symbol. It was a working safety net, designed for disasters people hope will never happen, and ready when one did."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What is stored in the Svalbard Global Seed Vault?",
+					"correct": "Samples of seeds of the world's crops",
+					"wrong": [
+						"Frozen fruit and vegetables for emergencies",
+						"Rare plants from the Arctic only",
+						"Soil from farms around the world"
+					],
+					"explanation": "The boxes hold seeds: more than a million samples of the crops that feed the world.",
+					"evidence": [
+						"more than a million samples of the crops that feed the world"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why might future farmers need crop varieties that are rare today?",
+					"correct": "They may carry traits needed for new problems.",
+					"wrong": [
+						"They taste better than common varieties.",
+						"They are cheaper to plant in large fields.",
+						"They grow only in very cold places."
+					],
+					"explanation": "Some varieties resist disease or survive drought, and those traits may be needed for new diseases or a changing climate.",
+					"evidence": [
+						"future farmers may need exactly those traits"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why would the seeds stay cold even if the electricity failed?",
+					"correct": "The surrounding rock is permafrost.",
+					"wrong": [
+						"The vault has backup generators.",
+						"The seeds are packed in ice.",
+						"Workers would carry in snow."
+					],
+					"explanation": "The surrounding rock is permafrost, which would keep the seeds cold for a long time.",
+					"evidence": [
+						"Even if the electricity failed, the permafrost would keep the seeds cold"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did the researchers do after withdrawing their seeds?",
+					"correct": "They planted them in Lebanon and Morocco.",
+					"wrong": [
+						"They moved their gene bank to Aleppo.",
+						"They built the vault on Spitsbergen.",
+						"They sent the first duplicates to Norway."
+					],
+					"explanation": "They planted the seeds in Lebanon and Morocco to rebuild the collection, then returned fresh seeds.",
+					"evidence": [
+						"planted them in Lebanon and Morocco"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did the 2015 withdrawal show about the vault?",
+					"correct": "It could really help when a gene bank was lost.",
+					"wrong": [
+						"It was too far away to be useful.",
+						"Anyone could take seeds from it.",
+						"It would never be needed again."
+					],
+					"explanation": "When the Aleppo researchers lost access to their collection, the vault's duplicates let them rebuild it.",
+					"evidence": [
+						"It was a working safety net"
+					]
+				}
+			]
+		}
+	]
+}
