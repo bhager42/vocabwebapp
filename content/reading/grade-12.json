@@ -1,0 +1,1281 @@
+{
+	"grade": 12,
+	"stories": [
+		{
+			"id": "the-parole-letter",
+			"title": "The Parole Letter",
+			"paragraphs": [
+				"Caspian was eleven years old when a driver who had spent the evening drinking at a restaurant downtown ran a red light and struck his mother's car at an intersection three blocks from their home. She died at the scene. The driver, a thirty-four-year-old accountant named Gareth Pell, was convicted of vehicular manslaughter and sentenced to twelve years in prison. Caspian remembered almost nothing of the trial except the sound of his grandmother weeping in the row behind him and the strange ordinariness of the man at the defense table, who looked, to an eleven-year-old, like somebody's uncle.",
+				"Six years later, in the autumn of Caspian's senior year, a letter arrived from the state's parole board. Gareth Pell had become eligible for parole, and the board, as the law required, was notifying the victim's family and inviting them to submit statements before the hearing. Caspian's father read the letter at the kitchen table, folded it carefully, and announced that he would write to oppose release. He said that twelve years was already too little for a life, and that he would not allow the man to walk free a single day early.",
+				"Caspian assumed, without examining the assumption, that he agreed. For years, he had nursed a fierce and uncomplicated anger toward the man who had killed his mother, an anger that had sustained him through the most desolate periods of his adolescence and had given a recognizable shape to an otherwise formless grief. But when he finally sat down to compose his own statement, he discovered that the anger had become strangely difficult to locate, and that in its place was something considerably more complicated, which he could neither name nor entirely trust.",
+				"Without telling his father, he requested the parole file, which the victim's family was entitled to review. It contained records he had never imagined: transcripts of Gareth Pell's statements, reports from prison counselors, and a letter Pell had written to the board. The man had completed every alcohol treatment program available to him, earned a degree in accounting ethics through a correspondence course, and spent four years volunteering as a tutor for other inmates studying for high school equivalency exams. His letter did not ask for forgiveness. It said that he thought about Caspian's mother every day, that he knew nothing he did could repay what he had taken, and that if he were released, he intended to spend his life speaking to young people about drunk driving.",
+				"Caspian read the letter repeatedly over the following days. It would have been easier, he realized, if it had been self-pitying or evasive, if it had blamed circumstances or solicited sympathy; instead, it seemed to him painfully, almost unbearably, sincere. That sincerity confronted him with a question he found nearly impossible to answer: what, exactly, was punishment for? If its purpose was to make the offender suffer in proportion to the suffering he had caused, then no conceivable sentence could ever be sufficient. If, however, its purpose was to protect others and to transform the person who had done harm, then perhaps it had already accomplished whatever it reasonably could.",
+				"He did not resolve the question; he suspected, in fact, that it had no resolution, only choices that people made and then lived with. When he finally wrote his statement, he did not ask the board to release Gareth Pell, and he did not ask them to deny release. He described his mother: her terrible singing in the car, her habit of leaving encouraging notes in his lunch, the specific shape of the absence she had left. He wrote that he had read Pell's letter, that he believed it, and that he would leave the decision to the board, but that if the man was released, Caspian hoped he would keep his promise.",
+				"His father read the statement before it was submitted, and for a long time he said nothing, while Caspian braced himself for an argument. Instead, his father placed the page on the kitchen table, rested his hand upon it, and admitted that he had been unable to read Pell's letter himself, because he was not yet ready to feel anything except anger and did not know whether he ever would be. Then he said that he was proud of his son for being able to hold two things at once. The board granted parole the following spring, and Caspian deliberately did not attend the hearing. A year later, however, he learned that Gareth Pell had spoken to students at a high school in a neighboring county, and he discovered that he felt neither gratified nor resentful, only an unfamiliar and complicated quietness."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Caspian's father decide to do when the parole letter arrived?",
+					"correct": "Write a statement opposing release",
+					"wrong": [
+						"Attend the hearing to support release",
+						"Ask Caspian to write in his place",
+						"Refuse to read the letter at all"
+					],
+					"explanation": "His father announced he would write to oppose release, saying twelve years was too little for a life.",
+					"evidence": [
+						"he would write to oppose release"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Pell's sincere letter harder for Caspian than an insincere one?",
+					"correct": "It made his anger harder to hold onto.",
+					"wrong": [
+						"It contained details he had never heard about the crash.",
+						"It asked Caspian directly for forgiveness.",
+						"It blamed Caspian's mother for the accident."
+					],
+					"explanation": "A self-pitying letter would have confirmed his anger; a sincere one forced him to confront harder questions.",
+					"evidence": [
+						"It would have been easier, he realized, if it had been self-pitying or evasive"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What question about punishment troubled Caspian most?",
+					"correct": "Whether its goal was suffering or protecting and changing people",
+					"wrong": [
+						"Whether prison sentences were too expensive",
+						"Whether judges should be elected or appointed",
+						"Whether victims should attend parole hearings"
+					],
+					"explanation": "He saw that if punishment meant matching suffering, no sentence sufficed; if it meant protection and change, it might be done.",
+					"evidence": [
+						"what, exactly, was punishment for"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Caspian's statement ask the board to do?",
+					"correct": "Leave the decision to the board, neither supporting nor opposing release",
+					"wrong": [
+						"Deny parole and extend the sentence",
+						"Release Pell immediately",
+						"Delay the hearing for another year"
+					],
+					"explanation": "He did not ask the board to release Pell or to deny release; he left the decision to the board.",
+					"evidence": [
+						"he would leave the decision to the board"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does his father mean by being able to \"hold two things at once\"?",
+					"correct": "Keeping grief for his mother while acknowledging Pell's change",
+					"wrong": [
+						"Writing a statement while finishing school",
+						"Loving both his mother and grandmother",
+						"Forgiving Pell and forgetting his mother"
+					],
+					"explanation": "Caspian honored his mother's memory while accepting Pell's sincerity, which his father could not yet do.",
+					"evidence": [
+						"he was proud of his son for being able to hold two things at once"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-last-decision",
+			"title": "The Last Decision",
+			"paragraphs": [
+				"Torin's grandfather had been a fisherman, a boatbuilder, a widower, and, for the last forty years of his life, the single most stubborn person Torin had ever known. He had refused to retire at seventy, refused to stop driving at eighty, and refused, when his heart began failing at eighty-seven, to stop climbing the steep path down to the harbor every morning to inspect the boats. So when he was admitted to the hospital in February with his third severe episode of heart failure in a year, and the cardiologist began discussing further treatments, nobody in the family was surprised when he refused those too.",
+				"The doctors explained the situation with careful honesty; his heart was weakening steadily and could not recover. Further interventions, including a surgical procedure and a mechanical pump, might extend his life by months, perhaps longer, but they would require extended hospitalization and offered no prospect of restoring the vigorous life he valued. Without them, he would likely live a few weeks, perhaps a few months, and could receive care focused on comfort, at home, among the things he loved. Torin's grandfather listened, asked several precise questions, and then announced that he wanted to go home.",
+				"The decision divided the family with a violence that startled Torin. His aunt, a nurse, supported her father immediately, arguing that he understood his condition and that his wishes deserved respect. Torin's mother could not accept it. She insisted that he was depressed, that he was not thinking clearly, that he was giving up, and that the family had an obligation to persuade him to try everything available. Arguments erupted in the hospital corridor and continued at home, late into the night, in voices that Torin could hear through his bedroom wall.",
+				"Torin, at seventeen, found himself treated as a neutral party by both sides, which meant that each of them confided in him and expected his agreement. He felt the pull of both positions. He could not imagine life without his grandfather, and part of him desperately wanted his mother to be right, wanted there to be some intervention that would return things to the way they had been. But he also remembered his grandfather on the harbor path, refusing a cane, refusing help, insisting on his own way of doing things, and he could not picture that man consenting to months in a hospital bed.",
+				"Eventually, Torin asked to speak with his grandfather privately. The old man was propped against the hospital pillows, more emaciated than Torin had ever seen him, but his eyes remained sharp and appraising. Torin asked him directly whether he was giving up, and his grandfather considered the question with the deliberate seriousness he brought to everything. Giving up, he replied, would mean ceasing to care what happened, and he cared very much. He simply cared more about how he spent the time remaining than about how much of it there was. He had spent his entire life making decisions for himself, he explained, and he did not intend to relinquish that responsibility now, at the most consequential decision of all.",
+				"Then he asked Torin to deliver a message on his behalf: to tell his mother that he was not angry with her, that he understood her fear originated in love, and that he needed her, nevertheless, to allow him to go home. Torin delivered the message that evening, and his mother wept for a long time. But the following morning, she drove to the hospital, sat beside her father, and promised him that she would bring him home.",
+				"He lived for seven more weeks. A hospice nurse visited daily to manage his symptoms, and the family arranged a bed in the front room, beside the window overlooking the harbor. On better days, Torin wheeled him down to the waterfront so that he could deliver withering critiques of the way the younger fishermen secured their boats. He died in early April, at home, with his daughters on either side of him. Afterward, Torin's mother confided that she remained uncertain whether she had been wrong to argue, but that she was certain her father had died as himself, and that she had gradually come to believe this mattered far more than she had initially understood."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did the doctors say further treatments might do?",
+					"correct": "Extend his life but require long hospital stays",
+					"wrong": [
+						"Cure his heart completely within months",
+						"Let him return to work on the boats",
+						"Make no difference to his condition at all"
+					],
+					"explanation": "Treatments might extend his life by months but would require extended hospitalization without restoring his former life.",
+					"evidence": [
+						"might extend his life by months, perhaps longer, but they would require extended hospitalization"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did both sides confide in Torin?",
+					"correct": "They saw him as neutral and hoped he would agree with them.",
+					"wrong": [
+						"He was the only one the doctors would speak to.",
+						"He had medical training like his aunt.",
+						"His grandfather had chosen him to decide."
+					],
+					"explanation": "Torin was treated as a neutral party, so each side confided in him and expected his agreement.",
+					"evidence": [
+						"each of them confided in him and expected his agreement"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why could Torin not picture his grandfather accepting months in the hospital?",
+					"correct": "His grandfather had always insisted on independence.",
+					"wrong": [
+						"His grandfather had always hated doctors.",
+						"The hospital was too far from home.",
+						"His grandfather could not afford the cost."
+					],
+					"explanation": "Torin remembered him refusing a cane and help, insisting on his own way, which did not fit a hospital bed.",
+					"evidence": [
+						"insisting on his own way of doing things"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did Torin's grandfather explain that he was not giving up?",
+					"correct": "He cared more about how he spent his time than how much was left.",
+					"wrong": [
+						"He said he planned to recover at home.",
+						"He said the doctors had made a mistake.",
+						"He said he wanted to try one more treatment."
+					],
+					"explanation": "He said he cared more about how he spent the time remaining than about how much of it there was.",
+					"evidence": [
+						"He simply cared more about how he spent the time remaining than about how much of it there was"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does Torin's mother come to believe by the end?",
+					"correct": "That dying as himself mattered more than she had realized.",
+					"wrong": [
+						"That she had been completely right to argue.",
+						"That the doctors had given poor advice.",
+						"That her father should have stayed in hospital."
+					],
+					"explanation": "She remained unsure she was wrong to argue but became certain he died as himself, and that this mattered greatly.",
+					"evidence": [
+						"her father had died as himself"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-judges-son",
+			"title": "The Judge's Son",
+			"paragraphs": [
+				"Benedikt's father, the Honorable Raymond Achterberg, served for twenty-three years as a criminal court judge, and in the small city where they lived, his reputation was nearly unimpeachable. He was known as rigorous, fair, and unusually patient with defendants who could not afford skilled lawyers. When he died of a stroke during Benedikt's junior year, the local newspaper published a long tribute, and hundreds of people attended the funeral, including several former defendants who told Benedikt that his father had treated them with a dignity they had not expected.",
+				"Eight months later, Benedikt read a different article. A man named Curtis Lamarr Holloway, who had spent nineteen years in prison for a robbery and shooting at a convenience store, had been exonerated after new DNA testing of evidence from the crime scene proved that another man had committed the crime. The article mentioned, in a single sentence near the end, that Holloway had been convicted in a trial presided over by the late Judge Raymond Achterberg.",
+				"The discovery affected Benedikt with an intensity he did not entirely understand. His father had not been the prosecutor, nor the detective, nor the eyewitness who had mistakenly identified Holloway in a lineup. By every account, the trial had been conducted properly according to the law and the evidence available at the time. Yet his father had presided over it; he had instructed the jury and, after the verdict, imposed a sentence of twenty-five years. Benedikt found himself unable to stop imagining his father reading the verdict aloud, and a man nineteen years old, the same age Benedikt would soon be, hearing his life end.",
+				"He searched through his father's papers, which his mother had stored in boxes in the basement, and eventually found the case file. Among the documents was something he had not expected: a handwritten note, in his father's careful script, dated the day of sentencing. It said that the evidence had been sufficient under the law, that the jury's verdict was reasonable, and that he had nonetheless been troubled by the case, in particular by the defendant's consistent insistence on his innocence and by the reliance on a single eyewitness. Below it, his father had written: \"The law asks me to be certain enough. It does not ask me to be right.\"",
+				"Benedikt read the note many times; it complicated his grief in a way that was almost unbearable. His father had not been careless or cruel; he had followed the rules faithfully, and he had felt the weight of what he was doing. But that conscientiousness had not been sufficient to prevent an innocent man from losing nineteen years. The system his father had served with such integrity had failed, and his father had been one of the people through whom it failed.",
+				"After several weeks of hesitation, Benedikt wrote to Curtis Holloway, care of the organization that had represented him. He did not apologize on his father's behalf, because he did not believe he possessed the moral authority to do so. He explained who he was, described the note he had found, and said that he thought Holloway deserved to know that the judge had doubted. To his considerable astonishment, Holloway replied within a fortnight and suggested that they meet in person.",
+				"They met at a diner near the organization's office. Holloway was forty-two, soft-spoken and wry, and considerably more composed than Benedikt. He said that the note did not change what had happened to him, and that he had spent years being angry at everyone involved in his conviction, including the judge. But he said that it helped, in a strange way, to know that someone had felt the doubt, because for nineteen years he had believed that nobody in that courtroom had seen him as a human being. He told Benedikt that he did not blame him for anything, and that Benedikt should not carry his father's doubt as though it were a debt.",
+				"Benedikt left the diner uncertain what he felt; he still loved his father and still believed he had been, in most respects, a good judge. But he no longer believed that being good within a system was the same as being right. That autumn, he applied to law school programs that offered clinics in wrongful conviction work. In his application essay, he quoted his father's note, and then he wrote that he intended to spend his career on the difference between the two halves of that sentence."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why was Curtis Holloway exonerated?",
+					"correct": "New DNA testing proved another man committed the crime.",
+					"wrong": [
+						"The eyewitness admitted lying under oath.",
+						"Judge Achterberg reopened the case himself.",
+						"A new law reduced his original sentence."
+					],
+					"explanation": "New DNA testing of crime scene evidence proved that another man had committed the crime.",
+					"evidence": [
+						"new DNA testing of evidence from the crime scene proved that another man had committed the crime"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the discovery affect Benedikt so intensely?",
+					"correct": "His admired father had sentenced an innocent man.",
+					"wrong": [
+						"He had known Holloway as a child.",
+						"His father had been the prosecutor.",
+						"The newspaper blamed Benedikt's family."
+					],
+					"explanation": "His father, whom he revered, had presided over and sentenced a man who was innocent.",
+					"evidence": [
+						"Yet his father had presided over it"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does the note \"certain enough\" but not \"right\" reveal about his father?",
+					"correct": "He knew legal certainty could still leave the truth in doubt.",
+					"wrong": [
+						"He believed Holloway was definitely guilty.",
+						"He thought the jury had ignored the law.",
+						"He wanted to change the robbery laws."
+					],
+					"explanation": "The note shows he followed the law's standard while recognizing it did not guarantee the correct outcome.",
+					"evidence": [
+						"The law asks me to be certain enough. It does not ask me to be right"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Holloway say the note helped him?",
+					"correct": "It showed someone in court had seen him as a person.",
+					"wrong": [
+						"It meant he would receive more money.",
+						"It proved the eyewitness had lied.",
+						"It allowed him to sue the court."
+					],
+					"explanation": "He had believed nobody in the courtroom saw him as human, so knowing the judge doubted helped.",
+					"evidence": [
+						"nobody in that courtroom had seen him as a human being"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does Benedikt conclude about his father's integrity?",
+					"correct": "Being good within a system is not the same as being right.",
+					"wrong": [
+						"His father had been a careless judge.",
+						"The legal system never makes mistakes.",
+						"Judges should never feel doubt."
+					],
+					"explanation": "He still believed his father was a good judge but no longer equated goodness within a system with being right.",
+					"evidence": [
+						"he no longer believed that being good within a system was the same as being right"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-house-in-lahore",
+			"title": "The House in Lahore",
+			"paragraphs": [
+				"In the summer of 1947, Kamini Sethi was sixteen years old and lived with her parents, grandmother, and two younger brothers in a spacious house with a courtyard in Lahore, a city of gardens, bookshops, and ancient mosques in the province of Punjab. Her family was Hindu. Their closest neighbors, the Qureshis, were Muslim, and for as long as Kamini could remember, the two households had shared festivals, gossip, and the shade of the enormous neem tree that grew on the boundary between their properties. Kamini's best friend, Rukhsana Qureshi, had been born three weeks after her, and their mothers liked to say that the girls had learned to walk by holding each other's hands.",
+				"That summer, British rule over India was ending, and with it came a decision that would transform millions of lives. The subcontinent would be partitioned into two independent nations: India, with a Hindu majority, and Pakistan, with a Muslim majority. The new border would cut directly through Punjab, and as the date of independence approached, nobody knew precisely where the line would fall. Rumors spread through Lahore; then the violence began.",
+				"Kamini would remember the following weeks as a nightmare of uncertainty. Communal riots erupted in cities across Punjab, as members of different religious communities, many of whom had lived peacefully alongside one another for generations, turned on their neighbors. Smoke rose from distant neighborhoods; her father stopped going to his shop. Families they knew began leaving for the east, carrying whatever they could. When the boundary was finally announced, Lahore lay on the Pakistan side. Kamini's family, as Hindus, would have to leave.",
+				"They had perhaps two days to prepare. Kamini's grandmother initially refused to abandon the house in which she had lived for fifty years, the house where her husband had died and her children had been born, and Kamini's father pleaded with her throughout the night while the city smoldered beyond the courtyard walls. Kamini packed a single bag and discovered that every object she touched seemed impossibly significant: a hairbrush, a schoolbook, a photograph of herself and Rukhsana beneath the neem tree.",
+				"On the night before their departure, a commotion erupted in the street. A mob had assembled at the end of the lane, and Kamini heard shouting and the sound of shattering glass while her father barricaded the doors. Then, through the wall separating the two houses, she heard Mr. Qureshi's voice, raised but perfectly steady, addressing the crowd. He declared that the Sethis were under his family's protection, that anyone intending to harm them would first have to pass through his own household, and that he would remember the face of every man who attempted it. The crowd lingered, argued among themselves, and eventually dispersed into the darkness.",
+				"In the morning, Mr. Qureshi personally accompanied the Sethis to the railway station, walking beside their overloaded cart through streets that Kamini scarcely recognized, and Rukhsana insisted on coming too. On the platform, which was crowded beyond description with families fleeing in both directions, the two girls embraced for a long time. Rukhsana pressed something into Kamini's hand, a small brass key to the gate between their courtyards, and explained that it was so Kamini could come home someday.",
+				"The Sethis reached Delhi after a terrifying journey and settled, eventually, in a cramped apartment, rebuilding their lives from almost nothing. Partition displaced roughly fifteen million people and cost an estimated hundreds of thousands, perhaps more than a million, their lives. Kamini never returned to Lahore. For years, she and Rukhsana exchanged letters across a border that grew steadily more hostile, until the letters stopped arriving, and she never learned why. She became a schoolteacher, married, and raised three children. She kept the brass key on a chain around her neck until the end of her life, and when her granddaughter once asked why, she said that she wanted to remember that in the worst of times, there had been people who refused to let the line between neighbors become a wall."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did Kamini's family have to leave Lahore?",
+					"correct": "Lahore fell on the Pakistan side, and they were Hindu.",
+					"wrong": [
+						"Her father's shop was moving to Delhi.",
+						"The Qureshis asked them to leave.",
+						"The British government ordered all families out."
+					],
+					"explanation": "When the boundary was announced, Lahore lay on the Pakistan side, so the Hindu family had to leave.",
+					"evidence": [
+						"Lahore lay on the Pakistan side"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Kamini's grandmother at first refuse to leave?",
+					"correct": "The house held her whole life and her memories.",
+					"wrong": [
+						"She did not believe the riots were real.",
+						"She was too ill to travel by train.",
+						"She wanted to stay with the Qureshis."
+					],
+					"explanation": "She had lived there fifty years; her husband died and her children were born there.",
+					"evidence": [
+						"the house where her husband had died and her children had been born"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Mr. Qureshi tell the mob?",
+					"correct": "That the Sethis were under his family's protection",
+					"wrong": [
+						"That the Sethis had already left Lahore",
+						"That he would join them in the riots",
+						"That the police were on their way"
+					],
+					"explanation": "He told the crowd the Sethis were under his family's protection and that they would have to pass through his household first.",
+					"evidence": [
+						"the Sethis were under his family's protection"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Rukhsana's gift of the gate key symbolize?",
+					"correct": "Hope that their friendship and home would endure.",
+					"wrong": [
+						"That the Qureshis would sell the house.",
+						"That Kamini still owned the courtyard.",
+						"That Rukhsana wanted her own key back."
+					],
+					"explanation": "Rukhsana said it was so Kamini could come home someday, expressing hope across the coming border.",
+					"evidence": [
+						"so Kamini could come home someday"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "Why did Kamini keep the key all her life?",
+					"correct": "To remember neighbors who refused to let hatred divide them",
+					"wrong": [
+						"To prove she owned property in Lahore",
+						"To unlock her apartment in Delhi",
+						"To give to Rukhsana if they met again"
+					],
+					"explanation": "She said she wanted to remember people who refused to let the line between neighbors become a wall.",
+					"evidence": [
+						"refused to let the line between neighbors become a wall"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-statue-in-the-square",
+			"title": "The Statue in the Square",
+			"paragraphs": [
+				"For a hundred and twelve years, a bronze statue of Colonel Ebenezer Whitlock had stood on a granite pedestal in the center of Market Square, gazing sternly toward the river with one hand resting on the hilt of a sword. Most residents of the town passed it daily without a second thought. Children climbed its base, pigeons rested on its hat, and generations of graduating seniors had posed for photographs beneath it. Severine, who had grown up two streets away, had never once considered who the colonel had actually been.",
+				"That changed in the spring of her senior year, when a petition appeared requesting that the town council remove the statue. Its authors, a group of residents and local historians, argued that Whitlock's reputation rested on a career that included leading a militia that had violently expelled a Native American community from the river valley in the 1830s, seizing their land for settlement. The petition argued that a public monument conferred honor, and that the town should not continue to honor a man responsible for such acts.",
+				"The response was immediate and ferocious. Opponents of removal insisted that the statue was a part of the town's history, that Whitlock had also founded the town's first school and library, and that judging nineteenth-century figures by modern moral standards was unfair. Supporters responded that the expulsion had been condemned as unjust even by some of Whitlock's contemporaries, and that the descendants of the expelled community, many of whom now lived hundreds of miles away, had been asking for decades to have their history acknowledged. Letters to the editor multiplied. A council meeting had to be relocated to the high school gymnasium to accommodate the crowd.",
+				"Severine's history teacher, Mr. Halvorsen, suggested that students research the controversy for their senior projects, using primary sources rather than the arguments circulating online. Severine chose the topic partly out of curiosity and partly because her own family was divided: her grandfather had signed a petition to keep the statue, while her older cousin had helped organize the campaign to remove it. She spent three months in the county archives reading letters, militia records, newspaper accounts, and a remarkable collection of testimony recorded decades later from descendants of the expelled community.",
+				"What she found complicated both positions. The documents confirmed the expulsion in detail, including evidence that Whitlock had personally ordered the burning of homes and crops to force families to leave before winter. They also showed that the statue itself had not been erected in his lifetime, or even shortly afterward. It had been commissioned in 1912, more than seventy years later, by a civic association whose speeches at the dedication ceremony celebrated Whitlock explicitly for having \"cleared the valley for civilization.\" The statue, Severine realized, was not simply a neutral record of history. It was itself a historical document, reflecting the values of the people who had chosen to build it.",
+				"When she presented her findings at the final council meeting, she did not tell the council what to decide. She described what the archives contained, read aloud from the 1912 dedication speeches and from the descendants' testimony, and argued that whatever the town chose, it should be honest about what the statue had meant to those who built it and to those it had harmed. Her grandfather, sitting in the third row, listened without expression. Afterward, he told her that he had not known about the speeches, and that he needed to think.",
+				"The council voted, narrowly, to move the statue from the square to the town's historical museum, where it would be displayed with an exhibit explaining both Whitlock's career and the history of the monument itself, including testimony from the descendants of the expelled community, several of whom were invited to help design it. In its place in the square, the town planted a grove of native river birches. Not everyone was satisfied; some thought the statue should have stayed, others that it should have been destroyed. But at the exhibit's opening, Severine watched her grandfather and her cousin stand together in front of the colonel, reading the panels in silence, and she thought that perhaps the purpose of history was not to settle arguments, but to make them honest."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did the petition say Colonel Whitlock had done?",
+					"correct": "Led a militia that expelled a Native American community",
+					"wrong": [
+						"Built the town's first bridge over the river",
+						"Stole money from the town library",
+						"Fought on the losing side of a war"
+					],
+					"explanation": "The petition argued his career included leading a militia that expelled a Native American community from the valley.",
+					"evidence": [
+						"leading a militia that had violently expelled a Native American community from the river valley"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Severine choose this topic for her project?",
+					"correct": "Her own family was divided over the statue.",
+					"wrong": [
+						"Her teacher assigned it to her directly.",
+						"She wanted the statue destroyed.",
+						"She was related to Colonel Whitlock."
+					],
+					"explanation": "Her grandfather wanted to keep the statue while her cousin campaigned to remove it.",
+					"evidence": [
+						"her own family was divided"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "When was the statue actually commissioned?",
+					"correct": "In 1912, more than seventy years after the expulsion",
+					"wrong": [
+						"During Whitlock's lifetime",
+						"Shortly after the 1830s",
+						"In the year Severine was born"
+					],
+					"explanation": "It was commissioned in 1912, more than seventy years later, by a civic association.",
+					"evidence": [
+						"It had been commissioned in 1912"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the 1912 speeches matter to Severine's argument?",
+					"correct": "They showed the statue was built to celebrate the expulsion.",
+					"wrong": [
+						"They proved Whitlock never led the militia.",
+						"They showed the town had no money for statues.",
+						"They were written by the descendants themselves."
+					],
+					"explanation": "The dedication praised Whitlock for having \"cleared the valley,\" so the monument itself reflected those values.",
+					"evidence": [
+						"It was itself a historical document, reflecting the values of the people who had chosen to build it"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does Severine conclude about the purpose of history?",
+					"correct": "It should make arguments honest rather than settle them.",
+					"wrong": [
+						"It should prove which side is right.",
+						"It should avoid painful subjects.",
+						"It should only be kept in museums."
+					],
+					"explanation": "Watching her grandfather and cousin read the exhibit together, she thought history's purpose was to make arguments honest.",
+					"evidence": [
+						"the purpose of history was not to settle arguments, but to make them honest"
+					]
+				}
+			]
+		},
+		{
+			"id": "carbon-copies",
+			"title": "Carbon Copies",
+			"paragraphs": [
+				"In the winter of 1974, Nikolai Vetrov was sixteen years old and lived with his mother in a two-room apartment on the fifth floor of a concrete building on the outskirts of Moscow. His father had died when he was small. His mother, Galina, worked as a typist at a scientific institute, a respectable, unremarkable job, and Nikolai had always regarded her as a cautious, conventional woman who avoided politics and advised him to do the same. In the Soviet Union, where the government controlled every newspaper, publishing house, and radio station, and where criticizing the state could lead to prison or exile, caution seemed to him the only sensible approach to life.",
+				"One night in January, he woke after midnight to a sound he could not immediately identify: a muffled, rhythmic clatter coming from the kitchen. He crept to the doorway. His mother was seated at the table beneath a single lamp, typing rapidly on an old portable typewriter he had never seen before, its keys wrapped in cloth to dampen the noise. Beside her lay a thick stack of thin, nearly translucent paper interleaved with sheets of carbon, and a battered manuscript whose pages she was copying.",
+				"She saw him and froze, and for a long moment neither of them spoke. Then she beckoned him to sit down and, in an urgent whisper, explained. The manuscript was a book that the government had banned, written by an author who had documented the vast network of prison labor camps in which millions of Soviet citizens had suffered and perished during the preceding decades. Because it could not be published legally, people reproduced it by hand or on typewriters, producing as many carbon copies as the machine could press through simultaneously, and circulated them secretly from reader to reader. This practice was called samizdat, meaning \"self-published.\" Possessing such material could cost a person their employment, their freedom, or considerably worse.",
+				"Nikolai was stunned, then frightened, and finally furious, and he demanded to know how she could jeopardize everything, including him, for the sake of a book. His mother listened without interrupting, and then she disclosed something he had never heard. His grandfather, her father, had been arrested in 1938 on fabricated charges, transported to one of the camps the book described, and had never returned, and for years the family had not been permitted even to mention him. The book, she said, was the first time she had ever seen her father's suffering acknowledged as real, and she could not possibly keep it to herself.",
+				"In the weeks that followed, Nikolai found that he could not stop thinking about what she had told him. He began, secretly, to read the pages she copied. The book was harrowing and precise, and it transformed the history he had learned in school into something he no longer recognized. He began to notice the silences around him: the topics adults avoided, the words they chose carefully, the neighbors who lowered their voices in the stairwell. He understood, gradually, that his mother's caution had never been indifference; it had been a form of survival that coexisted, all along, with a fierce and hidden conscience.",
+				"One evening in March, she asked whether he would deliver a bundle of copies to an acquaintance who would transport them to another city. He understood the risk perfectly; he also understood that she was asking because she trusted him, and because she believed he possessed the right to choose for himself. He agreed. On the crowded metro, the package felt as heavy and conspicuous as a brick, and he was convinced that every passenger could perceive his heart pounding. He delivered it without incident, walked home through the falling snow, and found his mother waiting anxiously at the window.",
+				"Neither of them was ever arrested, although several of their acquaintances were. The Soviet Union disintegrated in 1991, and the banned book was eventually published openly in Russia and read by millions. Nikolai became a historian, and among the documents he examined years later, in newly opened state archives, was the file recording his grandfather's arrest: a few typewritten pages concluding with a sentence and a date. He thought of his mother at the kitchen table, typing through the night, and understood that the carbon copies had been her way of writing a different ending to the same story."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why were the typewriter keys wrapped in cloth?",
+					"correct": "To muffle the noise of the typing",
+					"wrong": [
+						"To protect them from the cold",
+						"To keep fingerprints off the keys",
+						"To make the letters print more clearly"
+					],
+					"explanation": "The keys were wrapped in cloth to dampen the noise of typing at night.",
+					"evidence": [
+						"its keys wrapped in cloth to dampen the noise"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what does \"samizdat\" mean?",
+					"correct": "Secretly self-published writing passed from reader to reader",
+					"wrong": [
+						"A government newspaper for workers",
+						"A type of Soviet prison camp",
+						"A typewriter used at the institute"
+					],
+					"explanation": "Samizdat meant \"self-published\": banned works copied and passed secretly between readers.",
+					"evidence": [
+						"This practice was called samizdat, meaning \"self-published.\""
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the book matter so much to Nikolai's mother?",
+					"correct": "It acknowledged the suffering of her father in the camps.",
+					"wrong": [
+						"She had written part of it herself.",
+						"She was paid well for each copy.",
+						"Her institute asked her to copy it."
+					],
+					"explanation": "Her father had disappeared into the camps, and the book was the first acknowledgment that his suffering was real.",
+					"evidence": [
+						"the first time she had ever seen her father's suffering acknowledged as real"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Nikolai come to understand about his mother's caution?",
+					"correct": "It hid a strong conscience beneath a need to survive.",
+					"wrong": [
+						"It meant she did not care about politics.",
+						"It came from fear of her own son.",
+						"It was a habit she learned at work."
+					],
+					"explanation": "He realized her caution was a form of survival that coexisted with a fierce, hidden conscience.",
+					"evidence": [
+						"It had been a form of survival that coexisted, all along, with a fierce and hidden conscience"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Nikolai find years later in the state archives?",
+					"correct": "The file recording his grandfather's arrest",
+					"wrong": [
+						"His mother's typewriter and manuscripts",
+						"A letter his grandfather wrote from camp",
+						"The banned book's original manuscript"
+					],
+					"explanation": "In newly opened archives, he found the file recording his grandfather's arrest, a few typed pages.",
+					"evidence": [
+						"the file recording his grandfather's arrest"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-ice-core",
+			"title": "The Ice Core",
+			"paragraphs": [
+				"Evander had applied for the summer research assistantship at the university's climate laboratory expecting to spend eight weeks washing glassware and entering numbers into spreadsheets. As it turned out, that expectation was largely accurate. What he had not anticipated was the freezer. It was a cavernous, windowless room kept at minus thirty-five degrees Celsius. On its long metal shelves, the laboratory stored hundreds of cylinders of ice, each about a meter long and ten centimeters wide, drilled from the Antarctic ice sheet and shipped across half the planet in refrigerated containers.",
+				"Dr. Ingrid Solberg, the glaciologist who directed the laboratory, explained the significance of the cores on his first afternoon, while Evander shivered in a borrowed parka. Snow that falls on the Antarctic interior never melts. Instead, it accumulates year after year and compresses under its own weight into dense glacial ice. That ice preserves, in its chemistry and in tiny bubbles of trapped air, a continuous record of the atmosphere at the time each layer formed. By drilling downward through the ice sheet, scientists can retrieve samples representing hundreds of thousands of years of climate history. By analyzing the air bubbles, they can measure directly how much carbon dioxide the atmosphere contained long before human beings existed.",
+				"Evander's responsibilities were modest and meticulous. He logged each core's depth and condition, assisted the graduate students who cut thin slices for analysis, and prepared samples for an instrument that released the ancient air from the ice and measured its composition. The work demanded extraordinary care, because contamination by even a trace of modern air would invalidate the results. By the third week, his fingers ached with cold, and he had acquired a nearly religious respect for the protocols that governed every step.",
+				"Gradually, as the measurements accumulated on the laboratory's monitors, he began to comprehend what the numbers represented. Across the vast span of time preserved in the ice, carbon dioxide had risen and fallen in long, slow cycles that matched the advance and retreat of the ice ages. It moved between roughly one hundred and eighty and three hundred parts per million, and each transition unfolded over thousands of years. Then, in the most recent layers and in modern air, the line on the graph rose abruptly, almost vertically, to more than four hundred parts per million, a concentration unprecedented in the entire record.",
+				"Evander stared at the graph for a long time. He had encountered similar charts in textbooks and news articles, where they had seemed abstract and somehow negotiable, one argument among many. Holding the frozen evidence in his gloved hands transformed his understanding. The ice did not editorialize or advocate; it simply recorded, with indifferent precision, what had been in the air. What humanity had accomplished in roughly two centuries of burning fossil fuels exceeded, in speed and magnitude, the natural changes that had previously required millennia.",
+				"He asked Dr. Solberg, during a lunch break, how she managed to work with such evidence every day without succumbing to despair. She considered the question seriously. She said that despair was a luxury that scientists could not afford, because it tended to paralyze precisely the people whose knowledge was most necessary. The ice, she observed, recorded the past, not the future, and the future remained, to a significant degree, a matter of choices that had not yet been made. Her responsibility was to ensure that those choices were made with accurate knowledge.",
+				"On the final day of his assistantship, Evander was permitted to prepare a sample entirely on his own. The section of ice had formed, according to the laboratory's dating, roughly eight hundred thousand years earlier, long before modern humans existed. When the instrument released the trapped air and displayed its measurement, he recorded the number in the logbook with hands that were not entirely steady. He was holding, he realized, air that no living creature had breathed for nearly a million years. That autumn, he changed his intended major from economics to environmental science, and he kept a photocopy of the graph, with its sudden vertical line, pinned above his desk."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why does snow in the Antarctic interior preserve a climate record?",
+					"correct": "It never melts and compresses into ice that traps air.",
+					"wrong": [
+						"It contains fossils of ancient plants.",
+						"It is colored by the minerals beneath it.",
+						"It melts each summer and refreezes in layers."
+					],
+					"explanation": "The snow never melts, accumulating into glacial ice that preserves the atmosphere's chemistry and trapped air.",
+					"evidence": [
+						"Snow that falls on the Antarctic interior never melts"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the protocols demand such extraordinary care?",
+					"correct": "Modern air could contaminate the ancient samples.",
+					"wrong": [
+						"The ice was valuable enough to sell.",
+						"The instruments were easily broken by cold.",
+						"The graduate students were inexperienced."
+					],
+					"explanation": "Even a trace of modern air would invalidate the results, so every step had to be precise.",
+					"evidence": [
+						"contamination by even a trace of modern air would invalidate the results"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did recent carbon dioxide levels compare with the ice-core record?",
+					"correct": "They were higher than at any time in the record.",
+					"wrong": [
+						"They were about the same as during ice ages.",
+						"They were lower than in ancient times.",
+						"They had risen slowly over thousands of years."
+					],
+					"explanation": "Modern readings rose to more than four hundred parts per million, unprecedented in the entire record.",
+					"evidence": [
+						"a concentration unprecedented in the entire record"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did holding the ice change Evander's view of the graph?",
+					"correct": "The physical evidence made the data feel real and undeniable.",
+					"wrong": [
+						"The ice proved the textbooks had been wrong.",
+						"The cold helped him remember the numbers.",
+						"Dr. Solberg told him the graph was new."
+					],
+					"explanation": "Charts had seemed abstract and negotiable, but the ice simply recorded the air with indifferent precision.",
+					"evidence": [
+						"The ice did not editorialize or advocate"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "Why did Dr. Solberg say despair was a luxury scientists could not afford?",
+					"correct": "It paralyzes the people whose knowledge is most needed.",
+					"wrong": [
+						"Scientists are paid too little to worry.",
+						"The future is already fully determined.",
+						"Despair makes measurements inaccurate."
+					],
+					"explanation": "She said despair tends to paralyze precisely the people whose knowledge is most necessary.",
+					"evidence": [
+						"it tended to paralyze precisely the people whose knowledge was most necessary"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-pileup",
+			"title": "The Pileup",
+			"paragraphs": [
+				"Jago had completed his emergency medical technician certification in the spring of his senior year. It had required a semester of evening classes, a rigorous written examination, and a series of practical assessments in which instructors simulated cardiac arrests, broken bones, and breathing emergencies on plastic mannequins and on classmates wearing convincing makeup. Shortly afterward, he joined the volunteer ambulance corps in his rural county, riding as the junior member of a three-person crew on weekend shifts. For two months, the calls he answered were, by the standards of the training videos, unremarkable.",
+				"That changed on a foggy November morning, when a chain-reaction collision involving eleven vehicles occurred on the interstate a few miles from the station. By the time Jago's ambulance arrived, emergency vehicles from three counties were converging on the scene, and the highway resembled a disordered sculpture of crumpled metal and shattered glass, partially obscured by the persistent fog. Dozens of people were injured, some walking dazedly along the shoulder, others trapped in their vehicles. The first priority, Jago's crew chief reminded him, was not to treat anyone. It was to triage.",
+				"Triage, from the French word for sorting, is the practice of rapidly assessing casualties and assigning them priorities when the number of patients exceeds the resources immediately available. In the system Jago had learned, responders spend no more than about a minute on each person. They check whether the person can walk, whether they are breathing and how quickly, and whether blood is reaching their hands and feet. Each patient then receives a colored tag. Green is for minor injuries that can wait, and yellow is for serious injuries that are not immediately life-threatening. The tag is red for critical injuries requiring immediate intervention, and black for those who have died or cannot survive with the resources available.",
+				"Jago had practiced the procedure dozens of times. Performing it on actual people was categorically different. The system required him to move on from each patient after a rapid assessment, even when they were frightened, bleeding, or pleading with him to stay. He tagged a man with a lacerated forehead green and directed him toward a gathering point, ignoring the man's anguished demand that someone help his wife, who, Jago had already assessed, was injured but stable. He tagged a teenage girl red because her breathing was rapid and shallow, and summoned a paramedic. The relentless discipline of the system, he understood, existed precisely because human instinct, which urges responders to help whoever is nearest or loudest, would otherwise squander the minutes that the most critically injured needed.",
+				"In the fourth vehicle he reached, he found an elderly man slumped against the steering wheel, unresponsive, not breathing even after Jago repositioned his airway. According to the protocol, which reserved scarce resources for those who could still be saved, the man received a black tag. Jago's hands trembled as he attached it. He had been trained for this moment, and he understood the reasoning completely, but understanding the reasoning did not diminish the weight of the decision, nor the strangeness of walking away from a human being to assess the next.",
+				"Hours later, after the last patient had been transported and the highway reopened, Jago sat on the bumper of the ambulance, unable to stop shaking. His crew chief, a former army medic named Maeve Corrigan, sat down beside him and did not offer platitudes. She told him that the system was not designed to feel fair; it was designed to save the greatest number of lives when not everyone could be helped at once, and that the reports already indicated that every patient tagged red that morning had survived. Then she told him that the black tags were the ones she remembered longest, too, and that the day she stopped feeling their weight would be the day she resigned.",
+				"The corps required everyone involved in the incident to attend a debriefing with a counselor. Jago had first regarded the requirement as unnecessary, but he found it unexpectedly helpful, and he continued volunteering through the winter. In the spring, he was accepted into a nursing program. In his application essay, he did not write about the lives he had helped save that morning. He wrote about the old man in the fourth car, and about learning that responsibility sometimes means making a decision one will carry indefinitely, precisely because it was the right one."
+			],
+			"questions": [
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what does \"triage\" mean?",
+					"correct": "Rapidly sorting casualties to decide who is treated first",
+					"wrong": [
+						"Treating every patient in the order they arrive",
+						"Driving injured people to the nearest hospital",
+						"Cleaning up a highway after an accident"
+					],
+					"explanation": "Triage is the practice of rapidly assessing casualties and assigning priorities when patients exceed resources.",
+					"evidence": [
+						"the practice of rapidly assessing casualties and assigning them priorities"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did a red tag mean in the triage system?",
+					"correct": "Critical injuries needing immediate help",
+					"wrong": [
+						"Minor injuries that could wait",
+						"Serious but stable injuries",
+						"A patient who had already died"
+					],
+					"explanation": "Red tags marked critical injuries requiring immediate intervention.",
+					"evidence": [
+						"red for critical injuries requiring immediate intervention"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the triage system require responders to keep moving?",
+					"correct": "Instinct would spend time on the nearest, not the neediest.",
+					"wrong": [
+						"Responders are paid by the number of patients.",
+						"Patients prefer to be left alone after crashes.",
+						"The fog made it hard to stay in one place."
+					],
+					"explanation": "Human instinct urges helping whoever is nearest or loudest, which would waste minutes the most critical patients needed.",
+					"evidence": [
+						"human instinct, which urges responders to help whoever is nearest or loudest"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did the crew chief say the triage system was designed to do?",
+					"correct": "Save the most lives when not everyone could be helped",
+					"wrong": [
+						"Make every patient feel treated fairly",
+						"Protect the responders from blame",
+						"Decide which hospital patients went to"
+					],
+					"explanation": "She said it was designed to save the greatest number of lives when not everyone could be helped at once.",
+					"evidence": [
+						"it was designed to save the greatest number of lives when not everyone could be helped at once"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Jago write about the old man in his application essay?",
+					"correct": "He learned that right decisions can still be heavy to carry.",
+					"wrong": [
+						"He wanted to criticize the triage system.",
+						"The old man had been his grandfather.",
+						"He had saved the old man's life."
+					],
+					"explanation": "The black tag taught him responsibility can mean carrying a decision indefinitely because it was the right one.",
+					"evidence": [
+						"making a decision one will carry indefinitely, precisely because it was the right one"
+					]
+				}
+			]
+		},
+		{
+			"id": "behind-the-screen",
+			"title": "Behind the Screen",
+			"paragraphs": [
+				"Ysolde had played the trombone since she was ten, an instrument she had chosen, she admitted, partly because her elementary school music teacher had told her that girls usually preferred the flute. By her senior year, she had won the state solo competition twice and been accepted into a prestigious summer orchestral program, and she was preparing for her most significant challenge: an audition for a seat in the regional youth symphony, an ensemble whose alumni frequently proceeded to conservatories and professional careers.",
+				"The audition procedure, the program's director explained in an email, would be conducted entirely behind a screen. Candidates would enter a hall from a side door, play their prepared excerpts on a stage concealed from the judges by a large fabric partition, and leave without speaking a word. Even their footsteps were to be muffled: candidates were instructed to remove hard-soled shoes or to walk across a strip of carpet, so that the sound of heels would not reveal anything about who was playing. The judges would know each musician only by a number.",
+				"Ysolde initially regarded these precautions as excessive, even slightly theatrical. Curious, she researched their origin and discovered a history she had never encountered. For much of the twentieth century, the major orchestras of the United States and Europe had been overwhelmingly male. Some prominent conductors had openly declared that women lacked the temperament or physical strength for orchestral playing, particularly on brass instruments, and audition committees, which typically saw and often knew the candidates, consistently selected men.",
+				"Beginning in the 1970s and 1980s, many orchestras gradually adopted blind auditions, initially to reduce favoritism toward the students of influential teachers. The consequences extended far beyond that original purpose. Over the following decades, the proportion of women in major American orchestras increased dramatically, from a small minority to a substantial share of the musicians. Researchers who studied the transition concluded that the screens had contributed meaningfully to the change, although they cautioned that other factors, including the growing number of women graduating from conservatories, had also played significant roles.",
+				"What struck Ysolde most forcefully was not merely that bias had existed, but that the judges who exercised it had almost certainly believed themselves to be objective. They had sincerely thought that they were simply selecting the finest musicians. The screen did not require anyone to confess prejudice or to change their convictions; it merely removed the information through which prejudice could operate, and allowed the music alone to be evaluated. Ysolde found this simultaneously encouraging and unsettling. It suggested that fairness could be engineered through careful design, but also that good intentions, however sincere, provided no protection against unconscious bias.",
+				"On the morning of her audition, she removed her shoes at the side door and walked across the carpet in her socks, her heart pounding with an intensity she had not felt since her first competition. On the stage, facing the blank fabric of the screen, she felt peculiarly liberated. Nobody on the other side could see that she was a girl, or that she was short, or that her hands were trembling. They could hear only the sound she produced. She played the excerpts as she had rehearsed them hundreds of times, and in the long, sustained phrase of the final passage, she forgot about the screen entirely.",
+				"Two weeks later, she learned that she had been awarded the principal trombone position. At the first rehearsal, she discovered that more than half of the orchestra's brass section were young women, a ratio that would have been almost inconceivable a few generations earlier. During the break, she told her stand partner about the history she had uncovered. He listened, and then remarked, after some consideration, that he had never thought about why the screen was there. Ysolde reflected that this was perhaps the strongest evidence of its success: for her generation, it had made an injustice nearly invisible by making it nearly impossible."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why were candidates told to remove hard-soled shoes?",
+					"correct": "So the sound of footsteps would not reveal who they were",
+					"wrong": [
+						"So they would not damage the stage floor",
+						"So they could stand more comfortably",
+						"So the judges could hear the music better"
+					],
+					"explanation": "Footsteps were muffled so that the sound of heels would not reveal anything about who was playing.",
+					"evidence": [
+						"so that the sound of heels would not reveal anything about who was playing"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did audition committees before blind auditions consistently choose men?",
+					"correct": "They could see the candidates and were influenced by bias.",
+					"wrong": [
+						"Women were not allowed to apply at all.",
+						"Men always played more accurately.",
+						"Women preferred to play in small groups."
+					],
+					"explanation": "Committees saw and often knew the candidates, and bias about women's abilities shaped their choices.",
+					"evidence": [
+						"audition committees, which typically saw and often knew the candidates, consistently selected men"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did orchestras first adopt blind auditions?",
+					"correct": "To reduce favoritism toward influential teachers' students",
+					"wrong": [
+						"To increase the number of women musicians",
+						"To save money on hiring judges",
+						"To speed up the audition process"
+					],
+					"explanation": "Orchestras initially adopted them to reduce favoritism toward the students of influential teachers.",
+					"evidence": [
+						"initially to reduce favoritism toward the students of influential teachers"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Ysolde find the history both encouraging and unsettling?",
+					"correct": "Fair design worked, but sincere people were still biased.",
+					"wrong": [
+						"Screens helped men but hurt women.",
+						"The judges admitted they had been unfair.",
+						"Orchestras had stopped using screens."
+					],
+					"explanation": "The screen showed fairness can be engineered, yet good intentions offered no protection against unconscious bias.",
+					"evidence": [
+						"good intentions, however sincere, provided no protection against unconscious bias"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "Why did Ysolde see her stand partner's unawareness as evidence of success?",
+					"correct": "The screen had made the old injustice nearly impossible to notice.",
+					"wrong": [
+						"He had never needed to audition at all.",
+						"He did not care about the orchestra's history.",
+						"He believed the screen should be removed."
+					],
+					"explanation": "For her generation, the screen had made the injustice nearly invisible by making it nearly impossible.",
+					"evidence": [
+						"it had made an injustice nearly invisible by making it nearly impossible"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-objector",
+			"title": "The Objector",
+			"paragraphs": [
+				"Ottoline found the letters in the spring of her final year of school, in a biscuit tin at the back of her grandmother's wardrobe, tied with faded string and accompanied by a single sheet of official paper bearing a printed crest. They had been written in 1916 and 1917 by her great-grandfather, Arthur Penhallow, a young schoolteacher from a village in Cornwall, and they were addressed to his mother from a succession of military camps and civilian prisons. Ottoline had known, vaguely, that Arthur had not fought in the First World War, a fact the family had always mentioned with a peculiar, embarrassed brevity. She had never known why.",
+				"In January 1916, faced with appalling casualties and a shortage of volunteers, the British government introduced conscription, requiring unmarried men of military age to serve in the armed forces. The law permitted exemptions for men with a conscientious objection to combat, generally on religious or moral grounds, but the tribunals that evaluated these claims were often hostile, and many objectors were denied exemption entirely. Arthur, who had been raised a Quaker and believed that killing was wrong under all circumstances, applied for an exemption and was refused.",
+				"The letters traced what followed with unsettling calm. Arthur was arrested, forcibly enlisted, and, upon refusing to put on a uniform or obey military orders, court-martialed and imprisoned. In one letter, he described a group of objectors who had been transported to France, where, under military law, disobeying orders in a war zone could be punished by death. Their sentences had been commuted to long terms of hard labor, but Arthur wrote that for several days none of them had known whether they would be shot. He told his mother that he was frightened, but that he could not participate in killing and still remain the person she had raised.",
+				"Ottoline read the letters with a mixture of admiration and discomfort that she found difficult to reconcile. Arthur's courage was undeniable; he had endured imprisonment, hostility, and the contempt of his own community rather than violate his conscience. But her great-uncle on her mother's side had died at the Somme in 1916, and she found herself imagining his family reading about men like Arthur, who had refused to share the danger that had killed their son. Was refusal a form of courage, she wondered, or a form of privilege, a luxury purchased by others' sacrifice?",
+				"She brought the question to her history teacher, who did not answer it directly. Instead, he suggested that she read what objectors and soldiers had actually written about one another. She discovered a more complicated picture than she had expected. Some soldiers had despised the objectors; others, particularly those who had experienced the trenches, had expressed a grudging respect for men willing to suffer for their convictions. Several objectors had volunteered for the most dangerous noncombatant work available, driving ambulances or carrying stretchers under fire, precisely to demonstrate that their refusal arose from conscience rather than cowardice. Arthur had requested such work repeatedly, the letters revealed, and been refused.",
+				"The official paper in the tin turned out to be his release document, dated 1919, months after the war had ended. Afterward, Arthur had been barred from returning to his teaching position, and for several years he struggled to find employment in a community that regarded him with suspicion. He eventually became a gardener, married, and raised four children, and according to Ottoline's grandmother, he never spoke about the war at all, not even to his own family.",
+				"Ottoline wrote her final history essay about Arthur, and she concluded it not with a verdict but with a distinction she had arrived at slowly. A society, she argued, could reasonably require its members to share in its defense, and the grief of families who had lost sons was neither unjust nor unreasonable. But a society that punished people for refusing to kill, rather than finding ways to permit them to serve their conscience, revealed something important about the limits of its own freedom. The essay was later published in a regional history journal. She dedicated it to both of her great-grandfathers' families, the one whose son had gone to the Somme and the one whose son had gone to prison."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did Arthur refuse to serve in the army?",
+					"correct": "As a Quaker, he believed killing was always wrong.",
+					"wrong": [
+						"He wanted to keep teaching in Cornwall.",
+						"He was too ill to pass the medical exam.",
+						"He was married with young children."
+					],
+					"explanation": "Arthur had been raised a Quaker and believed that killing was wrong under all circumstances.",
+					"evidence": [
+						"believed that killing was wrong under all circumstances"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why were the objectors sent to France in such danger?",
+					"correct": "Disobeying orders there could legally be punished by death.",
+					"wrong": [
+						"They were needed as soldiers at the front.",
+						"France had kinder prisons than Britain.",
+						"They had asked to be sent overseas."
+					],
+					"explanation": "In a war zone, disobeying orders could be punished by death, which was why none knew whether they would be shot.",
+					"evidence": [
+						"disobeying orders in a war zone could be punished by death"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What troubled Ottoline about her great-grandfather's refusal?",
+					"correct": "Others, like her great-uncle, had died while he refused.",
+					"wrong": [
+						"He had lied to his mother in his letters.",
+						"He had secretly fought in the war after all.",
+						"He had been cruel to his fellow prisoners."
+					],
+					"explanation": "Her great-uncle died at the Somme, so she wondered whether refusal was a privilege paid for by others' sacrifice.",
+					"evidence": [
+						"a luxury purchased by others' sacrifice"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did some objectors volunteer for dangerous noncombat work?",
+					"correct": "To show their refusal came from conscience, not cowardice",
+					"wrong": [
+						"To earn early release from prison",
+						"To be closer to their families",
+						"To avoid being sent to France"
+					],
+					"explanation": "Several volunteered for dangerous noncombatant work to demonstrate that their refusal arose from conscience rather than cowardice.",
+					"evidence": [
+						"precisely to demonstrate that their refusal arose from conscience rather than cowardice"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What distinction does Ottoline's essay draw?",
+					"correct": "Societies may require service but should not punish refusing to kill.",
+					"wrong": [
+						"Objectors were braver than all soldiers.",
+						"Families of soldiers were wrong to grieve.",
+						"Conscription should never be allowed."
+					],
+					"explanation": "She argued society can require members to share its defense, but punishing refusal to kill reveals the limits of its freedom.",
+					"evidence": [
+						"revealed something important about the limits of its own freedom"
+					]
+				}
+			]
+		},
+		{
+			"id": "downstream",
+			"title": "Downstream",
+			"paragraphs": [
+				"For three generations, the Calder Ridge copper mine had been the economic foundation of the valley where Quentin grew up. It employed nearly a third of the town's working adults, funded the high school's athletic programs and science laboratory, and sponsored the summer festival, the scholarship fund, and the volunteer fire department. Quentin's father had worked there for twenty-two years, most recently as a supervisor in the water treatment facility that processed the mine's wastewater before releasing it into Fallow Creek, which flowed through the town and eventually into the river beyond.",
+				"In March of Quentin's senior year, an environmental science teacher organized a project in which students collected water samples from several points along the creek and analyzed them using equipment borrowed from the state university. Quentin's group sampled a stretch immediately downstream from the mine's discharge pipe. Their results showed concentrations of copper and sulfates substantially higher than the levels permitted under the mine's discharge permit, as well as a level of acidity that their teacher, frowning at the readings, said would be harmful to fish and aquatic insects. Repeated sampling over the following week produced consistent results.",
+				"Quentin brought the data home with a feeling of dread he could not entirely articulate. His father studied the printouts at the kitchen table for a long time. Then, quietly, he admitted something that Quentin had not expected. For more than a year, the treatment facility had been operating with equipment that needed replacement. He and other supervisors had repeatedly requested funding for repairs and had been told, repeatedly, that the request was under review. In the meantime, they had been instructed to submit monitoring reports based on samples collected at times when the facility was functioning properly.",
+				"The implications settled over the kitchen like a weight. If Quentin's group presented their findings, as their teacher intended, at the regional science fair and to the county environmental board, the mine would face an investigation, potentially substantial fines, and perhaps the suspension of operations. His father's role in the misleading reports might be exposed. Hundreds of jobs, including his father's, might be jeopardized. And yet the creek, in which Quentin had caught crayfish as a child and which flowed past the elementary school, was being contaminated, and the people responsible for monitoring it had been instructed to conceal the problem.",
+				"For several days, father and son barely spoke about it. Quentin considered asking his teacher to withhold the results, then recognized that he could not request such a thing in good conscience, and that the data belonged to his entire group in any case. His father, he later learned, spent those days in an anguish of his own, weighing his loyalty to the company, his fear for the community, and the knowledge that he had participated, however reluctantly, in a deception.",
+				"It was his father who made the decision. On a Sunday evening, he told Quentin that he would contact the state environmental agency himself, before the students' results were made public, and that he would provide the internal documents showing that the repair requests had been denied. He said that he would rather the truth come from inside the company than be extracted from it, and that he could not ask his son to carry a burden that was properly his. Quentin understood that his father was risking his job, his standing in the town, and possibly legal consequences of his own.",
+				"The investigation that followed lasted most of a year. The mine was fined, ordered to replace the treatment equipment, and placed under independent monitoring, but it did not close, partly because the documents showed that the failure originated in decisions made by senior management. Quentin's father was suspended for several weeks and then reinstated, under a state law protecting employees who report violations. Some neighbors stopped speaking to the family; others quietly thanked them. By the following spring, the samples from Fallow Creek had returned to permitted levels, and Quentin, home from his first year of college, waded into the shallows below the old bridge and found, beneath a flat stone, a single crayfish, retreating backward into the clear water."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did the students' samples show downstream from the mine?",
+					"correct": "Copper, sulfates, and acidity above permitted levels",
+					"wrong": [
+						"Water cleaner than in the rest of the creek",
+						"Bacteria from the town's sewage system",
+						"Oil leaking from the mine's trucks"
+					],
+					"explanation": "Their results showed copper and sulfates above permitted levels and harmful acidity.",
+					"evidence": [
+						"concentrations of copper and sulfates substantially higher than the levels permitted"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why were the mine's official monitoring reports misleading?",
+					"correct": "Samples were taken only when the equipment worked properly.",
+					"wrong": [
+						"The students had used the wrong equipment.",
+						"The state agency wrote the reports itself.",
+						"The creek's water changed color every season."
+					],
+					"explanation": "Supervisors were told to base reports on samples collected when the facility functioned properly, hiding the failures.",
+					"evidence": [
+						"based on samples collected at times when the facility was functioning properly"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why could Quentin not ask his teacher to withhold the results?",
+					"correct": "It would be dishonest, and the data belonged to his whole group.",
+					"wrong": [
+						"His teacher had already published them online.",
+						"The science fair had strict deadlines.",
+						"His father had ordered him not to ask."
+					],
+					"explanation": "He recognized he could not request it in good conscience and that the data belonged to his entire group.",
+					"evidence": [
+						"the data belonged to his entire group in any case"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Quentin's father decide to report the problem himself?",
+					"correct": "He wanted the truth to come from inside the company.",
+					"wrong": [
+						"He hoped to be promoted for reporting it.",
+						"The mine's owners told him to report it.",
+						"He wanted to close the mine permanently."
+					],
+					"explanation": "He said he would rather the truth come from inside the company than be extracted from it.",
+					"evidence": [
+						"he would rather the truth come from inside the company than be extracted from it"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does the crayfish at the end suggest?",
+					"correct": "The creek had begun to recover after the truth was told.",
+					"wrong": [
+						"The mine had closed for good.",
+						"Quentin had become a biologist.",
+						"The fines had been too small to matter."
+					],
+					"explanation": "With samples back to permitted levels, finding a crayfish in clear water shows the creek's recovery.",
+					"evidence": [
+						"the samples from Fallow Creek had returned to permitted levels"
+					]
+				}
+			]
+		},
+		{
+			"id": "judgment-at-nuremberg",
+			"title": "Judgment at Nuremberg",
+			"paragraphs": [
+				"When the Second World War ended in Europe in May 1945, the victorious Allied powers faced a question with no clear precedent. What should be done with the surviving leaders of Nazi Germany? Their government had waged aggressive war across a continent and had organized the systematic murder of millions of people, including about six million Jews. Some Allied officials, at one point including the British prime minister, favored executing senior Nazi leaders without trial, arguing that their guilt was self-evident and that legal proceedings would merely provide them with a platform. Others insisted that executions without trial would make the victors resemble the regime they had defeated.",
+				"The second view prevailed. In August 1945, the United States, the United Kingdom, France, and the Soviet Union agreed to create an International Military Tribunal. It would try the leading surviving Nazis under a written charter. The trial was held in the German city of Nuremberg. Its Palace of Justice had survived the bombing largely intact, and the city had hosted the Nazi Party's huge annual rallies. Proceedings began in November 1945. Twenty-two defendants were tried, one of them in his absence. They included senior military commanders, government ministers, and a senior official of the propaganda ministry.",
+				"The charter defined several kinds of crime. Crimes against peace meant planning and waging wars of aggression. War crimes included breaking the established laws of war, for example by murdering prisoners or civilians in occupied territory. Most significantly, the charter defined crimes against humanity. These were murder, extermination, enslavement, deportation, and persecution on political, racial, or religious grounds, committed against civilians. This category allowed the tribunal to address atrocities that a government had committed against its own citizens. That challenged the old principle that the way a state treated its own people was no one else's business.",
+				"The prosecution relied mostly on documents, and many of them had been produced by the Nazi regime itself, which recorded its crimes with careful bureaucratic thoroughness. Prosecutors presented orders, memos, transport records, and films made by Allied troops when they liberated the concentration camps. Many observers later said that the most chilling thing about the evidence was how ordinary it was. In effect, genocide had been organized through the same administrative procedures used to manage railway schedules and supply orders.",
+				"The defendants made several arguments. Some called the tribunal victors' justice, since the Allies' own conduct in the war was not on trial. Others said they could not be punished for acts that had not been defined as international crimes when they were committed. The most common defense was that they had only followed their superiors' orders. The charter explicitly rejected this argument as a complete defense, though the tribunal could take orders into account when deciding a sentence. Individuals, the tribunal held, were personally responsible for their actions, whoever had commanded them.",
+				"In October 1946, the tribunal announced its verdicts. Twelve defendants were sentenced to death, seven received prison terms, and three were acquitted, an outcome that many observers interpreted as evidence that the verdicts had not been predetermined. Later trials at Nuremberg and elsewhere prosecuted hundreds more people. Among them were doctors who had experimented on prisoners, industrialists who had used slave labor, and judges who had enforced the regime's unjust laws.",
+				"The tribunal's legacy is still debated, and it is profound. Critics point to its inconsistencies, such as the role of the Soviet Union, whose own wartime conduct included grave abuses. Yet the principles articulated at Nuremberg, that individuals can be held accountable under international law, that following orders does not excuse atrocity, and that crimes against humanity transcend national sovereignty, became foundational to international law. These ideas shaped the Universal Declaration of Human Rights and the Genocide Convention, and decades later the permanent International Criminal Court, created in 2002. In his opening statement, the chief American prosecutor, Robert Jackson, called the victors' decision to put their captured enemies on trial one of the most significant tributes that power had ever paid to reason."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why was Nuremberg chosen as the site of the trial?",
+					"correct": "Its Palace of Justice survived, and the city had hosted Nazi rallies.",
+					"wrong": [
+						"It was the capital city of Germany.",
+						"It was the only city the Allies controlled.",
+						"The defendants had all been captured there."
+					],
+					"explanation": "The Palace of Justice survived largely intact, and the city had been the site of the Nazi Party's rallies.",
+					"evidence": [
+						"its Palace of Justice had survived the bombing largely intact"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was the category of crimes against humanity so significant?",
+					"correct": "It let the tribunal judge crimes a government committed against its own people.",
+					"wrong": [
+						"It applied only to soldiers on the battlefield.",
+						"It made aggressive war legal for the Allies.",
+						"It let defendants choose their own judges."
+					],
+					"explanation": "It challenged the principle that a state's treatment of its own citizens was beyond international scrutiny.",
+					"evidence": [
+						"allowed the tribunal to address atrocities that a government had committed against its own citizens"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did observers find the evidence's ordinariness so chilling?",
+					"correct": "Mass murder had been run like routine paperwork.",
+					"wrong": [
+						"The documents were written in simple language.",
+						"The evidence was mostly boring and unimportant.",
+						"The films showed only railway schedules."
+					],
+					"explanation": "Genocide had been organized through the same administrative procedures used for railways and supplies.",
+					"evidence": [
+						"genocide had been organized through the same administrative procedures"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did the charter treat the defense of following orders?",
+					"correct": "It was not a full defense but could affect the sentence.",
+					"wrong": [
+						"It was accepted as a complete defense.",
+						"It was ignored entirely by the judges.",
+						"It applied only to military commanders."
+					],
+					"explanation": "The charter rejected superior orders as a complete defense but allowed it to be considered in sentencing.",
+					"evidence": [
+						"The charter explicitly rejected this argument as a complete defense"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the final paragraph?",
+					"correct": "Despite flaws, Nuremberg's principles became foundations of international law.",
+					"wrong": [
+						"The tribunal was a complete failure.",
+						"Only the Soviet Union benefited from the trials.",
+						"International courts should never be created."
+					],
+					"explanation": "Though critics note inconsistencies, its principles shaped human rights law and the International Criminal Court.",
+					"evidence": [
+						"became foundational to international law"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-prisoners-dilemma",
+			"title": "The Mathematics of Cooperation",
+			"paragraphs": [
+				"Imagine that two people have been arrested for a crime and are being interrogated in separate rooms, with no means of communicating. Each is offered the same bargain. If one testifies against the other while the other remains silent, the one who testifies goes free and the silent partner receives a long sentence. If both remain silent, each receives a short sentence on a lesser charge. If both testify against each other, both receive moderate sentences. Each prisoner must decide without knowing what the other will choose.",
+				"This scenario, known as the prisoner's dilemma, was formalized by mathematicians in 1950 and has since become one of the most influential models in game theory, the mathematical study of strategic decision-making. Its significance lies in a disturbing paradox. Consider the situation from either prisoner's perspective. If the partner stays silent, testifying produces freedom rather than a short sentence. If the partner testifies, testifying produces a moderate sentence rather than a long one. In either case, testifying yields a better individual outcome. Yet if both prisoners reason this way, as rational self-interest dictates, both receive moderate sentences, a worse result for each than if both had remained silent.",
+				"The dilemma illuminates a pattern that recurs throughout human affairs and the natural world: situations in which individuals pursuing their own interest produce an outcome that is worse for everyone, including themselves. Nations engaged in an arms race, companies that slash prices until none can profit, fishing fleets that deplete a shared fishery, and countries reluctant to reduce emissions unless others do so first all confront variations of the same structure. The rational choice for each participant, considered in isolation, undermines the collective interest on which every participant ultimately depends.",
+				"If the prisoner's dilemma occurred only once, cooperation would appear irrational. But in many real situations, the same participants interact repeatedly, and this fundamentally alters the calculation. In 1980, the political scientist Robert Axelrod invited experts in game theory, economics, psychology, and mathematics to submit computer programs that would compete against each other in a tournament of repeated prisoner's dilemmas. Each program could base its decisions on its opponent's previous behavior. Some strategies were elaborate, attempting to detect and exploit patterns in their opponents' choices.",
+				"The winner was the simplest program entered. Called Tit for Tat, it was submitted by the mathematical psychologist Anatol Rapoport and consisted of only a few lines of code. It cooperated on the first move, and thereafter simply copied whatever its opponent had done on the previous move. When Axelrod published the results and held a second, larger tournament, in which participants knew what had succeeded before, Tit for Tat won again.",
+				"Analyzing why, Axelrod identified several characteristics. The strategy was nice, in the sense that it never defected first. It was retaliatory, immediately punishing defection, which discouraged exploitation. It was forgiving, returning to cooperation as soon as its opponent did, which prevented endless cycles of mutual retaliation. And it was clear, behaving so predictably that opponents quickly recognized that cooperation was their most profitable course. Axelrod argued that these qualities explained how cooperation could emerge among self-interested individuals, without any central authority enforcing it, provided that they expected to interact again in the future, a condition he called the shadow of the future.",
+				"Subsequent research has qualified these conclusions. In environments where errors occur, a single mistaken defection can trap two Tit for Tat players in prolonged retaliation, and more generous strategies, which occasionally forgive defections, frequently perform better. Nevertheless, the central insight has proven remarkably durable and has influenced fields from evolutionary biology to international diplomacy. Cooperation, the research suggests, need not depend on altruism or trust. It can arise from the recognition that relationships continue, that reputations matter, and that tomorrow's interactions are shaped by today's choices."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "In the dilemma, what happens if both prisoners stay silent?",
+					"correct": "Each receives a short sentence on a lesser charge.",
+					"wrong": [
+						"Both go free immediately.",
+						"Both receive long sentences.",
+						"One goes free and one is sentenced."
+					],
+					"explanation": "If both remain silent, each receives a short sentence on a lesser charge.",
+					"evidence": [
+						"If both remain silent, each receives a short sentence on a lesser charge"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why is the prisoner's dilemma described as a paradox?",
+					"correct": "Each person's best choice leads to a worse result for both.",
+					"wrong": [
+						"The prisoners can communicate but choose not to.",
+						"The police always know who is guilty.",
+						"Staying silent is the best choice for each alone."
+					],
+					"explanation": "Testifying is individually better either way, yet when both testify, both end up worse than if both stayed silent.",
+					"evidence": [
+						"a worse result for each than if both had remained silent"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did the Tit for Tat strategy work?",
+					"correct": "It cooperated first, then copied its opponent's last move.",
+					"wrong": [
+						"It always defected to protect itself.",
+						"It changed its choice at random.",
+						"It studied complex patterns in its opponent."
+					],
+					"explanation": "It cooperated on the first move and thereafter copied whatever its opponent had done previously.",
+					"evidence": [
+						"It cooperated on the first move, and thereafter simply copied whatever its opponent had done"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did being forgiving help Tit for Tat succeed?",
+					"correct": "It stopped endless cycles of punishing each other.",
+					"wrong": [
+						"It let opponents take advantage of it.",
+						"It made the program run more quickly.",
+						"It confused the other programs completely."
+					],
+					"explanation": "Returning to cooperation as soon as the opponent did prevented endless cycles of mutual retaliation.",
+					"evidence": [
+						"which prevented endless cycles of mutual retaliation"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What does Axelrod mean by \"the shadow of the future\"?",
+					"correct": "The expectation of interacting again later",
+					"wrong": [
+						"Fear of being punished by an authority",
+						"A computer's memory of past games",
+						"The chance of making an error"
+					],
+					"explanation": "Cooperation can emerge when participants expect to interact again, which he called the shadow of the future.",
+					"evidence": [
+						"provided that they expected to interact again in the future"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-antikythera-mechanism",
+			"title": "The Antikythera Mechanism",
+			"paragraphs": [
+				"In the spring of 1900, a crew of sponge divers sheltering from a storm near the small Greek island of Antikythera found the wreck of an ancient ship lying on the seabed about forty-five meters down. Over the following year, divers with simple equipment recovered an extraordinary cargo: bronze and marble statues, glassware, pottery, jewelry, and coins. Archaeologists eventually dated the wreck to the first century BCE. The ship had probably been carrying luxury goods from the eastern Mediterranean toward Rome when it sank.",
+				"Among the recovered objects was an unimpressive lump of corroded bronze and decayed wood, about the size of a shoebox, which at first attracted little attention. Months later, after the wood had dried and cracked, an archaeologist noticed a gear wheel embedded in the fragments, with precisely cut triangular teeth. The discovery was baffling. Nothing in the known technological record of the ancient world suggested that anyone had built precision geared machinery, and some scholars suspected that the object must have come from a later shipwreck.",
+				"For decades, the mechanism resisted interpretation, because corrosion had fused its gears together and hidden them inside crusted fragments. In the 1950s and 1970s, the physicist and historian Derek de Solla Price examined its internal structure with X-rays and gamma rays. He concluded that it was a remarkably sophisticated astronomical calculator. The decisive advances came after 2005, when an international team used high-resolution X-ray tomography and advanced surface imaging. They were able to reconstruct the gearing in three dimensions and to read thousands of characters of Greek inscriptions, invisible to the naked eye, engraved on its surfaces.",
+				"The research revealed a device of astonishing complexity. It was originally housed in a wooden case and operated by a hand crank, which drove at least thirty interlocking bronze gears. Its front dial showed the positions of the Sun and the Moon against the zodiac, and a small rotating ball, half silver and half dark, showed the phase of the Moon. Most ingeniously, one pair of gears was mounted slightly off center from each other. This arrangement reproduced the Moon's variable speed across the sky, an effect of its elliptical orbit that Greek astronomers had observed and described mathematically.",
+				"The back of the device held spiral dials that worked as calendars. One tracked a nineteen-year cycle that matches lunar months to solar years. Another predicted solar and lunar eclipses, using a cycle of about eighteen years that Babylonian astronomers had identified centuries earlier. Its inscriptions gave not only the timing of eclipses but sometimes their expected color and character. A further dial tracked the four-year cycle of athletic games held across the Greek world, including the Olympic Games.",
+				"Who built the mechanism, and for whom, remains uncertain. Its inscriptions and astronomy point to a Greek tradition associated with scholars such as Hipparchus, and some researchers have proposed links to workshops on the island of Rhodes or in colonies of the city of Corinth. Ancient writers, including Cicero, mentioned devices that modeled the motions of the heavens, so the mechanism may not have been unique. Yet no comparable object has ever been found, and nothing of similar mechanical complexity is known to survive from the following thousand years.",
+				"The mechanism has profoundly changed scholars' understanding of ancient technology. It shows that Greek craftsmen had both the astronomical knowledge to model the heavens mathematically and the engineering skill to turn those models into precisely cut bronze. It also raises a sobering question. How much ancient knowledge has been lost entirely, leaving no trace, because it was never written down in surviving texts or simply never sank beside a sponge diver's anchor?"
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Who first discovered the Antikythera shipwreck?",
+					"correct": "Sponge divers sheltering from a storm",
+					"wrong": [
+						"Archaeologists searching for statues",
+						"A navy ship testing new equipment",
+						"Fishermen pulling up their nets"
+					],
+					"explanation": "A crew of sponge divers sheltering from a storm near Antikythera discovered the wreck.",
+					"evidence": [
+						"a crew of sponge divers sheltering from a storm"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did some scholars suspect the mechanism came from a later shipwreck?",
+					"correct": "No precision gears were known from the ancient world.",
+					"wrong": [
+						"It was made of plastic and steel.",
+						"It had modern writing on its surface.",
+						"It was found far from the other objects."
+					],
+					"explanation": "Nothing known about ancient technology suggested precision geared machinery, so its age seemed doubtful.",
+					"evidence": [
+						"Nothing in the known technological record of the ancient world suggested that anyone had built precision geared machinery"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did the off-center gear arrangement reproduce?",
+					"correct": "The Moon's changing speed across the sky",
+					"wrong": [
+						"The rising and setting of the Sun",
+						"The movement of ocean tides",
+						"The rotation of the Earth"
+					],
+					"explanation": "One wheel mounted off center reproduced the Moon's variable speed, caused by its elliptical orbit.",
+					"evidence": [
+						"reproduced the Moon's variable speed across the sky"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why were the post-2005 imaging techniques so important?",
+					"correct": "They revealed hidden gears and invisible inscriptions.",
+					"wrong": [
+						"They cleaned the corrosion off completely.",
+						"They proved the device was a fake.",
+						"They found the ship's original captain."
+					],
+					"explanation": "Tomography reconstructed the gearing in 3D and read thousands of characters invisible to the eye.",
+					"evidence": [
+						"to read thousands of characters of Greek inscriptions, invisible to the naked eye"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What sobering question does the passage end with?",
+					"correct": "How much ancient knowledge has been lost without a trace",
+					"wrong": [
+						"Whether the mechanism should be returned to Greece",
+						"Why the ship was sailing to Rome",
+						"Who should be allowed to study it next"
+					],
+					"explanation": "Its survival by chance raises the question of how much ancient knowledge vanished entirely.",
+					"evidence": [
+						"how much ancient knowledge has been lost entirely"
+					]
+				}
+			]
+		},
+		{
+			"id": "drawing-the-lines",
+			"title": "Drawing the Lines",
+			"paragraphs": [
+				"In 1812, the governor of Massachusetts, Elbridge Gerry, signed a law redrawing the state's senate districts in a way that clearly helped his own political party. One district north of Boston was so twisted that critics compared its shape to a salamander. A newspaper cartoon soon showed it as a winged, clawed monster labeled the \"Gerry-mander.\" The term endured, and it now describes the practice of drawing electoral boundaries to give a party or group an advantage out of proportion to its share of the vote.",
+				"In the United States, the boundaries of congressional and state legislative districts are usually redrawn every ten years, after each national census. The purpose is to account for population changes and to keep the number of people in each district roughly equal. In most states, the state legislature controls this redistricting, which means that the politicians who will compete in the districts frequently draw the lines themselves. When a single party controls the process, it has both the motive and the opportunity to design districts that protect its power.",
+				"Two main techniques are used, often together. Packing concentrates the other party's voters into a few districts. There they win by huge margins, wasting many votes beyond the majority they need. Cracking distributes the opposing party's remaining voters thinly across many districts, so that they are a minority in each and win none. With these methods, a party that receives about half of the statewide vote can sometimes win a large majority of the seats.",
+				"Modern technology has made these efforts far more precise. With detailed voting histories and demographic data, mapmakers can use software to compare thousands of possible maps and choose the ones that give their party the greatest advantage while meeting the legal rule of equal population. Districts drawn in this manner can remain reliably safe for an entire decade. Critics argue that they reduce competition and push politicians to appeal mainly to the most committed voters of their own party. In effect, they say, legislators choose their voters instead of the other way around.",
+				"Defenders of the current system reply that redistricting is political by nature and that some partisan thinking cannot be avoided. What one person calls a gerrymander, another may see as a fair attempt to keep communities with shared interests together. Defenders also point out that geography alone can create imbalances. Supporters of one party may cluster in cities while the other's are distributed across rural areas, so even neutral boundaries might not produce proportional results.",
+				"The legal status of partisan gerrymandering has been fought over in court for decades. Federal courts have long held that districts drawn to weaken the voting power of racial minorities can violate the Constitution and the Voting Rights Act. Partisan gerrymandering, however, presented a considerably more difficult constitutional question. In 2019, in Rucho versus Common Cause, the Supreme Court ruled that claims of excessive partisan gerrymandering presented political questions beyond the authority of federal courts to resolve. No clear and workable standard existed, the Court said, for deciding how much partisanship was too much. It noted, however, that state courts, state constitutions, and legislatures were still free to act.",
+				"Several states have since tried other approaches. Some have handed the job of drawing districts to independent or bipartisan commissions made up of citizens rather than legislators, often through ballot measures approved by voters. Others have written rules into their constitutions requiring districts to be compact, to respect city and county lines, or to avoid favoring any party. Researchers have also developed mathematical tests, such as comparing how many votes each party wastes, to judge whether a map is unusually skewed. None of these approaches has settled the underlying tension. But the debate has drawn public attention to a process that once went largely unnoticed, and to the idea that how lines are drawn can shape whose voices are heard as much as how votes are cast."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Where does the word \"gerrymander\" come from?",
+					"correct": "A cartoon comparing Governor Gerry's district to a salamander",
+					"wrong": [
+						"A Latin word meaning to divide land",
+						"The name of a city near Boston",
+						"A law passed by the Supreme Court"
+					],
+					"explanation": "A district was compared to a salamander, and a cartoon labeled it the \"Gerry-mander.\"",
+					"evidence": [
+						"critics compared its shape to a salamander"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the passage, what is \"cracking\"?",
+					"correct": "Spreading opposing voters thinly so they win nowhere",
+					"wrong": [
+						"Putting all opposing voters into one district",
+						"Counting votes again after an election",
+						"Breaking a large state into two new states"
+					],
+					"explanation": "Cracking distributes the opposing party's voters thinly across many districts, so they win none.",
+					"evidence": [
+						"Cracking distributes the opposing party's remaining voters thinly across many districts"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why do critics say gerrymandering lets legislators choose their voters?",
+					"correct": "Lawmakers draw districts designed to guarantee their own wins.",
+					"wrong": [
+						"Legislators decide who is allowed to vote.",
+						"Voters must register with a political party.",
+						"Legislators can cancel elections they might lose."
+					],
+					"explanation": "Politicians who compete in districts often draw them, creating safe seats, so in effect they pick their electorate.",
+					"evidence": [
+						"the politicians who will compete in the districts frequently draw the lines themselves"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did the Supreme Court decide in Rucho versus Common Cause?",
+					"correct": "Federal courts could not resolve partisan gerrymandering claims.",
+					"wrong": [
+						"All partisan gerrymanders were unconstitutional.",
+						"States must use independent commissions.",
+						"Districts must be redrawn every year."
+					],
+					"explanation": "The Court ruled such claims were political questions beyond federal courts' authority, lacking a manageable standard.",
+					"evidence": [
+						"presented political questions beyond the authority of federal courts to resolve"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why might even neutral boundaries fail to give proportional results?",
+					"correct": "One party's voters may simply live mostly in cities.",
+					"wrong": [
+						"Neutral boundaries are illegal in most states.",
+						"The census counts only rural voters.",
+						"Commissions always favor the larger party."
+					],
+					"explanation": "Defenders note geography can produce imbalance, since one party's supporters may cluster in cities.",
+					"evidence": [
+						"supporters of one party may cluster in cities while the other's are distributed across rural areas"
+					]
+				}
+			]
+		}
+	]
+}

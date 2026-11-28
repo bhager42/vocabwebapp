@@ -1524,3 +1524,24 @@ under the grade 9 to 12 themes. No name from grades 3 to 10 is used again.
 - **For the parent's review:** The Ward at Étaples (a soldier's death), The Basement School (the
   siege of Sarajevo), The Hearing and Forty Years Without Consent carry the heaviest material. The
   Recount (12.0) is the hardest; The Basement School (10.1) is the easiest.
+
+---
+
+## Grade 12
+
+Fifteen passages: eleven stories and four nonfiction passages. Reviewed by Claude, 2026-11-28,
+under the grade 9 to 12 themes. No name from grades 3 to 11 is used again. Each passage passed
+`reading:check`; inference questions were each checked against the story for a second right
+answer, and every nonfiction fact was checked (Nuremberg verdicts and charter, Axelrod's
+tournaments and Tit for Tat, the Antikythera discovery and imaging, Gerry's 1812 map and Rucho v.
+Common Cause; in the stories, the Kindertransport-era objectors sent to France in 1916, the
+ice-core record, triage tags, blind auditions).
+
+- **Changed during review:** stray self-corrections in four drafts were removed; reused names
+  (Ambrose, Zainab, Desmond) were replaced; a quotation altered by a sentence-joining pass was
+  restored; the Nuremberg defendant list no longer calls Fritzsche the head of propaganda; one
+  answer in Drawing the Lines no longer uses the technical word "packed".
+- **Length and level:** 610 to 783 words each, reading between grade 11.2 and 13.0.
+- **For the parent's review:** The Parole Letter (a mother killed by a drunk driver), The Last
+  Decision (a grandfather choosing to stop treatment), The House in Lahore (Partition) and The
+  Pileup (triage at a crash) are the heaviest.
