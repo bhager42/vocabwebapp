@@ -1401,3 +1401,126 @@ under the grade 9 to 12 themes. No name from grades 3 to 9 is used again.
 - **For the parent's review:** The Last Assignment (a death in a hospice) and The Quiet Brother
   (post-traumatic stress) are the most serious. The Key to the Hieroglyphs (10.6) is the hardest;
   The Picket Line (9.1) is the easiest.
+
+---
+
+## Grade 11
+
+Fifteen passages: eleven stories and four nonfiction passages. Reviewed by Claude, 2026-11-28,
+under the grade 9 to 12 themes. No name from grades 3 to 10 is used again.
+
+### the-recount: The Recount
+
+- **Facts checked:** automatic recounts for very close results; observers from both campaigns;
+  ambiguous ballots judged by written standards of voter intent.
+- **Answers:** Q3 (why hostility faded): the slow, open process made fraud hard to believe.
+- **Changed:** nothing.
+
+### the-luthiers-bench: The Luthier's Bench
+
+- **Holds together:** yes. The framed letter in paragraph 1 and the photograph beside it in the
+  last paragraph frame the story.
+- **Changed:** Q5 became a main-idea question.
+
+### ward-at-etaples: The Ward at Étaples
+
+- **Facts checked:** the large British hospital camp at Étaples; the Voluntary Aid Detachment; the
+  1918 influenza striking healthy young adults and the bluish skin of severe cases; no cure,
+  only nursing; the armistice on 11 November.
+- **Grade:** a patient's death, at dawn, in one sentence.
+- **Changed:** the reading level (9.0 to 10.9); an evidence phrase.
+
+### below-the-summit: Below the Summit
+
+- **Facts checked:** Aconcagua, about 6,960 m, the highest peak outside Asia; the Canaleta; the
+  "viento blanco"; high-altitude cerebral edema, treated by descent and oxygen.
+- **Changed:** nothing.
+
+### the-provenance: The Provenance
+
+- **Facts checked:** the British attack on Benin City in 1897, the burning of the palace, the exile
+  of the king, the seizure of the bronzes and their sale; recent returns to Nigeria.
+- **Changed:** nothing.
+
+### the-basement-school: The Basement School
+
+- **Facts checked:** the siege of Sarajevo from April 1992 to February 1996, among the longest of a
+  capital in modern times; water from the brewery; books burned for heat; schools held in
+  basements.
+- **Grade:** war on the city's people, with deaths stated, not described.
+- **Changed:** nothing.
+
+### second-shift: Second Shift
+
+- **Holds together:** yes. The chemistry problem is what turns his father toward the program.
+- **Changed:** nothing.
+
+### the-unsent-letters: The Unsent Letters
+
+- **Holds together:** yes. The three notebooks move from the desk to a high shelf.
+- **Grade:** a father who left; the story does not resolve it into forgiveness.
+- **Changed:** the reading level (7.9 to 10.3); Q5 became a main-idea question.
+
+### the-hearing: The Hearing
+
+- **Facts checked:** the grounds for asylum; immigration court without a jury; the government
+  attorney's cross-examination; how trauma affects recall; credibility findings.
+- **Grade:** a brother killed by a gang, stated once as the basis of the claim.
+- **Changed:** nothing.
+
+### the-lost-village: The Lost Village
+
+- **Facts checked:** the potato blight from 1845; about a million deaths and over a million
+  emigrants; evictions; assisted passages paid by landlords; workhouses. The townland is invented.
+- **Changed:** the historian is called by her first name after she is introduced, because the
+  check counts "Mrs." as the end of a sentence; the reading level (7.9 to 10.4); an evidence
+  phrase.
+
+### october-in-budapest: October in Budapest
+
+- **Facts checked:** 23 October 1956; flags with the emblem cut out; Stalin's statue left as boots;
+  shooting at the radio building; the Soviet withdrawal and the announcement about the Warsaw
+  Pact; 4 November; about 200,000 refugees, many crossing the canal into Austria; 1990.
+- **Changed:** Q3 became a stated question.
+
+### the-tuskegee-study: Forty Years Without Consent
+
+- **Facts checked:** 1932 to 1972; about 600 men, about 400 with syphilis; "bad blood"; spinal taps
+  called treatment; penicillin withheld, including from men drafted in the war; published
+  results; Peter Buxtun and the Associated Press in July 1972; the 1974 law and review boards; the
+  Belmont Report's three principles; the 1997 apology.
+- **Changed:** sentences added for length; the reading level (12.1 to under 12).
+
+### the-unreliable-witness: The Unreliable Witness
+
+- **Facts checked:** Loftus and Palmer, 1974: "smashed" against "contacted", and the broken glass a
+  week later; implanted memories such as being lost in a mall; eyewitness error in about seven in
+  ten DNA exonerations; double-blind lineups and recording confidence at once.
+- **Changed:** sentences added for length.
+
+### editing-the-code-of-life: Editing the Code of Life
+
+- **Facts checked:** CRISPR as bacterial immune memory; Doudna and Charpentier, 2012, and the 2020
+  Nobel Prize; the first CRISPR therapy, for sickle cell disease, approved in 2023; somatic and
+  germline editing; He Jiankui in 2018 and his three-year sentence.
+- **Changed:** nothing.
+
+### the-marshall-plan: Rebuilding Europe
+
+- **Facts checked:** the winter of 1946 to 1947; Marshall's Harvard speech on 5 June 1947; the
+  Soviet refusal; sixteen countries; 1948 to 1952 and about $13 billion; aid mainly as goods;
+  the debate about its effect; Marshall's Nobel Peace Prize in 1953.
+- **Changed:** the reading level (13.2 to 10.8); sentences added for length.
+
+### Grade 11 as a whole
+
+- **Balance:** 15 passages, each with 5 questions: 30 stated, 30 inferred, and 15 others
+  (5 vocabulary, 10 main idea). Four passages are nonfiction (Tuskegee, eyewitness memory,
+  CRISPR, the Marshall Plan).
+- **Length and level:** 602 to 716 words each, reading between grade 10.1 and 12.0.
+- **Themes:** a recount, a craft against family hopes, the 1918 influenza, a summit given up, art
+  taken in war, school under siege, a parent retraining, a father who left, an asylum case, the
+  Irish famine, and the Hungarian uprising.
+- **For the parent's review:** The Ward at Étaples (a soldier's death), The Basement School (the
+  siege of Sarajevo), The Hearing and Forty Years Without Consent carry the heaviest material. The
+  Recount (12.0) is the hardest; The Basement School (10.1) is the easiest.

@@ -1,0 +1,1280 @@
+{
+	"grade": 11,
+	"stories": [
+		{
+			"id": "the-recount",
+			"title": "The Recount",
+			"paragraphs": [
+				"Philippa had volunteered as a poll worker in the November municipal election chiefly because the position paid a modest stipend and because her civics teacher had offered extra credit to any student who participated. She anticipated a long, uneventful day of checking names against registration lists, distributing ballots, and directing confused voters toward the correct table. She did not anticipate that the election for the city council seat in her district would be decided by four votes, or that she would spend the following week as one of the volunteers responsible for counting every ballot again by hand.",
+				"The race had been unusually bitter. One candidate, a longtime incumbent named Councilwoman Delacourt, had campaigned on her record of improving the city's parks and libraries. Her challenger, a restaurant owner named Mr. Varga, had accused her of neglecting the neighborhoods on the east side of the river, where Philippa lived. Lawn signs had been vandalized on both sides, and the local newspaper's comment section had degenerated into a swamp of accusations. When the initial results showed Delacourt ahead by four votes out of more than nine thousand, Varga's supporters immediately alleged fraud, and state law required an automatic recount.",
+				"The recount took place in a windowless room in the basement of the county building. Each counting table included two volunteers, observers from both campaigns, and a member of the elections staff, who explained the procedures with exhausting thoroughness. Every ballot was examined individually and displayed to the observers before being placed in a pile. When a ballot was ambiguous, because a voter had filled in two ovals, circled a name instead of shading it, or crossed out one choice and marked another, it was set aside for a panel to evaluate according to the state's written standards for determining voter intent.",
+				"Philippa was astonished by how many ambiguous ballots there were, and by how seriously everyone treated each one. On the second day, she watched the panel spend twenty minutes debating a single ballot on which a voter had shaded Varga's oval, then drawn an arrow pointing to Delacourt's name and written the word \"this one\" beside it. The observers from both campaigns argued vigorously. Eventually, the panel ruled, unanimously, that the voter's intention was clear: the vote belonged to Delacourt. Varga's observer looked furious, but he signed the form acknowledging the decision.",
+				"As the days passed, Philippa noticed something unexpected. The observers, who had arrived regarding each other with open hostility, gradually developed a grudging professional respect. They shared coffee during breaks. They began, occasionally, to agree. The process was slow, tedious, and sometimes absurdly meticulous, but its very tediousness seemed to drain away the suspicion that had surrounded the election. It was difficult to believe in a secret conspiracy while watching a retired schoolteacher hold each ballot up to the light so that two partisans could inspect it.",
+				"When the recount concluded, Delacourt's margin had shifted from four votes to seven. A handful of ballots that machines had misread were corrected in each direction, and the panel's decisions on ambiguous ballots had divided almost evenly between the candidates. Varga conceded the following afternoon. In his statement, he said that he still disagreed with many of Delacourt's policies, but that he had watched the recount personally and was satisfied it had been conducted fairly.",
+				"Philippa wrote her extra-credit essay about the ballot with the arrow. She argued that democracy depended less on dramatic gestures than on unglamorous procedures, carried out patiently and transparently by ordinary people, so that even those who lost could trust the result. Her teacher gave her full credit and asked whether he could read the essay aloud to his other classes. She agreed, and then, a little to her own surprise, she signed up to work at the polls again in the spring."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did the city council race require a recount?",
+					"correct": "The margin was tiny, and state law required one.",
+					"wrong": [
+						"A judge discovered missing ballots.",
+						"Both candidates asked to start over.",
+						"Philippa reported a counting mistake."
+					],
+					"explanation": "Delacourt led by four votes out of more than nine thousand, and state law required an automatic recount.",
+					"evidence": [
+						"state law required an automatic recount"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What happened to an ambiguous ballot during the recount?",
+					"correct": "A panel judged it using written standards for voter intent.",
+					"wrong": [
+						"It was thrown away and not counted.",
+						"It was given to the candidate who was behind.",
+						"The voter was called in to explain it."
+					],
+					"explanation": "Ambiguous ballots were set aside for a panel to evaluate according to the state's standards for voter intent.",
+					"evidence": [
+						"set aside for a panel to evaluate according to the state's written standards"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the observers' hostility fade over the week?",
+					"correct": "Watching the careful process made fraud seem impossible.",
+					"wrong": [
+						"They discovered they were related to each other.",
+						"The panel ordered them to be polite.",
+						"They stopped caring about the outcome."
+					],
+					"explanation": "The slow, transparent procedure drained away suspicion, because a conspiracy was hard to believe while watching each ballot inspected.",
+					"evidence": [
+						"its very tediousness seemed to drain away the suspicion"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Varga's concession statement significant?",
+					"correct": "Even the loser trusted the result after watching the process.",
+					"wrong": [
+						"It showed he had secretly won the election.",
+						"It meant he agreed with all of Delacourt's policies.",
+						"It proved the machines had counted perfectly."
+					],
+					"explanation": "Varga still disagreed with Delacourt but said he was satisfied the recount was fair, showing trust in the process.",
+					"evidence": [
+						"was satisfied it had been conducted fairly"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main argument of Philippa's essay?",
+					"correct": "Democracy relies on patient, transparent procedures that losers can trust.",
+					"wrong": [
+						"Elections should always be decided by machines.",
+						"Close elections should be held again entirely.",
+						"Poll workers deserve higher pay than they get."
+					],
+					"explanation": "She argued that democracy depends on unglamorous procedures carried out openly so that those who lose can trust the result.",
+					"evidence": [
+						"so that even those who lost could trust the result"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-luthiers-bench",
+			"title": "The Luthier's Bench",
+			"paragraphs": [
+				"Valentin had been accepted, with a generous scholarship, into the engineering program at one of the most prestigious universities in the country, an achievement his parents had anticipated, encouraged, and quietly sacrificed for since he was in elementary school. His father, who had emigrated from Romania and spent twenty years working nights as a building superintendent, kept the acceptance letter framed above the television. So when Valentin announced, in March of his senior year, that he was considering deferring university to apprentice with a violin maker, the silence at the dinner table was so complete that he could hear the refrigerator humming.",
+				"The idea had not arrived suddenly. Two years earlier, a cracked secondhand violin had led him to the workshop of Mrs. Bohdana Kral, an elderly luthier who repaired and built stringed instruments in a cluttered storefront near the train station. She had fixed the crack while he watched, explaining each step with a precision that fascinated him, and when he returned the following week with questions, she put him to work sweeping wood shavings. Gradually, she taught him to sharpen gouges, to read the grain of spruce and maple, to bend thin ribs of wood over a heated iron, and to listen to the subtle differences in sound produced by a plate carved a fraction of a millimeter thinner.",
+				"Mrs. Kral was seventy-eight and had no successor. She told Valentin, in her blunt manner, that the craft could not be learned from books or videos, only from years of patient work beside someone who already possessed it, and that she did not have many years remaining. If he wanted to learn properly, she said, he would need to work with her full time, beginning soon. She would pay him a small wage. She also told him, with equal bluntness, that most luthiers earned modest livings, and that he should not pursue the craft unless he could imagine being content without wealth.",
+				"His father's objections, when they finally came, were not angry so much as bewildered. He spoke about the years of night shifts, the apartment they had chosen for its school district, the opportunities that his own father in Romania had never imagined. He asked why Valentin would exchange a secure professional future for a trade that paid little and that might not survive another generation. Valentin had no satisfying answer, except that when he worked at Mrs. Kral's bench he felt more completely himself than at any other moment of his life.",
+				"It was his mother who suggested a compromise. Valentin's university allowed admitted students to defer enrollment for a single year without losing their scholarship. He could spend that year with Mrs. Kral, she proposed, and decide afterward with more knowledge than any of them currently possessed. His father agreed reluctantly, on the condition that Valentin would treat the decision as genuinely open rather than as a foregone conclusion.",
+				"The year was harder than Valentin had imagined. The work was physically demanding and frequently frustrating; his first attempt at carving a scroll was so lopsided that Mrs. Kral hung it on the wall as a warning to future apprentices. But by spring, he had completed his first instrument under her supervision. When a professional violinist from the city orchestra tested it in the workshop, she played for several minutes in silence, then asked who had made it.",
+				"In the end, Valentin chose a path neither he nor his parents had initially considered. He enrolled at the university the following autumn, transferring into a program that combined engineering with acoustics, and he continued working at Mrs. Kral's bench on weekends and throughout every summer. His father attended the concert at which the orchestra violinist performed on Valentin's instrument. Afterward, he did not say very much. But the next time Valentin visited home, he noticed that a photograph of the violin now hung above the television, beside the framed acceptance letter."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "How did Valentin first meet Mrs. Kral?",
+					"correct": "He brought her a cracked secondhand violin to repair.",
+					"wrong": [
+						"She visited his school to give a demonstration.",
+						"His father hired her to fix their apartment.",
+						"He answered her advertisement for an apprentice."
+					],
+					"explanation": "Two years earlier, a cracked secondhand violin had led him to her workshop, where she fixed it while he watched.",
+					"evidence": [
+						"a cracked secondhand violin had led him to the workshop"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mrs. Kral insist that Valentin begin full-time work soon?",
+					"correct": "She was old and had little time left to teach him.",
+					"wrong": [
+						"She needed help paying her rent.",
+						"The orchestra had ordered many violins.",
+						"She was planning to close the shop next month."
+					],
+					"explanation": "She said the craft could only be learned beside a master over years, and she did not have many years remaining.",
+					"evidence": [
+						"she did not have many years remaining"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why were his father's objections bewildered rather than angry?",
+					"correct": "He could not understand giving up the future he had sacrificed for.",
+					"wrong": [
+						"He did not know what a violin maker was.",
+						"He had always wanted Valentin to play music.",
+						"He was angry at Mrs. Kral, not his son."
+					],
+					"explanation": "After years of night shifts to secure Valentin's opportunities, he could not understand trading them for an uncertain trade.",
+					"evidence": [
+						"the years of night shifts"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What compromise did Valentin's mother propose?",
+					"correct": "Defer university for one year and then decide.",
+					"wrong": [
+						"Study violin making at the university instead.",
+						"Work for Mrs. Kral only during summers.",
+						"Move to Romania to learn from relatives."
+					],
+					"explanation": "She suggested he defer enrollment for one year, work with Mrs. Kral, and decide afterward.",
+					"evidence": [
+						"He could spend that year with Mrs. Kral"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the story mostly about?",
+					"correct": "Finding a path that honors both a calling and a family's hopes",
+					"wrong": [
+						"Choosing money over a meaningful career",
+						"Learning to play the violin in an orchestra",
+						"Leaving home to study in another country"
+					],
+					"explanation": "Valentin combines university with violin making, and his father comes to value both, shown by the photograph beside the letter.",
+					"evidence": [
+						"a photograph of the violin now hung above the television, beside the framed acceptance letter"
+					]
+				}
+			]
+		},
+		{
+			"id": "ward-at-etaples",
+			"title": "The Ward at Étaples",
+			"paragraphs": [
+				"In the autumn of 1918, Henrike Laird was nineteen years old and had been working for seven months as a volunteer nurse at a British military hospital near the town of Étaples, on the northern coast of France. She had joined the Voluntary Aid Detachment against the wishes of her parents, who considered nursing unsuitable for a young woman of her background, and she had arrived in France with a trunk full of impractical clothing and an idealistic conviction that she would be useful. The clothing had been discarded within a week. The conviction had been tested daily ever since.",
+				"Her work was relentless and overwhelmingly unglamorous. She changed dressings, emptied basins, rolled bandages, scrubbed floors with carbolic acid, composed letters for men who could no longer hold a pen, and sat beside patients through the interminable nights when the professionally trained nurses were overwhelmed. The war had entered its final, exhausting phase. Convoys of wounded soldiers arrived at all hours, and the hospital's canvas tents and wooden huts extended across the sandy hillside in long, regimented rows that seemed, to Henrike, to multiply every week.",
+				"In October, a new danger arrived that the war had not prepared anyone to fight. A virulent strain of influenza, which would later kill tens of millions of people around the world, swept through the camps. Unlike ordinary influenza, which was most dangerous to the very young and very old, this strain struck down healthy young men with terrifying speed. A soldier who complained of a headache at breakfast could be gravely ill by evening, his lungs filling with fluid, his face turning a distinctive dusky blue that the nurses learned to dread.",
+				"Henrike was assigned to one of the influenza wards, a long wooden hut in which patients were separated from one another by sheets suspended on wire. No available medicine could cure the disease; the nurses could only keep patients warm, give them fluids, open windows for fresh air, and watch. Among her patients was a quiet Canadian private named Aurèle Gagnon, a farmer's son from rural Quebec who spoke English haltingly and asked her each morning, with exaggerated politeness, whether the war was finished yet.",
+				"For several days, Aurèle appeared to be recovering. He asked Henrike to help him compose a letter to his mother, dictating in French while she transcribed as accurately as her schoolgirl vocabulary permitted, and he laughed affectionately at her spelling. He described his family's farm and the maple trees that his father tapped every spring. Then, on the fifth night, his condition deteriorated abruptly. Henrike remained beside him until morning, holding his hand and speaking to him quietly, although she was no longer certain that he could hear her. He died shortly after dawn.",
+				"She had witnessed many deaths by then, but this one affected her more profoundly than she could explain. That afternoon, she discovered the letter he had dictated, still unsent, in the drawer beside his bed. She added several lines of her own, in careful, imperfect French, assuring his mother that her son had spoken about the farm with tremendous affection, that he had not been alone, and that he had been brave. She posted it with the next delivery of mail.",
+				"Two weeks later, on November 11, the armistice was signed and the artillery along the front finally fell silent. The hospital marked the occasion with a subdued gathering that Henrike attended only briefly. In the spring of 1919, she returned to England, qualified as a professional nurse, and worked in hospitals for the following forty years. Among her belongings, after her death, her granddaughter discovered a letter postmarked from a village in Quebec, written in French, expressing gratitude to an unknown English nurse for her kindness. It had been preserved in its original envelope, its edges softened by decades of handling."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What made this influenza strain different from ordinary influenza?",
+					"correct": "It struck down healthy young men very quickly.",
+					"wrong": [
+						"It only affected people who were already wounded.",
+						"It could be cured with medicine the nurses had.",
+						"It was mild and passed within a day."
+					],
+					"explanation": "Unlike ordinary influenza, this strain struck down healthy young men with terrifying speed.",
+					"evidence": [
+						"this strain struck down healthy young men with terrifying speed"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What could the nurses do for influenza patients?",
+					"correct": "Keep them warm, give fluids, and watch over them",
+					"wrong": [
+						"Give them a vaccine that cured them",
+						"Send them home to recover",
+						"Operate on their lungs"
+					],
+					"explanation": "There were no cures; nurses could only keep patients warm, give fluids, open windows, and watch.",
+					"evidence": [
+						"The nurses could only keep patients warm, give them fluids, open windows for fresh air, and watch"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Aurèle ask each morning whether the war was finished?",
+					"correct": "He was longing to go home.",
+					"wrong": [
+						"He did not understand any English at all.",
+						"He wanted to return to the fighting.",
+						"He was testing whether Henrike was honest."
+					],
+					"explanation": "Far from his farm and family, his daily question shows his hope that the war would end so he could return.",
+					"evidence": [
+						"asked her each morning, with exaggerated politeness, whether the war was finished yet"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Henrike add her own lines to Aurèle's letter?",
+					"correct": "She wanted to comfort his mother about his last days.",
+					"wrong": [
+						"She needed to correct his spelling mistakes.",
+						"The hospital required nurses to sign letters.",
+						"She hoped his mother would send her a reward."
+					],
+					"explanation": "She told his mother that he spoke lovingly of home, was not alone, and was brave, to ease her grief.",
+					"evidence": [
+						"that he had not been alone, and that he had been brave"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does the letter found by her granddaughter show?",
+					"correct": "Henrike's small act of kindness mattered deeply to his family.",
+					"wrong": [
+						"Aurèle had survived the influenza after all.",
+						"Henrike had never really posted the letter.",
+						"Aurèle's family blamed the nurses for his death."
+					],
+					"explanation": "His family wrote to thank her, and she kept the letter for the rest of her life, showing the act's lasting meaning.",
+					"evidence": [
+						"expressing gratitude to an unknown English nurse for her kindness"
+					]
+				}
+			]
+		},
+		{
+			"id": "below-the-summit",
+			"title": "Below the Summit",
+			"paragraphs": [
+				"Ruairi had been preparing for the climb for three years, ever since a documentary about the high mountains of the Andes had seized his imagination and refused to release it. At seventeen, he was attempting to become the youngest person from his country to reach the summit of Aconcagua, the tallest mountain outside Asia, a peak of nearly seven thousand meters in western Argentina. He had trained obsessively, running hills with a weighted pack and sleeping in an altitude tent, and he had raised money for the expedition through a series of increasingly elaborate fundraising events. A regional newspaper had published an article about his attempt. His school had hung a banner in the gymnasium.",
+				"He was climbing with his uncle, Fergal, an experienced mountaineer who had reached Aconcagua's summit twice before and who regarded the mountain with a respect bordering on suspicion. Fergal had warned Ruairi repeatedly that the mountain's relatively gentle slopes were deceptive. Although its standard route required little technical climbing, the altitude, the brutal cold, and the sudden, violent winds known locally as the viento blanco claimed lives almost every season, often among climbers who had underestimated it.",
+				"On summit day, they left the high camp before dawn, moving slowly up a long, frozen slope in the beam of their headlamps. The air contained less than half the oxygen available at sea level, and every step required several deliberate breaths. By midmorning, they had reached the base of the Canaleta, a steep, rock-strewn gully that represented the final obstacle before the summit ridge. Ruairi was exhausted but exhilarated. They were well ahead of their schedule, the weather was clear, and the summit was perhaps two hours above them.",
+				"That was when they encountered the stranger. He was sitting alone on a rock beside the trail, a climber in his forties wearing a bright orange jacket, and at first Ruairi assumed he was simply resting. But when Fergal spoke to him, the man responded with slurred, confused sentences, struggled to remember his own name, and insisted that he needed to continue upward to meet his companions, who, as far as anyone could see, were nowhere nearby. Fergal recognized the symptoms immediately: high-altitude cerebral edema, a dangerous swelling of the brain that could become fatal within hours unless the victim descended at once.",
+				"There were no rescue teams nearby, and the other climbers on the slope were either far above or far below. Fergal explained the situation to Ruairi with brutal clarity. If they continued to the summit, the man would almost certainly attempt to follow them and might not survive. If they escorted him down, Ruairi's summit attempt would be over, since they would not have enough time or strength to return before the afternoon winds arrived. Fergal said the decision belonged to Ruairi, because the climb was his.",
+				"Ruairi looked up at the gully, at the summit ridge glittering in the sunlight, at the culmination of three years of work, and then back at the stranger, who was attempting to stand and falling back onto the rock. The decision, when he made it, felt less like a choice than like a recognition of something already obvious. They roped the man between them and spent the next five hours guiding him down to the high camp, where a medical team was able to treat him with oxygen. By evening, he had recovered enough to speak coherently and to cry when he understood what they had given up.",
+				"Ruairi did not reach the summit that year. The newspaper published a second article, shorter than the first. Some people at school seemed disappointed, as though he had failed. But the stranger, a schoolteacher from Chile, wrote to him months later, enclosing a photograph of his two young daughters. Ruairi pinned it above his desk, beside a picture of the summit he had not reached. When people asked him about the expedition, he found that he talked about the photograph far more often than about the mountain."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What was Ruairi trying to achieve on Aconcagua?",
+					"correct": "To become the youngest from his country to reach the summit",
+					"wrong": [
+						"To find a new route up the mountain",
+						"To rescue climbers lost on the peak",
+						"To film a documentary about the Andes"
+					],
+					"explanation": "At seventeen, he was attempting to become the youngest person from his country to reach the summit.",
+					"evidence": [
+						"to become the youngest person from his country to reach the summit of Aconcagua"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Fergal regard the mountain with suspicion?",
+					"correct": "Its gentle slopes hid deadly dangers.",
+					"wrong": [
+						"He had been injured there before.",
+						"He did not believe the summit's height.",
+						"He thought it was too easy to climb."
+					],
+					"explanation": "Fergal warned that the gentle slopes were deceptive, since altitude, cold and winds claimed lives each season.",
+					"evidence": [
+						"the mountain's relatively gentle slopes were deceptive"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What condition did Fergal recognize in the stranger?",
+					"correct": "High-altitude cerebral edema",
+					"wrong": [
+						"A broken leg from a fall",
+						"Frostbite in his fingers",
+						"Simple tiredness from climbing"
+					],
+					"explanation": "Fergal recognized the symptoms of high-altitude cerebral edema, a dangerous swelling of the brain.",
+					"evidence": [
+						"high-altitude cerebral edema"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Fergal say the decision belonged to Ruairi?",
+					"correct": "Ruairi had the most to lose by turning back.",
+					"wrong": [
+						"Fergal was too tired to decide.",
+						"Ruairi was the stronger climber.",
+						"The rules required the youngest to choose."
+					],
+					"explanation": "The climb and the record were Ruairi's goal, so the sacrifice was his to decide.",
+					"evidence": [
+						"because the climb was his"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what does \"culmination\" mean?",
+					"correct": "The final result of a long effort",
+					"wrong": [
+						"A dangerous part of the route",
+						"A sudden change in the weather",
+						"The beginning of a journey"
+					],
+					"explanation": "The summit represented the culmination, or high point and end result, of three years of work.",
+					"evidence": [
+						"the culmination of three years of work"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-provenance",
+			"title": "The Provenance",
+			"paragraphs": [
+				"Oriane's summer internship at the city's museum of art and antiquities was supposed to be an exercise in organization. Her supervisor, a soft-spoken curator named Dr. Mbatha, assigned her to digitize the paper files associated with the museum's collection of West African bronzes, transferring decades of handwritten notes, correspondence, and purchase records into a searchable database. The work was meticulous and frequently tedious, but Oriane, who hoped to study history in college, found herself absorbed by the faded letters and the stories they implied.",
+				"The museum's most celebrated object was a bronze plaque depicting a king flanked by attendants, cast with extraordinary detail centuries earlier in the Kingdom of Benin, in what is now southern Nigeria. Visitors photographed it constantly, and it appeared on the cover of the museum's guidebook. According to the label beside it, the plaque had been \"acquired in 1923 from a private collection in London.\" Oriane had walked past it dozens of times without questioning that sentence.",
+				"Then, in a folder labeled with the plaque's catalog number, she found a letter from the London dealer who had sold it. The dealer described the object's history with a candor that startled her. The plaque, he wrote, had been taken from the royal palace of Benin City in 1897, when a British military expedition attacked and burned the city, exiled its king, and seized thousands of bronze and ivory treasures. Many had been auctioned to pay the expedition's expenses. The dealer seemed to regard this history as a selling point, a guarantee of authenticity.",
+				"Oriane read the letter three times. She knew, vaguely, that many museums contained objects acquired during colonial conquests, but encountering the evidence directly, in a dealer's businesslike handwriting, felt entirely different. The plaque was not simply an artifact that had traveled from one collection to another. It had been seized by force, from a specific palace, during a specific act of violence, and the museum's label had been written in a way that concealed this.",
+				"She brought the letter to Dr. Mbatha, uncertain how she would react. The curator read it slowly, then closed her eyes for a moment. She told Oriane that the museum's leadership had suspected the plaque's origins for years, but that the file had never been examined carefully, and that nobody had wanted to confront what a thorough examination might reveal. She thanked Oriane, and then said something that Oriane remembered for a long time: that the purpose of research was not to protect institutions from uncomfortable truths, but to make those truths impossible to ignore.",
+				"Over the following months, the museum convened a committee to examine the plaque's provenance, the documented history of its ownership. Several other objects in the collection were also reviewed. Some board members argued that returning the plaque would set a dangerous precedent and deprive visitors of an important work. Others argued that the museum could hardly claim to honor the culture that created the plaque while retaining something taken from it by force. The debate was public, emotional, and occasionally bitter.",
+				"Eighteen months after Oriane found the letter, the museum announced that it would return the plaque to Nigeria, where it would be displayed in a museum in Benin City. Oriane, by then in her first year of college, was invited to the ceremony. A representative of the royal court spoke about objects that had been absent for more than a century and about families who had grown up knowing their ancestors' work only from photographs. Afterward, Dr. Mbatha introduced Oriane to him as the person who had read the file. He shook her hand and told her that the past is never as silent as people hope."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did the London dealer's letter reveal about the plaque?",
+					"correct": "It was seized from Benin City's royal palace in 1897.",
+					"wrong": [
+						"It was made in London as a copy.",
+						"It was a gift from the king of Benin.",
+						"It had been found buried in a field."
+					],
+					"explanation": "The dealer wrote that it had been taken from the royal palace of Benin City in 1897 during a British attack.",
+					"evidence": [
+						"had been taken from the royal palace of Benin City in 1897"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the dealer treat the plaque's history as a selling point?",
+					"correct": "It proved the plaque was genuine.",
+					"wrong": [
+						"He wanted buyers to feel guilty.",
+						"He planned to return it to Nigeria.",
+						"He thought it lowered the price."
+					],
+					"explanation": "The passage says the dealer regarded the history as a guarantee of authenticity.",
+					"evidence": [
+						"a guarantee of authenticity"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How was the museum's label misleading?",
+					"correct": "It hid that the plaque had been taken by force.",
+					"wrong": [
+						"It listed the wrong country of origin.",
+						"It said the plaque was made of ivory.",
+						"It gave the wrong date of the plaque's creation."
+					],
+					"explanation": "\"Acquired in 1923 from a private collection\" left out the violent seizure in 1897.",
+					"evidence": [
+						"the museum's label had been written in a way that concealed this"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the passage, what does \"provenance\" mean?",
+					"correct": "The documented history of who owned an object",
+					"wrong": [
+						"The price paid for an object",
+						"The material an object is made from",
+						"The room where an object is displayed"
+					],
+					"explanation": "The passage defines provenance as the documented history of its ownership.",
+					"evidence": [
+						"the documented history of its ownership"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Dr. Mbatha say the purpose of research was?",
+					"correct": "To make uncomfortable truths impossible to ignore",
+					"wrong": [
+						"To protect the museum's reputation",
+						"To find more objects to buy",
+						"To decide which objects to display"
+					],
+					"explanation": "She said research should not protect institutions from uncomfortable truths but make them impossible to ignore.",
+					"evidence": [
+						"to make those truths impossible to ignore"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-basement-school",
+			"title": "The Basement School",
+			"paragraphs": [
+				"In the spring of 1993, Amra Hadžić was sixteen years old and had not attended a normal day of school in almost a year. Her city, Sarajevo, had been under siege since the previous April. Forces positioned in the mountains surrounding the city had cut off its roads, its electricity, and much of its water, and they shelled its streets and fired on its residents from the hills. Crossing an open intersection had become a calculated risk. The school building Amra had attended since childhood stood empty, its windows shattered, judged too dangerous to use.",
+				"Daily life had contracted to a series of improvised necessities. Amra's family hauled water in plastic containers from a brewery across the neighborhood, waiting in lines that the residents knew might become targets. They cooked on a small stove fueled by scraps of wood, old shoes, and eventually books. They grew tomatoes and beans in window boxes. In the evenings, without electricity, they sat together in the dark and talked, because there was little else to do.",
+				"What Amra missed most, unexpectedly, was school. She had never considered herself particularly studious, but she found that she missed the structure of classes, the arguments with her friends, and even the irritation of homework. Above all, she missed the feeling of preparing for a future, which had been replaced by the exhausting work of surviving the present.",
+				"In March, a retired mathematics teacher named Professor Selimović, who lived in the apartment below hers, organized a school in the building's basement. The basement was cold and damp, but it was the safest room in the building, protected from shellfire by several floors of concrete above. Professor Selimović recruited other residents to teach: an engineer taught physics, a librarian taught literature, and a young doctor who worked at the hospital taught biology on her rare free afternoons. About twenty students from the surrounding buildings attended, ranging in age from eight to eighteen.",
+				"There were almost no supplies. The students wrote on the backs of old calendars and used candles for light when the basement grew dark. Textbooks were shared and passed from hand to hand until their pages fell loose. When the shelling intensified, classes continued anyway, sometimes punctuated by explosions that made the walls tremble and dust drift from the ceiling. Professor Selimović insisted that they keep working through the noise, not because he was indifferent to the danger, but because, he said, every equation they solved was a small declaration that the future still existed.",
+				"Amra had never enjoyed mathematics, but in the basement she discovered an unexpected affinity for it. Its certainty consoled her. In a world where nothing could be predicted, where a walk to collect water might end in catastrophe, a proof remained true regardless of what happened outside. She spent hours working through problems by candlelight, and by summer she was helping the younger students with their arithmetic.",
+				"The siege of Sarajevo lasted nearly four years, until February 1996, making it one of the longest sieges of a capital city in modern history. Thousands of the city's residents were killed, among them several of Amra's neighbors. The basement school continued, in one form or another, for most of that time. Amra eventually completed her secondary education there, and after the war she studied mathematics at the university and became a teacher herself. On the first day of every school year, she tells her students about the basement, the calendars, and the candles. She tells them that learning is never merely preparation for the future. Sometimes, it is a way of insisting that there will be one."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why was the basement chosen for the school?",
+					"correct": "It was the safest room, protected by floors above.",
+					"wrong": [
+						"It was the warmest room in the building.",
+						"It had the only working electricity.",
+						"It was closest to the brewery's water."
+					],
+					"explanation": "The basement was cold and damp but the safest room, protected from shellfire by floors of concrete above.",
+					"evidence": [
+						"it was the safest room in the building"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Amra miss school more than she expected?",
+					"correct": "It gave her a sense of a future beyond surviving.",
+					"wrong": [
+						"She had always loved homework.",
+						"Her friends had all left the city.",
+						"She wanted to see her old teachers."
+					],
+					"explanation": "Above all, she missed preparing for a future, which survival had replaced.",
+					"evidence": [
+						"the feeling of preparing for a future"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did the students write on?",
+					"correct": "The backs of old calendars",
+					"wrong": [
+						"Blackboards saved from the school",
+						"Notebooks sent from abroad",
+						"Pieces of wood from the stove"
+					],
+					"explanation": "With almost no supplies, the students wrote on the backs of old calendars.",
+					"evidence": [
+						"The students wrote on the backs of old calendars"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did mathematics comfort Amra during the siege?",
+					"correct": "Its certainty stood against a world she could not predict.",
+					"wrong": [
+						"It was the easiest subject to learn.",
+						"It helped her calculate where shells would land.",
+						"Professor Selimović graded it generously."
+					],
+					"explanation": "A proof stayed true no matter what happened outside, unlike the dangerous, unpredictable city.",
+					"evidence": [
+						"a proof remained true regardless of what happened outside"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does Amra tell her students about learning?",
+					"correct": "It can be a way of insisting that there will be a future.",
+					"wrong": [
+						"It should wait until times are peaceful.",
+						"It matters only for passing exams.",
+						"It is easiest in a basement with candles."
+					],
+					"explanation": "She tells them learning is sometimes a way of insisting there will be a future, as it was in the siege.",
+					"evidence": [
+						"it is a way of insisting that there will be one"
+					]
+				}
+			]
+		},
+		{
+			"id": "second-shift",
+			"title": "Second Shift",
+			"paragraphs": [
+				"For twenty-six years, Leopold's father had operated a stamping press at the Hartwell Automotive plant on the edge of town, shaping sheets of steel into door panels for pickup trucks. The work was loud, repetitive, and physically punishing, and his father rarely spoke about it with enthusiasm. Yet it had paid for the family's modest brick house, for Leopold's braces, for his older sister's community college tuition, and for a reliable sense that tomorrow would resemble today. So when the company announced, in the autumn of Leopold's junior year, that it was installing automated robotic lines and eliminating more than four hundred positions, the news landed in their kitchen like a physical blow.",
+				"His father was fifty-three. He had begun working at the plant two weeks after graduating from high school, and he possessed skills that had been valuable for decades but that the new machinery rendered largely unnecessary. In the weeks after the announcement, Leopold watched him change in ways that frightened him. His father, who had always risen before dawn, began sleeping late. He stopped attending his bowling league. He spent long afternoons staring at the television without appearing to watch it, and when Leopold's mother suggested he look at job listings, he responded with an irritability that was entirely unlike him.",
+				"The company offered displaced workers a retraining program at the regional technical college, funded partly by a state grant, in fields such as industrial maintenance and robotics technology. Ironically, some of the most promising positions involved maintaining the very machines that had replaced them. Leopold's father initially dismissed the idea with contempt. He said he was too old to sit in a classroom, that he had never been good at school, and that he would not humiliate himself by competing with students young enough to be his children.",
+				"Leopold understood the objections better than he wanted to admit. He also suspected, though he could not prove it, that his father's resistance stemmed less from practical concerns than from fear: fear of failing publicly, of discovering that his decades of expertise counted for nothing, of becoming a beginner again at an age when he had expected to be respected for what he knew. Leopold, who was struggling with his own chemistry course that semester, recognized the feeling.",
+				"One evening, he asked his father for help with a chemistry problem he genuinely could not solve. His father protested that he knew nothing about chemistry. But Leopold persisted, and together they worked through the problem slowly, his father asking questions, sketching diagrams on the back of an envelope, and eventually identifying the error in Leopold's reasoning through sheer stubborn logic. Afterward, his father sat quietly for a moment. Then he asked, almost casually, whether Leopold thought the robotics program would involve much mathematics.",
+				"He enrolled the following month. The first semester was genuinely difficult. He struggled with the computer programming component and stayed up late at the kitchen table, muttering at a borrowed laptop, while Leopold did his own homework across from him. They began helping each other: Leopold explaining the logic of code, his father explaining the physical intuitions that came from a lifetime of working with heavy machinery. His father discovered that his years on the factory floor gave him an understanding of how mechanical systems actually failed that his younger classmates lacked entirely.",
+				"Eighteen months later, his father was hired as a maintenance technician at a medical device manufacturer in a neighboring town, at a salary slightly lower than his old wage. The work was quieter, cleaner, and, he admitted, more interesting. On his first day, Leopold drove him to the plant and watched him walk through the entrance carrying a new toolbox. He realized that he had learned something from his father's experience that no class could have taught him: that the willingness to become a beginner again is not a humiliation, but one of the most difficult forms of courage."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why were more than four hundred positions eliminated at the plant?",
+					"correct": "The company installed automated robotic lines.",
+					"wrong": [
+						"The plant was moving to another state.",
+						"The trucks stopped selling entirely.",
+						"The workers went on a long strike."
+					],
+					"explanation": "The company announced it was installing automated robotic lines and eliminating more than four hundred positions.",
+					"evidence": [
+						"installing automated robotic lines and eliminating more than four hundred positions"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Leopold suspect fear lay behind his father's resistance?",
+					"correct": "His father dreaded failing as a beginner after years of expertise.",
+					"wrong": [
+						"His father had always been afraid of computers.",
+						"His father did not want to leave the town.",
+						"His father was afraid of Leopold's teachers."
+					],
+					"explanation": "Leopold sensed his father feared failing publicly and becoming a beginner when he expected respect for what he knew.",
+					"evidence": [
+						"of becoming a beginner again at an age when he had expected to be respected"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Leopold ask his father for help with chemistry?",
+					"correct": "To remind his father he could still learn and reason.",
+					"wrong": [
+						"Because his father had studied chemistry.",
+						"Because his teacher required a parent's help.",
+						"To keep his father away from the television."
+					],
+					"explanation": "Working through the problem showed his father his stubborn logic still worked, which led him to ask about the program.",
+					"evidence": [
+						"eventually identifying the error in Leopold's reasoning through sheer stubborn logic"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What advantage did his father's factory experience give him?",
+					"correct": "He understood how mechanical systems actually failed.",
+					"wrong": [
+						"He could program computers faster than others.",
+						"He already knew the instructors personally.",
+						"He had used robots at the old plant for years."
+					],
+					"explanation": "His years on the factory floor gave him an understanding of how mechanical systems failed that younger classmates lacked.",
+					"evidence": [
+						"an understanding of how mechanical systems actually failed"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does Leopold learn from his father's experience?",
+					"correct": "Becoming a beginner again takes real courage.",
+					"wrong": [
+						"Robots will eventually replace all workers.",
+						"Factory work is better than office work.",
+						"Learning should stop after high school."
+					],
+					"explanation": "He realizes the willingness to become a beginner again is one of the most difficult forms of courage.",
+					"evidence": [
+						"the willingness to become a beginner again is not a humiliation"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-unsent-letters",
+			"title": "The Unsent Letters",
+			"paragraphs": [
+				"Anneliese was nine when her father left, and she remembered remarkably little about the day itself: a suitcase standing beside the door, her mother's unusually subdued voice, the peculiar formality of the goodbye, and a promise that he would telephone every Sunday. For the first year, he did. Then the calls became irregular, then infrequent, and by the time Anneliese was twelve they had ceased almost entirely. He had remarried, relocated to another state, and fathered a son. Her mother never spoke disparagingly of him, which in some ways made his absence considerably harder to comprehend.",
+				"When she was thirteen, a school counselor suggested that Anneliese write letters to her father that she did not intend to send, as a way of organizing feelings she could not express aloud. She was skeptical, but she tried it, and discovered that she had a great deal to say. Over the next four years, she wrote dozens of letters, filling three notebooks. Some were furious. Some described ordinary events, a science fair, a broken wrist, a friendship that had ended, as though she were simply informing him. A few, written late at night, asked questions she could not imagine asking anyone: whether he ever thought about her, whether he regretted leaving, whether she had done something to make him go.",
+				"In the spring of her senior year, a letter arrived from her father, the first genuine letter he had ever written to her. He explained that he had been contemplating her graduation, that he recognized he had failed her in ways he could never undo, and that he would understand completely if she never wished to see him. However, he would be visiting her city for professional reasons in May, and if she were willing, he would very much like to meet her for coffee. He enclosed his telephone number. Significantly, he did not ask for forgiveness.",
+				"Anneliese read the letter perhaps twenty times over the following week. Her feelings refused to settle into any single shape. Part of her wanted to tear it up, to deny him the satisfaction of a reunion he had done nothing to deserve. Part of her was desperate to see him, to ask the questions in her notebooks face to face. And part of her, the part that frightened her most, was afraid that meeting him would be disappointing, that the father she had argued with in her letters for years would turn out to be an ordinary, diminished man who could not possibly bear the weight of everything she had imagined.",
+				"She showed the letter to her mother, expecting either encouragement or warning. Instead, her mother said only that it was Anneliese's decision, that either choice would be legitimate, and that whatever she decided, she did not owe her father anything. Then she added something Anneliese had not expected: that she had sometimes wondered whether her own silence about him had made his absence feel even larger. She apologized for that.",
+				"Anneliese ultimately decided to meet him. She selected a café near her school, arrived deliberately early, and sat with one of her notebooks concealed in her bag, though she had no intention whatsoever of showing it to him. When he entered, she recognized him instantly and was startled by how much older and more uncertain he appeared. The conversation was awkward and halting; he asked careful, formal questions about her plans for college, and she answered with scrupulous politeness. Neither of them acknowledged the intervening years until, near the end, he said quietly that he had no excuse, only reasons that seemed smaller every year.",
+				"She did not forgive him that afternoon, and she was uncertain whether she ever would. But on the walk home, she recognized that something fundamental had shifted. The father in her notebooks had been enormous, an imaginary figure who controlled her sense of her own worth; the man in the café was simply a person who had made a profound mistake and was living, visibly, with its consequences. That night, she opened her notebook and composed one final letter, considerably shorter than the others. Then she closed it and placed all three notebooks on a high shelf, where she could retrieve them if she ever needed to, but where they no longer sat on her desk."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did a counselor suggest Anneliese write unsent letters?",
+					"correct": "To organize feelings she could not express aloud",
+					"wrong": [
+						"To practice her handwriting for school",
+						"To send to her father on his birthday",
+						"To prepare for a writing contest"
+					],
+					"explanation": "The counselor suggested it as a way of organizing feelings she could not express aloud.",
+					"evidence": [
+						"as a way of organizing feelings she could not express aloud"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did her mother's silence about her father make his absence harder?",
+					"correct": "It left her with no explanation for why he had gone.",
+					"wrong": [
+						"Her mother blamed Anneliese for it.",
+						"Her mother refused to let her see him.",
+						"Her mother had moved them to a new state."
+					],
+					"explanation": "Her mother never spoke badly of him, and later wonders whether her silence made his absence feel larger.",
+					"evidence": [
+						"whether her own silence about him had made his absence feel even larger"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Anneliese fear most about meeting her father?",
+					"correct": "That he would be ordinary and fail to match what she imagined.",
+					"wrong": [
+						"That he would bring his new family along.",
+						"That he would not recognize her.",
+						"That her mother would be angry with her."
+					],
+					"explanation": "She feared he would turn out to be an ordinary, diminished man who could not bear the weight of her imagined father.",
+					"evidence": [
+						"would turn out to be an ordinary, diminished man"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did her father say about the years in between?",
+					"correct": "He had no excuse, only reasons that seemed smaller each year.",
+					"wrong": [
+						"He had been too busy to call her.",
+						"Her mother had kept them apart.",
+						"He had written many letters she never received."
+					],
+					"explanation": "Near the end, he said he had no excuse, only reasons that seemed smaller every year.",
+					"evidence": [
+						"he had no excuse, only reasons that seemed smaller every year"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What does moving the notebooks to a high shelf suggest?",
+					"correct": "Her father no longer dominated her sense of herself.",
+					"wrong": [
+						"She had decided to throw the notebooks away.",
+						"She wanted to hide them from her mother.",
+						"She planned to give them to her father."
+					],
+					"explanation": "After seeing him as an ordinary person, she kept the notebooks within reach but no longer in front of her.",
+					"evidence": [
+						"where they no longer sat on her desk"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-hearing",
+			"title": "The Hearing",
+			"paragraphs": [
+				"Aurelio's mother was an immigration attorney, and for most of his life her work had been an abstraction to him: late nights, phone calls in Spanish behind a closed door, occasional exhausted remarks at dinner about judges and deadlines. So when she asked whether he would like to observe an asylum hearing during his school's spring break, as part of a career exploration assignment, he agreed mostly because it seemed less tedious than the alternatives. He did not expect it to change the way he understood the word justice.",
+				"The client was a sixteen-year-old named Josué, who had arrived in the United States alone eight months earlier from Honduras. Aurelio's mother had explained the basic situation in the car. Josué was seeking asylum, a legal protection for people who face persecution in their home countries on account of their race, religion, nationality, political opinion, or membership in a particular social group. His case rested on threats from a criminal gang that had killed his older brother and then demanded that Josué join them or face the same fate.",
+				"The courtroom was surprisingly small and plain: a judge at an elevated desk, a government attorney at one table, Aurelio's mother and Josué at the other, an interpreter seated between them, and a handful of chairs for observers. There was no jury. Aurelio had imagined something dramatic, but the proceedings were methodical and procedural, conducted in a tone of weary politeness. What made them overwhelming was the content.",
+				"Josué testified for nearly two hours through the interpreter. He described the gang's demands, the threats painted on his family's wall, the night his brother did not come home, and the long journey north, much of it on foot and atop freight trains. He spoke quietly and precisely, sometimes pausing for long moments. The government attorney cross-examined him carefully, probing small inconsistencies in dates and details: whether the threat had come in March or April, whether he had told a border agent the same story. Aurelio felt a surge of indignation at the questions, which seemed almost cruel.",
+				"During a recess, he said as much to his mother. Her response surprised him. She explained that the government attorney was not acting cruelly, but doing her job, and that the questions were legitimate. The law required that claims be tested, because some people did fabricate stories, and because a decision granting asylum carried serious consequences. The difficulty, she said, was that genuine trauma often produced exactly the kinds of inconsistencies that cross-examination exposed. Frightened people misremembered dates. Children who had fled violence sometimes told their stories differently to different officials, because they had been too afraid to tell the whole truth the first time.",
+				"The distinction troubled Aurelio. He had arrived expecting a simple contest between right and wrong. Instead, he was watching a system attempting, imperfectly, to determine the truth about events that had happened thousands of miles away, with limited evidence, through translation, while a young person's life depended on the outcome. His mother called it the most difficult kind of fairness: fairness under uncertainty.",
+				"The judge did not rule that day. Decisions often took weeks. Six weeks later, Aurelio's mother came home and told him that Josué had been granted asylum. The judge had found his testimony credible, citing the consistency of its central elements despite minor discrepancies in detail, and supporting documents about the gang's activity in his town. Aurelio was relieved, and then, a moment later, uneasy. He asked his mother how many cases like Josué's were denied. She told him the answer, and he was quiet for a long time. That fall, he began volunteering at a legal clinic, translating documents on Saturday mornings."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What is asylum, as the story defines it?",
+					"correct": "Protection for people persecuted in their home countries",
+					"wrong": [
+						"Permission to work in another country",
+						"A program for students studying abroad",
+						"A reward for people who report crimes"
+					],
+					"explanation": "Asylum is a legal protection for people who face persecution in their home countries for certain reasons.",
+					"evidence": [
+						"a legal protection for people who face persecution in their home countries"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Aurelio find the cross-examination almost cruel?",
+					"correct": "It questioned small details of a frightening story.",
+					"wrong": [
+						"The government attorney shouted at Josué.",
+						"The judge refused to let Josué speak.",
+						"The interpreter translated it incorrectly."
+					],
+					"explanation": "The attorney probed small inconsistencies in dates while Josué described terrible events, which seemed harsh to Aurelio.",
+					"evidence": [
+						"probing small inconsistencies in dates and details"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why, according to his mother, might genuine victims give inconsistent accounts?",
+					"correct": "Trauma and fear affect how people remember and tell events.",
+					"wrong": [
+						"They are usually told to lie by others.",
+						"They forget the language they spoke at home.",
+						"They want to make their stories more exciting."
+					],
+					"explanation": "She explained that genuine trauma often produces inconsistencies: frightened people misremember dates.",
+					"evidence": [
+						"genuine trauma often produced exactly the kinds of inconsistencies that cross-examination exposed"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the story, what does \"credible\" mean, describing the testimony?",
+					"correct": "Believable and trustworthy",
+					"wrong": [
+						"Long and detailed",
+						"Emotional and moving",
+						"Written down in advance"
+					],
+					"explanation": "The judge found Josué's testimony credible, meaning believable, because its central elements were consistent.",
+					"evidence": [
+						"The judge had found his testimony credible"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Aurelio feel uneasy after hearing Josué won?",
+					"correct": "He realized many similar cases were denied.",
+					"wrong": [
+						"He thought Josué had lied after all.",
+						"He did not like the judge's decision.",
+						"He wanted to become a judge himself."
+					],
+					"explanation": "After asking how many cases like Josué's were denied, he fell silent, troubled by the answer.",
+					"evidence": [
+						"He asked his mother how many cases like Josué's were denied"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-lost-village",
+			"title": "The Lost Village",
+			"paragraphs": [
+				"Cormac's family had planned the trip to Ireland for years: two weeks in the west, ostensibly a vacation, but really, his mother admitted, a pilgrimage. Her great-great-grandparents had emigrated from County Mayo in 1848, and she had spent much of the previous winter tracing their names through parish records and passenger lists. She knew they had come from a townland called Gleann na Spideoige, near the coast. She did not know whether anything of it still existed.",
+				"On their fourth day, they drove along a narrow road that meandered between stone walls and waterlogged bog until the map on Cormac's phone indicated that they had arrived. There was nothing there: no village, no houses, no sign of any kind. There was only a sweep of coarse grass on a hillside descending toward the sea, grazed by a few indifferent sheep, and, when they examined it more carefully, the low remains of stone walls, outlining small rectangular shapes partially swallowed by moss and heather. Cormac counted the foundations of at least twenty houses.",
+				"A farmer working in a neighboring field noticed them and walked over. When Cormac's mother explained why they had come, he nodded slowly, as though he had heard such explanations before. He told them that the village had been abandoned during the Great Famine. In the late 1840s, a disease had destroyed the potato crop, on which the poorest families depended almost entirely for food. Over the following years, roughly a million people in Ireland died of starvation and disease, and more than a million others emigrated. Villages like this one, he said, simply emptied. Some families were evicted by landlords for failing to pay rent; others left because there was nothing left to stay for.",
+				"The farmer directed them to a local historian, a retired schoolteacher named Nuala Ní Bhriain, who lived in the nearest town and who had devoted decades to documenting the abandoned famine villages of the region. She welcomed them into her kitchen, which was crowded with cardboard boxes of files, and listened attentively while Cormac's mother recited the names from the passenger list. Then she produced a photocopy of a rent ledger from 1847 recording the tenants of the townland. Cormac's ancestors were listed, and beside their names, in a different hand, someone had written a single word: \"Gone.\"",
+				"Nuala explained what the records could and could not reveal. The family had evidently survived long enough to reach a port and board a ship, which meant they had been more fortunate than many of their neighbors. Perhaps someone had helped them pay the fare, or a landlord had paid it in order to rid himself of tenants who could no longer afford their rent. The ledger indicated that several neighboring families had perished that same winter, while others were listed as having entered the workhouse, an institution of last resort where conditions were notoriously brutal.",
+				"Cormac had studied the famine briefly in school, as a paragraph in a history textbook, alongside statistics he had memorized for a test and promptly forgotten. Standing in the historian's kitchen, he found the abstraction collapsing into something unbearably specific. The word \"Gone\" was written about people whose descendants included him. If they had not left, or if they had died before reaching the ship, he would not exist. The difference between his life and the empty hillside was a single decision, made by desperate people in a terrible year.",
+				"Before departing, Cormac's family returned to the hillside. His mother placed a small stone on the remains of one of the walls, although there was no possible way to determine which house had belonged to her ancestors, and Cormac photographed every foundation methodically. Back home, he wrote his history research paper about the famine villages of Mayo and mailed a copy to Nuala. She replied that she had added it to her files, so that the next person who came looking would find a little more than she had."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did the family find where the village had been?",
+					"correct": "Low remains of stone walls in the grass",
+					"wrong": [
+						"A small museum about the famine",
+						"A church with their ancestors' graves",
+						"A row of houses still lived in"
+					],
+					"explanation": "There was no village, only the low remains of stone walls outlining small houses.",
+					"evidence": [
+						"the low remains of stone walls"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why had the poorest Irish families suffered so badly in the late 1840s?",
+					"correct": "They depended on potatoes, and a disease destroyed the crop.",
+					"wrong": [
+						"A war had closed all the ports.",
+						"The sea had flooded their fields.",
+						"Landlords had banned growing potatoes."
+					],
+					"explanation": "A disease destroyed the potato crop, on which the poorest families depended almost entirely.",
+					"evidence": [
+						"a disease had destroyed the potato crop"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does the word \"Gone\" in the ledger most likely mean?",
+					"correct": "The family had left the townland.",
+					"wrong": [
+						"The family had died that winter.",
+						"The family had paid all their rent.",
+						"The family had moved to the workhouse."
+					],
+					"explanation": "The family survived to board a ship, so \"Gone\" recorded their departure rather than their deaths.",
+					"evidence": [
+						"survived long enough to reach a port and board a ship"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the famine become \"unbearably specific\" for Cormac?",
+					"correct": "He saw that his own existence depended on those events.",
+					"wrong": [
+						"He found his ancestors' graves on the hill.",
+						"Nuala showed him photographs.",
+						"He realized he had failed his history test."
+					],
+					"explanation": "The ledger named his ancestors, and he realized that if they had not left, he would not exist.",
+					"evidence": [
+						"If they had not left, or if they had died before reaching the ship, he would not exist"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "Why did Nuala add Cormac's paper to her files?",
+					"correct": "So future visitors would find more of the village's history.",
+					"wrong": [
+						"Because it won a prize at his school.",
+						"Because she wanted to correct its mistakes.",
+						"Because his mother asked her to keep it."
+					],
+					"explanation": "She wrote that she added it so the next person who came looking would find more than she had.",
+					"evidence": [
+						"so that the next person who came looking would find a little more than she had"
+					]
+				}
+			]
+		},
+		{
+			"id": "october-in-budapest",
+			"title": "October in Budapest",
+			"paragraphs": [
+				"On the afternoon of October 23, 1956, Zoltán Kertész was seventeen years old and walking home from his secondary school in Budapest when he encountered a crowd of students marching along the boulevard, singing and carrying Hungarian flags with a jagged hole cut from the center. The hole was where the emblem of the Communist government, imposed on Hungary by the Soviet Union after the Second World War, had been. Zoltán, who had grown up in a household where politics was discussed only in whispers, stood on the curb and watched with astonishment as the crowd swelled into tens of thousands.",
+				"The students demanded free elections, freedom of the press, and the withdrawal of Soviet troops from Hungary. By evening, the demonstration had transformed into something larger and far more dangerous. Crowds toppled an enormous statue of the Soviet dictator Joseph Stalin, leaving only his boots standing on the pedestal. At the state radio building, where protesters had gathered to demand that their demands be broadcast, security police opened fire. The revolution had begun.",
+				"For a few extraordinary days, it seemed possible that it might succeed. Soviet tanks withdrew from Budapest at the end of October. A new government promised reforms and announced that Hungary would leave the Warsaw Pact, the military alliance led by the Soviet Union. Political prisoners were released. Newspapers that had printed only official propaganda for a decade suddenly published arguments, poems, and demands. Zoltán's father, a quiet engineer who had kept his opinions to himself for years, began speaking openly at the dinner table, and Zoltán realized he had never truly heard his father's voice before.",
+				"The hope lasted barely a week. On November 4, Soviet forces returned in overwhelming numbers, with thousands of tanks, and attacked the city before dawn. Hungarian fighters, many of them teenagers and young workers armed with rifles and homemade gasoline bombs, resisted for days, but the outcome was never in doubt. Thousands of Hungarians were killed, and much of the city was damaged. Zoltán spent most of those days in the cellar of their apartment building with his family and neighbors, listening to the gunfire and the radio, which broadcast increasingly desperate appeals for help from the West. The help never came.",
+				"In the weeks after the uprising was crushed, the border with Austria, normally sealed, was briefly and chaotically porous. Roughly two hundred thousand Hungarians fled, most on foot, many at night, through fields and marshes. Zoltán's parents agonized over whether to join them. His father feared arrest for the opinions he had expressed so openly in October. His mother could not bear the thought of leaving her elderly parents behind. In the end, they decided that Zoltán and his younger sister would go with an uncle, and that the parents would remain.",
+				"They left on a freezing night in late November, walking for hours through flooded fields near the border with a small group of strangers, guided by a farmer who had made the journey many times that month. Zoltán carried his sister for the final kilometers. When they finally crossed a narrow canal and stepped onto Austrian soil, a volunteer handed them blankets and cups of hot tea, and his sister fell asleep almost immediately. Zoltán stayed awake, looking back toward the darkness they had crossed.",
+				"He eventually settled in Canada, studied engineering like his father, and raised a family. His parents were not permitted to visit him for more than a decade. He returned to Budapest only in 1990, after the Communist government had fallen, and walked along the same boulevard where he had seen the students marching. He told his grandchildren that freedom was not something one possessed permanently, but something people had to choose, sometimes at enormous cost, and that the hole in the center of the flag had taught him that an absence could be a kind of declaration."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did the marching students cut a hole in their flags?",
+					"correct": "To remove the emblem of the imposed Communist government",
+					"wrong": [
+						"To show they had been in a battle",
+						"To make the flags easier to carry",
+						"To signal that they wanted to leave Hungary"
+					],
+					"explanation": "The hole was where the emblem of the Communist government, imposed by the Soviet Union, had been.",
+					"evidence": [
+						"The hole was where the emblem of the Communist government"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why had Zoltán never truly heard his father's voice before?",
+					"correct": "His father had hidden his real opinions out of fear.",
+					"wrong": [
+						"His father worked far away most of the year.",
+						"His father had been ill and could not speak.",
+						"His father only spoke a different language."
+					],
+					"explanation": "His father had kept his opinions to himself for years and only spoke openly during the brief freedom.",
+					"evidence": [
+						"who had kept his opinions to himself for years"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What happened on November 4?",
+					"correct": "Soviet forces returned and attacked the city.",
+					"wrong": [
+						"Students toppled Stalin's statue.",
+						"Soviet tanks withdrew from Budapest.",
+						"Zoltán crossed into Austria."
+					],
+					"explanation": "On November 4, Soviet forces returned in overwhelming numbers and attacked before dawn.",
+					"evidence": [
+						"On November 4, Soviet forces returned in overwhelming numbers"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Zoltán's father fear arrest after the uprising?",
+					"correct": "He had spoken his opinions openly during the revolution.",
+					"wrong": [
+						"He had fought with the Soviet tanks.",
+						"He had helped people cross the border.",
+						"He worked for the state radio station."
+					],
+					"explanation": "His father feared arrest for the opinions he had expressed so openly in October.",
+					"evidence": [
+						"His father feared arrest for the opinions he had expressed so openly in October"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What lesson did Zoltán tell his grandchildren?",
+					"correct": "Freedom must be chosen, sometimes at great cost.",
+					"wrong": [
+						"Freedom is permanent once it is won.",
+						"Leaving home is always the best choice.",
+						"Flags should never be changed or damaged."
+					],
+					"explanation": "He said freedom was not possessed permanently but had to be chosen, sometimes at enormous cost.",
+					"evidence": [
+						"freedom was not something one possessed permanently"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-tuskegee-study",
+			"title": "Forty Years Without Consent",
+			"paragraphs": [
+				"In 1932, the United States Public Health Service began a study in Macon County, Alabama, that would become one of the most notorious episodes in the history of American medicine. Researchers enrolled approximately six hundred Black men, most of them poor sharecroppers with little formal education. About four hundred had syphilis, a sexually transmitted bacterial infection that, left untreated, can damage the heart, brain, and other organs over many years. The remainder, who did not have the disease, served as a comparison group. The study's stated purpose was to observe the natural progression of untreated syphilis in Black men.",
+				"The men were never told that they had syphilis. They were never asked for their informed consent. Most did not know they were part of a study at all. Instead, researchers informed them that they were being treated for \"bad blood,\" a vague local term that could describe a range of ailments. In exchange for participating, they received free medical examinations, free meals on examination days, and a promise of burial insurance. The treatments they were given, however, were not treatments at all. Researchers performed painful spinal taps, which they misleadingly described as special therapy, in order to gather data about the disease's effects on the nervous system.",
+				"When the study began, the available treatments for syphilis were toxic and only partially effective. By the late 1940s, however, penicillin had become the standard, highly effective cure. The researchers deliberately withheld it. They provided local physicians with lists of study participants and asked them not to treat those men, and during the Second World War, they intervened to prevent participants who had been drafted from receiving treatment through the military. The study continued not for months or years, but for four decades. Generations of researchers came and went. The study went on.",
+				"Over that time, many of the men died of syphilis or its complications. Some of their wives contracted the disease, and children were born with it. The researchers published their findings openly in medical journals, which suggests that many people within the medical profession knew about the study and saw no reason to object. That silence is itself one of the study's most disturbing lessons.",
+				"The study finally ended in 1972, not because of an internal review, but because of a whistleblower. Peter Buxtun, a Public Health Service employee who had learned about the study years earlier and had repeatedly raised objections through official channels without success, provided information to a journalist. When the Associated Press published the story in July 1972, public outrage was immediate. Within months, the study was halted.",
+				"The consequences reshaped medical research in the United States. In 1974, Congress passed legislation requiring that studies involving human subjects be reviewed by independent ethics committees, now called institutional review boards. A national commission later produced the Belmont Report, which established three principles that continue to govern research: respect for persons, which requires informed consent; beneficence, which requires minimizing harm; and justice, which requires that the burdens and benefits of research be distributed fairly rather than imposed on vulnerable groups. The surviving participants and their families received a legal settlement, and in 1997, the President formally apologized on behalf of the nation.",
+				"Historians and physicians have also traced the study's lasting damage to trust. Research suggests that knowledge of Tuskegee contributed to suspicion of the medical system among many Black Americans, a distrust that has been reinforced by other experiences of unequal treatment. Rebuilding that trust, researchers argue, requires more than rules. It requires the recognition that ethical principles are meaningless unless people are willing to act on them, as Peter Buxtun did, even when the institutions around them are not."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What were the men in the study told they were being treated for?",
+					"correct": "\"Bad blood\"",
+					"wrong": [
+						"Syphilis",
+						"Heart disease",
+						"A spinal injury"
+					],
+					"explanation": "Researchers told the men they were being treated for \"bad blood,\" a vague local term.",
+					"evidence": [
+						"they were being treated for \"bad blood,\""
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did researchers withhold penicillin after it became available?",
+					"correct": "Curing the men would have ended their observation of the disease.",
+					"wrong": [
+						"Penicillin was too expensive for the government.",
+						"The men refused to take any medicine.",
+						"Penicillin had not been tested on adults."
+					],
+					"explanation": "The study's purpose was to watch untreated syphilis progress, so a cure would have defeated it.",
+					"evidence": [
+						"to observe the natural progression of untreated syphilis"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does the open publication of findings suggest?",
+					"correct": "Many in the medical profession knew and did not object.",
+					"wrong": [
+						"The study was kept completely secret.",
+						"The journals did not understand the study.",
+						"The researchers were proud of curing the men."
+					],
+					"explanation": "Publishing openly shows many people knew about the study and saw no reason to object.",
+					"evidence": [
+						"many people within the medical profession knew about the study and saw no reason to object"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did the study finally come to an end?",
+					"correct": "A whistleblower gave information to a journalist.",
+					"wrong": [
+						"An internal review found it unethical.",
+						"The participants all moved away.",
+						"The study ran out of funding."
+					],
+					"explanation": "It ended because Peter Buxtun provided information to a journalist, and the story caused public outrage.",
+					"evidence": [
+						"provided information to a journalist"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the passage, what does \"beneficence\" require?",
+					"correct": "Minimizing harm to participants",
+					"wrong": [
+						"Paying participants well",
+						"Publishing all results quickly",
+						"Choosing only healthy volunteers"
+					],
+					"explanation": "The Belmont Report defines beneficence as the principle that requires minimizing harm.",
+					"evidence": [
+						"beneficence, which requires minimizing harm"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-unreliable-witness",
+			"title": "The Unreliable Witness",
+			"paragraphs": [
+				"Few forms of evidence are as persuasive in a courtroom as an eyewitness who points across the room and declares, with complete confidence, that the defendant is the person they saw. Jurors tend to find such testimony compelling, and for most of history it was regarded as among the most reliable evidence available. A confident witness can be more convincing to a jury than fingerprints or documents. Yet decades of psychological research have revealed an unsettling truth: human memory does not function like a video recording. It is reconstructive, assembled anew each time it is recalled, and it can be altered, sometimes dramatically, by information encountered after the original event.",
+				"One of the most influential demonstrations came in 1974, when the psychologist Elizabeth Loftus and her colleague John Palmer showed students short films of traffic accidents. Afterward, the students answered questions about what they had seen. The crucial question asked how fast the cars had been going when they \"hit\" each other, but for different groups, the verb was changed to \"smashed,\" \"collided,\" \"bumped,\" or \"contacted.\" Students who heard \"smashed\" estimated significantly higher speeds than those who heard \"contacted,\" although everyone had watched identical films.",
+				"A week later, the researchers asked the same students whether they had seen any broken glass at the scene. There had been none in the film. Yet students who had been asked the \"smashed\" question were more than twice as likely as others to report that they had seen it. A single word, introduced after the event, had not merely influenced their judgment; it had inserted a detail into their memory that had never existed.",
+				"Subsequent research extended these findings in increasingly startling directions. In later studies, Loftus and other researchers showed that it was possible to implant entirely false memories of childhood events, such as being lost in a shopping mall, simply by having trusted family members describe the invented event as though it had happened. A substantial minority of participants came to remember the false event, sometimes elaborating it with vivid details of their own.",
+				"These discoveries have had serious real-world consequences. Since the late 1980s, DNA evidence has exonerated hundreds of people in the United States who had been convicted of serious crimes they did not commit. According to organizations that study these cases, mistaken eyewitness identification played a role in roughly seven out of ten of them. In many instances, the witnesses were not lying. They were not trying to deceive anyone. They sincerely believed what they remembered. Their confidence had often grown over time, reinforced by repeated questioning, suggestive police procedures, or simply by seeing the defendant's face again and again in the courtroom.",
+				"Research has also identified practical reforms that reduce such errors. In a double-blind lineup, the officer conducting the identification does not know which person is the suspect, which prevents unintentional cues. Witnesses should be told that the perpetrator may not be present at all, reducing the pressure to choose someone. And a witness's level of confidence should be recorded immediately, at the first identification, because initial confidence is a more meaningful indicator of accuracy than the certainty a witness expresses months later in court.",
+				"None of this means that memory is worthless. People remember many things correctly every day. Most of what people remember is broadly accurate, and eyewitnesses remain essential to the justice system. But the research demonstrates that memory is fragile, suggestible, and dependent on the conditions under which it is gathered. The lesson extends far beyond the courtroom: the vividness of a memory, and the sincerity with which it is held, are not proof that it is true."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did students who heard \"smashed\" do differently?",
+					"correct": "They estimated higher speeds than other students.",
+					"wrong": [
+						"They refused to answer the question.",
+						"They remembered the accident more accurately.",
+						"They noticed details others had missed."
+					],
+					"explanation": "Students who heard \"smashed\" estimated significantly higher speeds than those who heard \"contacted.\"",
+					"evidence": [
+						"Students who heard \"smashed\" estimated significantly higher speeds"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was the broken glass result so important?",
+					"correct": "It showed a word could create a false memory.",
+					"wrong": [
+						"It proved the film had shown broken glass.",
+						"It showed students had poor eyesight.",
+						"It meant the cars were going very fast."
+					],
+					"explanation": "There was no glass in the film, yet the word \"smashed\" led students to remember it.",
+					"evidence": [
+						"it had inserted a detail into their memory that had never existed"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In the passage, what does \"reconstructive\" mean, describing memory?",
+					"correct": "Rebuilt each time it is recalled",
+					"wrong": [
+						"Stored permanently like a recording",
+						"Lost completely after a week",
+						"Shared between different people"
+					],
+					"explanation": "The passage explains memory is reconstructive, assembled anew each time it is recalled.",
+					"evidence": [
+						"assembled anew each time it is recalled"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why might a witness's confidence grow even if the memory is wrong?",
+					"correct": "Repetition and suggestion strengthen the belief over time.",
+					"wrong": [
+						"Witnesses are paid for confident answers.",
+						"Courts require witnesses to be certain.",
+						"DNA evidence makes them more sure."
+					],
+					"explanation": "Confidence was reinforced by repeated questioning, suggestive procedures and seeing the defendant again and again.",
+					"evidence": [
+						"reinforced by repeated questioning, suggestive police procedures"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why should a witness's confidence be recorded at the first identification?",
+					"correct": "Initial confidence better indicates accuracy.",
+					"wrong": [
+						"Witnesses forget their names later.",
+						"Lawyers are not allowed to ask later.",
+						"It is required for DNA testing."
+					],
+					"explanation": "Initial confidence is a more meaningful indicator of accuracy than later certainty in court.",
+					"evidence": [
+						"initial confidence is a more meaningful indicator of accuracy"
+					]
+				}
+			]
+		},
+		{
+			"id": "editing-the-code-of-life",
+			"title": "Editing the Code of Life",
+			"paragraphs": [
+				"For billions of years, bacteria have been engaged in a relentless war with viruses that infect them. In the course of that struggle, many bacteria evolved a remarkable defense system. When a bacterium survives a viral attack, it stores a short fragment of the virus's genetic material within its own DNA, in a region of repeating sequences that scientists named CRISPR. These fragments function as a kind of genetic memory. If the same virus attacks again, the bacterium produces molecules that recognize the matching sequence and guide a protein, such as one called Cas9, to cut the invading DNA apart and disable it.",
+				"In 2012, the biochemists Jennifer Doudna and Emmanuelle Charpentier published a discovery that transformed this bacterial curiosity into one of the most powerful tools in modern science. They demonstrated that the system could be reprogrammed. By designing a guide molecule that matched any chosen DNA sequence, scientists could direct Cas9 to cut virtually any gene in virtually any organism, precisely where they intended. Once the DNA was cut, the cell's own repair mechanisms could be used to disable a gene or, with additional techniques, to insert a corrected version.",
+				"Gene editing was not new; scientists had possessed methods for altering DNA for decades. But earlier techniques were expensive, slow, and difficult, sometimes requiring years to target a single gene. CRISPR was faster, cheaper, and far more precise, so accessible that a well-equipped university laboratory could use it routinely. Within a few years, researchers were applying it to an astonishing range of problems: developing crops that resist disease, studying the genetic causes of illness, and engineering cells to fight cancer. In 2020, Doudna and Charpentier were awarded the Nobel Prize in Chemistry.",
+				"Among the most promising applications is the treatment of inherited diseases caused by a single faulty gene. In 2023, regulators in the United Kingdom and the United States approved the first therapy based on CRISPR, designed to treat sickle cell disease, a painful and often life-shortening blood disorder. In the treatment, doctors remove a patient's own blood stem cells, edit them in the laboratory so that they produce a healthy form of hemoglobin, and return them to the patient's body. Many patients who received the therapy in clinical trials no longer experienced the agonizing crises that had defined their lives.",
+				"Such treatments alter somatic cells, the cells of an individual's body, and their effects are not inherited by the patient's children. Editing germline cells, which means eggs, sperm, or early embryos, raises far more profound questions, because any changes would be passed to future generations who cannot consent to them. In 2018, a Chinese scientist named He Jiankui announced that he had edited the embryos of twin girls in an attempt to make them resistant to HIV. The announcement provoked worldwide condemnation. Scientists criticized the experiment as medically unnecessary, poorly designed, and conducted without adequate oversight or genuine informed consent. He was later sentenced to three years in prison.",
+				"The controversy forced a broader reckoning with questions that CRISPR had made suddenly practical rather than hypothetical. Should parents ever be permitted to edit the genes of their future children, and if so, for what purposes? Where is the boundary between preventing disease and enhancing traits such as height or intelligence? And if such technologies become available, will they be accessible to everyone, or only to the wealthy, deepening existing inequalities?",
+				"Doudna herself has written that she experiences both exhilaration and anxiety about the technology she helped create. Most scientists support continued research into somatic therapies while urging extreme caution about germline editing. The tool itself is neutral. Whether it heals or harms, and whom it benefits, will depend on choices that belong not only to scientists but to everyone."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What do bacteria store in the CRISPR region of their DNA?",
+					"correct": "Fragments of viruses that attacked them",
+					"wrong": [
+						"Copies of their own healthy genes",
+						"Instructions for building new cells",
+						"Proteins that make them grow faster"
+					],
+					"explanation": "A surviving bacterium stores a short fragment of the virus's genetic material in its CRISPR region.",
+					"evidence": [
+						"it stores a short fragment of the virus's genetic material within its own DNA"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was the 2012 discovery so important?",
+					"correct": "It meant scientists could target almost any gene they chose.",
+					"wrong": [
+						"It proved that bacteria cannot fight viruses.",
+						"It was the first time DNA had been studied.",
+						"It showed that Cas9 was harmful to humans."
+					],
+					"explanation": "By designing a matching guide, scientists could direct Cas9 to cut virtually any gene in any organism.",
+					"evidence": [
+						"scientists could direct Cas9 to cut virtually any gene in virtually any organism"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How does the approved sickle cell treatment work?",
+					"correct": "Stem cells are removed, edited, and returned to the patient.",
+					"wrong": [
+						"Patients swallow a pill containing Cas9.",
+						"Doctors edit the patient's embryo before birth.",
+						"The patient receives blood from a donor."
+					],
+					"explanation": "Doctors remove the patient's blood stem cells, edit them to produce healthy hemoglobin, and return them.",
+					"evidence": [
+						"edit them in the laboratory so that they produce a healthy form of hemoglobin"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does germline editing raise deeper concerns than somatic editing?",
+					"correct": "Its changes pass to future generations who cannot agree.",
+					"wrong": [
+						"It is much cheaper and easier to do.",
+						"It only works on bacteria and plants.",
+						"It cannot be used to treat any disease."
+					],
+					"explanation": "Germline changes are inherited by future generations, who cannot consent to them.",
+					"evidence": [
+						"any changes would be passed to future generations who cannot consent to them"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main point of the final paragraph?",
+					"correct": "How CRISPR is used depends on choices society makes.",
+					"wrong": [
+						"CRISPR should be banned completely.",
+						"Only scientists should decide its future.",
+						"CRISPR will soon cure every disease."
+					],
+					"explanation": "The tool is neutral, and whether it heals or harms depends on choices belonging to everyone.",
+					"evidence": [
+						"will depend on choices that belong not only to scientists but to everyone"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-marshall-plan",
+			"title": "Rebuilding Europe",
+			"paragraphs": [
+				"The Second World War ended in Europe in May 1945. Much of the continent lay in ruins. Cities such as Warsaw, Rotterdam, and Dresden had been devastated by bombing and fighting. Bridges, railways, ports, and factories had been destroyed. Tens of millions of people had been displaced from their homes, and food was scarce almost everywhere. Then came the winter of 1946 to 1947, one of the harshest of the century. It froze canals and halted coal deliveries. Millions were left hungry and without heat. Many had expected recovery to move steadily once the fighting stopped. Instead, it seemed to be stalling.",
+				"American officials watched with growing alarm. They feared that desperate, hungry nations in Western Europe might turn toward political extremism, including communism. Tensions with the Soviet Union were rising fast. They also knew that the American economy needed a prosperous Europe. It depended on trading partners able to buy its goods. Humanitarian concern, strategic calculation, and economic self-interest pointed in the same direction.",
+				"On June 5, 1947, Secretary of State George Marshall gave a short speech at a Harvard University graduation. It would change the course of the postwar world. He proposed that the United States help European nations rebuild their economies, but with an important condition: the Europeans themselves should cooperate to design a joint program, rather than each country submitting separate requests. Aid, he said, should be directed not against any country or doctrine, but against hunger, poverty, desperation, and chaos.",
+				"European governments responded quickly. The Soviet Union, invited to participate, refused, viewing the plan as a means of extending American influence. It also pressured the countries of Eastern Europe under its control, including Poland and Czechoslovakia, to decline, a decision that deepened the division of the continent into two opposing blocs. Sixteen Western European nations formed an organization to coordinate their requests and plans. Their representatives met in Paris through the summer of 1947, negotiating how much each country needed and how the aid would be shared among them.",
+				"The European Recovery Program, as it was formally known, operated from 1948 to 1952 and provided roughly thirteen billion dollars in assistance, an enormous sum equivalent to well over one hundred billion dollars today. Much of it came as goods rather than cash: food, fuel, fertilizer, machines, and raw materials. Governments sold many of these goods to their own businesses and citizens. Then they used the money for further investment, such as rebuilding roads and ports and updating factories. American advisers also encouraged the exchange of technical knowledge and the reduction of barriers to trade between European countries.",
+				"Historians still debate exactly how much of Western Europe's recovery the plan caused. Economic growth was already underway in some countries before aid arrived, and European workers, engineers, and governments performed the essential labor of rebuilding. Yet most agree that the plan's influence extended beyond its dollars. It relieved critical shortages at a decisive moment, restored confidence, and, perhaps most significantly, encouraged former enemies to cooperate economically. The organization created to administer it eventually evolved into a broader institution for economic cooperation, and the habits of coordination it fostered contributed to the movement toward European integration.",
+				"In 1953, George Marshall, a career soldier who had served as the army's chief of staff during the war, received the Nobel Peace Prize, the first professional soldier ever to do so. In his acceptance speech, he observed that the cost of peace was far lower than the cost of war, but that peace required effort, generosity, and understanding sustained over time. The plan that bears his name remains one of the most frequently cited examples of how wisdom in victory can shape the decades that follow."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What condition did Marshall attach to American aid?",
+					"correct": "European countries had to cooperate on a joint program.",
+					"wrong": [
+						"Each country had to repay the aid in five years.",
+						"Europe had to adopt the American dollar.",
+						"Countries had to break off ties with each other."
+					],
+					"explanation": "He proposed that the Europeans themselves cooperate to design a joint program rather than submit separate requests.",
+					"evidence": [
+						"the Europeans themselves should cooperate to design a joint program"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did American officials see helping Europe as in their own interest?",
+					"correct": "A prosperous Europe would buy American goods and resist extremism.",
+					"wrong": [
+						"Europe had promised to give America its colonies.",
+						"American soldiers wanted to stay in Europe.",
+						"The United States was out of food at home."
+					],
+					"explanation": "They feared desperation would drive Europe toward extremism and knew the U.S. economy needed trading partners.",
+					"evidence": [
+						"Humanitarian concern, strategic calculation, and economic self-interest pointed in the same direction"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did the Soviet Union refuse to take part?",
+					"correct": "It saw the plan as a way to extend American influence.",
+					"wrong": [
+						"It had already fully recovered from the war.",
+						"It was not invited to participate.",
+						"It wanted to join only after five years."
+					],
+					"explanation": "The Soviet Union refused, viewing the plan as a means of extending American influence.",
+					"evidence": [
+						"viewing the plan as a means of extending American influence"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why do historians debate how much the plan caused Europe's recovery?",
+					"correct": "Growth had started, and Europeans did much of the rebuilding.",
+					"wrong": [
+						"The plan was cancelled after only one year.",
+						"No records of the aid were ever kept.",
+						"Europe's economy shrank during the plan."
+					],
+					"explanation": "Growth was already underway in some countries, and European workers and governments did the essential labor.",
+					"evidence": [
+						"Economic growth was already underway in some countries before aid arrived"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "Besides money, what lasting effect does the passage credit the plan with?",
+					"correct": "Encouraging former enemies to cooperate economically",
+					"wrong": [
+						"Ending all trade between European nations",
+						"Creating a single European army",
+						"Making the dollar Europe's currency"
+					],
+					"explanation": "Most agree its influence extended beyond dollars, especially by encouraging former enemies to cooperate.",
+					"evidence": [
+						"encouraged former enemies to cooperate economically"
+					]
+				}
+			]
+		}
+	]
+}
