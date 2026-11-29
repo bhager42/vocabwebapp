@@ -3,6 +3,7 @@ import { requireParent } from '#lib/server/auth/guard.ts';
 import { listChildren, setArchived } from '#lib/server/children.ts';
 import { getDb } from '#lib/server/db/index.ts';
 import { practiceDays, scopeFor } from '#lib/server/metrics.ts';
+import { gradeFinished } from '#lib/server/reading.ts';
 import { appTimeZone, formatDay } from '#lib/server/time.ts';
 import type { Actions, PageServerLoad } from './$types';
 
@@ -12,7 +13,7 @@ export const load: PageServerLoad = ({ locals }) => {
 	const now = new Date();
 	const timeZone = appTimeZone();
 
-	const children = listChildren(db).map(({ id, name, grade, archivedAt }) => {
+	const children = listChildren(db).map(({ id, name, grade, readingGrade, archivedAt }) => {
 		const practice = practiceDays(db, scopeFor(id, 'all', now, timeZone));
 		return {
 			id,
@@ -20,7 +21,9 @@ export const load: PageServerLoad = ({ locals }) => {
 			grade,
 			archived: archivedAt !== null,
 			streak: practice.currentStreak,
-			lastPracticed: practice.lastDay && formatDay(practice.lastDay)
+			lastPracticed: practice.lastDay && formatDay(practice.lastDay),
+			// Every story at the reading grade read: reading waits for the parent.
+			readingFinished: gradeFinished(db, id, readingGrade) ? readingGrade : null
 		};
 	});
 	return {

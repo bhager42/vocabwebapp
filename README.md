@@ -50,7 +50,10 @@ by default: reviews that are due, then up to four new words, then extra looks at
 asked in other ways. A right answer moves a word up one of five boxes and makes it wait longer
 before it returns (1, 2, 4, then 10 days); a wrong answer sends it back to the first box and
 asks it again a little later in the same session. Spelling starts at the fourth box, and a
-misspelling sends the word back only to the third. The rules live in `src/lib/server/srs.ts`
+misspelling sends the word back only to the third. With **Focus on spelling** ticked on the
+Settings tab, the places left after due and new words go to spelling words the child already
+knows, mastered ones too, starting with those misspelled last time; this extra spelling never
+moves a word up. The rules live in `src/lib/server/srs.ts`
 and `src/lib/server/questions.ts`, and section 2 of [PLAN.md](PLAN.md) explains them.
 
 Set `TZ` to your time zone: "due tomorrow", streaks and the daily limit all follow local days.
@@ -84,7 +87,8 @@ and a short explanation of where the answer comes from. A story can be stopped a
 
 - Each child has a **reading grade**, separate from their word grade (default 3), set on the
   Settings tab. Stories come in order. Once all of a grade's stories are read, the child is told
-  so and asked to talk to you. The Reading tab then lists the stories that had a wrong answer
+  so and asked to talk to you. The Children page and the weekly email say so too, until you
+  choose what comes next. The Reading tab lists the stories that had a wrong answer
   and lets you have those read again, move the child up a grade, or pick a grade on Settings.
 - After five stories at a grade averaging 80% or more, with at least 70% on the answers that must
   be worked out, the Reading tab offers the next reading grade (or the child moves up by
@@ -115,8 +119,8 @@ suggests. A quiz can be cancelled before it is finished, and one left alone for 
 
 Every Monday at 7:00 in the morning (in `TZ`), the app can email you a summary of the week before:
 for each child, days and minutes practiced, sessions finished, new and mastered words, accuracy
-compared with the week before, the most-missed words, grade progress, and a note when a child
-is ready for the next grade. **Account → See this week's summary** shows the same thing in the
+compared with the week before, the most-missed words, grade progress, a note when a child
+is ready for the next grade, and a note when a child has read every story at their reading grade. **Account → See this week's summary** shows the same thing in the
 app, whether or not email is set up.
 
 It is off until you turn it on, and it is the only time the app connects to anything outside

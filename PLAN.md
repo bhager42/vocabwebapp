@@ -64,6 +64,7 @@ Each child/word pair sits in a box from 1 to 5.
 - Due dates fall on local midnight in the app's time zone, so a word answered on Monday evening is due first thing Tuesday, not 24 hours later.
 - A session is 10 questions: due reviews first, then at most 4 new words. Both numbers are parent settings.
 - When reviews and new words do not fill a session (as in the first days), it is filled with extra practice: words that are nearly due, then a second and third look at the session's own words asked in a different way. Extra practice never moves a word up a box, though a wrong answer still sends it back (to box 1, or box 3 for a spelling). Extra looks are `def_to_word`, then `spell` for words already at box 3 or above (never for new words, and only when spelling is on), then `cloze`. Words already asked earlier the same day are used only as a last resort, so a second session straight after the first brings new words rather than the same ones again.
+- **Focus on spelling** (per child, off by default, added in 1.11.0; only with spelling on): after due reviews and new words, the session's spare places go to spelling known words that are not due (box 3 up, or mastered). Words misspelled the last time they were spelled come first, most recent miss first, then words never spelled, then words spelled right, longest ago first; a word already spelled right that day is left out. The extra looks then ask `spell` before `def_to_word` and `cloze`. Like all extra practice it never moves a word up, but a misspelling still sends the word to box 3 (and takes away "mastered").
 - A missed word is added to the session again two questions later, unless it is already coming up, and a word is asked at most four times in one session.
 - The spelling question has no "hear it" button: reading the word aloud would mean sending the answer to the browser before it is given. The first letter and the length point to the wanted word instead. Phase 10 adds dictation, with audio made ahead of time and served so the word never reaches the page.
 
@@ -256,7 +257,7 @@ How the definitions above are applied (decided in Phase 6):
 - Session log: each session with its questions and answers; delete a session.
 - Manage children: add, rename, set grade, archive.
 - Manage words: disable built-in words, create custom lists, paste a list of words and fill in definition and sentence.
-- Settings, kept per child: questions per session, new words per session, spelling questions on/off, daily cap, auto-unlock next grade.
+- Settings, kept per child: questions per session, new words per session, spelling questions on/off, focus on spelling, daily cap, auto-unlock next grade.
 - Export: CSV of answers and a full database backup download.
 
 ---

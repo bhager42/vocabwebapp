@@ -9,7 +9,7 @@ import type { Db } from './db/client.ts';
 import { placementQuiz, wordProgress } from './db/schema.ts';
 import { accuracy, sessionCounts, timePracticed, troubleWords, type Scope } from './metrics.ts';
 import { gradeProgress, practicedDays, UNLOCK_SHARE } from './practice.ts';
-import { readingFigures, type ReadingFigures } from './reading.ts';
+import { gradeFinished, readingFigures, type ReadingFigures } from './reading.ts';
 import { formatDay, formatShortDay, localDayKey, shiftDayKey, startOfLocalDay } from './time.ts';
 
 export interface Week {
@@ -59,6 +59,11 @@ export interface ChildWeek {
 	/** The grade a placement quiz finished this week suggested. */
 	quizGrade: number | null;
 	reading: ReadingFigures;
+	/**
+	 * The reading grade whose stories the child has all read, while they wait for the parent
+	 * to choose what comes next. Shown every week until then, not only the week it happened.
+	 */
+	readingFinished: number | null;
 }
 
 export interface WeeklySummary {
@@ -135,7 +140,8 @@ export function weeklySummary(db: Db, now: Date, timeZone: string): WeeklySummar
 						? next
 						: null,
 				quizGrade: quiz?.grade ?? null,
-				reading: readingFigures(db, scope)
+				reading: readingFigures(db, scope),
+				readingFinished: gradeFinished(db, child.id, child.readingGrade) ? child.readingGrade : null
 			};
 		});
 	return { week, children };
@@ -200,6 +206,11 @@ export function childNotes(child: ChildWeek): string[] {
 	if (child.readyFor !== null) {
 		notes.push(
 			`Ready to move up to grade ${child.readyFor}. You can do this on the Progress page.`
+		);
+	}
+	if (child.readingFinished !== null) {
+		notes.push(
+			`${child.name} has read all the grade ${child.readingFinished} stories and is waiting for you to choose what comes next, on the Reading page.`
 		);
 	}
 	if (child.quizGrade !== null) {

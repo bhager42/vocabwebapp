@@ -23,6 +23,7 @@ import {
 	isCorrect,
 	publicQuestion,
 	shuffle,
+	SPELLING_EXTRA_MIN_BOX,
 	SPELLING_MAX_LENGTH,
 	withRetry,
 	type PublicQuestion,
@@ -211,6 +212,47 @@ function serveNext(tx: Tx, session: SessionRow, clock: Clock): boolean {
 	return true;
 }
 
+/**
+ * For "Focus on spelling": known words that are not due (box 3 up, or mastered), in the
+ * order to spell them. Words misspelled the last time they were spelled come first, most
+ * recent miss first; then words never spelled; then words spelled right, longest ago
+ * first. A word already spelled right today is left out.
+ */
+function spellingFocusWords(
+	tx: Tx,
+	childId: number,
+	notDue: { wordId: number; box: number; masteredAt: Date | null }[],
+	today: Date
+): number[] {
+	const lastSpelling = new Map<number, { correct: boolean; at: number }>();
+	const spelled = tx
+		.select({ wordId: question.wordId, correct: answer.isCorrect, at: answer.answeredAt })
+		.from(answer)
+		.innerJoin(question, eq(question.id, answer.questionId))
+		.innerJoin(practiceSession, eq(question.practiceSessionId, practiceSession.id))
+		.where(and(eq(practiceSession.childId, childId), eq(question.type, 'spell')))
+		.orderBy(asc(answer.answeredAt), asc(answer.questionId))
+		.all();
+	for (const row of spelled) {
+		lastSpelling.set(row.wordId, { correct: row.correct, at: row.at.getTime() });
+	}
+
+	const rank = (wordId: number) => {
+		const last = lastSpelling.get(wordId);
+		if (!last) return { group: 1, order: 0 };
+		return last.correct ? { group: 2, order: last.at } : { group: 0, order: -last.at };
+	};
+	return notDue
+		.filter((row) => row.box >= SPELLING_EXTRA_MIN_BOX || row.masteredAt !== null)
+		.filter((row) => {
+			const last = lastSpelling.get(row.wordId);
+			return !(last?.correct && last.at >= today.getTime());
+		})
+		.map((row) => ({ wordId: row.wordId, ...rank(row.wordId) }))
+		.sort((a, b) => a.group - b.group || a.order - b.order)
+		.map((entry) => entry.wordId);
+}
+
 export type StartResult = 'started' | 'resumed' | 'capped' | 'empty';
 
 /** What the home page should offer: start, carry on, or come back tomorrow. */
@@ -285,7 +327,16 @@ export function startPractice(db: Db, who: PracticeChild, clock: Clock): StartRe
 				.map((entry) => entry.id),
 			questionsPerSession: who.settings.questionsPerSession,
 			newWordsPerSession: who.settings.newWordsPerSession,
-			spellingEnabled: who.settings.spellingEnabled
+			spellingEnabled: who.settings.spellingEnabled,
+			spellingFocus:
+				who.settings.spellingEnabled && who.settings.spellingFocus
+					? spellingFocusWords(
+							tx,
+							who.id,
+							progress.filter((row) => row.dueAt > now),
+							startOfLocalDay(now, timeZone)
+						)
+					: undefined
 		});
 		if (plan.length === 0) return 'empty';
 

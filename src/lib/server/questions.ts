@@ -187,6 +187,11 @@ export interface PlanInput {
 	questionsPerSession: number;
 	newWordsPerSession: number;
 	spellingEnabled: boolean;
+	/**
+	 * Known words (box 3 up, or mastered) to ask to spell in the session's spare places when
+	 * the parent chose "Focus on spelling", in the order to ask them. Used only with spelling on.
+	 */
+	spellingFocus?: number[];
 }
 
 /**
@@ -201,6 +206,9 @@ export interface PlanInput {
  *    up a box (see srs.ts).
  * 4. Only if there is still room, words already asked today. Without this rule a second
  *    session straight after the first was mostly the first one again.
+ *
+ * With "Focus on spelling", the spelling words come between steps 2 and 3, and the extra
+ * looks in step 3 ask to spell before anything else.
  */
 export function composePlan(input: PlanInput): PlanItem[] {
 	const size = input.questionsPerSession;
@@ -216,6 +224,14 @@ export function composePlan(input: PlanInput): PlanItem[] {
 	for (const wordId of newWords) plan.push({ wordId, type: 'word_to_def' });
 
 	const planned = new Set(plan.map((item) => item.wordId));
+	const focusOn = input.spellingEnabled && input.spellingFocus !== undefined;
+	const focus = focusOn ? input.spellingFocus! : [];
+	for (const wordId of focus) {
+		if (room() <= 0) break;
+		if (planned.has(wordId)) continue;
+		planned.add(wordId);
+		plan.push({ wordId, type: 'spell' });
+	}
 	for (const { wordId, box } of input.early) {
 		if (room() <= 0) break;
 		if (planned.has(wordId)) continue;
@@ -232,7 +248,10 @@ export function composePlan(input: PlanInput): PlanItem[] {
 	const boxOf = new Map([...input.due, ...input.early].map((entry) => [entry.wordId, entry.box]));
 	const canSpell = (wordId: number) =>
 		input.spellingEnabled && (boxOf.get(wordId) ?? 0) >= SPELLING_EXTRA_MIN_BOX;
-	for (const type of ['def_to_word', 'spell', 'cloze'] as const) {
+	const looks = focusOn
+		? (['spell', 'def_to_word', 'cloze'] as const)
+		: (['def_to_word', 'spell', 'cloze'] as const);
+	for (const type of looks) {
 		for (const wordId of words) {
 			if (room() <= 0) return plan;
 			if (type === 'spell' && !canSpell(wordId)) continue;

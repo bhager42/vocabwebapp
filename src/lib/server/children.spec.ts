@@ -90,6 +90,7 @@ describe('practice settings rules', () => {
 			questionsPerSession: 10,
 			newWordsPerSession: 4,
 			spellingEnabled: false,
+			spellingFocus: false,
 			dailyCapMinutes: 0,
 			autoUnlockNextGrade: false,
 			autoUnlockReadingGrade: false
@@ -164,6 +165,7 @@ describe('children', () => {
 			questionsPerSession: 15,
 			newWordsPerSession: 6,
 			spellingEnabled: false,
+			spellingFocus: true,
 			dailyCapMinutes: 20,
 			autoUnlockNextGrade: true,
 			autoUnlockReadingGrade: true
@@ -178,6 +180,7 @@ describe('children', () => {
 				questionsPerSession: 15,
 				newWordsPerSession: 6,
 				spellingEnabled: false,
+				spellingFocus: true,
 				dailyCapMinutes: 20,
 				autoUnlockNextGrade: true,
 				autoUnlockReadingGrade: true

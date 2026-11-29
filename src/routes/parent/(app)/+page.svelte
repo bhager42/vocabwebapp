@@ -37,6 +37,14 @@
 								has not practiced yet
 							{/if}
 						</p>
+						{#if child.readingFinished !== null}
+							<p class="finished">
+								Has read all the grade {child.readingFinished} stories.
+								<a href={resolve('/parent/(app)/children/[id]/reading', { id: String(child.id) })}>
+									Choose what comes next
+								</a>
+							</p>
+						{/if}
 					</div>
 					<div class="actions">
 						<Button
@@ -113,5 +121,9 @@
 
 	.card p {
 		margin: 0;
+	}
+
+	.card .finished {
+		margin-top: var(--space-1);
 	}
 </style>

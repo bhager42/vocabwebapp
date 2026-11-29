@@ -460,6 +460,112 @@ describe('boxes', () => {
 	});
 });
 
+describe('Focus on spelling', () => {
+	const idOf = (name: string) =>
+		db.select({ id: word.id }).from(word).where(eq(word.word, name)).get()!.id;
+	const later = () => new Date(now.getTime() + 5 * DAY);
+
+	/** Puts a word in a box, not due for five days. */
+	function known(name: string, box: number, mastered = false) {
+		db.insert(wordProgress)
+			.values({
+				childId: sam.id,
+				wordId: idOf(name),
+				box,
+				dueAt: later(),
+				masteredAt: mastered ? start : null,
+				timesSeen: 5,
+				timesCorrect: 5,
+				firstSeenAt: start
+			})
+			.run();
+	}
+
+	/** Records an old spelling answer for a word. */
+	function spelled(name: string, correct: boolean, at: Date) {
+		const session = db
+			.insert(practiceSession)
+			.values({ childId: sam.id, startedAt: at, endedAt: at, completed: true, planJson: [] })
+			.returning()
+			.get();
+		const asked = db
+			.insert(question)
+			.values({
+				practiceSessionId: session.id,
+				wordId: idOf(name),
+				type: 'spell',
+				choicesJson: [],
+				correctChoice: name,
+				servedAt: at
+			})
+			.returning()
+			.get();
+		db.insert(answer)
+			.values({
+				questionId: asked.id,
+				chosen: correct ? name : 'zzz',
+				isCorrect: correct,
+				responseMs: 1000,
+				isRetry: false,
+				answeredAt: at
+			})
+			.run();
+	}
+
+	const focused = (on = true): Child => ({
+		...sam,
+		settings: { ...sam.settings, spellingFocus: on }
+	});
+
+	beforeEach(() => {
+		const before = new Date(start.getTime() - 3 * DAY);
+		known('g3w1', 5, true); // mastered, spelled right three days ago
+		known('g3w2', 4); // never spelled
+		known('g3w3', 4); // misspelled last time
+		known('g3w4', 2); // meaning not known yet: never in the spelling focus
+		known('g3w5', 5, true); // spelled right earlier today: left out
+		spelled('g3w1', true, before);
+		spelled('g3w3', true, new Date(before.getTime() - DAY));
+		spelled('g3w3', false, before);
+		spelled('g3w5', true, new Date(start.getTime() - 60 * MINUTE));
+	});
+
+	it('spells known words after the new ones, misspelled first, then never spelled, then the rest', () => {
+		expect(startPractice(db, focused(), clock())).toBe('started');
+		const plan = sessions().at(-1)!.planJson;
+
+		expect(plan.slice(4, 7)).toEqual([
+			{ wordId: idOf('g3w3'), type: 'spell' },
+			{ wordId: idOf('g3w2'), type: 'spell' },
+			{ wordId: idOf('g3w1'), type: 'spell' }
+		]);
+		const spelledWords = plan.filter((item) => item.type === 'spell').map((item) => item.wordId);
+		expect(spelledWords).not.toContain(idOf('g3w4'));
+		expect(spelledWords).not.toContain(idOf('g3w5'));
+	});
+
+	it('is off unless the parent turns it on', () => {
+		expect(startPractice(db, focused(false), clock())).toBe('started');
+		const plan = sessions().at(-1)!.planJson;
+
+		expect(plan.some((item) => item.wordId === idOf('g3w1'))).toBe(false);
+	});
+
+	it('never moves a word up, but a misspelling still counts', () => {
+		const who = focused();
+		expect(startPractice(db, who, clock())).toBe('started');
+		for (let asked = 1; asked <= 4; asked++) answerNext(true, who); // the new words
+		answerNext(false, who); // g3w3, misspelled again
+		answerNext(true, who); // g3w2
+		answerNext(true, who); // g3w1
+
+		expect(progressOf('g3w3')).toMatchObject({ box: 3 });
+		expect(progressOf('g3w2')).toMatchObject({ box: 4 });
+		expect(progressOf('g3w1')).toMatchObject({ box: 5 });
+		expect(progressOf('g3w1')?.masteredAt).not.toBeNull();
+	});
+});
+
 describe('a missed word', () => {
 	it('is asked again later in the session, as a retry', () => {
 		// The last question is the only look left at its word, so missing it adds a retry.

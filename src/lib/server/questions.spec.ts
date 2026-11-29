@@ -397,6 +397,44 @@ describe('composePlan', () => {
 		expect(off.some((item) => item.type === 'spell')).toBe(false);
 	});
 
+	it('with Focus on spelling, fills spare places with known words to spell', () => {
+		const due = [{ wordId: 1, box: 2 }];
+		const early = [{ wordId: 2, box: 2 }];
+		const plan = composePlan({
+			...base,
+			due,
+			early,
+			fresh: [101, 102],
+			spellingFocus: [7, 8, 1]
+		});
+
+		expect(plan.slice(0, 5)).toEqual([
+			{ wordId: 1, type: 'word_to_def' },
+			{ wordId: 101, type: 'word_to_def' },
+			{ wordId: 102, type: 'word_to_def' },
+			// Word 1 is already in the session, so it is not asked twice.
+			{ wordId: 7, type: 'spell' },
+			{ wordId: 8, type: 'spell' }
+		]);
+		expect(plan[5]).toEqual({ wordId: 2, type: 'word_to_def' });
+	});
+
+	it('with Focus on spelling, gives the extra looks to spelling first', () => {
+		const early = [{ wordId: 1, box: 3 }];
+		const plan = composePlan({ ...base, early, questionsPerSession: 2, spellingFocus: [] });
+
+		expect(plan).toEqual([
+			{ wordId: 1, type: 'def_to_word' },
+			{ wordId: 1, type: 'spell' }
+		]);
+	});
+
+	it('ignores Focus on spelling when spelling questions are off', () => {
+		const plan = composePlan({ ...base, spellingEnabled: false, spellingFocus: [7, 8] });
+
+		expect(plan).toEqual([]);
+	});
+
 	it('leaves out new words when reviews fill the session', () => {
 		const due = Array.from({ length: 14 }, (_, index) => ({ wordId: index + 1, box: 2 }));
 		const plan = composePlan({ ...base, due, fresh });

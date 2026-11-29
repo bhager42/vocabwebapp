@@ -89,7 +89,8 @@ describe('weeklySummary', () => {
 			gradeProgress: 0.2, // w3 and w4 of ten
 			readyFor: null,
 			quizGrade: null,
-			reading: expect.objectContaining({ started: 0, finished: 0 })
+			reading: expect.objectContaining({ started: 0, finished: 0 }),
+			readingFinished: null
 		});
 
 		const mia = summary.children.find((child) => child.name === 'Mia')!;
@@ -218,6 +219,13 @@ describe('weeklySummary', () => {
 			'Story questions',
 			'60% right (answers in the story: 100%, worked out: 50%)'
 		]);
+		// That was the only grade 3 story, so reading now waits for the parent.
+		expect(mia.readingFinished).toBe(3);
+		expect(childNotes(mia)).toContain(
+			'Mia has read all the grade 3 stories and is waiting for you to choose what comes next, on the Reading page.'
+		);
+		const sam = weeklySummary(db, NOW, CHICAGO).children.find((child) => child.name === 'Sam')!;
+		expect(sam.readingFinished).toBeNull();
 	});
 
 	it('gives a child who did not practice one line', () => {

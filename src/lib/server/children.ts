@@ -13,6 +13,11 @@ export interface ChildSettings {
 	newWordsPerSession: number;
 	/** Whether nearly-mastered words are asked as "type the word" questions. */
 	spellingEnabled: boolean;
+	/**
+	 * Fill a session's spare places with spelling of words already known, mastered ones
+	 * included, misspelled ones first. Only when spelling questions are on.
+	 */
+	spellingFocus: boolean;
 	/** Minutes of practice per day before the app says "come back tomorrow". 0 means no cap. */
 	dailyCapMinutes: number;
 	/** Move to the next grade automatically at 80% instead of asking the parent. */
@@ -25,6 +30,7 @@ export const DEFAULT_SETTINGS: ChildSettings = {
 	questionsPerSession: 10,
 	newWordsPerSession: 4,
 	spellingEnabled: true,
+	spellingFocus: false,
 	dailyCapMinutes: 0,
 	autoUnlockNextGrade: false,
 	autoUnlockReadingGrade: false
@@ -69,6 +75,7 @@ export const editChildSchema = v.pipe(
 		questionsPerSession: wholeNumber('Questions per session', 5, 20),
 		newWordsPerSession: wholeNumber('New words per session', 1, 10),
 		spellingEnabled: checkbox,
+		spellingFocus: checkbox,
 		dailyCapMinutes: wholeNumber('Daily limit', 0, 120),
 		autoUnlockNextGrade: checkbox,
 		autoUnlockReadingGrade: checkbox

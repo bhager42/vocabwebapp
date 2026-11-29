@@ -131,6 +131,12 @@
 				hint="Once a word is well known (a few days after it is first met), it is asked by typing the word. A misspelling sends it back only one step."
 			/>
 			<CheckField
+				label="Focus on spelling"
+				name="spellingFocus"
+				checked={child.settings.spellingFocus}
+				hint="Spare places in a session, after the words that are due and the new ones, go to spelling words already known, mastered ones too, starting with those misspelled last time. This extra spelling never moves a word up. Needs spelling questions on."
+			/>
+			<CheckField
 				label="Move up a grade automatically"
 				name="autoUnlockNextGrade"
 				checked={child.settings.autoUnlockNextGrade}
