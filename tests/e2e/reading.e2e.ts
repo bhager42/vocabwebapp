@@ -169,13 +169,15 @@ test.describe('without JavaScript', () => {
 test('the answer and explanation are never sent before the child has answered', async ({
 	page
 }) => {
-	const bodies: string[] = [];
-	page.on('response', async (response) => {
+	// A body is read after its response arrives, so one can land after the page has moved on.
+	// Waiting for every read before taking the bodies keeps each one with its own question.
+	const bodies: Promise<string>[] = [];
+	page.on('response', (response) => {
 		if (new URL(response.url()).pathname.startsWith('/play')) {
-			bodies.push(await response.text().catch(() => ''));
+			bodies.push(response.text().catch(() => ''));
 		}
 	});
-	const seen = () => bodies.splice(0).join('\n');
+	const seen = async () => (await Promise.all(bodies.splice(0))).join('\n');
 
 	createChild('Sam');
 	await enterAs(page, 'Sam');
@@ -184,13 +186,13 @@ test('the answer and explanation are never sent before the child has answered', 
 		await expect(page.getByText(`Question ${number} of 5`)).toBeVisible();
 		await page.waitForLoadState('networkidle');
 		const current = served(await questionId(page));
-		const before = `${seen()}\n${await page.content()}`;
+		const before = `${await seen()}\n${await page.content()}`;
 		expect(before).not.toMatch(/correct_?choice|is_?correct|"correct"|data-state|explanation/i);
 		expect(before).not.toContain(current.explanation);
 		await answer(page);
 		// The feedback rightly holds this question's answer; start afresh for the next one.
 		await page.waitForLoadState('networkidle');
-		seen();
+		await seen();
 		await page.getByRole('button', { name: /^(Next question|See how you did)$/ }).click();
 	}
 });

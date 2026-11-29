@@ -461,7 +461,8 @@ test.describe('backups', () => {
 		await page.goto('/parent/settings');
 		const table = page.getByRole('group', { name: 'Saved backups' });
 		await expect(table.getByRole('row', { name: /Jan [12], 2026/ })).toContainText('Daily');
-		await expect(table.getByRole('row', { name: /Jan [12], 2026/ })).toContainText('KB');
+		// The size, which passes 1 MB once enough stories are seeded.
+		await expect(table.getByRole('row', { name: /Jan [12], 2026/ })).toContainText(/\d (KB|MB)/);
 		await expect(table).not.toContainText('not-a-backup');
 	});
 });
