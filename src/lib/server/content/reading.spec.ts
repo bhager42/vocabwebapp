@@ -1,4 +1,5 @@
 import path from 'node:path';
+import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { loadReading } from './load.ts';
 import {
@@ -196,10 +197,106 @@ describe('validateStories', () => {
 	});
 });
 
+// A grade 3 long story in two parts that passes every rule.
+const LATER = 'Later the dog slept on a soft green rug by the warm fire.';
+function longStory(overrides: Partial<Story> = {}): Story {
+	const partOne = Array.from({ length: 7 }, () => paragraph());
+	const partTwo = Array.from({ length: 7 }, () => paragraph(LATER));
+	const onPart = (part: 1 | 2 | 'both', evidence: string[], kind: StoryQuestion['kind']) =>
+		question(kind, {
+			part,
+			evidence,
+			correct: `Answer ${part} ${kind}`,
+			wrong: ['Wrong one', 'Wrong two', 'Wrong three']
+		});
+	return {
+		id: 'the-long-dog',
+		title: 'The Long Dog',
+		paragraphs: [...partOne, ...partTwo],
+		partTwoStarts: 7,
+		questions: [
+			onPart(1, ['his best friend Max'], 'literal'),
+			onPart(1, ['ran to the park'], 'inference'),
+			onPart(1, ['happy puppy'], 'vocabulary'),
+			onPart(2, ['soft green rug'], 'literal'),
+			onPart(2, ['by the warm fire'], 'inference'),
+			onPart(2, ['slept on a soft green rug'], 'literal'),
+			onPart('both', ['ran to the park', 'soft green rug'], 'inference'),
+			onPart('both', ['happy puppy', 'warm fire'], 'main_idea')
+		],
+		...overrides
+	};
+}
+
+const longRules = (stories: Story[], grade = 3): ReadingRule[] =>
+	validateStories([], [{ grade, stories }]).map((issue) => issue.rule);
+
+describe('validateStories with long stories', () => {
+	it('passes a good two-part story', () => {
+		expect(validateStories([], [{ grade: 3, stories: [longStory()] }])).toEqual([]);
+	});
+
+	it('holds long stories to their own length and question count', () => {
+		expect(longRules([story()])).toEqual(
+			expect.arrayContaining(['paragraph-count', 'word-count', 'question-count', 'parts'])
+		);
+		expect(longRules([longStory({ questions: longStory().questions.slice(1) })])).toContain(
+			'question-count'
+		);
+	});
+
+	it('needs ids unique across regular and long stories', () => {
+		const issues = validateStories(
+			[{ grade: 3, stories: [story({ id: 'same' })] }],
+			[{ grade: 3, stories: [longStory({ id: 'same' })] }]
+		);
+		expect(issues.map((issue) => issue.rule)).toContain('duplicate-id');
+	});
+
+	it('needs grade 3 long stories split in two, with words in each part', () => {
+		expect(longRules([longStory({ partTwoStarts: undefined })])).toContain('parts');
+		// Part 1 of two paragraphs is too short, and part 2 of twelve too long.
+		expect(longRules([longStory({ partTwoStarts: 2 })])).toContain('parts');
+		expect(longRules([longStory({ partTwoStarts: 0 })])).toEqual(['shape']);
+	});
+
+	it('needs questions on each part and on both, in that order', () => {
+		const questions = longStory().questions;
+		const noBoth = questions.map((entry) =>
+			entry.part === 'both' ? { ...entry, part: 2 as const } : entry
+		);
+		expect(longRules([longStory({ questions: noBoth })])).toContain('parts');
+		const shuffled = [questions[3], ...questions.slice(0, 3), ...questions.slice(4)];
+		expect(longRules([longStory({ questions: shuffled })])).toContain('parts');
+		const missing = questions.map((entry, index) =>
+			index === 0 ? { ...entry, part: undefined } : entry
+		);
+		expect(longRules([longStory({ questions: missing })])).toContain('parts');
+	});
+
+	it('keeps each question’s evidence in its own part', () => {
+		const questions = longStory().questions;
+		// A part 1 question cannot lean on part 2, which is not on screen yet.
+		const peeks = [{ ...questions[0], evidence: ['soft green rug'] }, ...questions.slice(1)];
+		expect(longRules([longStory({ questions: peeks })])).toContain('parts');
+		const oneSided = questions.map((entry, index) =>
+			index === 7 ? { ...entry, evidence: ['soft green rug', 'warm fire'] } : entry
+		);
+		expect(longRules([longStory({ questions: oneSided })])).toContain('parts');
+	});
+
+	it('allows two parts only at grade 3', () => {
+		expect(longRules([longStory()], 4)).toContain('parts');
+		expect(rules([story({ partTwoStarts: 2 })])).toContain('parts');
+	});
+});
+
 describe('the shipped stories', () => {
 	it('pass every rule', () => {
 		const grades = loadReading(path.resolve('content/reading'));
+		const longDir = path.resolve('content/reading/long');
+		const longGrades = existsSync(longDir) ? loadReading(longDir) : [];
 		expect(grades.map((grade) => grade.grade)).toContain(3);
-		expect(validateStories(grades)).toEqual([]);
+		expect(validateStories(grades, longGrades)).toEqual([]);
 	});
 });

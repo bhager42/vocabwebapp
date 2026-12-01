@@ -1545,3 +1545,83 @@ ice-core record, triage tags, blind auditions).
 - **For the parent's review:** The Parole Letter (a mother killed by a drunk driver), The Last
   Decision (a grandfather choosing to stop treatment), The House in Lahore (Partition) and The
   Pileup (triage at a crash) are the heaviest.
+
+---
+
+## Long stories (Phase 13)
+
+Test-length stories, kept in `content/reading/long/`. The grade 3 ones come in two parts, as
+on the NC grade 3 test. Besides the six checks above, each two-part story is checked for one more
+thing: **part 1 stands alone**, so no part 1 question needs part 2, which is not on screen yet.
+
+### Grade 3: pilot
+
+Three passages for the parent to judge length, the two-part split and the eight questions before
+the rest of the grade is written. Reviewed by Claude, 2026-11-30. No name, id or topic from the
+regular stories is used again (the regular grade 3 has beavers, bees, monarchs and an octopus, so
+the nonfiction passage is about sea otters).
+
+#### nuggets-big-weekend: Nugget's Big Weekend
+
+- **Holds together:** yes. Omar takes the hamster home on Friday, loses him on Saturday morning
+  and returns him on Monday. Part 1 ends as the cage is found empty; part 2 is the search. The
+  dinner talk in part 1 (hamsters squeeze through small spaces) sets up the escape, and the boot
+  belongs to Dad, who was at that dinner.
+- **Answers:** Q3 (why the cage was empty) is never stated: he did not look back at the cage, and
+  he "had forgotten the most important rule", which part 1 gave as checking the door. Q5 (why the
+  closet) follows from the one pile that was eaten.
+- **Wrong answers:** Q3's "Nugget had no food" is ruled out, since he was fed that night; "the
+  door was broken" is ruled out by the forgotten rule and by the door locking fine later. Q5's
+  "Hiba saw Nugget" is ruled out: she saw only the empty pile.
+- **Part 1 stands alone:** Q1 to Q3 need only part 1.
+- **Needs the story:** yes.
+- **Grade:** reads at 2.5. Omar's tears are brief and he stops himself; nothing frightening.
+- **Changed:** lengthened from 568 words with the dinner and the search paragraphs.
+
+#### the-bus-stop-band: The Bus Stop Band
+
+- **Holds together:** yes. Ms. Gloria hums her own song in part 1, which is how Dalia knows it in
+  part 2. She announces on Monday that Friday is her last day, so the band has the week to
+  practice. "Morning on the River" is a made-up song, so nothing real is quoted.
+- **Answers:** Q2 (why Dalia was afraid) rests on "afraid he would tell them to stop". Q6 (hand
+  over her mouth) is settled by what follows: she hums along and calls it the best goodbye.
+- **Wrong answers:** Q6's "did not like the loud music" and "did not want to hum along" are both
+  contradicted by her humming along straight after. Q7's wrong answers all describe things that
+  never happen.
+- **Part 1 stands alone:** Q1 to Q3 need only part 1.
+- **Needs the story:** yes.
+- **Grade:** reads at 2.7. A retirement is sad but gentle, and it ends warmly.
+- **Changed:** lengthened from 575 words. The paragraph where Ms. Gloria hums on the bus was added
+  so the song in part 2 is set up in part 1, and the order of the rehearsal paragraph was fixed so
+  the sign is made after the practising.
+
+#### sea-otters-and-kelp: Sea Otters and the Kelp Forest (nonfiction)
+
+- **Holds together:** part 1 is how otters live (fur, food, pups, tools); part 2 is the kelp
+  forest and how otters keep it healthy.
+- **Facts checked:** sea otters have no blubber and the densest fur of any animal (up to about a
+  million hairs per square inch, against roughly 100,000 on a human head, so a stamp-sized patch
+  holds more); they groom constantly and blow air into the fur; they eat about a quarter of their
+  weight a day; pups float and are left at the surface while the mother dives; otters crack shells
+  on a rock on the chest and keep a rock in a skin pouch under the forelimb; giant kelp can grow
+  over 30 metres; urchins graze the holdfast and can leave "urchin barrens"; otters rest wrapped in
+  kelp, in groups called rafts; the fur trade nearly wiped them out, and protection from 1911 let
+  them return to part of their range.
+- **Answers:** Q5 (why kelp might vanish without otters) is never stated as such; it joins "they
+  keep the number of urchins down" with "they can eat a whole kelp forest". Q7 joins part 1 (warmth
+  takes energy, so they eat a lot) with part 2 (they eat many urchins).
+- **Wrong answers:** Q6's "to stay warm" is not what the passage gives for wrapping in kelp; warmth
+  comes from fur. Q8's "now gone" is contradicted by the last paragraph.
+- **Part 1 stands alone:** Q1 to Q3 need only part 1.
+- **Grade:** read at 4.3 at first, above the range; the blubber sentence was split and the first
+  sentence simplified, and it now reads at 3.8.
+- **Changed:** lengthened from 549 words with the pup and the "other animals" paragraphs.
+
+#### For the parent's review
+
+- **Length:** 652 to 671 words, each part 308 to 346. That is at the short end of the NC grade 3
+  passages measured (635 to 1,004 in all). Longer is easy if these feel short next to the
+  Check-Ins.
+- **Questions:** eight each: three on part 1, three on part 2 and two on both, as on the NC test.
+- **Level:** the stories read at 2.5 and 2.7, the article at 3.8, in line with the regular grade 3
+  stories.

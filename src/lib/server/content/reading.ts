@@ -1,4 +1,4 @@
-// Validation rules for the built-in reading stories. See PLAN.md Phase 12.
+// Validation rules for the built-in reading stories. See PLAN.md Phases 12 and 13.
 //
 // This module is pure (no file or database access) so every rule can be unit-tested.
 // The rules catch mechanical mistakes; whether a story makes sense and its questions
@@ -15,8 +15,13 @@ export const QUESTION_KINDS = [
 ] as const;
 export type QuestionKind = (typeof QUESTION_KINDS)[number];
 
+/** Which part of a two-part long story a question is about. */
+export type QuestionPart = 1 | 2 | 'both';
+
 export interface StoryQuestion {
 	kind: QuestionKind;
+	/** Only in a two-part long story. */
+	part?: QuestionPart;
 	prompt: string;
 	correct: string;
 	wrong: string[];
@@ -28,6 +33,8 @@ export interface Story {
 	id: string;
 	title: string;
 	paragraphs: string[];
+	/** Two-part long stories only: the index in `paragraphs` where part 2 begins. */
+	partTwoStarts?: number;
 	questions: StoryQuestion[];
 }
 
@@ -45,6 +52,7 @@ export type ReadingRule =
 	| 'readability'
 	| 'question-count'
 	| 'question-kinds'
+	| 'parts'
 	| 'choices'
 	| 'evidence'
 	| 'inference-stated'
@@ -63,23 +71,67 @@ export interface GradeLimits {
 	paragraphs: [number, number];
 	words: [number, number];
 	readability: [number, number];
+	/** Long stories told in two parts: the words in each part. */
+	partWords?: [number, number];
+	questions: number;
 }
 
 /** Size and reading level per grade. See the table in PLAN.md Phase 12. */
+export const QUESTIONS_PER_STORY = 5;
+export const QUESTIONS_PER_LONG_STORY = 8;
+
+const regular = (
+	paragraphs: [number, number],
+	words: [number, number],
+	readability: [number, number]
+): GradeLimits => ({ paragraphs, words, readability, questions: QUESTIONS_PER_STORY });
+
+/** Size and reading level per grade. See the table in PLAN.md Phase 12. */
 export const LIMITS: Record<number, GradeLimits> = {
-	3: { paragraphs: [3, 5], words: [200, 400], readability: [2, 4] },
-	4: { paragraphs: [3, 6], words: [250, 500], readability: [3, 5] },
-	5: { paragraphs: [4, 6], words: [300, 600], readability: [4, 6] },
-	6: { paragraphs: [4, 7], words: [350, 700], readability: [5, 7] },
-	7: { paragraphs: [4, 8], words: [400, 800], readability: [6, 8] },
-	8: { paragraphs: [5, 8], words: [450, 850], readability: [7, 9] },
-	9: { paragraphs: [5, 9], words: [500, 900], readability: [8, 10] },
-	10: { paragraphs: [5, 9], words: [550, 950], readability: [9, 11] },
-	11: { paragraphs: [6, 10], words: [600, 1000], readability: [10, 12] },
-	12: { paragraphs: [6, 10], words: [600, 1000], readability: [11, 13] }
+	3: regular([3, 5], [200, 400], [2, 4]),
+	4: regular([3, 6], [250, 500], [3, 5]),
+	5: regular([4, 6], [300, 600], [4, 6]),
+	6: regular([4, 7], [350, 700], [5, 7]),
+	7: regular([4, 8], [400, 800], [6, 8]),
+	8: regular([5, 8], [450, 850], [7, 9]),
+	9: regular([5, 9], [500, 900], [8, 10]),
+	10: regular([5, 9], [550, 950], [9, 11]),
+	11: regular([6, 10], [600, 1000], [10, 12]),
+	12: regular([6, 10], [600, 1000], [11, 13])
 };
 
-export const QUESTIONS_PER_STORY = 5;
+const long = (
+	paragraphs: [number, number],
+	words: [number, number],
+	readability: [number, number],
+	partWords?: [number, number]
+): GradeLimits => ({
+	paragraphs,
+	words,
+	readability,
+	questions: QUESTIONS_PER_LONG_STORY,
+	...(partWords && { partWords })
+});
+
+/**
+ * Long stories, the length of a state test's passages. See PLAN.md Phase 13. Grade 3 long
+ * stories come in two parts, as on the NC grade 3 test.
+ */
+export const LONG_LIMITS: Record<number, GradeLimits> = {
+	3: long([8, 16], [600, 900], [2, 4], [280, 480]),
+	4: long([8, 16], [650, 1000], [3, 5]),
+	5: long([9, 18], [700, 1050], [4, 6]),
+	6: long([9, 18], [700, 1050], [5, 7]),
+	7: long([10, 18], [800, 1100], [6, 8]),
+	8: long([10, 18], [800, 1100], [7, 9]),
+	9: long([10, 20], [850, 1200], [8, 10]),
+	10: long([10, 20], [850, 1200], [9, 11]),
+	11: long([10, 20], [850, 1200], [10, 12]),
+	12: long([10, 20], [850, 1200], [11, 13])
+};
+
+/** At least this many questions on each part of a two-part story, and on both together. */
+export const QUESTIONS_PER_PART = 2;
 export const WRONG_PER_QUESTION = 3;
 
 // ---- Measuring text ----
@@ -159,16 +211,99 @@ function shapeProblem(story: Story): string | null {
 		if (!Array.isArray(question.evidence) || !question.evidence.every(isText)) {
 			return `${where}: evidence must be a list of text`;
 		}
+		if (question.part !== undefined && ![1, 2, 'both'].includes(question.part)) {
+			return `${where}: part must be 1, 2 or "both"`;
+		}
+	}
+	if (
+		story.partTwoStarts !== undefined &&
+		(!Number.isInteger(story.partTwoStarts) ||
+			story.partTwoStarts < 1 ||
+			story.partTwoStarts >= story.paragraphs.length)
+	) {
+		return 'partTwoStarts must be the index of a paragraph after the first';
 	}
 	return null;
 }
 
-export function validateStories(grades: readonly GradeStories[]): ReadingIssue[] {
+/** Two-part long stories: the split, each part's size, and which part each question uses. */
+function partProblems(story: Story, limits: GradeLimits): string[] {
+	const split = story.partTwoStarts;
+	const parts = story.questions.map((question) => question.part);
+	if (!limits.partWords) {
+		return split !== undefined || parts.some((part) => part !== undefined)
+			? ['Only grade 3 long stories come in two parts; remove partTwoStarts and part.']
+			: [];
+	}
+	if (split === undefined) return ['Needs partTwoStarts: a grade 3 long story has two parts.'];
+
+	const problems: string[] = [];
+	const partText = [
+		story.paragraphs.slice(0, split).join('\n\n'),
+		story.paragraphs.slice(split).join('\n\n')
+	];
+	partText.forEach((text, index) => {
+		const words = countWords(text);
+		const [min, max] = limits.partWords!;
+		if (words < min || words > max) {
+			problems.push(`Part ${index + 1} has ${words} words; each part needs ${min} to ${max}.`);
+		}
+	});
+
+	for (const part of [1, 2, 'both'] as const) {
+		const count = parts.filter((entry) => entry === part).length;
+		if (count < QUESTIONS_PER_PART) {
+			const name = part === 'both' ? 'both parts' : `part ${part}`;
+			problems.push(`Needs at least ${QUESTIONS_PER_PART} questions on ${name}; has ${count}.`);
+		}
+	}
+	const order = { 1: 0, 2: 1, both: 2 } as const;
+	story.questions.forEach((question, index) => {
+		const where = `Question ${index + 1}`;
+		if (question.part === undefined) {
+			problems.push(`${where} needs a part: 1, 2 or "both".`);
+			return;
+		}
+		const previous = story.questions[index - 1]?.part;
+		if (previous !== undefined && order[previous] > order[question.part]) {
+			problems.push(`${where}: questions go in order, part 1, then part 2, then both.`);
+		}
+		const inPart = question.evidence.map((phrase) =>
+			partText.map((text) => normalize(text).includes(normalize(phrase)))
+		);
+		if (question.part === 1 && inPart.some(([first]) => !first)) {
+			problems.push(`${where} is on part 1, so all its evidence must be in part 1.`);
+		}
+		if (question.part === 2 && inPart.some(([, second]) => !second)) {
+			problems.push(`${where} is on part 2, so all its evidence must be in part 2.`);
+		}
+		if (
+			question.part === 'both' &&
+			!(inPart.some(([first]) => first) && inPart.some(([, second]) => second))
+		) {
+			problems.push(`${where} is on both parts, so it needs evidence from each.`);
+		}
+	});
+	return problems;
+}
+
+/**
+ * Checks every story. Long stories (Phase 13) are passed separately, since their limits
+ * differ; ids must be unique across both.
+ */
+export function validateStories(
+	grades: readonly GradeStories[],
+	longGrades: readonly GradeStories[] = []
+): ReadingIssue[] {
 	const issues: ReadingIssue[] = [];
 	const seen = new Map<string, number>();
+	const all = [
+		...grades.map((entry) => ({ ...entry, isLong: false })),
+		...longGrades.map((entry) => ({ ...entry, isLong: true }))
+	];
 
-	for (const { grade, stories } of grades) {
-		const limits = LIMITS[grade];
+	for (const { grade, stories, isLong } of all) {
+		const limits = (isLong ? LONG_LIMITS : LIMITS)[grade];
 		if (!limits) {
 			issues.push({
 				grade,
@@ -199,18 +334,19 @@ export function validateStories(grades: readonly GradeStories[]): ReadingIssue[]
 			seen.set(story.id, grade);
 
 			const text = story.paragraphs.join('\n\n');
+			const kindOf = isLong ? 'a long story' : 'a story';
 			const [minParagraphs, maxParagraphs] = limits.paragraphs;
 			if (story.paragraphs.length < minParagraphs || story.paragraphs.length > maxParagraphs) {
 				add(
 					'paragraph-count',
-					`Has ${story.paragraphs.length} paragraphs; grade ${grade} needs ${minParagraphs} to ${maxParagraphs}.`
+					`Has ${story.paragraphs.length} paragraphs; ${kindOf} at grade ${grade} needs ${minParagraphs} to ${maxParagraphs}.`
 				);
 			}
 			const words = countWords(text);
 			if (words < limits.words[0] || words > limits.words[1]) {
 				add(
 					'word-count',
-					`Has ${words} words; grade ${grade} needs ${limits.words[0]} to ${limits.words[1]}.`
+					`Has ${words} words; ${kindOf} at grade ${grade} needs ${limits.words[0]} to ${limits.words[1]}.`
 				);
 			}
 			const level = readability(text);
@@ -225,10 +361,10 @@ export function validateStories(grades: readonly GradeStories[]): ReadingIssue[]
 			const kinds = story.questions.map((question) => question.kind);
 			const literal = kinds.filter((kind) => kind === 'literal').length;
 			const inference = kinds.filter((kind) => kind === 'inference').length;
-			if (story.questions.length !== QUESTIONS_PER_STORY) {
+			if (story.questions.length !== limits.questions) {
 				add(
 					'question-count',
-					`Has ${story.questions.length} questions; needs ${QUESTIONS_PER_STORY}.`
+					`Has ${story.questions.length} questions; needs ${limits.questions}.`
 				);
 			}
 			if (literal < 2 || inference < 2 || literal + inference === story.questions.length) {
@@ -237,6 +373,7 @@ export function validateStories(grades: readonly GradeStories[]): ReadingIssue[]
 					'Needs at least 2 literal and 2 inference questions, and one vocabulary, main idea or sequence question.'
 				);
 			}
+			for (const problem of partProblems(story, limits)) add('parts', problem);
 
 			const storyText = normalize(text);
 			const storyBare = bare(text);

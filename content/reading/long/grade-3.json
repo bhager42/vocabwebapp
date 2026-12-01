@@ -1,0 +1,441 @@
+{
+	"grade": 3,
+	"stories": [
+		{
+			"id": "nuggets-big-weekend",
+			"title": "Nugget's Big Weekend",
+			"paragraphs": [
+				"On Friday afternoon, Mr. Ferris held up a small cage. Inside, a golden hamster named Nugget was curled up in a pile of wood shavings. \"This weekend, Nugget goes home with Omar,\" said Mr. Ferris. Omar grinned so wide that his cheeks hurt.",
+				"Mr. Ferris handed Omar a folded paper. \"Here are the rules,\" he said. \"Give Nugget fresh water every morning. Feed him one scoop of food at night. And always, always check that the cage door is shut.\" Omar nodded. He read the rules twice on the bus ride home. He held the cage on his lap the whole way.",
+				"At home, Omar set the cage on his desk. His little sister, Hiba, pressed her nose against the bars. \"Can I hold him?\" she asked. \"Not yet,\" said Omar. \"He needs time to get used to a new place.\" Nugget sniffed the air. Then he ran on his wheel so fast that it squeaked.",
+				"At dinner, Omar told his family everything he knew about hamsters. \"They sleep in the day and wake up at night,\" he said. \"They carry food in their cheeks. And they are very good at squeezing through small spaces.\" Dad raised his eyebrows. \"Then we had better keep a close eye on him,\" he said.",
+				"That night, Omar gave Nugget one scoop of food, just like the rules said. He watched Nugget stuff seeds into his cheeks until they puffed out like little balloons. Omar laughed and went to brush his teeth. He was so sleepy that he did not look back at the cage.",
+				"On Saturday morning, Omar woke up to a quiet room. The wheel was not squeaking. He jumped out of bed and ran to the desk. The cage door was open, and the cage was empty. Omar's stomach dropped. He had forgotten the most important rule.",
+				"\"Mom!\" he shouted. \"Nugget is gone!\" Mom came in with a cup of coffee. Hiba came in still holding her stuffed rabbit. They all stared at the empty cage.",
+				"\"Don't worry,\" said Mom. \"A hamster can't go far. He's somewhere in the house.\" Omar was not so sure. The house seemed very big, and Nugget was very small. Omar felt hot tears in his eyes, but he took a deep breath. Crying would not find Nugget.",
+				"First, they searched everywhere they could think of. Omar crawled under his bed, but he found only socks and an old puzzle piece. Hiba looked inside her toy box. Mom pulled the couch away from the wall. There was no sign of Nugget anywhere, not even one whisker.",
+				"Omar thought about what he knew. Hamsters like dark, cozy places. They also love seeds. Then he got an idea. He took a handful of sunflower seeds and set them out in small piles: one in the hall, one in the kitchen, and one by the closet. \"Now we wait,\" he told Hiba. \"And we watch.\"",
+				"All morning, they checked the piles. The hall pile was still there. So was the kitchen pile. But at lunchtime, Hiba tugged on his sleeve. \"Look!\" she whispered. The pile by the closet was gone. Only a few empty shells were left on the floor.",
+				"Omar opened the closet door slowly. He knelt down and looked at the row of shoes. Something was moving inside one of Dad's big winter boots. Omar tipped the boot very gently. Out tumbled Nugget, with his cheeks stuffed full of seeds.",
+				"Omar scooped him up and held him close. Nugget's whiskers tickled his fingers. \"You scared me,\" Omar said softly. He carried Nugget back to the cage and shut the door. Then he pushed on it to make sure it was locked. He checked it again before dinner, and again before bed.",
+				"On Monday, Omar gave the cage back to Mr. Ferris. He also handed him a page he had written. It was called \"How to Find a Lost Hamster.\" Mr. Ferris read it and smiled. \"I think we should hang this right next to the rules,\" he said."
+			],
+			"partTwoStarts": 7,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "What did the rules say to do every morning?",
+					"correct": "Give Nugget fresh water",
+					"wrong": [
+						"Clean out the cage",
+						"Let Nugget run on his wheel",
+						"Give Nugget a bath"
+					],
+					"explanation": "Mr. Ferris read the rules out loud, and the first one was to give Nugget fresh water every morning.",
+					"evidence": [
+						"Give Nugget fresh water every morning"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 1,
+					"prompt": "Read this sentence: \"He watched Nugget stuff seeds into his cheeks until they puffed out like little balloons.\" What does stuff mean in this sentence?",
+					"correct": "Push a lot of something into a small space",
+					"wrong": [
+						"Take something out slowly",
+						"Count something one at a time",
+						"Throw something far away"
+					],
+					"explanation": "Nugget kept putting seeds into his cheeks until they puffed out, so he was pushing a lot of seeds into a small space.",
+					"evidence": [
+						"stuff seeds into his cheeks until they puffed out like little balloons"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Why was the cage empty on Saturday morning?",
+					"correct": "Omar forgot to make sure the door was closed.",
+					"wrong": [
+						"Mom took Nugget out to clean the cage.",
+						"Nugget had no food, so he went looking for some.",
+						"The cage door was broken when Omar got it."
+					],
+					"explanation": "Omar was so sleepy that he did not look back at the cage, and the story says he had forgotten the most important rule: check that the door is shut.",
+					"evidence": [
+						"He was so sleepy that he did not look back at the cage",
+						"He had forgotten the most important rule"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "Where did Omar put the piles of sunflower seeds?",
+					"correct": "In the hall, in the kitchen, and by the closet",
+					"wrong": [
+						"In the cage, on his desk, and in his bed",
+						"On the bus, at school, and in the yard",
+						"By the front door, on the stairs, and in the bathroom"
+					],
+					"explanation": "The story says he set out one pile in the hall, one in the kitchen, and one by the closet.",
+					"evidence": [
+						"one in the hall, one in the kitchen, and one by the closet"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "How did Omar know to look in the closet?",
+					"correct": "The seeds near the closet had been eaten.",
+					"wrong": [
+						"Hiba saw Nugget run into the closet.",
+						"He heard the wheel squeaking in the closet.",
+						"Mom told him that hamsters like closets."
+					],
+					"explanation": "The other piles were still there, but the pile by the closet was gone and only empty shells were left, so Nugget had been nearby.",
+					"evidence": [
+						"The pile by the closet was gone",
+						"Only a few empty shells were left on the floor"
+					]
+				},
+				{
+					"kind": "sequence",
+					"part": 2,
+					"prompt": "What did Omar do right after he shut the cage door?",
+					"correct": "He pushed on the door to check that it was locked.",
+					"wrong": [
+						"He set out piles of sunflower seeds.",
+						"He gave the cage back to Mr. Ferris.",
+						"He looked inside Dad's winter boots."
+					],
+					"explanation": "The story says he shut the door, and then he pushed on it to make sure it was locked.",
+					"evidence": [
+						"Then he pushed on it to make sure it was locked"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the story. How did Omar change from Friday to the end of the weekend?",
+					"correct": "He became much more careful about the cage door.",
+					"wrong": [
+						"He stopped wanting to take care of pets.",
+						"He became afraid of the dark closet.",
+						"He decided Hiba should care for Nugget."
+					],
+					"explanation": "In part 1 he forgot to check the door. In part 2, after finding Nugget, he checked the door again and again.",
+					"evidence": [
+						"He was so sleepy that he did not look back at the cage",
+						"He checked it again before dinner, and again before bed"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the story. What is the story mostly about?",
+					"correct": "A boy who loses the class hamster and thinks of a way to find it",
+					"wrong": [
+						"A girl who wants to hold a new pet",
+						"A teacher who writes rules for his class",
+						"A family that goes shopping for winter boots"
+					],
+					"explanation": "In part 1 Omar loses Nugget, and in part 2 he uses what he knows about hamsters to find him.",
+					"evidence": [
+						"The cage door was open, and the cage was empty",
+						"Omar thought about what he knew"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-bus-stop-band",
+			"title": "The Bus Stop Band",
+			"paragraphs": [
+				"Every morning at seven thirty, Dalia waited for the school bus at the corner of Pine Street. So did five other people. There were the twins, Finn and Pia. There was old Mr. Abbas with his newspaper. And there was a teenager named Jun who always wore big headphones. Nobody ever said a word. They just stood and stared down the street.",
+				"Dalia did not like the quiet. One cold morning, she started to tap her boots on the sidewalk. Tap, tap, tap-tap-tap. Then she hummed a little tune to go with it. Pia looked up. After a minute, she clapped along. Finn joined in too. He slapped his hands on his backpack like a drum.",
+				"Mr. Abbas lowered his newspaper. Dalia was afraid he would tell them to stop. Instead, he reached into his coat pocket and pulled out a small silver harmonica. He played the tune right back to them, only better. Even Jun slid one side of his headphones off to listen.",
+				"When the big yellow bus pulled up, the driver, Ms. Gloria, opened the door and laughed. \"What is all this?\" she asked. \"We're the Bus Stop Band,\" Dalia said. She had just made up the name, but it sounded right.",
+				"On the way to school, Ms. Gloria hummed a song of her own. It was slow and happy at the same time. Dalia leaned forward to hear it better, but the bus was too noisy. She hummed along anyway, as best she could.",
+				"From then on, the band played every morning. Finn brought two wooden spoons. Pia brought a jar of beans to shake. Mr. Abbas taught them a new song each week. And Jun, it turned out, could whistle louder than anyone. People walking their dogs slowed down to listen. The corner of Pine Street did not feel quiet anymore.",
+				"One Monday in May, Ms. Gloria did not laugh when she opened the bus door. \"This Friday will be my last day driving this bus,\" she said. \"I'm retiring. Next week, a new driver will take over.\" Dalia's smile slipped away. Ms. Gloria had driven their bus since Dalia was in kindergarten.",
+				"That afternoon, the band met on Mr. Abbas's front steps. \"We should do something for her,\" said Pia. \"Something big,\" said Finn. Everyone looked at Dalia. Dalia thought hard. \"Ms. Gloria always hums when she drives,\" she said slowly. \"It's the same song every time.\"",
+				"Jun took out his phone. \"Hum it for me,\" he said. Dalia hummed the song the best she could remember it. Jun listened, then typed a few words into his phone. \"It's an old song called 'Morning on the River,'\" he said. Mr. Abbas smiled. \"I know that one,\" he said. \"I learned it when I was your age.\"",
+				"They practiced every afternoon that week in Mr. Abbas's garage. Finn kept the beat with his spoons. Pia shook her beans. Jun whistled the high parts, Dalia hummed the tune, and Mr. Abbas played the harmonica. On Wednesday, Finn dropped a spoon in the middle of the song, and everyone laughed so hard that they had to start over. By Thursday, they did not make a single mistake. That night, Dalia made a big sign with paint and glitter. It said, \"THANK YOU, MS. GLORIA!\"",
+				"On Friday morning, when the bus came around the corner, the band was ready. Dalia held up the sign. Mr. Abbas counted, \"One, two, three!\" Then they played the song as loudly and as well as they could.",
+				"Ms. Gloria put her hand over her mouth. Then she began to hum along. By the end, the kids on the bus were clapping, and some of the neighbors had come out on their porches. \"That,\" said Ms. Gloria, wiping her eyes, \"is the best goodbye I have ever had.\" \"It's not goodbye,\" said Dalia. \"You have to come back and hear our next song.\""
+			],
+			"partTwoStarts": 6,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "What did Mr. Abbas pull out of his coat pocket?",
+					"correct": "A small silver harmonica",
+					"wrong": [
+						"Two wooden spoons",
+						"A jar of beans",
+						"A pair of headphones"
+					],
+					"explanation": "The story says he reached into his coat pocket and pulled out a small silver harmonica.",
+					"evidence": [
+						"pulled out a small silver harmonica"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Why was Dalia afraid when Mr. Abbas lowered his newspaper?",
+					"correct": "She thought the noise was bothering him.",
+					"wrong": [
+						"She thought the bus was going to be late.",
+						"She thought he was going to walk away.",
+						"She did not know who he was."
+					],
+					"explanation": "The kids were tapping, humming and clapping, and Dalia was afraid he would tell them to stop, so she thought he did not like the noise.",
+					"evidence": [
+						"Dalia was afraid he would tell them to stop"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 1,
+					"prompt": "Read this sentence: \"Mr. Abbas lowered his newspaper.\" What does lowered mean in this sentence?",
+					"correct": "Moved down",
+					"wrong": [
+						"Folded up",
+						"Read out loud",
+						"Threw away"
+					],
+					"explanation": "He moved his newspaper down so he could see the children and play the harmonica.",
+					"evidence": [
+						"Mr. Abbas lowered his newspaper"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "Why was Friday going to be Ms. Gloria's last day driving the bus?",
+					"correct": "She was retiring.",
+					"wrong": [
+						"She was moving to a new town.",
+						"She was getting a bigger bus.",
+						"She was going to drive a different street."
+					],
+					"explanation": "Ms. Gloria told the children, \"I'm retiring.\"",
+					"evidence": [
+						"I'm retiring"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "How did Jun find out the name of the song?",
+					"correct": "He typed a few words into his phone.",
+					"wrong": [
+						"He asked Ms. Gloria about it.",
+						"Mr. Abbas told him the name.",
+						"He found it in a music book."
+					],
+					"explanation": "Dalia hummed the song, and Jun typed a few words into his phone before he told them its name.",
+					"evidence": [
+						"typed a few words into his phone"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "Why did Ms. Gloria put her hand over her mouth?",
+					"correct": "She was surprised and touched by the song.",
+					"wrong": [
+						"She did not like the loud music.",
+						"She was trying not to sneeze.",
+						"She did not want to hum along."
+					],
+					"explanation": "Right after, she hummed along and called it the best goodbye she had ever had, so she was surprised and moved, not upset.",
+					"evidence": [
+						"Ms. Gloria put her hand over her mouth",
+						"is the best goodbye I have ever had"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the story. How did the people at the bus stop change?",
+					"correct": "They went from quiet strangers to friends.",
+					"wrong": [
+						"They started to take a different bus.",
+						"They stopped waiting at the corner.",
+						"They got tired of playing music."
+					],
+					"explanation": "In part 1 nobody ever said a word. In part 2 they meet on Mr. Abbas's steps, plan a surprise and practice together all week.",
+					"evidence": [
+						"Nobody ever said a word",
+						"the band met on Mr. Abbas's front steps"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the story. What lesson does the story teach?",
+					"correct": "Something small, like humming a tune, can bring people together.",
+					"wrong": [
+						"Music should only be played inside a house.",
+						"Waiting for a bus is always boring.",
+						"It is best to stay quiet around neighbors."
+					],
+					"explanation": "Dalia's humming starts the band in part 1, and in part 2 the band uses a hummed song to thank Ms. Gloria.",
+					"evidence": [
+						"Then she hummed a little tune",
+						"she began to hum along"
+					]
+				}
+			]
+		},
+		{
+			"id": "sea-otters-and-kelp",
+			"title": "Sea Otters and the Kelp Forest",
+			"paragraphs": [
+				"Sea otters live in the cold ocean near the coasts of Alaska, California, and other places along the northern Pacific. They spend almost their whole lives in the water. They eat, sleep, and even care for their babies while they float on their backs.",
+				"Many animals that live in cold water have a thick layer of fat. It is called blubber, and it keeps them warm. Seals and whales have blubber. Sea otters do not. Instead, they have the thickest fur of any animal on Earth. A patch of otter fur the size of a stamp has more hairs than you have on your whole head.",
+				"The fur works like a warm, dry jacket. Its hairs trap tiny bubbles of air next to the otter's skin, so cold water never touches it. But the fur only works if it is clean. That is why sea otters spend hours each day grooming. They rub, comb, and fluff their fur with their paws. They even blow air into it.",
+				"Staying warm takes a lot of energy, and energy comes from food. A sea otter must eat about one fourth of its own weight every day. For a child your size, that would be like eating a big pile of sandwiches every single day!",
+				"A baby sea otter is called a pup. A pup's fur is so fluffy and full of air that the pup floats like a cork. It cannot dive yet. When its mother dives for food, she leaves the pup on top of the water. It bobs there and waits for her to come back.",
+				"Sea otters dive to the sea floor to find their meals. They eat crabs, clams, snails, and sea urchins. Many of these animals have hard shells. To get inside, a sea otter floats on its back and sets a flat rock on its chest. Then it bangs the shell against the rock until it cracks. Sea otters are one of the few animals that use tools. Some even keep a favorite rock tucked in a fold of skin under one arm.",
+				"Along many rocky coasts, a giant seaweed called kelp grows from the sea floor up to the top of the water. Kelp can grow taller than a ten-story building. These underwater forests are home to hundreds of kinds of fish, snails, and other sea life.",
+				"Sea urchins love to eat kelp. An urchin is a small, round animal covered in spines, like a pincushion. Sea urchins chew through the bottom of the kelp, where it holds on to the rocks. When that part is eaten, the whole plant floats away. If there are too many urchins, they can eat a whole kelp forest and leave bare rock behind.",
+				"This is where sea otters come in. Because otters eat so many sea urchins, they keep the number of urchins down. With fewer urchins, the kelp can grow tall and thick. Scientists have found that places with sea otters often have healthy kelp forests. Places without sea otters often do not.",
+				"Healthy kelp forests help many other animals, too. Small fish hide from big fish among the tall kelp. Seals and sea birds come there to look for food. So when sea otters keep the kelp safe, they help all of these animals at the same time.",
+				"Kelp is helpful to sea otters, too. When it is time to rest, an otter may wrap a strand of kelp around its body. This keeps it from drifting away while it sleeps. Groups of otters sometimes rest together in a group called a raft. Otters have even been seen holding paws.",
+				"Long ago, so many sea otters were caught for their soft fur that very few were left. Then laws were passed to protect them. Today, sea otters have come back to many places where they once lived. And wherever they return, the kelp forests have a better chance to grow."
+			],
+			"partTwoStarts": 6,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "What keeps sea otters warm, instead of blubber?",
+					"correct": "Very thick fur",
+					"wrong": [
+						"A layer of fat",
+						"Warm ocean water",
+						"Their long tails"
+					],
+					"explanation": "The passage says sea otters do not have blubber. Instead, they have the thickest fur of any animal.",
+					"evidence": [
+						"they have the thickest fur of any animal on Earth"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Why do sea otters spend hours grooming their fur?",
+					"correct": "Dirty fur could let cold water reach their skin.",
+					"wrong": [
+						"They want to look nice for other otters.",
+						"Grooming helps them find their food.",
+						"Their fur grows too long if they do not."
+					],
+					"explanation": "Clean fur traps air so cold water never touches the skin, and the fur only works if it is clean, so grooming keeps them warm.",
+					"evidence": [
+						"cold water never touches it",
+						"the fur only works if it is clean"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 1,
+					"prompt": "The passage says sea otters \"use tools.\" What does that mean?",
+					"correct": "They use an object, like a rock, to help do a job.",
+					"wrong": [
+						"They build their homes out of seaweed.",
+						"They carry their babies on their chests.",
+						"They dig deep holes in the sea floor."
+					],
+					"explanation": "A sea otter cracks a hard shell by banging it on a rock, so the rock is a tool that helps it eat.",
+					"evidence": [
+						"bangs the shell against the rock until it cracks"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "What do sea urchins eat?",
+					"correct": "Kelp",
+					"wrong": [
+						"Sea otters",
+						"Crabs",
+						"Clams"
+					],
+					"explanation": "The passage says sea urchins love to eat kelp.",
+					"evidence": [
+						"Sea urchins love to eat kelp"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "Why might a kelp forest disappear from a place with no sea otters?",
+					"correct": "Nothing would stop the sea urchins from growing in number.",
+					"wrong": [
+						"The water would get too cold for kelp.",
+						"Fish would eat all of the kelp.",
+						"The kelp would grow too tall and break."
+					],
+					"explanation": "Sea otters keep the number of urchins down. Without them, too many urchins could eat the whole forest.",
+					"evidence": [
+						"they keep the number of urchins down",
+						"they can eat a whole kelp forest"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "Why might a sea otter wrap kelp around its body?",
+					"correct": "To keep from drifting away while it sleeps",
+					"wrong": [
+						"To stay warm in cold water",
+						"To hide from sea urchins",
+						"To dry off its wet fur"
+					],
+					"explanation": "The passage says the kelp keeps it from drifting away while it sleeps.",
+					"evidence": [
+						"This keeps it from drifting away while it sleeps"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the passage. How does a sea otter's need to stay warm end up helping the kelp forest?",
+					"correct": "Staying warm makes otters eat a lot, including many urchins.",
+					"wrong": [
+						"Otters lie on the kelp to warm it.",
+						"Otter fur falls off and feeds the kelp.",
+						"Warm otters heat up the ocean water."
+					],
+					"explanation": "Part 1 says staying warm takes so much energy that otters eat about a fourth of their weight each day. Part 2 says they eat so many urchins that the kelp can grow.",
+					"evidence": [
+						"Staying warm takes a lot of energy",
+						"otters eat so many sea urchins"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the passage. What is the main idea of the whole passage?",
+					"correct": "Sea otters have special ways to survive, and they help kelp forests.",
+					"wrong": [
+						"Sea urchins are the most important animals in the ocean.",
+						"Kelp is a plant that grows only in warm water.",
+						"Sea otters were once caught for fur and are now gone."
+					],
+					"explanation": "Part 1 explains how otters stay warm and eat. Part 2 explains how they protect kelp forests.",
+					"evidence": [
+						"they have the thickest fur of any animal on Earth",
+						"places with sea otters often have healthy kelp forests"
+					]
+				}
+			]
+		}
+	]
+}

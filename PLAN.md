@@ -566,6 +566,71 @@ The review is a strong first filter, not a guarantee; the parent reviewing each 
 
 **Accepts when (feature):** grade 3 has 15 stories that pass `reading:check`, each reviewed by Claude and by the parent; a child can read a story and answer its questions with JavaScript on and off; the correct answer is not in any response before it is answered (an end-to-end test); a child can reach only their own attempts; stopping and picking up works; reading figures match hand-worked values on a fixture, including literal versus inference accuracy; the reading-grade suggestion and automatic move-up work; word practice figures are unchanged by reading; axe reports no violations on the new pages in both themes; all unit and end-to-end tests pass.
 
+### Phase 13 — Test-length reading
+
+**Why.** On 2026-11-30 the parent reported that the children find the reading in the NC Check-Ins much longer than the grade 3 to 5 stories. Measured against the NCDPI end-of-grade reading released forms (published February 2020; only the passages NC may print are in them, one or two per grade), the passages are two to three times the length of ours, and they carry more questions:
+
+| Grade | NC released form, words per passage                                    | Our stories (median) |
+| ----- | ---------------------------------------------------------------------- | -------------------- |
+| 3     | two parts of 317–514 each, 635–1,004 in all, with questions after each | 225                  |
+| 4     | 739                                                                    | 295                  |
+| 5     | 1,048                                                                  | 345                  |
+| 6     | only a 322-word poem printed                                           | 396                  |
+| 7     | 912–994                                                                | 455                  |
+| 8     | 752–794 (a poem: 284)                                                  | 466                  |
+
+The Check-Ins 2.0 specification gives no word counts, but its structure matches: three selections and 24 questions, six to nine per selection, in about 90 minutes. Grades 9 to 12 have no end-of-grade reading test and were not measured; their targets below continue the pattern.
+
+**What.** A second kind of story, the **long story**, at every grade, next to the regular ones, which stay as they are. Regular stories build up the skill in short sittings; long stories build the stamina a test needs. Each grade gets 8 long stories: 5 fiction and 3 nonfiction. Grade 3 first, then 4 and 5, where the gap was felt; then 6 to 12.
+
+**Two parts at grade 3.** As on the NC grade 3 test, a grade 3 long story comes in two parts. The child reads part 1 and answers its questions, then part 2 appears below it and its questions follow, then come questions that need both parts. From grade 4 up a long story is one passage, with all its questions after it.
+
+**Content format.** `content/reading/long/grade-N.json`, the same shape as the regular files, so the regular loader and seeding do not pick long stories up before the app can show them. A long story has the regular fields, plus:
+
+- `partTwoStarts` (grade 3 only, required there): the index in `paragraphs` of part 2's first paragraph.
+- On each question of a two-part story, `part`: `1`, `2` or `"both"`.
+
+Ids are unique across regular and long stories alike.
+
+**Rules (`npm run reading:check`, which checks long stories too).** Everything that applies to regular stories, except for size and questions:
+
+| Grade | Paragraphs | Words     | Each part (grade 3) | Readability |
+| ----- | ---------- | --------- | ------------------- | ----------- |
+| 3     | 8–16       | 600–900   | 280–480             | 2.0–4.0     |
+| 4     | 8–16       | 650–1,000 |                     | 3.0–5.0     |
+| 5     | 9–18       | 700–1,050 |                     | 4.0–6.0     |
+| 6     | 9–18       | 700–1,050 |                     | 5.0–7.0     |
+| 7–8   | 10–18      | 800–1,100 |                     | as regular  |
+| 9–12  | 10–20      | 850–1,200 |                     | as regular  |
+
+- **Questions:** 8 per long story: at least 2 `literal`, at least 2 `inference`, and at least one other kind.
+- **Two parts:** at least 2 questions on part 1, 2 on part 2 and 2 on both. A part 1 question's evidence is all in part 1 (part 2 is not on screen yet), a part 2 question's is in part 2, and a "both" question has evidence from each part.
+
+**Review.** As in Phase 12, Claude reviews every long story in `content/reading/REVIEW.md`, and the parent reviews each grade. One more check for two-part stories: a part 1 question cannot need part 2. Lessons from grades 7 to 12 apply: first drafts of fiction read low and of nonfiction read high, so the readability is checked on every draft; names, ids and topics are not reused from other stories.
+
+**Pilot first.** Three grade 3 long stories (two fiction, one nonfiction) with the format, the rules and their tests, before any app code. The parent reads them and judges the length, the two-part split and the number of questions. Then grade 3 is filled to 8, and the app is built.
+
+**In the app (after the pilot).**
+
+- **Data model:** `reading_story` gains `long` (boolean) and `part_two_starts` (nullable); `reading_question` gains `part` (nullable). Both are added in place with `ALTER TABLE`, as `child.reading_grade` was. Long stories are seeded from `content/reading/long` at startup.
+- **Reading screen:** the same screen. For a two-part story, part 2 and its "Read it to me" buttons appear once part 1's questions are answered, and part 1 stays above it. The question counter shows "Question 4 of 8".
+- **Parent side:** the Reading tab shows long stories apart from regular ones (stories read, minutes, accuracy), and the Stories page lists them under their grade with a "Long" label.
+- **Time:** reading time counts toward the daily limit as before. A long story takes about 20 to 30 minutes, so one that is started may be finished even when the limit is reached during it.
+
+**Choices to confirm after the pilot:**
+
+| Choice                                      | Default                                                        | Alternatives                                                         |
+| ------------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------- |
+| When long stories come                      | Every fourth story is a long one, at the child's reading grade | Only after all the regular stories; only when the parent turns it on |
+| Moving up a reading grade                   | Long stories count toward it like regular ones                 | Regular stories only                                                 |
+| Daily limit                                 | A started long story can be finished past the limit            | The limit stops it, to be picked up next time                        |
+| Stories per grade                           | 8 (5 fiction, 3 nonfiction)                                    | 5 for a quicker start, more later                                    |
+| Paired texts (story + article on one topic) | Not now; grade 3's two parts come from one story               | Add some at grades 4 to 8, where NC asks to compare texts            |
+
+**Accepts when (pilot):** `reading:check` passes on 3 grade 3 long stories; the new rules are unit-tested; each story has a review entry; the parent has read them and approved length, split and questions.
+
+**Accepts when (feature):** every grade has 8 long stories that pass `reading:check`, each reviewed by Claude and by the parent; a two-part story shows part 2 only after part 1's questions are answered, with JavaScript on and off; the correct answers stay on the server until answered (the end-to-end leak test covers long stories); stopping and picking up works mid-way through either part; the Reading tab figures match hand-worked values for a mix of regular and long stories; existing children's history is untouched by the migration (a test); axe reports no violations in both themes; all unit and end-to-end tests pass.
+
 ---
 
 ## 8. Decisions to confirm before Phase 1
