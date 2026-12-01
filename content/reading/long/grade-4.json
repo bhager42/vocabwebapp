@@ -1,0 +1,1095 @@
+{
+	"grade": 4,
+	"stories": [
+		{
+			"id": "the-feeder-thieves",
+			"title": "The Feeder Thieves",
+			"paragraphs": [
+				"Every morning before school, Yusuf filled the bird feeder in the backyard with sunflower seeds. He liked watching the cardinals and chickadees take turns at the little perches while he ate his cereal. He kept a list of every kind of bird he spotted, and by October the list had twenty-two names on it.",
+				"Then something strange started to happen. Each evening, Yusuf filled the feeder to the top. Each morning, it was nearly empty, even though only a few birds had visited before he woke up. \"Something is eating the seeds at night,\" he told his dad. \"Birds don't eat in the dark, do they?\" \"Most of them don't,\" said Dad. \"They sleep at night, just like you should.\"",
+				"Yusuf decided to solve the mystery. He found an old notebook and wrote \"The Case of the Feeder Thieves\" on the cover. On the first page, he made a list of suspects: raccoons, deer, mice, and Mrs. Pham's enormous orange cat, Mango.",
+				"First, he searched for clues. Under the feeder, the ground was covered with empty seed shells. In the soft dirt by the fence, he found some small tracks, but they were smudged and difficult to read. The feeder hung from a thin branch about eight feet above the ground, far from the trunk of the maple tree. \"A deer could reach it,\" Yusuf thought, \"but a deer wouldn't leave tiny tracks.\"",
+				"He crossed Mango off the list first. Mango was much too heavy to creep out onto the thin branch. Besides, Mrs. Pham said he never went outside after dinner. \"He sleeps on my bed every night,\" she said. \"He snores, too.\"",
+				"Next, Yusuf tested the raccoon idea. Raccoons are excellent climbers, so he wrapped a wide plastic cone around the branch close to the trunk. Nothing could crawl past it without sliding off. The next morning, the feeder was empty again. Whatever was taking the seeds had not climbed along the branch at all.",
+				"\"Maybe it's mice,\" said Dad. \"They're small enough to sneak anywhere.\" But mice couldn't jump eight feet into the air, and the feeder was far too high to reach from the ground. Yusuf chewed on his pencil and stared at his list. Every suspect had a problem.",
+				"That weekend, Yusuf's aunt lent him a trail camera. It was a small camera in a green case that snapped a picture whenever something moved in front of it, even in total darkness. Yusuf strapped it to the fence post, pointed it at the feeder, and went to bed feeling hopeful.",
+				"In the morning, he raced outside in his pajamas and pulled out the memory card. Dad helped him look at the pictures on the computer. The first few showed only branches swaying in the wind. Then, at 11:42 at night, a gray shape appeared in the air between the maple tree and the feeder. It was stretched out flat, like a tiny flying blanket.",
+				"\"It's a squirrel!\" Yusuf said. \"But squirrels can't fly.\" Dad leaned closer to the screen. \"That's a flying squirrel,\" he said. \"They don't really fly. They glide. See that loose skin between its front and back legs? When it leaps, it spreads its legs wide, and the skin works like a parachute.\"",
+				"The next picture showed three of them clinging to the feeder and stuffing their cheeks. They had soft gray fur and huge, dark eyes. Yusuf looked them up and learned that flying squirrels come out only at night. Their big eyes help them see in the dark. They can glide from tree to tree for longer than the length of a basketball court, steering with their flat, furry tails. Many people have them living nearby and never see a single one.",
+				"Yusuf wrote the answer in his notebook: \"The thieves are flying squirrels. They glided to the feeder from high up in the maple tree, so the cone could not stop them.\" Then he thought about what to do next. He did not want to scare them away. They were far too amazing for that.",
+				"So he made a plan that would work for everyone. He hung a second feeder on a pole near the maple tree, just for the squirrels, and filled it with nuts and seeds every evening. He moved the bird feeder to the other side of the yard, out in the open where nothing could glide to it. After that, the birds had breakfast in the morning, and the squirrels had dinner at night.",
+				"On the last page of his notebook, below the list of twenty-two birds, Yusuf started a brand-new list. At the top, he wrote \"Night Visitors.\" The first entry was \"Southern flying squirrel, three of them.\" He hoped the list would grow much longer."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Yusuf find each morning?",
+					"correct": "The feeder was nearly empty.",
+					"wrong": [
+						"The feeder had fallen to the ground.",
+						"The birds would not eat the seeds.",
+						"Someone had moved the feeder."
+					],
+					"explanation": "The story says that each morning the feeder was nearly empty, even though only a few birds had visited.",
+					"evidence": [
+						"Each morning, it was nearly empty"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"On the first page, he made a list of suspects.\" What are suspects?",
+					"correct": "Ones who might have done something wrong",
+					"wrong": [
+						"Animals that live in the backyard",
+						"Things in the yard that need fixing",
+						"People who help to solve a mystery"
+					],
+					"explanation": "Yusuf listed the animals that might be taking the seeds. Suspects are the ones who might have done it.",
+					"evidence": [
+						"he made a list of suspects"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Yusuf cross Mango off the list?",
+					"correct": "Mango was too heavy for the branch and stayed inside at night.",
+					"wrong": [
+						"Mango was afraid of birds.",
+						"Mango was too small to reach the feeder.",
+						"Mango was away on a trip with Mrs. Pham."
+					],
+					"explanation": "The story gives two reasons: Mango was too heavy to creep out onto the thin branch, and he never went outside after dinner.",
+					"evidence": [
+						"Mango was much too heavy to creep out onto the thin branch",
+						"he never went outside after dinner"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Yusuf set up the trail camera?",
+					"correct": "To see what came to the feeder while he was asleep",
+					"wrong": [
+						"To take pictures of the birds for his list",
+						"To find out whether Mango was getting out",
+						"To check whether the cone had fallen off"
+					],
+					"explanation": "The seeds were vanishing in the dark, while Yusuf slept. A camera that works in darkness could catch the thief for him.",
+					"evidence": [
+						"snapped a picture whenever something moved in front of it, even in total darkness"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Yusuf do right after he saw the pictures of the flying squirrels?",
+					"correct": "He looked up facts about flying squirrels.",
+					"wrong": [
+						"He put a plastic cone on the branch.",
+						"He made a list of suspects.",
+						"He borrowed a trail camera from his aunt."
+					],
+					"explanation": "After seeing the pictures, Yusuf looked them up and learned how flying squirrels live. The cone, the list and the camera all came before.",
+					"evidence": [
+						"Yusuf looked them up"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why do many people never see flying squirrels, even when the squirrels live nearby?",
+					"correct": "The squirrels come out when most people are asleep.",
+					"wrong": [
+						"The squirrels live only far away in the mountains.",
+						"The squirrels are too small to notice.",
+						"The squirrels hide underground all day and night."
+					],
+					"explanation": "Flying squirrels come out only at night. Most people are inside and asleep then, so they miss them.",
+					"evidence": [
+						"flying squirrels come out only at night",
+						"Many people have them living nearby and never see a single one"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How does Yusuf feel about the flying squirrels at the end of the story?",
+					"correct": "He is excited about them and wants to learn about more night animals.",
+					"wrong": [
+						"He is angry that they took the seeds.",
+						"He is afraid that they will scare the birds.",
+						"He is tired of solving the mystery."
+					],
+					"explanation": "He thinks they are too amazing to scare away, makes them their own feeder, and starts a new list he hopes will grow.",
+					"evidence": [
+						"They were far too amazing for that",
+						"He hoped the list would grow much longer"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the story mostly about?",
+					"correct": "A boy who uses clues and a camera to find out what is eating the birdseed",
+					"wrong": [
+						"A cat that sneaks outside to catch birds at night",
+						"A family that moves a feeder to a new house",
+						"A boy who counts every bird in his town"
+					],
+					"explanation": "The story follows Yusuf's case from the empty feeder, through the suspects and clues, to the camera that shows the flying squirrels.",
+					"evidence": [
+						"Yusuf decided to solve the mystery",
+						"The thieves are flying squirrels"
+					]
+				}
+			]
+		},
+		{
+			"id": "sleeping-with-dinosaurs",
+			"title": "Sleeping with Dinosaurs",
+			"paragraphs": [
+				"Rocco had been waiting all year for the fourth-grade sleepover at the natural history museum. The class would spend the evening exploring the exhibits, and then they would sleep on the floor of the Great Hall, right underneath the skeleton of a Tyrannosaurus rex.",
+				"When the class arrived, a guide named Simone met them at the entrance. She led them straight to the Great Hall. Rocco tipped his head back and stared. The T. rex was taller than the doorway of his house and as long as a school bus. Its jaws hung wide open, full of jagged teeth.",
+				"\"Some of those teeth are as long as a banana,\" Simone said. \"This animal lived about sixty-six million years ago. When it died, its body was buried in mud. Over a very long time, minerals in the water slowly filled in the bones and turned them to stone. That is what a fossil is.\" Rocco's friend Kit raised her hand. \"Are all these bones real?\" she asked. \"Most of them,\" said Simone. \"A few were missing, so we made copies to fill the gaps. Can you spot them? They're a slightly different color.\"",
+				"For the rest of the evening, the class searched the museum with flashlights and clipboards. They found a meteorite, a beehive behind glass, and a whale skeleton hanging from the ceiling. At the end of the tour, Simone gave them each a paper map of the T. rex skeleton with every bone labeled.",
+				"Before lights out, she told them one more thing. \"This is a very old building,\" she said. \"At night, when it cools down, the floors and walls creak and pop. Some people say the museum is talking in its sleep. Don't worry. It does that every night.\"",
+				"Rocco unrolled his sleeping bag right next to the dinosaur's huge back foot. \"I'm going to sleep closer to the T. rex than anyone,\" he bragged to Kit. Their teacher, Mr. Hale, switched off the main lights. Only a red exit sign glowed by the door. Soon the hall was full of quiet breathing.",
+				"Sometime in the middle of the night, Rocco woke up. The hall was dark and very still. He rolled over and looked up. The skeleton's shadow stretched across the wall, enormous and black. Then, as he watched, the shadow slid slowly sideways, as if the dinosaur had turned its head to look at him.",
+				"Rocco froze. His heart pounded so loudly that he was sure everyone could hear it. Then, from somewhere in the dark, came a long, low creak. Rocco squeezed his eyes shut and pulled the sleeping bag over his head.",
+				"\"Rocco?\" someone whispered. It was Kit, in the next sleeping bag. \"Are you awake? Did you see the shadow move?\" Rocco peeked out. \"You saw it too?\" he whispered back. They lay there together, holding very still. Then a soft beam of light swept across the far end of the hall. A security guard was walking past the doorway with a flashlight. As the light moved, the dinosaur's shadow slid across the wall again.",
+				"Kit let out a breath. \"It's just the guard's flashlight,\" she whispered. \"The light moves, so the shadow moves.\" Rocco felt his shoulders relax. Then the floor gave another creak. \"And that's the building talking in its sleep,\" he said, and they both had to cover their mouths to keep from giggling.",
+				"Neither of them could fall back asleep, so Kit clicked on her flashlight and pointed it at the paper map. They took turns finding bones on the real skeleton above them. Rocco found the ribs and the long, heavy tail. Kit found the tiny arms, which were barely longer than Rocco's own. Near the dinosaur's neck, they spotted two bones that were a slightly lighter brown than the rest. \"Copies!\" Kit whispered, and they marked them on the map.",
+				"In the morning, the class ate breakfast on the museum steps. \"Did anyone get scared last night?\" asked Mr. Hale. Rocco opened his mouth to say no. Then he looked at Kit and changed his mind. \"I did,\" he said. \"I thought the T. rex was moving.\" \"Me too,\" said Kit. A few other hands went up around the circle.",
+				"Simone laughed. \"Do you know what?\" she said. \"On my first night working here, I heard the creaking and called the guard, because I thought someone had broken in.\" Rocco grinned. Somehow, knowing that a dinosaur expert had been scared too made him feel much better.",
+				"Before the bus came, Rocco handed Simone the map with the two copied bones circled. \"You found them!\" she said. \"Most people never do.\" Rocco looked up at the T. rex one last time. In the morning light, it was just a pile of very old bones again. But he was already hoping to come back."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "According to Simone, how does a bone become a fossil?",
+					"correct": "Minerals slowly fill in the bone and turn it to stone.",
+					"wrong": [
+						"The bone dries out in the hot sun.",
+						"People paint the bone to make it hard.",
+						"The bone freezes in ice for a long time."
+					],
+					"explanation": "Simone said minerals in the water slowly filled in the bones and turned them to stone.",
+					"evidence": [
+						"minerals in the water slowly filled in the bones and turned them to stone"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"'I'm going to sleep closer to the T. rex than anyone,' he bragged to Kit.\" What does bragged mean?",
+					"correct": "Talked proudly about himself",
+					"wrong": [
+						"Asked a question quietly",
+						"Said something kind to a friend",
+						"Whispered so nobody would hear"
+					],
+					"explanation": "Rocco boasted that he would be the bravest and sleep the closest. Bragging is talking proudly about yourself.",
+					"evidence": [
+						"he bragged to Kit"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Simone tell the class about the noises at night?",
+					"correct": "The old building creaks and pops when it cools down.",
+					"wrong": [
+						"A guard plays music in the hall.",
+						"Mice run through the walls.",
+						"The dinosaur bones rattle in the wind."
+					],
+					"explanation": "Before lights out, Simone said the floors and walls creak and pop when the old building cools down at night.",
+					"evidence": [
+						"when it cools down, the floors and walls creak and pop"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the dinosaur's shadow seem to move?",
+					"correct": "The guard's flashlight was moving past it.",
+					"wrong": [
+						"The skeleton was slowly falling over.",
+						"Kit was pushing on the dinosaur's foot.",
+						"The exit sign was blinking on and off."
+					],
+					"explanation": "When the guard walked past with a flashlight, the moving light made the shadow slide across the wall. Kit worked this out.",
+					"evidence": [
+						"As the light moved, the dinosaur's shadow slid across the wall again",
+						"The light moves, so the shadow moves"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Rocco and Kit have to cover their mouths?",
+					"correct": "They were laughing and did not want to wake the others.",
+					"wrong": [
+						"They were afraid the guard would see them.",
+						"They had colds and were coughing.",
+						"The air in the hall was very dusty."
+					],
+					"explanation": "Once they knew the noises were harmless, they found it funny, and everyone else in the hall was asleep.",
+					"evidence": [
+						"they both had to cover their mouths to keep from giggling",
+						"Soon the hall was full of quiet breathing"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Rocco and Kit do after they figured out what made the shadow move?",
+					"correct": "They used the map to find bones on the skeleton.",
+					"wrong": [
+						"They went to find Mr. Hale.",
+						"They moved their sleeping bags to the door.",
+						"They went on a flashlight tour of the museum."
+					],
+					"explanation": "After that, they could not sleep, so Kit shone her flashlight on the map and they found bones on the skeleton.",
+					"evidence": [
+						"Kit clicked on her flashlight and pointed it at the paper map"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Rocco change his mind and say that he had been scared?",
+					"correct": "He saw Kit and felt it was all right to be honest.",
+					"wrong": [
+						"Mr. Hale already knew what had happened last night.",
+						"He wanted to win a prize for being brave.",
+						"Simone told him he had to tell the truth."
+					],
+					"explanation": "Rocco was about to say no, but he looked at Kit, who had been scared with him. He decided to tell the truth, and Kit admitted it too.",
+					"evidence": [
+						"Then he looked at Kit and changed his mind"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What lesson does the story teach?",
+					"correct": "Something scary often seems less scary once you understand it.",
+					"wrong": [
+						"You should never sleep in a museum.",
+						"Dinosaurs were the biggest animals that ever lived.",
+						"It is best to keep your fears a secret."
+					],
+					"explanation": "Rocco is terrified until he learns the shadow comes from a flashlight and the creaks come from the building. Then he enjoys the night.",
+					"evidence": [
+						"Rocco felt his shoulders relax",
+						"But he was already hoping to come back"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-broken-chain",
+			"title": "The Broken Chain",
+			"paragraphs": [
+				"Milo and his friends had been planning the bike ride for weeks. On Saturday morning, they would ride the trail along the river all the way to Cutter Lake, eat lunch on the dock, and ride home again. It was nine miles each way, the longest ride Milo had ever tried.",
+				"On Friday afternoon, Milo took his bike out for a quick practice loop around the block. Halfway down the hill on Birch Street, he heard a loud clatter. The pedals suddenly spun freely under his feet, and the bike rolled to a stop. When he looked down, the chain was hanging off the gears in a twisted loop. Worse, the back tire felt soft and squishy.",
+				"Milo walked the bike home, feeling sick. His dad was working late, and his mom didn't know anything about bikes. The bike shop closed at five o'clock, and it was already four-thirty. Milo sat down on the front steps and stared at his bike. \"I guess I'm not going tomorrow,\" he said to nobody.",
+				"\"What's the trouble?\" Milo looked up. Mrs. Okoro, his next-door neighbor, was leaning on her garden rake. She was seventy-two years old and grew the biggest tomatoes on the street. Milo explained what had happened. To his surprise, Mrs. Okoro set down her rake and smiled. \"I fixed bikes at a shop for twenty years before I retired,\" she said. \"Bring it over.\"",
+				"In her garage, Mrs. Okoro pulled a dusty toolbox off a shelf. But instead of fixing the bike herself, she handed Milo the tools. \"I'll tell you how,\" she said. \"You do the work. That way, next time you won't need me.\"",
+				"First they took care of the flat tire. Milo flipped the bike upside down so it rested on its seat and handlebars. Following her directions, he pried the tire off the rim with two plastic levers and pulled out the rubber tube inside. He pumped a little air into the tube and pushed it slowly through a bucket of water. A thin stream of bubbles rose from one spot. \"There's your hole,\" said Mrs. Okoro. \"Air escapes where the water bubbles.\"",
+				"Milo dried the tube and rubbed the spot with a tiny square of sandpaper. He spread a thin layer of glue over the hole. Then came the hardest part: waiting. \"If you press the patch on while the glue is wet, it won't stick,\" Mrs. Okoro warned. They waited five whole minutes, until the glue looked dull instead of shiny. Then Milo pressed the patch on firmly and held it there while he counted to sixty.",
+				"Next, he tucked the tube back inside the tire, pushed the tire onto the rim with his thumbs, and pumped until the tire was hard. Milo pressed it with his finger. It didn't sink at all. He grinned.",
+				"Now for the chain. Mrs. Okoro showed him how to untwist it gently, link by link, and check that none of the links were bent. Then she explained the trick. \"Lay the chain over the smallest gear in back first,\" she said. \"Then hook it onto the bottom of the front gear and turn the pedals slowly backward.\" Milo did as she said. The chain crept around the teeth of the gear and clicked neatly into place.",
+				"He turned the bike right side up and rode it in a circle around her driveway. Everything worked perfectly. His hands were black with grease, and there was a smudge on his nose, but he had never felt so proud. \"Thank you,\" he said. \"I couldn't have done it without you.\" \"You did do it,\" said Mrs. Okoro. \"I just talked.\"",
+				"The next morning, Milo met his friends at the trailhead. The river sparkled, the air smelled like pine trees, and the miles flew by. They ate their sandwiches on the dock at Cutter Lake and dangled their feet over the cool water.",
+				"On the way home, Zara's bike made a horrible grinding noise, and she coasted to a stop. Her chain had slipped off. \"Oh no,\" she groaned. \"We're still four miles from home.\" Everyone looked at each other. Nobody knew what to do. Then Milo hopped off his bike. \"I know how to fix that,\" he said.",
+				"He laid the chain over the smallest gear in back, hooked it onto the front gear, and turned the pedals backward. In less than a minute, the chain clicked into place. Zara stared at him. \"Where did you learn to do that?\" she asked. Milo wiped his hands on the grass. \"From a neighbor,\" he said. \"Who grows really big tomatoes.\"",
+				"That evening, Milo knocked on Mrs. Okoro's door with a plate of his mom's oatmeal cookies. \"I fixed Zara's chain today,\" he told her. \"All by myself.\" Mrs. Okoro took a cookie and nodded. \"Good,\" she said. \"Now you're the one who can teach somebody else.\""
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What two things went wrong with Milo's bike?",
+					"correct": "The chain came off and the back tire went flat.",
+					"wrong": [
+						"The brakes broke and the seat came loose.",
+						"The handlebars bent and a pedal fell off.",
+						"The front tire popped and the bell broke."
+					],
+					"explanation": "On Birch Street, the chain was hanging off the gears and the back tire felt soft and squishy.",
+					"evidence": [
+						"the chain was hanging off the gears in a twisted loop",
+						"the back tire felt soft and squishy"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mrs. Okoro make Milo do the work himself?",
+					"correct": "So he could fix it himself next time",
+					"wrong": [
+						"Her hands were too tired from raking.",
+						"She did not remember how to fix bikes.",
+						"She wanted Milo to pay her for the tools."
+					],
+					"explanation": "She said that if he did the work, next time he wouldn't need her. She was teaching him, not just fixing the bike.",
+					"evidence": [
+						"That way, next time you won't need me"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did Milo find the hole in the tube?",
+					"correct": "He pushed the tube through water and looked for bubbles.",
+					"wrong": [
+						"He listened for a hissing sound.",
+						"He shone a flashlight inside the tire.",
+						"He filled the tube with sand."
+					],
+					"explanation": "He pushed the tube through a bucket of water, and bubbles rose from the hole where the air escaped.",
+					"evidence": [
+						"pushed it slowly through a bucket of water"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"Then came the hardest part: waiting.\" Why does the story call waiting the hardest part?",
+					"correct": "Milo had to be patient instead of rushing to finish.",
+					"wrong": [
+						"Waiting took more strength than lifting the bike.",
+						"Waiting needed special tools that were hard to use.",
+						"Waiting meant he had to ride nine miles."
+					],
+					"explanation": "Milo wanted his bike fixed fast, but the glue had to dry until it looked dull. Being patient was harder for him than doing the work.",
+					"evidence": [
+						"They waited five whole minutes, until the glue looked dull instead of shiny"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which step came right after Milo spread the glue on the tube?",
+					"correct": "He waited until the glue looked dull.",
+					"wrong": [
+						"He pumped the tire until it was hard.",
+						"He pushed the tube through the water.",
+						"He put the chain back on the gears."
+					],
+					"explanation": "After spreading the glue, he waited five minutes for it to turn dull. Only then did he press on the patch.",
+					"evidence": [
+						"They waited five whole minutes"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What is the trick for putting a chain back on?",
+					"correct": "Put it on the smallest back gear, hook it on the front gear, and pedal backward.",
+					"wrong": [
+						"Pull the chain as hard as you can.",
+						"Turn the bike upside down and pedal forward fast.",
+						"Take off the back wheel and put the chain on from the start."
+					],
+					"explanation": "Mrs. Okoro said to lay the chain over the smallest gear in back, hook it on the front gear, and turn the pedals slowly backward.",
+					"evidence": [
+						"Lay the chain over the smallest gear in back first"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does Mrs. Okoro mean when she says, \"Now you're the one who can teach somebody else\"?",
+					"correct": "Milo has learned enough to pass the skill on, as she did for him.",
+					"wrong": [
+						"Milo should get a job at the bike shop.",
+						"Milo should teach her how to grow tomatoes.",
+						"Milo should stop riding his bike."
+					],
+					"explanation": "Milo has just fixed Zara's chain by himself. Like Mrs. Okoro, he now knows enough to help and teach others.",
+					"evidence": [
+						"I fixed Zara's chain today",
+						"Now you're the one who can teach somebody else"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the story mostly about?",
+					"correct": "A boy who learns to fix his bike and then uses the skill to help a friend",
+					"wrong": [
+						"A neighbor who grows the biggest tomatoes on the street",
+						"A group of friends who get lost on a long ride",
+						"A bike shop that closes too early on a Friday"
+					],
+					"explanation": "Milo learns to patch a tire and fix a chain with Mrs. Okoro's help, then fixes Zara's chain on the ride.",
+					"evidence": [
+						"You do the work",
+						"I know how to fix that"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-snow-day-news",
+			"title": "The Snow Day News",
+			"paragraphs": [
+				"When Amara woke up and saw the white world outside her window, she cheered. Fourteen inches of snow had fallen overnight, and school was closed. By lunchtime, though, she and her little brother, Benji, had already built a snow fort, had a snowball fight, and drunk three mugs of hot cocoa each. Now they were sprawled on the living room floor. \"I'm bored,\" Benji moaned.",
+				"Their grandmother, Nana Vera, looked up from her crossword puzzle. \"Bored?\" she said. \"On a snow day? When I was your age, my sister and I made our own newspaper every time it snowed.\" She went to her room and came back with a yellowed sheet of paper, folded in half. Across the top, in careful handwriting, it said The Snowbound Times.",
+				"Amara and Benji read it together. There was a weather report, a story about a lost mitten, and a drawing of a snowman wearing a frying pan as a hat. \"Who read it?\" asked Amara. \"Everybody on our street,\" said Nana Vera. \"We slipped copies into their mailboxes. They loved it.\"",
+				"Amara jumped to her feet. \"Let's make one!\" she said. \"We can call it The Maple Street Snow Day News.\" Benji was already digging through the craft drawer for markers.",
+				"First, they needed news. Amara was the reporter. She called Mr. Wade across the street, and he told her he had shoveled his driveway twice and that a cardinal had been sitting on his porch railing all morning. Then she called the Ostrowski twins, who were building a snow tunnel all the way across their backyard. She wrote everything down in her notebook, asking questions until she had all the details.",
+				"Benji wanted to be the weather reporter. Nana Vera gave him a ruler and showed him how to measure the snow properly. \"Don't just measure in one spot,\" she said. \"The wind piles snow up in some places and blows it away in others.\" So Benji measured in three places: by the fence, by the mailbox, and in the middle of the yard. He got twelve inches, sixteen inches, and fourteen inches. Nana Vera helped him add them up and divide by three. \"Fourteen inches,\" he announced. \"Just like the radio said.\"",
+				"While they worked, Amara noticed something. Nana Vera kept smiling to herself, and twice she reached over to fix a crooked line in the headline. \"You can help too, Nana,\" said Amara. \"You can write the advice column.\" Nana Vera laughed, but she pulled a chair up to the table.",
+				"By late afternoon, the paper was finished. It had four sections. On the front page was the big story: \"Ostrowski Twins Dig Tunnel Across Backyard.\" There was Benji's weather report, with a drawing of his ruler in the snow. There was a comic strip about a cardinal that wanted to learn to shovel. And at the bottom was \"Ask Nana,\" in which Nana Vera explained the best way to keep your toes warm: wear two pairs of socks, but never so tight that your toes can't wiggle.",
+				"They didn't have a printer, so they made copies by hand. Amara copied the stories, and Benji drew the pictures over and over until his hand was tired. It took more than an hour to make eight copies, one for every house on the block.",
+				"Just before dark, they pulled on their boots and trudged up and down Maple Street. The snow came up past Benji's knees. At each house, they slipped a newspaper into the mailbox, rang the doorbell, and ran away giggling.",
+				"The next morning, school was still closed. When Amara opened the front door to look at the snow, she found something on the welcome mat. It was a stack of notes, all tucked under a stone. Mr. Wade had written, \"Best newspaper I have read in years. The cardinal says hello.\" The Ostrowski twins had drawn a map of their tunnel. And at the bottom of the pile was a note from Mrs. Greer, who lived alone at the end of the street.",
+				"\"I don't get out much in the winter,\" she had written, \"so it was a treat to hear what everyone has been doing. When is the next issue?\"",
+				"Amara read the note out loud. Then she looked at Benji, and Benji looked at Nana Vera. Nana Vera was already reaching for the markers. \"Well,\" she said, \"a reporter's work is never done.\"",
+				"Amara picked up her notebook and dialed Mr. Wade's number. \"Good morning,\" she said in her most serious voice. \"This is The Maple Street Snow Day News. Do you have any news for us today?\""
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What gave Amara and Benji the idea to make a newspaper?",
+					"correct": "Nana Vera showed them one she made as a girl.",
+					"wrong": [
+						"Their teacher gave them a snow day project.",
+						"They saw a newspaper in Mr. Wade's mailbox.",
+						"Benji found a newspaper kit in the craft drawer."
+					],
+					"explanation": "Nana Vera told them she made a newspaper every snow day and showed them her old copy of The Snowbound Times.",
+					"evidence": [
+						"When I was your age, my sister and I made our own newspaper every time it snowed"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Nana Vera tell Benji to measure the snow in more than one place?",
+					"correct": "One spot might have too much or too little snow because of the wind.",
+					"wrong": [
+						"The ruler was too short to reach the bottom.",
+						"She wanted him to stay outside longer.",
+						"The radio had given the wrong number."
+					],
+					"explanation": "She said the wind piles up snow in some places and blows it away in others, so one spot alone could be wrong. Benji's three measurements were all different.",
+					"evidence": [
+						"The wind piles snow up in some places and blows it away in others",
+						"He got twelve inches, sixteen inches, and fourteen inches"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What was the big story on the front page?",
+					"correct": "The Ostrowski twins dug a tunnel across their backyard.",
+					"wrong": [
+						"Mr. Wade shoveled his driveway twice.",
+						"A cardinal learned to shovel snow.",
+						"School was closed for a whole week."
+					],
+					"explanation": "The front-page headline was \"Ostrowski Twins Dig Tunnel Across Backyard.\"",
+					"evidence": [
+						"Ostrowski Twins Dig Tunnel Across Backyard"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Nana Vera keep smiling and fixing the headline?",
+					"correct": "Making a newspaper again brought back happy memories, and she wanted to join in.",
+					"wrong": [
+						"She thought the children's work was messy and silly.",
+						"She was smiling at her crossword puzzle.",
+						"She wanted to finish quickly so she could rest."
+					],
+					"explanation": "She used to make newspapers as a girl. She smiled to herself and kept helping, and when Amara invited her, she pulled up a chair.",
+					"evidence": [
+						"Nana Vera kept smiling to herself",
+						"she pulled a chair up to the table"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"Just before dark, they pulled on their boots and trudged up and down Maple Street.\" What does trudged mean?",
+					"correct": "Walked slowly with heavy steps",
+					"wrong": [
+						"Skipped along happily",
+						"Raced as fast as they could",
+						"Slid on a sled"
+					],
+					"explanation": "The snow came up past Benji's knees, so walking was slow and hard work. Trudging is walking with slow, heavy steps.",
+					"evidence": [
+						"The snow came up past Benji's knees"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did the children do right before they delivered the newspapers?",
+					"correct": "They made eight copies by hand.",
+					"wrong": [
+						"They found a stack of notes on the mat.",
+						"They called Mr. Wade for more news.",
+						"They built a snow fort."
+					],
+					"explanation": "With no printer, they copied the paper by hand, eight times, and then went out to deliver it.",
+					"evidence": [
+						"It took more than an hour to make eight copies"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mrs. Greer's note matter so much to the children?",
+					"correct": "It showed them the newspaper had made a lonely neighbor happy.",
+					"wrong": [
+						"It said they had spelled a word wrong.",
+						"It asked them to stop ringing her doorbell.",
+						"It had a map of her backyard."
+					],
+					"explanation": "Mrs. Greer lives alone and doesn't get out in the winter. The paper let her hear what everyone was doing, and she asked for more. After reading it, they started the next issue.",
+					"evidence": [
+						"who lived alone at the end of the street",
+						"When is the next issue?"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the story mostly about?",
+					"correct": "Two children turn a boring snow day into a newspaper that brings their street together.",
+					"wrong": [
+						"Two children learn how to measure snow with a ruler.",
+						"A grandmother wins a crossword contest on a snow day.",
+						"A family gets stuck at home with no power."
+					],
+					"explanation": "Bored on a snow day, Amara and Benji make a newspaper about their neighbors, and the neighbors write back asking for more.",
+					"evidence": [
+						"Let's make one!",
+						"Best newspaper I have read in years"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-borrowed-camera",
+			"title": "The Borrowed Camera",
+			"paragraphs": [
+				"When Luz's school announced a nature photo contest, she knew exactly whose camera she wanted to use. Her uncle Tomas took pictures of birds as a hobby, and his camera was the best one she had ever seen. It had a long lens that could zoom in close enough to count the feathers on a sparrow.",
+				"\"You can borrow it for the weekend,\" Uncle Tomas said, \"on one condition. Keep the strap around your neck the whole time. Cameras and water don't mix.\" He showed her how to zoom, how to focus, and how to hold the camera steady with both hands. Luz promised to be careful.",
+				"On Saturday morning, she walked down to Miller Creek, where she had once seen a great blue heron. She crouched behind a bush and waited. For almost an hour, nothing happened except a few ducks paddling by. Luz was starting to think she should give up.",
+				"Then, far down the creek, she spotted it. A tall gray heron was standing perfectly still in the shallow water, staring down at the stream. Luz zoomed in and took a picture, but the bushes were in the way. She needed a better spot.",
+				"In the middle of the creek, there was a big flat rock. From the top of it, she would have a perfect view. But the rock was slippery, and the camera strap kept swinging into her way as she climbed. So, just for a moment, she lifted the strap over her head and set the camera on the rock beside her while she pulled herself up.",
+				"That moment was all it took. As Luz scrambled onto the rock, her elbow bumped the camera. It slid across the wet stone, teetered on the edge, and dropped with a splash into the creek. Luz grabbed it out of the water in less than a second, but water was already streaming from the lens.",
+				"With shaking hands, she pressed the power button. Nothing happened. She pressed it again and again. The screen stayed black. Downstream, the heron spread its huge wings and flapped away.",
+				"Luz walked home slowly with the dripping camera wrapped in her sweatshirt. Her stomach felt like it was full of rocks. She thought about Uncle Tomas and his bird pictures. Then a small, sneaky thought crept into her head. Maybe she could just let the camera dry out. Maybe it would start working again, and nobody would ever have to know what happened.",
+				"She set the camera on her windowsill and stared at it for a long time. She remembered the one thing Uncle Tomas had asked her to do. She had promised, and she had broken that promise. Hiding it would only make things worse. Luz picked up the phone.",
+				"Uncle Tomas came over that afternoon. Luz's voice wobbled as she told him the whole story, including the part where she took off the strap. He turned the camera over in his hands and was quiet for a long time. \"I'm disappointed,\" he said at last. \"That camera was very special to me.\" Luz nodded and stared at the floor.",
+				"\"But I'm glad you told me right away, and that you told me everything,\" he went on. \"A camera can be replaced. Trust is a lot harder to fix.\" He opened a little door on the side of the camera and slid out a tiny memory card. \"And this,\" he said, \"might have survived. These cards are tougher than they look.\"",
+				"Luz offered to pay for the camera with her allowance, even if it took years. Uncle Tomas thought about it. \"Here's the deal,\" he said. \"You pay for part of it, and you come out bird-watching with me on Saturdays. I'll teach you everything I know about taking pictures. That way, you'll be the one who knows how to take care of a camera.\"",
+				"When they put the memory card into the computer, the pictures were all still there. Most of them showed ducks and bushes. But the last one, taken just before Luz climbed the rock, showed the heron. It was a little blurry around the edges, but you could see its long neck, its sharp yellow beak, and a fish glinting in the water below it.",
+				"Luz entered that picture in the contest, and it won second place. The prize was twenty-five dollars. She took the money straight to Uncle Tomas and put it in his hand. \"For the new camera,\" she said. He folded her fingers around a five-dollar bill and handed it back. \"For snacks on Saturday,\" he said. \"And bring the strap.\""
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Uncle Tomas ask Luz to do when she borrowed his camera?",
+					"correct": "Keep the strap around her neck the whole time",
+					"wrong": [
+						"Bring it back before dinner each day",
+						"Only take pictures of birds",
+						"Keep it inside its case at the creek"
+					],
+					"explanation": "His one condition was that she keep the strap around her neck the whole time, because cameras and water don't mix.",
+					"evidence": [
+						"Keep the strap around your neck the whole time"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Luz take the strap off?",
+					"correct": "It kept getting in her way while she climbed the slippery rock.",
+					"wrong": [
+						"Uncle Tomas told her it was fine at the creek.",
+						"The strap was broken and could not hold the camera.",
+						"She wanted to hand the camera to a friend."
+					],
+					"explanation": "The story says the strap kept swinging into her way as she climbed, so she took it off for a moment.",
+					"evidence": [
+						"the camera strap kept swinging into her way as she climbed"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after the camera fell into the creek?",
+					"correct": "Luz grabbed it out of the water.",
+					"wrong": [
+						"The heron caught a fish.",
+						"Luz called Uncle Tomas.",
+						"Luz climbed onto the big flat rock."
+					],
+					"explanation": "As soon as it splashed into the creek, Luz grabbed it out of the water in less than a second.",
+					"evidence": [
+						"Luz grabbed it out of the water in less than a second"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"Then a small, sneaky thought crept into her head.\" What does the author mean by a sneaky thought?",
+					"correct": "An idea about hiding the truth",
+					"wrong": [
+						"An idea for a better photo",
+						"A thought about a quiet animal",
+						"A plan to walk home a different way"
+					],
+					"explanation": "The thought was to let the camera dry and never tell anyone what happened. It was sneaky because it meant keeping a secret.",
+					"evidence": [
+						"nobody would ever have to know what happened"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Luz decide to tell Uncle Tomas the truth?",
+					"correct": "She knew she had broken her promise and that hiding it would make things worse.",
+					"wrong": [
+						"Her mother found the wet camera and made her call.",
+						"She thought he would buy her a new camera.",
+						"She wanted to ask him about the contest rules."
+					],
+					"explanation": "Luz remembered that she had promised and broken the promise, and she decided hiding it would only make things worse.",
+					"evidence": [
+						"She had promised, and she had broken that promise",
+						"Hiding it would only make things worse"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Uncle Tomas say is harder to fix than a camera?",
+					"correct": "Trust",
+					"wrong": [
+						"A memory card",
+						"A camera lens",
+						"A friendship"
+					],
+					"explanation": "He said a camera can be replaced, but trust is a lot harder to fix.",
+					"evidence": [
+						"Trust is a lot harder to fix"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Uncle Tomas want Luz to go bird-watching with him on Saturdays?",
+					"correct": "So she could learn to take good pictures and look after a camera",
+					"wrong": [
+						"So she could carry his heavy bags",
+						"So she could find his lost camera strap",
+						"So she could win more prize money for him"
+					],
+					"explanation": "He said he would teach her everything he knew, so that she would be the one who knows how to take care of a camera.",
+					"evidence": [
+						"I'll teach you everything I know about taking pictures"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What lesson does the story teach?",
+					"correct": "Telling the truth after a mistake helps keep people's trust.",
+					"wrong": [
+						"You should never borrow anything from family.",
+						"Herons are the hardest birds to photograph.",
+						"Winning a contest is the most important thing."
+					],
+					"explanation": "Luz breaks her promise and the camera, but because she owns up right away, her uncle trusts her and teaches her.",
+					"evidence": [
+						"But I'm glad you told me right away",
+						"A camera can be replaced"
+					]
+				}
+			]
+		},
+		{
+			"id": "sloths-slow-on-purpose",
+			"title": "Sloths: Slow on Purpose",
+			"paragraphs": [
+				"High in the rainforests of Central and South America, an animal hangs upside down from a branch. It is so still that it looks like a clump of dead leaves. If you watched it for an hour, you might see it reach out one long arm, grab a leaf, and chew it very, very slowly. This animal is a sloth, and it is famous for being one of the slowest mammals on Earth.",
+				"There are two main kinds of sloths. Two-toed sloths have two long claws on their front feet, while three-toed sloths have three. Both kinds have claws that are about three to four inches long and curved like hooks. Sloths use these claws to hang from branches without using much strength at all. A sloth can even fall asleep while hanging upside down.",
+				"Sloths spend almost their whole lives in the trees. They eat, sleep, and even give birth while hanging from branches. A baby sloth clings to its mother's belly for months as she moves slowly through the treetops.",
+				"Why are sloths so slow? The answer is their food. Sloths eat mostly leaves, and leaves do not give an animal much energy. They are also hard to digest. A sloth has a stomach with several parts, and it can take weeks for one meal to pass all the way through its body. To survive on such a poor diet, a sloth must save energy in every way it can.",
+				"So a sloth moves as little as possible. It may travel only about forty yards in a whole day, less than half the length of a football field. Its muscles are small, and its body runs slowly, almost like a car with its engine set to idle. A sloth's body temperature is also lower than that of most mammals, and it changes a little with the air around it. On a cool morning, a sloth may lie in the sun to warm up, the way a lizard does.",
+				"Being slow might sound dangerous. After all, a sloth cannot run away from a jaguar or a harpy eagle, two of its main enemies. But being slow actually helps protect it. Many hunters notice their prey by its movement. An animal that hardly moves at all is very hard to spot.",
+				"Sloths have another trick for hiding. Their shaggy fur has grooves in it that collect rainwater, and tiny green plants called algae grow there. The algae give the sloth's fur a greenish color, which helps it blend in with the leaves. A sloth's fur is like a tiny garden. Moths, beetles, and other small creatures live in it too.",
+				"Once about every week, a three-toed sloth does something surprising. It climbs all the way down its tree to the ground to go to the bathroom. This is the most dangerous trip it takes, since sloths are clumsy on land and can barely walk. Scientists are still studying why sloths make this risky journey instead of simply staying in the treetops.",
+				"On the ground, a sloth drags itself along with its long arms. But put a sloth in water, and it is a different animal. Sloths are surprisingly good swimmers. They paddle with their long arms and can cross rivers to reach new trees. A sloth can hold its breath for as long as forty minutes by slowing its heartbeat even more.",
+				"People often say that sloths sleep twenty hours a day. Sloths in zoos may sleep that long. But when scientists put small trackers on wild sloths, they found that they sleep closer to ten hours a day, not much more than you do. They simply spend their waking hours moving very slowly.",
+				"Today, some kinds of sloths are in trouble because people are cutting down the rainforests where they live. Sloths sometimes have to cross roads or climb along power lines to get from one patch of forest to another. In some places, people have built rope bridges high above the roads so that sloths can cross safely.",
+				"A sloth will never win a race. But its slow, quiet way of life is not a weakness. It is a clever way to survive in the treetops on a diet of leaves."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What do sloths eat most of the time?",
+					"correct": "Leaves",
+					"wrong": [
+						"Insects",
+						"Fish",
+						"Fruit"
+					],
+					"explanation": "The passage says sloths eat mostly leaves.",
+					"evidence": [
+						"Sloths eat mostly leaves"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does a sloth need to save energy?",
+					"correct": "Its food gives it very little energy and is slow to digest.",
+					"wrong": [
+						"It has to run away from enemies every day.",
+						"It spends most of its time swimming.",
+						"It must stay awake for twenty hours a day."
+					],
+					"explanation": "Leaves do not give much energy and take weeks to digest, so a sloth has to use as little energy as it can.",
+					"evidence": [
+						"leaves do not give an animal much energy",
+						"a sloth must save energy in every way it can"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says a sloth's body runs slowly, \"almost like a car with its engine set to idle.\" What does idle mean here?",
+					"correct": "Running slowly without going anywhere",
+					"wrong": [
+						"Racing at top speed",
+						"Turned off and cold",
+						"Broken and needing repair"
+					],
+					"explanation": "A car that is idling has its engine on but is not moving. The sloth's body is working, but slowly, using little energy.",
+					"evidence": [
+						"almost like a car with its engine set to idle"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How does moving slowly help keep a sloth safe?",
+					"correct": "Hunters notice movement, so a still animal is hard for them to see.",
+					"wrong": [
+						"Slow animals taste bad, so hunters leave them alone.",
+						"Jaguars and eagles cannot climb up into trees.",
+						"Moving slowly makes a sloth look much bigger than it is."
+					],
+					"explanation": "The passage says many hunters notice their prey by its movement, so an animal that hardly moves is very hard to spot.",
+					"evidence": [
+						"Many hunters notice their prey by its movement"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why does a sloth's fur look green?",
+					"correct": "Tiny plants called algae grow in it.",
+					"wrong": [
+						"The sloth rolls in green leaves.",
+						"Its fur is dyed by the fruit it eats.",
+						"Green moths cover its whole body."
+					],
+					"explanation": "Algae grow in the grooves of the sloth's fur and give it a greenish color.",
+					"evidence": [
+						"tiny green plants called algae grow there"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did scientists learn when they put trackers on wild sloths?",
+					"correct": "Wild sloths sleep about ten hours a day.",
+					"wrong": [
+						"Wild sloths sleep twenty hours a day.",
+						"Wild sloths never come down from the trees.",
+						"Wild sloths can run as fast as jaguars."
+					],
+					"explanation": "The trackers showed that wild sloths sleep closer to ten hours a day.",
+					"evidence": [
+						"they sleep closer to ten hours a day"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why have people built rope bridges above some roads?",
+					"correct": "So sloths can cross between patches of forest without going onto the road",
+					"wrong": [
+						"So tourists can get a closer look at sloths",
+						"So sloths can practice their swimming",
+						"So workers can fix the power lines"
+					],
+					"explanation": "Because forests are being cut down, sloths must cross roads and power lines to reach other trees. Bridges let them cross safely above the traffic.",
+					"evidence": [
+						"Sloths sometimes have to cross roads",
+						"so that sloths can cross safely"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "A sloth's slowness is a clever way to survive, not a weakness.",
+					"wrong": [
+						"Sloths are lazy animals that sleep most of the day.",
+						"Sloths are in danger because they cannot swim.",
+						"Sloths live in the same forests as jaguars."
+					],
+					"explanation": "The passage explains how being slow saves energy and keeps sloths hidden, and it ends by saying their slow life is a clever way to survive.",
+					"evidence": [
+						"It is a clever way to survive in the treetops"
+					]
+				}
+			]
+		},
+		{
+			"id": "from-cacao-to-chocolate",
+			"title": "From Cacao Bean to Chocolate Bar",
+			"paragraphs": [
+				"Chocolate is one of the most loved treats in the world. But before it becomes a candy bar, chocolate goes on a long journey. It starts as a seed. The seed grows inside a strange fruit on a tree in the rainforest.",
+				"That tree is the cacao tree. It needs warm weather and lots of rain all year. So it grows only in places near the equator, the imaginary line around the middle of the Earth. Most cacao today is grown in West Africa, in countries such as Ghana. Cacao is also grown in Central and South America. That is where the tree first came from.",
+				"Cacao trees have tiny white or pink flowers. The flowers grow right out of the trunk and the thick branches. Only a few of them turn into fruit. The fruits are called pods. A pod is about the size of a football. When it is ripe, it can be yellow, orange, red, or purple.",
+				"When farmers cut a pod open, they find twenty to sixty seeds inside. The seeds are packed in a sticky white pulp. These seeds are cacao beans. If you tasted a fresh bean, you would not think of chocolate at all. It is bitter and sour. The beans need many steps before they taste like chocolate.",
+				"First, the beans and pulp are scooped out. They are piled in boxes or heaped on the ground under banana leaves. For about a week, they are left to ferment. The pulp breaks down and gets hot, and the beans slowly change inside. This step begins to give chocolate its flavor.",
+				"Next, the beans are spread out in the sun to dry. Farmers rake them over and over so they dry evenly. After a week or two, the beans are brown and hard. They are packed into large sacks and shipped to chocolate factories around the world.",
+				"At the factory, the beans are roasted in big ovens, a lot like coffee beans. Roasting brings out a rich chocolate smell. Then machines crack the beans and blow away their thin shells. What is left are small pieces called nibs.",
+				"The nibs are ground between heavy rollers until they turn into a thick, dark paste. Every kind of chocolate starts with this paste. To make a bar, workers mix the paste with sugar, and sometimes milk. They stir it for hours until it is smooth. Then the warm chocolate is cooled with care, poured into molds, and left to harden into bars.",
+				"People have enjoyed cacao for thousands of years. Long ago, people in Central America, such as the Maya and later the Aztecs, ground cacao beans to make a frothy drink. Their chocolate was not sweet. They often added chili peppers and spices. Cacao beans were so valuable to the Aztecs that they used them as money. A rabbit might cost thirty beans.",
+				"Spanish explorers brought cacao to Europe in the 1500s. People there began to add sugar to the drink. For hundreds of years, chocolate was something people drank, not something they ate. Then, in the 1800s, chocolate makers in Europe learned how to make solid bars. Later, someone found a way to add milk to make milk chocolate. The candy bar was born.",
+				"Growing cacao is hard work. Most cacao grows on small family farms. There, the pods are still cut down and opened by hand, one at a time. A young cacao tree takes three to five years to grow its first pods. A whole year of pods from one tree makes only about one or two pounds of chocolate.",
+				"Cacao trees also need help from tiny flies, smaller than the head of a pin. The flies carry pollen from flower to flower. Without them, the flowers would not turn into pods. Farmers often leave rotting leaves and fruit on the ground, because that is where these little flies lay their eggs.",
+				"So the next time you unwrap a chocolate bar, think about its long trip. It began as a seed in a bright pod. It was left under banana leaves, dried in the sun, roasted, ground, and mixed before it ever reached your hands."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Where do cacao trees grow?",
+					"correct": "In warm, rainy places near the equator",
+					"wrong": [
+						"In cold places near the North Pole",
+						"In dry deserts with little rain",
+						"Anywhere, as long as there is snow in winter"
+					],
+					"explanation": "The passage says cacao trees need warm weather and plenty of rain, so they grow only near the equator.",
+					"evidence": [
+						"it grows only in places near the equator"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What does a fresh cacao bean taste like?",
+					"correct": "Bitter and sour",
+					"wrong": [
+						"Sweet like candy",
+						"Salty like chips",
+						"It has no taste at all"
+					],
+					"explanation": "The passage says a fresh cacao bean is bitter and sour.",
+					"evidence": [
+						"It is bitter and sour"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says the beans are left to ferment. Based on the passage, what happens when the beans ferment?",
+					"correct": "The pulp breaks down and the beans begin to change flavor.",
+					"wrong": [
+						"The beans are cooked in a big oven.",
+						"The beans are ground into a paste.",
+						"The beans are packed into sacks."
+					],
+					"explanation": "During fermenting, the pulp breaks down and gets hot, and the beans slowly change, which begins to give chocolate its flavor.",
+					"evidence": [
+						"The pulp breaks down and gets hot, and the beans slowly change inside"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which step comes right after the beans are dried in the sun?",
+					"correct": "They are shipped to chocolate factories.",
+					"wrong": [
+						"They are left under banana leaves.",
+						"They are taken out of the pods.",
+						"They are mixed with sugar and milk."
+					],
+					"explanation": "After drying, the beans are packed into sacks and shipped to factories, where they are roasted.",
+					"evidence": [
+						"They are packed into large sacks and shipped to chocolate factories around the world"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How was the chocolate of the Maya and Aztecs different from a chocolate bar today?",
+					"correct": "It was a spicy drink that was not sweet.",
+					"wrong": [
+						"It was a hard candy made with milk.",
+						"It was made from a different kind of tree.",
+						"It was only used as money, never eaten."
+					],
+					"explanation": "They made a frothy drink, not a bar, and it was flavored with chili peppers and spices instead of sugar.",
+					"evidence": [
+						"ground cacao beans to make a frothy drink",
+						"Their chocolate was not sweet"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why would the Aztecs use cacao beans as money?",
+					"correct": "The beans were valuable and wanted by many people.",
+					"wrong": [
+						"The beans were too bitter to eat.",
+						"The beans were easy to find everywhere.",
+						"The beans could be grown in cold places."
+					],
+					"explanation": "The passage says cacao beans were so valuable to the Aztecs that they used them as money. Something many people want can be traded like money.",
+					"evidence": [
+						"Cacao beans were so valuable to the Aztecs that they used them as money"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the passage say that growing cacao is hard work?",
+					"correct": "Much is done by hand, and trees grow slowly.",
+					"wrong": [
+						"Cacao trees only grow where there is deep snow.",
+						"Farmers must roast all the beans in their own homes.",
+						"The pods are much too small for people to see."
+					],
+					"explanation": "Pods are still cut and opened by hand, trees take years to grow their first pods, and a whole year of pods makes only a pound or two of chocolate.",
+					"evidence": [
+						"the pods are still cut down and opened by hand",
+						"makes only about one or two pounds of chocolate"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Chocolate goes through many steps from cacao pod to candy bar.",
+					"wrong": [
+						"Chocolate was first invented in Europe in the 1800s.",
+						"Cacao trees grow only in Ghana.",
+						"Chocolate is not good for you."
+					],
+					"explanation": "The passage follows cacao from the pod, through fermenting, drying, roasting and grinding, to the bar, and its last paragraph sums up that long trip.",
+					"evidence": [
+						"chocolate goes on a long journey",
+						"think about its long trip"
+					]
+				}
+			]
+		},
+		{
+			"id": "footprints-on-the-moon",
+			"title": "Footprints on the Moon",
+			"paragraphs": [
+				"On the morning of July 16, 1969, about a million people crowded onto the beaches and roads near Cape Kennedy, Florida. Millions more watched on TV. They were all waiting for three astronauts to begin a trip no one had ever made. Their mission was called Apollo 11. Its goal was to land on the Moon.",
+				"The astronauts were Neil Armstrong, Buzz Aldrin, and Michael Collins. They sat in a small capsule on top of the Saturn V rocket. No one had ever built a stronger rocket. It was taller than a thirty-story building. When its engines fired, the ground shook for miles. The rocket rose slowly on a column of fire and smoke.",
+				"The trip to the Moon took about three days. The spacecraft was really two ships joined together. One was named Columbia. The astronauts lived in it during the trip. The other was named Eagle. It looked a bit like a spider, with long legs, and it was built to land on the Moon.",
+				"When they reached the Moon, the spacecraft circled it. Then Armstrong and Aldrin crawled through a tunnel into Eagle. Collins stayed behind in Columbia. His job was to keep circling the Moon and wait for the others to come back. Without him, they would have no way to get home.",
+				"Eagle came apart from Columbia and began to drop toward the Moon. As it got close, Armstrong looked out the window and saw a problem. The computer was steering them toward a crater filled with boulders as big as cars. Landing there could wreck the ship. Armstrong took control. He flew Eagle over the rocks, looking for a smooth, flat spot.",
+				"Back on Earth, the team at Mission Control in Houston watched the numbers and held their breath. Eagle was running low on fuel. If it ran out before landing, the astronauts would have to give up and fly back to Columbia. At last, Armstrong set the ship down gently on a flat plain called the Sea of Tranquility. Then his calm voice came over the radio: \"The Eagle has landed.\" In Houston, the room exploded with cheers.",
+				"About six and a half hours later, Armstrong climbed down Eagle's ladder. He wore a bulky white spacesuit and a helmet with a gold visor. The suit gave him air to breathe. It also kept him safe from the fierce heat and cold. When his boot touched the gray dust, he said words that people still remember: \"That's one small step for man, one giant leap for mankind.\" About six hundred million people around the world were watching on TV.",
+				"Aldrin joined him a few minutes later. He looked around at the empty gray land and the black sky. He called it \"magnificent desolation,\" meaning a beautiful but lonely emptiness. The Moon's gravity is much weaker than Earth's. So the two men found they could bounce along in long, floating hops.",
+				"The astronauts had a lot to do. They set up an American flag and a few science tests. One was a set of mirrors. Scientists on Earth could bounce lasers off them to find the exact distance to the Moon. The astronauts also collected about forty-seven pounds of Moon rocks and dust for scientists to study. They left behind a metal sign on one of Eagle's legs. It read, \"We came in peace for all mankind.\"",
+				"After about two and a half hours outside, Armstrong and Aldrin climbed back into Eagle. The top half of the ship blasted off, leaving the legs behind, and joined up again with Columbia. Collins was very glad to see them. Then the three astronauts began the long trip home.",
+				"On July 24, Columbia splashed down in the Pacific Ocean, where a navy ship was waiting. The astronauts had traveled nearly a million miles in eight days. Crowds cheered for them at parades in cities around the world.",
+				"Between 1969 and 1972, twelve astronauts walked on the Moon. No one has been back since. But the footprints from Apollo 11 are almost certainly still there. The Moon has no wind or rain to wear them away, so they may last for millions of years."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What was the job of Michael Collins?",
+					"correct": "To keep circling the Moon in Columbia and wait for the others",
+					"wrong": [
+						"To walk on the Moon first",
+						"To steer Eagle away from the boulders",
+						"To talk to the astronauts from Houston"
+					],
+					"explanation": "Collins stayed in Columbia, circling the Moon, so the others would have a way home.",
+					"evidence": [
+						"Collins stayed behind in Columbia"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Collins's job so important?",
+					"correct": "Columbia was the only way for the astronauts to get back to Earth.",
+					"wrong": [
+						"He was the only one who knew how to talk on the radio.",
+						"He had to take pictures of the flag.",
+						"He needed to collect Moon rocks from space."
+					],
+					"explanation": "The passage says that without him, they would have no way to get home. Eagle could not make the trip back to Earth.",
+					"evidence": [
+						"Without him, they would have no way to get home"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Armstrong take control of Eagle while it was landing?",
+					"correct": "The computer was steering them toward a dangerous rocky crater.",
+					"wrong": [
+						"The computer had stopped working completely.",
+						"Aldrin had fallen asleep.",
+						"Mission Control told him to land in Houston."
+					],
+					"explanation": "Armstrong saw the computer heading for boulders that could wreck the ship, so he flew over the rocks to find a flat spot.",
+					"evidence": [
+						"The computer was steering them toward a crater filled with boulders",
+						"Landing there could wreck the ship"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the room in Houston explode with cheers?",
+					"correct": "They had been worried about the fuel, and the ship had landed safely.",
+					"wrong": [
+						"The astronauts had just come home.",
+						"They had won a contest against another team.",
+						"Armstrong had just taken his first step."
+					],
+					"explanation": "Mission Control was nervous because Eagle was low on fuel. When Armstrong said \"The Eagle has landed,\" they knew it was safe.",
+					"evidence": [
+						"Eagle was running low on fuel",
+						"The Eagle has landed"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Aldrin called the Moon \"magnificent desolation.\" Based on the passage, what does desolation mean?",
+					"correct": "A lonely, empty place",
+					"wrong": [
+						"A crowded, noisy city",
+						"A deep, dark ocean",
+						"A tall, rocky mountain"
+					],
+					"explanation": "The passage explains that he meant a beautiful but lonely emptiness. Desolation means a lonely, empty place.",
+					"evidence": [
+						"meaning a beautiful but lonely emptiness"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did the astronauts bring back to Earth?",
+					"correct": "About forty-seven pounds of Moon rocks and dust",
+					"wrong": [
+						"The metal sign from Eagle's leg",
+						"The set of mirrors",
+						"The American flag"
+					],
+					"explanation": "They collected about forty-seven pounds of Moon rocks and dust for scientists to study.",
+					"evidence": [
+						"collected about forty-seven pounds of Moon rocks and dust"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after Armstrong and Aldrin climbed back into Eagle?",
+					"correct": "The top half of Eagle blasted off and joined Columbia.",
+					"wrong": [
+						"Columbia splashed down in the Pacific Ocean.",
+						"Armstrong said, \"The Eagle has landed.\"",
+						"They set up the flag and the experiments."
+					],
+					"explanation": "After climbing back in, the top half of the ship blasted off and joined up with Columbia again.",
+					"evidence": [
+						"The top half of the ship blasted off, leaving the legs behind"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why might the Apollo 11 footprints last for millions of years?",
+					"correct": "Nothing on the Moon, like wind or rain, wears them away.",
+					"wrong": [
+						"The astronauts filled them with metal.",
+						"The footprints are guarded by robots.",
+						"Moon dust is as hard as stone."
+					],
+					"explanation": "The passage says the Moon has no wind or rain to wear the footprints away.",
+					"evidence": [
+						"The Moon has no wind or rain to wear them away"
+					]
+				}
+			]
+		}
+	]
+}

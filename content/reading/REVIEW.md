@@ -1721,3 +1721,116 @@ no topic repeats: camping comes up in grade 6 only as a stove on a porch.
 - **Level:** fiction reads 2.2 to 2.7, nonfiction 3.7 to 3.8.
 - **Mix:** 5 fiction (a class pet, a band, a spelling bee, a treehouse, a camping trip) and 3
   nonfiction (sea otters, hummingbirds, maple syrup).
+
+### Grade 4
+
+Eight passages (5 fiction, 3 nonfiction), one part each with all eight questions after it.
+Written and reviewed by Claude, 2026-11-30, at the parent's request after the grade 3 app work.
+Not yet read by the parent. No name, id or topic is used in any other story; within the grade,
+two clashes were caught and renamed (Luz and Okoro had each been used twice).
+
+#### the-feeder-thieves: The Feeder Thieves
+
+- **Holds together:** yes. Each suspect is ruled out by something the reader can check: Mango is
+  too heavy and stays in; the cone stops climbers; mice can't jump eight feet. The camera then
+  shows a glider, which explains why the cone failed.
+- **Facts checked:** southern flying squirrels are night animals of the eastern United States
+  that glide on a skin flap between front and back legs, steer with a flat tail, and have large
+  eyes for the dark; glides of 100 feet and more (longer than a 94-foot basketball court) are
+  normal.
+- **Answers:** Q4 (why the camera) and Q6 (why people rarely see them) are not stated as reasons.
+  Q7 rests on "far too amazing" and the new list he hopes will grow.
+- **Wrong answers:** Q3's "too small" is ruled out by "enormous orange cat".
+- **Grade:** reads at 3.9.
+
+#### sleeping-with-dinosaurs: Sleeping with Dinosaurs
+
+- **Holds together:** yes. Simone's warning about the creaking building in the evening pays off
+  at night, and the cast bones she mentions are what Rocco and Kit find with the map.
+- **Facts checked:** T. rex lived about 66 million years ago, about as long as a school bus, with
+  teeth up to about a foot long counting the root; fossils form as minerals replace buried bone;
+  mounted skeletons often use cast copies for missing bones.
+- **Answers:** Q4 (the moving shadow) joins the guard's flashlight to Kit's explanation. Q7 (why
+  he changed his mind) rests on him looking at Kit, who was scared with him.
+- **Grade:** reads at 3.4. A night fright, resolved quickly and laughed off.
+
+#### the-broken-chain: The Broken Chain
+
+- **Holds together:** yes. Mrs. Okoro's chain trick is given in full, so Milo using it on Zara's
+  bike later is believable.
+- **Facts checked:** a puncture is found by putting the tube under water and watching for
+  bubbles; the patch goes on once the glue is dry to the touch, not wet; a dropped chain goes back
+  on over the small rear sprocket, then the front ring, turning the pedals backward.
+- **Answers:** Q4 asks why waiting is "the hardest part": a reading of the phrase in its place,
+  marked vocabulary. Q7 explains Mrs. Okoro's last line from what Milo has just done.
+- **Grade:** reads at 3.2, the lowest in the grade; the text is mostly action and dialogue.
+
+#### the-snow-day-news: The Snow Day News
+
+- **Holds together:** yes. Nana Vera's old paper gives the idea; the four sections listed match
+  the work described; Mrs. Greer's note gives the reason to keep going.
+- **Answers:** Q2 (why measure in three places) is backed by the three different readings. Q4
+  (why Nana Vera smiled) is not stated; she made newspapers as a girl and joins in when asked.
+  Q5's "trudged" is fixed by the knee-deep snow.
+- **Grade:** reads at 4.3. Mrs. Greer lives alone but the note is warm, not sad.
+
+#### the-borrowed-camera: The Borrowed Camera
+
+- **Holds together:** yes. The one condition (keep the strap on) is the one Luz breaks, and the
+  heron picture taken just before the climb is the one that survives on the card.
+- **Answers:** Q2 (why she took the strap off) is stated as the strap swinging into her way. Q5
+  rests on her thoughts at the windowsill. Q7 is Uncle Tomas's own reason.
+- **Wrong answers:** Q4's "an idea for a better photo" is ruled out by what the thought is: that
+  nobody would have to know.
+- **Grade:** reads at 3.9. A broken promise and a disappointed uncle, handled kindly.
+- **Changed:** the uncle's joke about money "for film" was dropped, since the camera is digital.
+
+#### sloths-slow-on-purpose: Sloths: Slow on Purpose (nonfiction)
+
+- **Facts checked:** two-toed and three-toed sloths of Central and South America; claws of about
+  3 to 4 inches; leaves are low in energy and a meal can take weeks to digest; three-toed sloths
+  travel roughly 40 yards a day; body temperature is low and varies, and they bask; jaguars and
+  harpy eagles hunt them; algae grow in grooved, wet fur, which also holds moths and beetles;
+  three-toed sloths climb down about once a week to defecate, and why is still studied; they swim
+  well and can hold their breath for up to about 40 minutes; tracked wild sloths sleep about
+  ten hours; rope bridges have been built for them over roads.
+- **Answers:** Q2 joins little energy and slow digestion. Q4 is "hunters notice movement". Q7
+  joins cut forests with the bridges.
+- **Grade:** reads at 4.7.
+
+#### from-cacao-to-chocolate: From Cacao Bean to Chocolate Bar (nonfiction)
+
+- **Facts checked:** cacao grows within about 20 degrees of the equator, most of it today in West
+  Africa (Ivory Coast and Ghana grow over half); flowers and pods grow on the trunk; a pod holds
+  about 20 to 60 beans in white pulp; beans ferment for about a week, often under banana leaves,
+  then sun-dry; at the factory they are roasted, cracked and winnowed to nibs, then ground to a
+  paste; the Maya and Aztecs drank it unsweetened with chili, and Aztec price lists value a rabbit
+  at about 30 beans; sugar was added in Europe from the 1500s; solid bars came in the 1800s, then
+  milk chocolate; trees bear after 3 to 5 years and a tree's yearly crop makes about 1 to 2 pounds
+  of chocolate; tiny midges pollinate the flowers and breed in rotting leaf litter.
+- **Answers:** Q3 is defined in the passage. Q7 joins the hand work, the slow growth and the small
+  yield.
+- **Grade:** read at 5.7 at first, above the range, and 645 words, below it. Sentences were split
+  and the pollinating midges added; it now reads at 3.9 with 693 words.
+- **Changed:** right answers to Q7 and Q8 shortened, and Q7's wrong answers lengthened, so length
+  does not give the answer away.
+
+#### footprints-on-the-moon: Footprints on the Moon (nonfiction)
+
+- **Facts checked:** Apollo 11 launched on July 16, 1969 from Cape Kennedy (its name from 1963 to
+  1973), watched by about a million people nearby; the Saturn V was about 363 feet, taller than a
+  30-story building; Columbia and Eagle; Collins stayed in orbit; Armstrong flew past a boulder
+  field and landed with little fuel left on July 20 in the Sea of Tranquility; "The Eagle has
+  landed"; he stepped out about six and a half hours later, watched by about 600 million; Aldrin's
+  "magnificent desolation"; about two and a half hours outside; a flag, a laser reflector, about
+  47 pounds of samples, and the plaque's wording; splashdown in the Pacific on July 24 after about
+  950,000 miles; twelve moonwalkers from 1969 to 1972.
+- **Answers:** Q2 is "without him, they would have no way to get home". Q4 joins the fuel worry
+  to the landing call. Q8 is the passage's own reason.
+- **Grade:** read at 5.8 at first; sentences were split and it now reads at 4.4.
+
+#### Grade 4 long stories as a whole
+
+- **Length:** 690 to 817 words. NC's released grade 4 passage was 739.
+- **Level:** fiction reads 3.2 to 4.3, nonfiction 3.9 to 4.7.
+- **Questions:** eight each, at least two stated and two worked out in every story.
