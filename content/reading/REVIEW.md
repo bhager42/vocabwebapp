@@ -1625,3 +1625,99 @@ the nonfiction passage is about sea otters).
 - **Questions:** eight each: three on part 1, three on part 2 and two on both, as on the NC test.
 - **Level:** the stories read at 2.5 and 2.7, the article at 3.8, in line with the regular grade 3
   stories.
+
+### Grade 3: the rest of the grade
+
+Five more passages, written after the pilot was committed on 2026-11-30 and before the parent's
+read-through, so that grade 3 has its 8 (5 fiction, 3 nonfiction). Reviewed by Claude, 2026-11-30.
+No name is used in any other story (Jonah, Tess, Kwame and Marisol were swapped out for that), and
+no topic repeats: camping comes up in grade 6 only as a stove on a porch.
+
+#### lena-and-the-spelling-bee: Lena and the Spelling Bee
+
+- **Holds together:** yes. Lena knows her words but freezes when the family watches; part 1 ends
+  there. Part 2 is Grandpa's story, the week of practice in front of people, and the bee. The judge
+  gives her "island", the word she froze on at home, which is why she almost laughs.
+- **Answers:** Q3 (why she ran off) rests on her face getting hot and the letters floating away
+  "with all those eyes on her". Q7 joins "She knew that word" (part 1) with the judge's word.
+- **Wrong answers:** Q3's "did not know how to spell island" is ruled out by "She knew that word".
+  Q7's "the word she missed at the end" is ruled out: that was "rhythm".
+- **Part 1 stands alone:** Q1 to Q3 need only part 1.
+- **Grade:** reads at 2.2. She loses, comes fourth and is glad; nothing upsetting. The story does
+  not spell "island" out letter by letter, so no text is in capitals.
+
+#### the-crows-nest: The Crow's Nest
+
+- **Holds together:** yes. One pile of fence boards, two plans, an argument that lasts to dinner;
+  part 2 is Grandma's question, the joined plan with Elliot's new bucket idea, the building and the
+  sign. Grandma does the sawing.
+- **Answers:** Q6 (why the name) is never stated as a reason; it joins the frown over whose name
+  goes first with "nobody's name had to go first". Q7 joins Grandma's hint at dinner (part 1) with
+  her question in the morning (part 2).
+- **Wrong answers:** Q7's "found enough wood for two treehouses" is ruled out by "still only enough
+  wood for one". Q6's "looked like a ship" is not what the story says: the name is for a ship's
+  lookout, and the window really does see everything.
+- **Part 1 stands alone:** Q1 to Q3 need only part 1.
+- **Grade:** reads at 2.4. A hammered thumb, quickly shrugged off.
+
+#### rain-on-the-tent: Rain on the Tent
+
+- **Holds together:** yes. Tobi picks the soft grass in a dip over Daisy's bumpy rise; the far
+  rumble at the end of part 1 hints at the storm. Part 2 is the wet night, sleeping in the car, and
+  moving the tent. Daisy said she had camped before, and in part 2 she admits she learned the same
+  lesson on her first trip.
+- **Answers:** Q3 (why Aunt Rita looked at the sky) is not stated; she agrees once the sky looks
+  clear. Q7 joins "a little dip" (part 1) with "the water collects in the lowest places" (part 2).
+- **Wrong answers:** Q5's "did not see any water" is ruled out: she sat up and looked around, then
+  moved everyone to the car. Q7's wrong answers name causes the story never gives, against the one
+  Aunt Rita explains.
+- **Part 1 stands alone:** Q1 to Q3 need only part 1.
+- **Grade:** reads at 2.3. A storm at night, kept light: Aunt Rita laughs and they tell silly
+  stories in the car.
+
+#### hummingbirds-small-and-mighty: Hummingbirds: Small but Mighty (nonfiction)
+
+- **Holds together:** part 1 is size, flight, food and energy, ending with torpor at night; part 2
+  is nests, eggs, the migration across the Gulf and how people can help.
+- **Facts checked:** the bee hummingbird of Cuba is about 2 inches (5–6 cm); a ruby-throated
+  weighs about 3 g, under a nickel's 5 g; many species beat their wings over 50 times a second
+  (the ruby-throated about 53); hearts beat over 1,000 times a minute in flight; they eat nectar
+  and small insects and spiders; torpor at night; nests about the size of half a walnut shell,
+  bound with spider silk that stretches; two eggs, about jelly-bean size; young leave in about
+  three weeks; many ruby-throats cross the Gulf of Mexico non-stop (about 500 miles, roughly a day)
+  after nearly doubling their weight; feeders use 4 parts water to 1 part sugar with no red dye.
+- **Answers:** Q5 (why something stretchy) is not stated as a reason. Q7 joins "must eat all day
+  long" (part 1) with "no flowers and nowhere to land" (part 2).
+- **Wrong answers:** Q3's "flowers are only open for a short time" is not in the passage; the
+  reason given is energy.
+- **Part 1 stands alone:** Q1 to Q3 need only part 1.
+- **Grade:** read at 4.0 at first, the top of the range; three sentences were split, and it now
+  reads at 3.8.
+
+#### how-maple-syrup-is-made: How Maple Syrup Is Made (nonfiction)
+
+- **Holds together:** part 1 is sap and how it is collected; part 2 is boiling it down, how much
+  sap it takes, and who first made it. The ending ties the two together.
+- **Facts checked:** sap runs in late winter when nights freeze and days thaw, for about four to
+  six weeks; taps are about 5/16 inch wide (a pencil) and 1.5 to 2 inches deep; a tree is tapped at
+  about 40 years and 10 to 12 inches across; tapping does not harm a healthy tree and the hole
+  heals; many farms use tubing to a tank; sap is about 2% sugar; it takes about 40 gallons of sap
+  for 1 of syrup; syrup boiled too long becomes maple candy or sugar; Native peoples of the
+  Northeast made maple sugar first; Canada (mostly Quebec) makes most of the world's syrup, and
+  Vermont leads the United States.
+- **Answers:** Q5 (why it thickens) joins "the sugar stays behind" with "the sap gets thicker". Q7
+  joins the leaves making sugar (part 1) with the closing "sunlight on a leaf" (part 2).
+- **Wrong answers:** Q8's "two names for the same thing" is ruled out by "Fresh sap does not look
+  like syrup at all".
+- **Part 1 stands alone:** Q1 to Q3 need only part 1.
+- **Grade:** reads at 3.7.
+- **Changed:** lengthened from 579 words (the tubes on a big farm, the two cups of sugar in a
+  hundred, and syrup turning to candy), and the wrong answers to Q2 and Q8 lengthened so the right
+  answer's length does not give it away.
+
+#### Grade 3 long stories as a whole
+
+- **Length:** 616 to 689 words, each part 296 to 361.
+- **Level:** fiction reads 2.2 to 2.7, nonfiction 3.7 to 3.8.
+- **Mix:** 5 fiction (a class pet, a band, a spelling bee, a treehouse, a camping trip) and 3
+  nonfiction (sea otters, hummingbirds, maple syrup).

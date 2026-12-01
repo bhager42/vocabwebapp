@@ -436,6 +436,734 @@
 					]
 				}
 			]
+		},
+		{
+			"id": "lena-and-the-spelling-bee",
+			"title": "Lena and the Spelling Bee",
+			"paragraphs": [
+				"Every Thursday, Lena's class had a spelling test, and every Thursday Lena got every word right. So when Ms. Ortiz hung up a poster for the school spelling bee, everyone turned to look at Lena. \"You should sign up,\" said her friend Ivy. \"You'll win for sure.\"",
+				"Lena wrote her name on the list. Then she read the poster again. The bee would be on the stage in the gym, in front of the whole school. Each speller would stand at a microphone and spell a word out loud. Lena's hands felt cold just thinking about it.",
+				"That night, Lena showed Grandpa the list of practice words. There were two hundred of them. \"That is a lot of words,\" Grandpa said. \"How about we learn ten each night?\" They made a chart and taped it to the fridge. Each time Lena learned ten words, she colored in a box.",
+				"Lena practiced everywhere. She spelled words in the bath and on the walk to school. Her little brother, Sam, even quizzed her while they brushed their teeth. It was hard to understand him with a mouth full of foam, but it made them both laugh.",
+				"By the end of the month, every box on the chart was colored in. Lena could spell \"giraffe\" and \"whistle\" and even \"pumpkin\" without stopping to think. At the kitchen table, she never missed a word.",
+				"Then Grandpa had an idea. \"Let's practice the real way,\" he said. He stood Lena on a step stool in the living room. He held up a wooden spoon like a microphone. The whole family sat on the couch to watch. \"Your word is island,\" Grandpa said.",
+				"Lena opened her mouth, but nothing came out. Her face got hot. Everyone was looking at her. She knew that word. She had spelled it a hundred times! But with all those eyes on her, the letters seemed to float away. She jumped down from the stool and ran to her room.",
+				"A little later, Grandpa knocked on her door. He sat down on the edge of her bed. \"When I was your age, I had to read a poem in front of my class,\" he said. \"My knees shook so much that I thought everyone could hear them.\" Lena looked up. \"What did you do?\" she asked.",
+				"\"My teacher told me a trick,\" said Grandpa. \"Find one friendly face and pretend you are talking only to that person. Then take a slow breath before you start.\" Lena thought about it. \"Will you be there?\" she asked. \"In the front row,\" said Grandpa. \"I promise.\"",
+				"For the rest of the week, Lena practiced on the step stool every night. Each time, she found Grandpa's face and took a slow breath. The first night, she spelled only three words before she had to stop. By Friday, she could spell twenty in a row with the whole family watching.",
+				"On the day of the bee, the gym was packed. Lena sat on the stage with nine other spellers. Her knees were shaking, just like Grandpa's had. When her name was called, she walked to the microphone and looked out at the crowd. There, in the front row, was Grandpa. He gave her a thumbs-up.",
+				"\"Your word is island,\" said the judge. Lena almost laughed. She took a slow breath and kept her eyes on Grandpa. Then she spelled it, one letter at a time. The judge nodded. \"That is correct.\"",
+				"Lena spelled four more words. Then she got the word \"rhythm.\" She spelled it carefully, but she left out the first h. A bell rang, and she was out. Three spellers were left, so she came in fourth place.",
+				"After the bee, Ivy ran up to her. \"I'm sorry you didn't win,\" she said. But Lena was smiling. She had stood in front of the whole school and spelled out loud. A month ago, she could not even do that in her own living room. \"That's okay,\" she said. \"Next year, I'm going to learn rhythm.\""
+			],
+			"partTwoStarts": 7,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "How many words did Grandpa want Lena to learn each night?",
+					"correct": "Ten",
+					"wrong": [
+						"Three",
+						"Twenty",
+						"Two hundred"
+					],
+					"explanation": "Grandpa asked, \"How about we learn ten each night?\" and Lena colored in a box for every ten words.",
+					"evidence": [
+						"How about we learn ten each night?"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 1,
+					"prompt": "Read this sentence: \"Her little brother, Sam, even quizzed her while they brushed their teeth.\" What does quizzed mean in this sentence?",
+					"correct": "Asked her questions to see what she knew",
+					"wrong": [
+						"Helped her color in the chart",
+						"Told her a funny joke",
+						"Waited for her to finish"
+					],
+					"explanation": "Sam was helping Lena practice spelling, so he asked her words to see if she could spell them.",
+					"evidence": [
+						"Sam, even quizzed her while they brushed their teeth"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Why did Lena run to her room?",
+					"correct": "She was upset that she froze when everyone was watching.",
+					"wrong": [
+						"She did not know how to spell island.",
+						"Grandpa told her to go and practice alone.",
+						"She was angry at Sam for laughing at her."
+					],
+					"explanation": "Lena knew the word, but with the whole family watching, her face got hot and she could not say the letters. She ran off because she was upset.",
+					"evidence": [
+						"Her face got hot",
+						"But with all those eyes on her, the letters seemed to float away"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "What trick did Grandpa's teacher tell him?",
+					"correct": "Find one friendly face and take a slow breath",
+					"wrong": [
+						"Close your eyes and count to ten",
+						"Say the words as fast as you can",
+						"Pretend there is nobody in the room"
+					],
+					"explanation": "Grandpa said his teacher told him to find one friendly face and take a slow breath before starting.",
+					"evidence": [
+						"Find one friendly face and pretend you are talking only to that person"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "Why did Grandpa tell Lena about reading a poem to his class?",
+					"correct": "To show her that he had been scared too",
+					"wrong": [
+						"To ask her to read a poem with him",
+						"To tell her the spelling bee was canceled",
+						"To get her to learn a poem instead"
+					],
+					"explanation": "Grandpa told her his knees shook when he had to read in front of his class. He wanted Lena to know that being scared is normal and can be beaten.",
+					"evidence": [
+						"My knees shook so much that I thought everyone could hear them"
+					]
+				},
+				{
+					"kind": "sequence",
+					"part": 2,
+					"prompt": "What happened right after Lena spelled rhythm without the first h?",
+					"correct": "A bell rang, and she was out.",
+					"wrong": [
+						"She spelled four more words.",
+						"The judge gave her the word island.",
+						"Grandpa gave her a thumbs-up."
+					],
+					"explanation": "The story says she left out the first h, and then a bell rang and she was out.",
+					"evidence": [
+						"A bell rang, and she was out"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the story. Why did Lena almost laugh when the judge gave her a word?",
+					"correct": "It was the same word she could not spell when her family watched.",
+					"wrong": [
+						"The judge said it in a funny voice.",
+						"It was the word she missed at the end.",
+						"Ivy was making faces at her."
+					],
+					"explanation": "At home, Grandpa gave her \"island\" and she froze. At the bee, the judge gave her the very same word.",
+					"evidence": [
+						"She knew that word",
+						"Lena almost laughed"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the story. What lesson does the story teach?",
+					"correct": "Practice and a little courage can help you face a fear.",
+					"wrong": [
+						"You have to win a contest for it to count.",
+						"Spelling bees are too hard for most kids.",
+						"It is better not to try new things."
+					],
+					"explanation": "Lena practiced her words and then practiced being watched. She did not win, but she beat her fear, and she was proud.",
+					"evidence": [
+						"Lena practiced everywhere",
+						"She had stood in front of the whole school and spelled out loud"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-crows-nest",
+			"title": "The Crow's Nest",
+			"paragraphs": [
+				"Behind Grandma Bea's house stood an old oak tree with a wide, low branch. One Saturday, Grandma tapped the branch with her hand. \"This oak is sturdy enough to hold a house,\" she said. \"A small one. How would you two like to build a treehouse?\" Elliot and his sister, Nell, cheered so loudly that a squirrel ran up the trunk.",
+				"Grandma showed them a stack of boards by the shed. \"These came from the old fence I took down last spring,\" she said. \"There is enough wood here for one treehouse. Each of you can draw a plan, and then we'll decide.\"",
+				"Elliot grabbed a pencil and got to work. He drew a tall tower with a rope ladder going up one side and a slide coming down the other. On top, he drew a flag. \"It will be the tallest treehouse in the whole town,\" he said.",
+				"Nell drew something very different. Her treehouse was low and wide, with a big window on every wall. Inside, she drew a soft rug, a shelf full of books, and a seat by the window. \"It will be the best place in the world to read,\" she said.",
+				"Elliot looked at her drawing and frowned. \"That's not a treehouse,\" he said. \"That's a library.\" Nell crossed her arms. \"Well, yours is not a treehouse either. It's a playground.\"",
+				"They argued all afternoon. Elliot said towers were more fun. Nell said a slide would get boring after one day. By dinner, they were not speaking to each other at all. They passed the potatoes without saying a word.",
+				"Grandma watched them over her glasses. \"There is still only enough wood for one treehouse,\" she said. \"Bring me your plans in the morning. Maybe you will see something new in them by then.\" That night, Elliot and Nell each stared at their own drawings until they fell asleep.",
+				"In the morning, Grandma laid both plans on the kitchen table, side by side. \"Now,\" she said, \"tell me one thing you like in the other person's plan.\" The kitchen was quiet for a long time.",
+				"At last, Nell pointed at Elliot's drawing. \"I like the rope ladder,\" she said softly. \"Climbing a rope would be fun.\" Elliot looked at her drawing. \"I like the window seat,\" he said. \"You could see the whole yard from up there.\"",
+				"Grandma smiled and slid a clean sheet of paper between them. Together, they drew a new plan. It had one room with a window seat and a shelf for books. A rope ladder led up to the door. Then Elliot had another idea. \"What if we tie a bucket to a rope?\" he said. \"We could pull up books and snacks without climbing down.\" Nell grinned. Neither of them had thought of that before.",
+				"They worked on the treehouse for three weekends. First, Grandma measured each board and marked it with a pencil. Then Elliot and Nell sanded the rough edges until they were smooth. Grandma did the sawing, and the children took turns with the hammer. Nell hit her thumb once, but she only said \"Ouch\" and kept going.",
+				"When the last board was in place, they had one more problem. They wanted to paint a sign over the door. \"It should say Elliot and Nell's Treehouse,\" said Elliot. \"No, Nell and Elliot's,\" said Nell. They both started to frown. Then they both started to laugh.",
+				"In the end, they painted a different name on the sign: The Crow's Nest. A crow's nest is the lookout at the top of a ship's mast. From the window seat, they really could see everything. And nobody's name had to go first.",
+				"That evening, Grandma climbed halfway up the rope ladder to peek inside. Nell was reading on the window seat, and Elliot was pulling up the bucket. Inside it were three red apples. \"One for each of us,\" he said."
+			],
+			"partTwoStarts": 7,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "Where did the wood for the treehouse come from?",
+					"correct": "An old fence that Grandma took down",
+					"wrong": [
+						"A store in town",
+						"A tree that fell in a storm",
+						"The children's school"
+					],
+					"explanation": "Grandma said the boards came from the old fence she took down last spring.",
+					"evidence": [
+						"These came from the old fence I took down last spring"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 1,
+					"prompt": "Read this sentence: \"This oak is sturdy enough to hold a house.\" What does sturdy mean in this sentence?",
+					"correct": "Strong and hard to break",
+					"wrong": [
+						"Old and full of leaves",
+						"Tall and thin",
+						"Easy to climb"
+					],
+					"explanation": "Grandma means the oak is strong enough to hold up the weight of a small house.",
+					"evidence": [
+						"This oak is sturdy enough to hold a house"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Why were Elliot and Nell not speaking to each other at dinner?",
+					"correct": "Each was upset that the other did not like their plan.",
+					"wrong": [
+						"They were too tired from building all day.",
+						"Grandma told them to eat quietly.",
+						"They both had sore throats."
+					],
+					"explanation": "Elliot called Nell's plan a library, and Nell called his a playground. They argued all afternoon, so by dinner they were both upset.",
+					"evidence": [
+						"That's not a treehouse",
+						"They argued all afternoon"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "What did Elliot want to tie to a rope?",
+					"correct": "A bucket",
+					"wrong": [
+						"A flag",
+						"A slide",
+						"A sign"
+					],
+					"explanation": "Elliot asked, \"What if we tie a bucket to a rope?\" so they could pull up books and snacks.",
+					"evidence": [
+						"What if we tie a bucket to a rope?"
+					]
+				},
+				{
+					"kind": "sequence",
+					"part": 2,
+					"prompt": "What did Elliot and Nell do right after Grandma measured the boards?",
+					"correct": "They sanded the rough edges.",
+					"wrong": [
+						"They painted the sign.",
+						"They pulled up the bucket.",
+						"They drew a new plan."
+					],
+					"explanation": "First Grandma measured each board, and then the children sanded the rough edges until they were smooth.",
+					"evidence": [
+						"Then Elliot and Nell sanded the rough edges until they were smooth"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "Why did they name the treehouse The Crow's Nest?",
+					"correct": "So that neither of their names would come first",
+					"wrong": [
+						"Because crows had built a nest in the oak",
+						"Because Grandma told them to",
+						"Because the treehouse looked like a ship"
+					],
+					"explanation": "They could not agree on whose name to put first on the sign. A name with nobody's name in it solved the problem, and it fit, since they could see everything from the window.",
+					"evidence": [
+						"They both started to frown",
+						"And nobody's name had to go first"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the story. How did Grandma help Elliot and Nell stop arguing?",
+					"correct": "She had them look for something good in each other's plans.",
+					"wrong": [
+						"She picked Elliot's plan for them.",
+						"She built the treehouse by herself.",
+						"She found enough wood for two treehouses."
+					],
+					"explanation": "On Saturday night Grandma told them they might see something new in the plans. In the morning she asked each of them to name one thing they liked in the other's plan.",
+					"evidence": [
+						"Maybe you will see something new in them by then",
+						"tell me one thing you like in the other person's plan"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the story. What is the story mostly about?",
+					"correct": "Two children who argue about a plan and then build something together",
+					"wrong": [
+						"A grandmother who teaches children to use a saw",
+						"A crow that builds a nest in an oak tree",
+						"A girl who wants to read more books"
+					],
+					"explanation": "In part 1, Elliot and Nell argue over their plans. In part 2, they join their ideas and build the treehouse together.",
+					"evidence": [
+						"They argued all afternoon",
+						"Together, they drew a new plan"
+					]
+				}
+			]
+		},
+		{
+			"id": "rain-on-the-tent",
+			"title": "Rain on the Tent",
+			"paragraphs": [
+				"Tobi had been counting the days until his first camping trip. On Friday, Aunt Rita finally pulled her car into the campground by Pine Lake. Tobi and his cousin Daisy jumped out. The air smelled like pine needles and smoke from other campfires.",
+				"\"First job,\" said Aunt Rita. \"We need to pick a spot for the tent.\" Tobi ran around the campsite. Near the middle, he found a little dip in the ground. The grass there was soft and thick, like a green carpet. \"Here!\" he called. \"It's perfect.\"",
+				"Daisy had been camping before. She pointed to a spot on a small rise near some big rocks. \"What about up there?\" she asked. Tobi shook his head. \"That spot is bumpy. Mine is much softer.\" Aunt Rita looked at the sky. It was blue, with only a few puffy clouds. \"All right,\" she said. \"Tobi picked first, so we'll try his spot.\"",
+				"Putting up the tent was harder than Tobi expected. The poles kept slipping out of his hands. Daisy showed him how to slide each pole through the loops. Then they pushed the metal stakes into the ground to hold the corners down. At last, the tent stood up straight. Tobi stepped back and felt very proud.",
+				"After dinner, they sat around the campfire. Aunt Rita showed them how to toast marshmallows slowly, turning them until they were golden brown. Tobi's first one caught fire, and he had to blow it out. His second one was perfect.",
+				"When it got dark, they lay on a blanket and looked up. Tobi had never seen so many stars. An owl hooted somewhere in the trees. Far away, Tobi thought he heard a low rumble, but it was so faint that he soon forgot about it.",
+				"At last, they crawled into the tent and zipped their sleeping bags up to their chins. Tobi listened to the crickets. \"This is the best night ever,\" he whispered. Then he fell fast asleep.",
+				"Tobi woke up in the middle of the night. Rain was drumming on the tent, and his feet felt cold. He reached down. The bottom of his sleeping bag was soaking wet! He switched on his flashlight. A puddle had spread across the floor of the tent.",
+				"\"Aunt Rita!\" he whispered. \"There's water in here!\" Aunt Rita sat up and looked around. Tobi expected her to be upset. Instead, she laughed. \"Well,\" she said, \"now this is a real camping trip. Grab your pillows. We're sleeping in the car.\"",
+				"They ran through the rain to the car, holding their pillows over their heads. Aunt Rita folded the seats down and found some dry blankets in the back. The three of them squeezed in together. Rain pounded on the roof. Daisy told a silly story about a frog who wanted to be a fish, and soon they were all laughing too hard to feel cold.",
+				"In the morning, the rain had stopped and the sun was out. Tobi climbed out of the car and walked to the tent. It was sitting in the middle of a big, muddy puddle. He looked over at the rocks where Daisy had wanted to camp. That ground was already dry.",
+				"\"Water runs downhill,\" said Aunt Rita. \"When it rains, the water collects in the lowest places it can find.\" Tobi's cheeks felt warm. He turned to Daisy. \"You were right,\" he said. \"The bumpy spot was better.\" Daisy shrugged and smiled. \"I learned that the hard way too,\" she said. \"On my first camping trip.\"",
+				"They spent the morning fixing everything. They hung the wet sleeping bags over a rope between two trees to dry in the sun. Then they pulled up the stakes and carried the tent up to the rocks. This time, Tobi knew just how to slide the poles through the loops.",
+				"That night, Tobi lay in the tent and listened. There was no rain, only the sound of frogs. They were singing in the big puddle where the tent had been. Tobi smiled. His sleeping bag was dry, and he had a camping story to tell for the rest of his life."
+			],
+			"partTwoStarts": 7,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "Why did Tobi like the spot in the middle of the campsite?",
+					"correct": "The grass there was soft and thick.",
+					"wrong": [
+						"It was close to the lake.",
+						"It was next to the campfire.",
+						"Daisy told him to pick it."
+					],
+					"explanation": "Tobi chose the spot because the grass there was soft and thick, like a green carpet.",
+					"evidence": [
+						"The grass there was soft and thick"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 1,
+					"prompt": "Read this sentence: \"Near the middle, he found a little dip in the ground.\" What does dip mean in this sentence?",
+					"correct": "A low place",
+					"wrong": [
+						"A quick swim",
+						"A sauce for chips",
+						"A small rock"
+					],
+					"explanation": "A dip in the ground is a place that is a little lower than the ground around it.",
+					"evidence": [
+						"he found a little dip in the ground"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Why did Aunt Rita look at the sky before she agreed to Tobi's spot?",
+					"correct": "She wanted to see if it might rain.",
+					"wrong": [
+						"She was looking for the owl.",
+						"She wanted to count the stars.",
+						"She was checking what time it was."
+					],
+					"explanation": "Aunt Rita looked up before saying yes. The sky was blue with only a few clouds, so it did not look like rain, and she agreed.",
+					"evidence": [
+						"Aunt Rita looked at the sky",
+						"It was blue, with only a few puffy clouds"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "Where did they sleep for the rest of the night?",
+					"correct": "In the car",
+					"wrong": [
+						"In the tent",
+						"On the rocks",
+						"In a cabin"
+					],
+					"explanation": "Aunt Rita told them to grab their pillows because they were sleeping in the car.",
+					"evidence": [
+						"We're sleeping in the car"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "Why did Aunt Rita laugh when Tobi told her about the water?",
+					"correct": "She wanted the night to feel fun instead of scary.",
+					"wrong": [
+						"She thought Tobi had spilled a drink.",
+						"She did not see any water.",
+						"She liked sleeping in a wet bag."
+					],
+					"explanation": "Tobi expected her to be upset, but she laughed and called it a real camping trip. Soon they were all laughing in the car.",
+					"evidence": [
+						"Instead, she laughed",
+						"now this is a real camping trip"
+					]
+				},
+				{
+					"kind": "sequence",
+					"part": 2,
+					"prompt": "What did they do right after they hung the sleeping bags up to dry?",
+					"correct": "They moved the tent up to the rocks.",
+					"wrong": [
+						"They slept in the car.",
+						"They toasted marshmallows.",
+						"They listened to the frogs."
+					],
+					"explanation": "They hung the sleeping bags in the sun, and then they pulled up the stakes and carried the tent to the rocks.",
+					"evidence": [
+						"Then they pulled up the stakes and carried the tent up to the rocks"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the story. Why did water get into the tent?",
+					"correct": "The tent was in a low place where the rain collected.",
+					"wrong": [
+						"Tobi left the tent door open.",
+						"A stake came loose in the wind.",
+						"Daisy spilled her water bottle."
+					],
+					"explanation": "Tobi put the tent in a dip, and Aunt Rita explained that rainwater runs downhill and collects in the lowest places.",
+					"evidence": [
+						"he found a little dip in the ground",
+						"the water collects in the lowest places it can find"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the story. What lesson does Tobi learn?",
+					"correct": "Listening to someone who has done something before can save you trouble.",
+					"wrong": [
+						"Camping is always too wet to be fun.",
+						"Soft grass is the best place for a tent.",
+						"You should never camp near rocks."
+					],
+					"explanation": "Daisy had camped before and suggested the higher spot. After the wet night, Tobi saw that she had been right.",
+					"evidence": [
+						"Daisy had been camping before",
+						"You were right"
+					]
+				}
+			]
+		},
+		{
+			"id": "hummingbirds-small-and-mighty",
+			"title": "Hummingbirds: Small but Mighty",
+			"paragraphs": [
+				"Hummingbirds are the smallest birds in the world. The tiniest of all is the bee hummingbird, which lives in Cuba. It is only about two inches long, about as long as your thumb. Even the hummingbirds that visit our gardens are very light. Each one weighs less than a nickel.",
+				"Hummingbirds get their name from the sound their wings make. Their wings beat so fast that they make a soft humming noise. Many hummingbirds beat their wings more than fifty times every second. That is much too fast for your eyes to see. The wings just look like a blur.",
+				"No other bird can fly quite like a hummingbird. A hummingbird can stay in one spot in the air. This is called hovering. It can fly up, down, and sideways. It can even fly backward! Hovering lets a hummingbird stay still in front of a flower while it drinks.",
+				"Hummingbirds drink a sweet juice from flowers called nectar. A hummingbird has a long, thin beak that fits deep inside a flower. Its tongue is even longer than its beak. The tongue darts in and out to lap up nectar many times each second. Hummingbirds also eat tiny bugs and spiders. These help them grow strong.",
+				"All that flying takes a lot of energy. A hummingbird's heart can beat more than one thousand times a minute. To keep going, a hummingbird must eat all day long. It may visit hundreds of flowers in a single day. If it went without food for a few hours in the daytime, it would be in trouble.",
+				"So how does a hummingbird make it through the night, when it cannot eat? It goes into a deep sleep called torpor. Its body cools down, and its heart slows way down. This saves energy, like turning a lamp down low. In the morning, the bird warms up and goes off to find food again.",
+				"A hummingbird's nest is just as tiny as the bird. Many are about the size of a walnut shell. The mother builds it all by herself. She uses soft bits of plants and moss. She holds it together with spider silk. Spider silk is sticky and stretchy, so the nest can stretch as the babies grow.",
+				"The mother usually lays two eggs. Each egg is about the size of a jelly bean. When the babies hatch, they have no feathers, and their eyes are shut. The mother flies back and forth all day to feed them. In about three weeks, the young birds are ready to leave the nest.",
+				"Some hummingbirds make long trips each year. One of them is the ruby-throated hummingbird. It spends the summer in the eastern United States and Canada. In the fall, it flies south to Mexico and Central America. It is warm there all winter.",
+				"Many ruby-throated hummingbirds fly straight across the Gulf of Mexico. That is about five hundred miles of open water, with no flowers and nowhere to land. The trip can take a whole day and night of flying without a stop. To get ready, the birds eat and eat until they almost double their weight. The extra fat is fuel for the long flight.",
+				"People can help hummingbirds, too. Planting bright flowers, such as red or orange ones, gives the birds food. Some people hang feeders filled with sugar water. The water should be four parts water to one part sugar, with no red coloring added. Feeders need to be cleaned often so the sugar water does not go bad.",
+				"The next time you hear a soft hum near a flower, look closely. You may see one of the smallest birds in the world doing something amazing."
+			],
+			"partTwoStarts": 6,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "How did hummingbirds get their name?",
+					"correct": "From the sound their wings make",
+					"wrong": [
+						"From the song they sing",
+						"From the flowers they visit",
+						"From the place where they live"
+					],
+					"explanation": "The passage says their wings beat so fast that they make a soft humming noise, and that is where the name comes from.",
+					"evidence": [
+						"Hummingbirds get their name from the sound their wings make"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 1,
+					"prompt": "The passage uses the word torpor. What is torpor?",
+					"correct": "A deep sleep that saves energy",
+					"wrong": [
+						"A kind of flower nectar",
+						"A way of flying backward",
+						"A very fast heartbeat"
+					],
+					"explanation": "The passage says torpor is a deep sleep, in which the bird's body cools and its heart slows to save energy.",
+					"evidence": [
+						"It goes into a deep sleep called torpor"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Why does a hummingbird need to eat all day long?",
+					"correct": "Its fast wings and fast heart use up energy quickly.",
+					"wrong": [
+						"It has a very large stomach.",
+						"It is storing up food for the winter.",
+						"Flowers are only open for a short time."
+					],
+					"explanation": "Flying the way a hummingbird does takes a lot of energy, and its heart beats very fast. It has to keep eating to replace that energy.",
+					"evidence": [
+						"All that flying takes a lot of energy",
+						"can beat more than one thousand times a minute"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "What does the mother hummingbird use to hold her nest together?",
+					"correct": "Spider silk",
+					"wrong": [
+						"Mud",
+						"Her own feathers",
+						"Sugar water"
+					],
+					"explanation": "The passage says the mother holds the nest together with spider silk.",
+					"evidence": [
+						"She holds it together with spider silk"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "Why does a mother hummingbird use something stretchy to build her nest?",
+					"correct": "So the nest still fits when the babies get bigger",
+					"wrong": [
+						"So the nest can bounce in the wind",
+						"So other birds cannot get inside",
+						"So the nest is easy to carry"
+					],
+					"explanation": "Spider silk lets the nest stretch, and the babies grow for about three weeks before they leave. A stretchy nest keeps fitting them as they grow.",
+					"evidence": [
+						"so the nest can stretch as the babies grow"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "How do ruby-throated hummingbirds get ready to cross the Gulf of Mexico?",
+					"correct": "They eat until they almost double their weight.",
+					"wrong": [
+						"They sleep for a whole week.",
+						"They build a nest on the beach.",
+						"They wait for a ship to carry them."
+					],
+					"explanation": "The passage says that to get ready, the birds eat and eat until they almost double their weight.",
+					"evidence": [
+						"the birds eat and eat until they almost double their weight"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the passage. Why is the trip across the Gulf of Mexico so hard for a hummingbird?",
+					"correct": "It usually eats all day, but it cannot find food over the water.",
+					"wrong": [
+						"Hummingbirds cannot fly backward over water.",
+						"The water is too cold for their eggs.",
+						"Hummingbirds are too heavy to fly that far."
+					],
+					"explanation": "Part 1 says a hummingbird must eat all day long. Part 2 says there are no flowers and nowhere to land for about five hundred miles.",
+					"evidence": [
+						"a hummingbird must eat all day long",
+						"no flowers and nowhere to land"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the passage. What is the main idea of the whole passage?",
+					"correct": "Hummingbirds are tiny birds that can do amazing things.",
+					"wrong": [
+						"Hummingbirds live only in Cuba.",
+						"People should not hang feeders.",
+						"Hummingbirds sleep all day long."
+					],
+					"explanation": "Part 1 tells how small they are and how they fly and eat. Part 2 tells about their tiny nests and their long trips.",
+					"evidence": [
+						"Hummingbirds are the smallest birds in the world",
+						"Some hummingbirds make long trips each year"
+					]
+				}
+			]
+		},
+		{
+			"id": "how-maple-syrup-is-made",
+			"title": "How Maple Syrup Is Made",
+			"paragraphs": [
+				"Have you ever poured maple syrup on your pancakes? That sweet, sticky syrup started out inside a tree. It comes from the sugar maple. This tree grows in the northeastern United States and in Canada.",
+				"All trees carry water inside them, a little like the way your body carries blood. In a maple tree, this watery juice is called sap. During the summer, the tree's leaves use sunlight to make sugar. The tree stores some of that sugar in its trunk and roots all winter.",
+				"Late in winter, something special happens. On days when it freezes at night but warms up in the daytime, the sap starts to move. It flows up and down inside the tree. This is the time for collecting sap. In most places, it lasts only four to six weeks.",
+				"To collect sap, a farmer drills a small hole into the trunk. The hole is about as wide as a pencil and about two inches deep. Then the farmer taps a small spout into the hole. This is why collecting sap is called tapping. Sap drips out of the spout and into a bucket that hangs below it.",
+				"Not every maple tree can be tapped. A tree must be about forty years old and as wide as a dinner plate before it is ready. Tapping does not hurt a healthy tree, because it takes only a small part of the sap. After the season, the hole slowly heals over.",
+				"Many farms today do not use buckets. Instead, they hook their trees together with long plastic tubes. The tubes run from tree to tree and carry the sap downhill to a big tank. On a big farm, the tubes may connect thousands of trees. This saves a lot of walking through the snow!",
+				"Fresh sap does not look like syrup at all. It is clear, like water, and it tastes only a tiny bit sweet. That is because sap is almost all water. Only a small part of it is sugar. In every hundred cups of sap, only about two cups are sugar. To turn sap into syrup, most of the water has to go.",
+				"The way to get rid of the water is to boil it. Farmers pour the sap into a wide, flat pan over a hot fire. As the sap boils, the water turns into steam and floats away. The sugar stays behind in the pan.",
+				"Boiling sap takes many hours. Clouds of sweet-smelling steam pour out of the sugar house. That is the building where the boiling happens. Slowly, the sap gets thicker. It turns from clear to a golden brown color. Farmers watch it closely. When it is just thick enough, it is syrup. If it boils too long, it turns hard, like candy.",
+				"It takes a lot of sap to make a little syrup. About forty gallons of sap boil down into just one gallon of syrup. That is like starting with a bathtub full of sap and ending up with one big jug of syrup. This is one reason why real maple syrup costs more than other syrups.",
+				"People have made maple sugar for a very long time. Native American peoples in the Northeast were the first to collect sap and boil it down. They taught the skill to settlers who came later. Today, most of the world's maple syrup comes from Canada. In the United States, Vermont makes the most.",
+				"So the next time you pour syrup on your pancakes, think about its long trip. It started as sunlight on a leaf. Then it waited all winter in a tree and boiled for hours in a sugar house. At last, it reached your plate."
+			],
+			"partTwoStarts": 6,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "When does the sap in a maple tree start to move?",
+					"correct": "When it freezes at night and warms up in the day",
+					"wrong": [
+						"In the middle of summer",
+						"When it rains for many days",
+						"When the leaves turn red"
+					],
+					"explanation": "The passage says the sap starts to move on days when it freezes at night but warms up in the daytime.",
+					"evidence": [
+						"On days when it freezes at night but warms up in the daytime, the sap starts to move"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 1,
+					"prompt": "The passage says collecting sap is called tapping. What does tapping mean here?",
+					"correct": "Putting a spout into a tree to let the sap out",
+					"wrong": [
+						"Knocking softly on a door with your hand",
+						"Dancing in shoes with metal on the bottom",
+						"Cutting a tree down to use its wood"
+					],
+					"explanation": "The farmer taps a small spout into a hole in the trunk, and the sap drips out. That is why collecting sap is called tapping.",
+					"evidence": [
+						"This is why collecting sap is called tapping"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Why would a farmer not tap a young maple tree?",
+					"correct": "It is not big enough yet to share its sap.",
+					"wrong": [
+						"Young maple trees have no leaves.",
+						"Young maple trees make red sap.",
+						"Young maple trees grow too far away."
+					],
+					"explanation": "A tree must be about forty years old and as wide as a dinner plate. A young tree is too small, so the farmer waits.",
+					"evidence": [
+						"A tree must be about forty years old and as wide as a dinner plate before it is ready"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "What happens to the water in the sap when it boils?",
+					"correct": "It turns into steam and floats away.",
+					"wrong": [
+						"It turns into sugar.",
+						"It sinks to the bottom of the pan.",
+						"It freezes into ice."
+					],
+					"explanation": "The passage says that as the sap boils, the water turns into steam and floats away.",
+					"evidence": [
+						"the water turns into steam and floats away"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "Why does the sap get thicker as it boils?",
+					"correct": "Water leaves as steam, so more of what is left is sugar.",
+					"wrong": [
+						"The farmer adds flour to the pan.",
+						"The fire makes the pan smaller.",
+						"Cold air turns the sap into ice."
+					],
+					"explanation": "Boiling takes water out of the sap as steam, while the sugar stays in the pan. With less water, the sap gets thicker.",
+					"evidence": [
+						"The sugar stays behind in the pan",
+						"Slowly, the sap gets thicker"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "Who were the first people to make maple sugar?",
+					"correct": "Native American peoples in the Northeast",
+					"wrong": [
+						"Farmers in Vermont",
+						"Settlers who came from far away",
+						"People in Canada's big cities"
+					],
+					"explanation": "The passage says Native American peoples in the Northeast were the first to collect sap and boil it down.",
+					"evidence": [
+						"Native American peoples in the Northeast were the first to collect sap and boil it down"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the passage. Where does the sugar in maple syrup first come from?",
+					"correct": "The tree's leaves make it from sunlight.",
+					"wrong": [
+						"Farmers mix it into the sap.",
+						"It comes from the snow on the ground.",
+						"Bees bring it to the tree."
+					],
+					"explanation": "Part 1 says the leaves use sunlight to make sugar, which the tree stores all winter. Part 2 says that sugar is what stays in the pan when the water boils away.",
+					"evidence": [
+						"the tree's leaves use sunlight to make sugar",
+						"It started as sunlight on a leaf"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the passage. What is the main idea of the whole passage?",
+					"correct": "Syrup is made by boiling down sap from maple trees.",
+					"wrong": [
+						"Maple trees grow only in the state of Vermont.",
+						"Sap and syrup are two names for the same thing.",
+						"Farmers use buckets of sap to make pancakes."
+					],
+					"explanation": "Part 1 explains how sap is collected from maple trees. Part 2 explains how boiling turns it into syrup.",
+					"evidence": [
+						"To collect sap, a farmer drills a small hole into the trunk",
+						"The way to get rid of the water is to boil it"
+					]
+				}
+			]
 		}
 	]
 }
