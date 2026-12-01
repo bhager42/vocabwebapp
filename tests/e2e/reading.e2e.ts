@@ -109,7 +109,7 @@ test('a child reads a story and the parent sees how it went', async ({ page }) =
 		page.getByRole('progressbar', { name: 'Grade 3 (reading now): 1 of 23 stories finished' })
 	).toBeVisible();
 	await expect(
-		page.getByRole('progressbar', { name: 'Grade 4: 0 of 15 stories finished' })
+		page.getByRole('progressbar', { name: 'Grade 4: 0 of 23 stories finished' })
 	).toBeVisible();
 	await expect(page.getByRole('row', { name: /Answer is in the story/ })).toContainText('1 of 2');
 	await expect(page.getByRole('row', { name: /Answer must be worked out/ })).toContainText(

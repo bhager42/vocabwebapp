@@ -1834,3 +1834,109 @@ two clashes were caught and renamed (Luz and Okoro had each been used twice).
 - **Length:** 690 to 817 words. NC's released grade 4 passage was 739.
 - **Level:** fiction reads 3.2 to 4.3, nonfiction 3.9 to 4.7.
 - **Questions:** eight each, at least two stated and two worked out in every story.
+
+### Grade 5
+
+Eight passages (5 fiction, 3 nonfiction), one part each with all eight questions after it.
+Written and reviewed by Claude, 2026-11-30. Not yet read by the parent. Names are new to every
+other story: Jonah and Priya (classmates in the suitcase story), Mr. Ruiz and Mr. Lowell were
+swapped out because they appear in other grades.
+
+#### lost-in-the-corn-maze: Lost in the Corn Maze
+
+- **Holds together:** yes. The worker's two pieces of help (the flag and the wall tip) are given
+  at the start, the flag is lost at post six and found there, and the tip is what gets them out.
+  The sunset reasoning works: the sun was on their backs walking from the car, so the entrance is
+  on the sunset side.
+- **Answers:** Q2 joins two years of begging to her studying the map. Q5 is Petra's own
+  reasoning. Q6 is her observation that they stopped circling.
+- **Wrong answers:** Q5's "saw the lookout tower" is never mentioned as visible.
+- **Note:** the wall-following tip is given as working "in most mazes", which is true; it can
+  fail in a maze with loops.
+- **Grade:** read at 3.7 at first, below the range; short sentences were joined, and it now reads
+  at 4.5. Scared but safe; it ends with the family together.
+
+#### great-aunt-inezs-suitcase: Great-Aunt Inez's Suitcase
+
+- **Holds together:** yes. The suitcase tag, the bag of soil and the crayons each come back: the
+  tag in the presentation, the crayons in her teaching, the soil in the flower pot.
+- **Facts checked:** the Capelinhos eruption off Faial in the Azores lasted from September 1957 to
+  October 1958 and buried farms in ash; the US Azorean Refugee Act of 1958 let affected families
+  emigrate; "vermelho" is Portuguese for red; the Azores are known for blue hydrangeas.
+- **Answers:** Q5 and Q6 are worked out from her own words; Q8 is her line "Most people have a
+  story."
+- **Grade:** 4.5. A family forced to move, told warmly. A first draft said her friend Dolores had
+  died; that was changed to "she still calls me every Sunday", to keep within the grade 3 to 6
+  theme limits.
+
+#### the-community-fridge: The Community Fridge
+
+- **Holds together:** yes. Each detail Rafi saw has an explanation by the end: the full bag
+  (deliveries to two people), the eggs (Mr. Tilley likes them), and the unnamed tomatoes (her
+  grandmother's garden).
+- **Answers:** Q2 joins "It isn't fair" to Kai's suggestion. Q5 (why his face burned) is not
+  stated; he then apologizes for thinking her greedy.
+- **Wrong answers:** Q3's wrong answers are things Dad never says.
+- **Grade:** read at 3.7 at first; joined sentences bring it to 4.3. Need is shown through an
+  elderly grandmother and neighbor, not hardship at home.
+
+#### behind-the-curtain: Behind the Curtain
+
+- **Holds together:** yes. Glow tape, the blackout, the lantern she built, and the spare
+  batteries are all set up before opening night, so the rescue is earned.
+- **Answers:** Q4 (why she is good at scene changes) joins her knowing every line with knowing
+  when scenes end. Q5 is her worry the night before.
+- **Grade:** 4.3.
+
+#### letters-from-the-farm: Letters from the Farm
+
+- **Holds together:** yes. Each child's wrong idea (a boring farm; a city of concrete) is
+  corrected by the other's letter, and the jacket joke comes back in the last line.
+- **Facts checked:** Chicago is the third-largest US city; peregrine falcons dive at over 200 mph
+  and nest on Chicago buildings, with nest cameras; Chicago reversed the Chicago River in 1900;
+  two of the city's train lines run all night; a calf has a four-part stomach; corn can grow more
+  than an inch a day in midsummer (a first draft said corn needs warm nights, which was dropped);
+  a 600-pound show calf is ordinary.
+- **Answers:** Q3's "halter" is fixed by leading the calf by it and the ribbon pinned to it.
+- **Grade:** 4.1.
+
+#### the-panama-canal: The Panama Canal: A Shortcut Between Oceans (nonfiction)
+
+- **Facts checked:** about 50 miles across; New York to San Francisco about 13,000 miles around
+  Cape Horn against about 5,000 by the canal; the French effort from 1881 to about 1889, stopped by
+  landslides, disease and cost; the US from 1904, with mosquito control; the Chagres dam and Gatun
+  Lake, then the largest artificial lake, about 85 feet above sea level; gravity-fed locks using
+  about 50 million gallons per ship; the nine-mile Culebra Cut; the Ancon's first official transit
+  on August 15, 1914, in under ten hours; electric "mules"; handed to Panama in 1999; new locks in
+  2016; over 10,000 transits a year.
+- **Theme:** the many workers who fell sick are mentioned, as history, without deaths.
+- **Grade:** read at 6.2 at first; long sentences were split, and it now reads at 4.7.
+
+#### home-in-orbit: Home in Orbit: Life on the Space Station (nonfiction)
+
+- **Facts checked:** about 250 miles up; crewed without a break since November 2000; about the
+  length of a football field; built from 1998 by the US, Russia, Japan, Canada and European
+  countries; about 17,500 mph and a 90-minute orbit, so about 16 sunrises a day; the station runs
+  on GMT (London's winter time); sleeping bags in small cabins; tortillas instead of bread, liquid
+  salt and pepper; water recovered from humidity and urine; about two hours of exercise a day on a
+  treadmill with bungee straps, a seatless bike, and a weight machine using vacuum cylinders;
+  stays of about six months; trouble walking at first after landing.
+- **Grade:** read at 6.7 at first; it now reads at 4.8.
+
+#### gutenbergs-press: The Machine That Changed Reading (nonfiction)
+
+- **Facts checked:** books copied by scribes; Gutenberg, from Mainz, worked on printing from
+  around 1440 (first in Strasbourg, so the passage says he "came from" Mainz); movable metal type
+  cast in a hand mold, oil-based ink, a press adapted from the wine press; the Bible of about 1455,
+  about 180 copies of about 1,280 pages, 49 surviving; debt and the loss of his business to his
+  partner; Bi Sheng's clay type around 1040 and Korean metal type by the 1300s; presses in hundreds
+  of European cities and millions of books by 1500; printing helped to settle spelling.
+- **Changed:** "a single book could cost as much as a house or a farm" became "a large book could
+  cost as much as a small house", which is safer as a general claim.
+- **Grade:** read at 6.6 at first; it now reads at 4.9.
+
+#### Grade 5 long stories as a whole
+
+- **Length:** 758 to 980 words. NC's released grade 5 passage was 1,048; the fiction is close to
+  it, and the nonfiction is shorter.
+- **Level:** fiction reads 4.1 to 4.5, nonfiction 4.7 to 4.9.

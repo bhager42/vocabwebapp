@@ -1,0 +1,1094 @@
+{
+	"grade": 5,
+	"stories": [
+		{
+			"id": "lost-in-the-corn-maze",
+			"title": "Lost in the Corn Maze",
+			"paragraphs": [
+				"Every October, Larkin Farm turned twelve acres of cornfield into an enormous maze. From the air, the paths formed a picture of a hot-air balloon, but from inside, all you could see were walls of dry, rustling stalks taller than a grown-up. Petra had been begging to try it for two years, and this year her parents finally agreed, as long as she took her little brother, Otis, along with her.",
+				"At the entrance, a teenage worker in a straw hat handed them a paper map and a small orange flag on a stick. \"The maze closes at six,\" she said. \"If you get lost, wave the flag above the corn, and someone on the lookout tower will come and find you. And here's a tip: in most mazes, if you keep one hand on the wall the whole time, you'll find your way out eventually.\" Petra nodded, but she was hardly listening, because she was already studying the map.",
+				"For the first half hour, the maze was wonderful. Otis raced ahead around every corner, shrieking with laughter. Hidden along the paths were ten wooden posts, each with a rubber stamp tied to it, and Otis pressed each stamp carefully onto their map. By post six, they had a cow, a pig, a goat, a horse, a rooster, and a sheep. Petra was certain they would collect all ten.",
+				"Then they reached a spot where the path split three ways, and the map no longer seemed to match what was in front of them. Petra turned the map sideways, then upside down, then back again. She chose the middle path, which ended in a solid wall of corn. Then she tried the left path, which curved around and around and delivered them right back to the same three-way split.",
+				"By now the sun was sinking, the sky above the corn had turned orange, and the air was growing chilly. Otis's voice got small. \"Petra, are we lost?\" \"No,\" Petra said quickly, but she wasn't sure. She reached into her jacket pocket for the flag, and her stomach dropped. The pocket was empty, and she realized she must have set the flag down while Otis was stamping post six.",
+				"For a moment, Petra felt panic rising in her chest. She wanted to run down every path as fast as she could until one of them led out. Then she remembered something her mother always said: \"When you feel like running, stop and think instead.\" She took a slow, deep breath, because Otis was watching her face very closely. If she panicked, she knew, he would too.",
+				"\"Okay,\" she said, sitting down right on the dirt path. \"Let's solve this like detectives. What do we know?\" Otis sniffled. \"We know we're in a corn maze.\" \"Right,\" said Petra. \"And we know where the entrance is compared to the parking lot.\" She thought back to the walk from the car, when the late-afternoon sun had been warm on the backs of their necks the whole way. \"The sun was behind us when we walked in,\" she said slowly. \"So the parking lot and the entrance are on the side where the sun sets.\"",
+				"She tipped her head back. Above the corn on one side, the sky glowed bright orange. On the other side, it was already fading to dark blue. \"The sunset is that way,\" she said, pointing. \"So the way out is somewhere over there.\"",
+				"Knowing the direction helped, but the paths didn't run in straight lines, and every one she tried seemed to bend away from the orange sky. Then Petra remembered the worker's tip, and she pressed her right hand against the wall of corn. \"We're going to follow this wall,\" she told Otis, \"and we're not letting go, no matter what.\" Otis grabbed the back of her jacket. \"Like a train,\" he said.",
+				"Keeping her hand on the corn felt slow and a little ridiculous at first. It led them into dead ends, and each time they had to follow the wall all the way around and back out again. But after a while, Petra noticed something important. Even though they were taking the long way, they never came back to the three-way split. They were no longer walking in circles. And little by little, the glowing sky was getting closer.",
+				"Then Otis shouted, \"Post four!\" There, on a wooden stake, was a stamp they had already collected. Petra checked the map and saw that post four was only a few turns from the entrance. \"We're almost there,\" she said, and for the first time in half an hour, her shoulders relaxed.",
+				"Ten minutes later, they stepped out of the corn into the glow of the parking lot lights. Mom and Dad were waiting by the entrance with the worker in the straw hat, who was holding Petra's orange flag. \"Someone found this lying by post six,\" the worker said. \"We were just about to send a search party in after you.\"",
+				"Mom hugged them both so hard that Otis squeaked. \"What happened?\" Before Petra could answer, Otis was already talking. \"We got lost, and Petra lost the flag, but she didn't get scared. She figured out where the sunset was, and then we did the hand-on-the-wall trick, and we were a train!\"",
+				"On the drive home, Otis fell asleep with the map in his lap, still four stamps short. Petra watched the dark fields slide past the window. She had been scared, of course; Otis just hadn't been able to tell. But she had learned that feeling scared and staying calm could happen at the very same time.",
+				"\"Next year,\" she said quietly, \"I'm going to get all ten stamps.\" Then, after a moment, she added, \"And I'm going to listen to the directions all the way to the end.\""
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What tip did the worker give Petra and Otis?",
+					"correct": "Keep one hand on the wall of the maze the whole time.",
+					"wrong": [
+						"Always turn left at every split in the path.",
+						"Follow the sound of the lookout tower bell.",
+						"Stay on the paths that have stamps on them."
+					],
+					"explanation": "The worker said that in most mazes, keeping one hand on the wall will get you out eventually.",
+					"evidence": [
+						"if you keep one hand on the wall the whole time, you'll find your way out eventually"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Petra hardly listening to the worker?",
+					"correct": "She was too excited about the maze and was already busy with the map.",
+					"wrong": [
+						"She could not hear over the noise of the crowd.",
+						"She had done the maze many times before.",
+						"She was angry about having to bring Otis."
+					],
+					"explanation": "Petra had wanted to try the maze for two years. While the worker talked, she was already studying the map.",
+					"evidence": [
+						"Petra had been begging to try it for two years",
+						"she was already studying the map"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"In most mazes, if you keep one hand on the wall the whole time, you'll find your way out eventually.\" What does eventually mean?",
+					"correct": "In the end, after some time",
+					"wrong": [
+						"Right away, without any wait",
+						"Never, no matter how long you try",
+						"Only by luck or by accident"
+					],
+					"explanation": "The worker means the trick works but can take a while. Petra finds that it is slow, but it does get them out in the end.",
+					"evidence": [
+						"you'll find your way out eventually"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was it important for Petra to stay calm?",
+					"correct": "Otis was watching her, and he would panic if she did.",
+					"wrong": [
+						"She would lose more stamps if she ran.",
+						"The worker had told her not to run.",
+						"Running in the maze was against the rules."
+					],
+					"explanation": "Otis was watching her face closely, and Petra knew that if she panicked, he would too.",
+					"evidence": [
+						"Otis was watching her face very closely"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How did Petra figure out which way the entrance was?",
+					"correct": "She remembered the sun behind them and looked for the sunset.",
+					"wrong": [
+						"She saw the top of the lookout tower above the corn.",
+						"She heard her parents calling her name from the lot.",
+						"She found an arrow painted on one of the wooden posts."
+					],
+					"explanation": "The sun had been on their backs as they walked from the car to the entrance, so the entrance was on the sunset side. She then looked for the orange part of the sky.",
+					"evidence": [
+						"The sun was behind us when we walked in",
+						"The sunset is that way"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did Petra know that the hand-on-the-wall trick was working?",
+					"correct": "They stopped coming back to the three-way split.",
+					"wrong": [
+						"The paths became wider and straighter.",
+						"They found all ten of the stamps.",
+						"They could see the lookout tower."
+					],
+					"explanation": "Petra noticed that even though they were taking the long way, they never came back to the three-way split.",
+					"evidence": [
+						"they never came back to the three-way split"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Petra do right after Otis found post four?",
+					"correct": "She checked the map and saw that they were close to the entrance.",
+					"wrong": [
+						"She waved the orange flag above the corn.",
+						"She sat down on the path to think.",
+						"She put her hand on the wall of corn."
+					],
+					"explanation": "When Otis spotted post four, Petra checked the map and saw it was only a few turns from the entrance.",
+					"evidence": [
+						"Petra checked the map"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What lesson does Petra learn in the story?",
+					"correct": "You can feel scared and still stay calm enough to think.",
+					"wrong": [
+						"Corn mazes are too dangerous for children.",
+						"Little brothers always get in the way.",
+						"Maps are useless in a maze."
+					],
+					"explanation": "Petra admits she was scared, but she stopped to think instead of running, and that got them out. She says so on the drive home.",
+					"evidence": [
+						"feeling scared and staying calm could happen at the very same time"
+					]
+				}
+			]
+		},
+		{
+			"id": "great-aunt-inezs-suitcase",
+			"title": "Great-Aunt Inez's Suitcase",
+			"paragraphs": [
+				"\"For our next project,\" announced Mr. Fenwick, \"each of you will bring in an object that tells a story about your family. Something old, something that matters. You'll present it to the class in two weeks.\" Around the room, hands shot up: Ronan's grandfather had flown airplanes, and Keiko's family had a sword that was two hundred years old. Clara slid down in her seat, because her family, she was sure, had no stories at all.",
+				"\"We're the most ordinary family in the world,\" she complained at dinner. \"Nobody did anything interesting.\" Her mother set down her fork. \"Have you ever asked Great-Aunt Inez how she came to this country?\" she said. Clara shook her head. Great-Aunt Inez, her grandmother's sister, lived in a small blue house across town, grew enormous blue flowers in pots, and always smelled like cinnamon. Clara had never thought of her as someone with a story.",
+				"On Saturday, Clara's mother drove her to the blue house. Great-Aunt Inez listened to the question, then smiled and climbed slowly up to the attic. She came back down carrying a battered brown suitcase. Its corners were scuffed white, and one of the latches was held shut with a piece of string. Tied to the handle was a faded paper tag. In old-fashioned handwriting, it said: INEZ MEDEIROS, AGE 10.",
+				"\"I was born on an island called Faial,\" Great-Aunt Inez began, \"in the middle of the Atlantic Ocean, part of a group of islands called the Azores. My family had a little farm there. We grew corn and kept two cows, and from our kitchen window, you could see the ocean on three sides.\"",
+				"\"When I was eight, a volcano began erupting in the sea, just off the end of our island, and it went on for more than a year. Every day, gray ash fell from the sky like snow. It buried our fields and filled our well, so nothing would grow. Many families, including ours, had to leave. The United States passed a special law to let families from our island come here, and that is how we came.\"",
+				"Clara looked at the little suitcase. \"Did all your things fit in there?\" Great-Aunt Inez laughed. \"Each of us children was allowed one suitcase, and we had to carry it ourselves. I packed two dresses, one sweater, a photograph of my grandmother, and this.\" She opened the suitcase and lifted out a tiny cloth bag tied with thread. Inside was a handful of dry, dark soil. \"Earth from our farm,\" she said softly, \"from before the ash came. I wanted to bring a piece of home with me.\"",
+				"They crossed the ocean on a ship that took more than a week, and Inez was seasick for the first three days. When they finally arrived, everything was strange and enormous: the tall buildings, the crowded streets, the cold wind. Worst of all, she did not understand a single word that anyone said.",
+				"\"On my first day of school, I sat at my desk and cried,\" Great-Aunt Inez said. \"The teacher talked and talked, and it was like listening to rain. Then a girl named Dolores slid her box of crayons across the desk to me. She didn't speak Portuguese, and I didn't speak English, but she pointed at a crayon and said, 'Red.' So I pointed at it and said, 'Vermelho.' She laughed and tried to say it. That is how we learned. We pointed at everything.\"",
+				"Clara was leaning forward now. \"Were you friends after that?\" \"For sixty-five years, and counting,\" said Great-Aunt Inez. \"She was at my wedding. I was at hers. She still calls me every Sunday.\"",
+				"By the end of her first year, Inez could speak English well. She worked hard in school, and when she grew up, she became a teacher. For thirty years, she taught children who had just arrived in the country and did not yet speak English. \"I always kept a box of crayons on my desk,\" she said with a wink. \"I knew exactly how those children felt on their first day.\"",
+				"Clara sat quietly for a long time, thinking about her great-aunt at age ten, holding a suitcase and a bag of soil, crying at a desk where she couldn't understand anything. \"I didn't know any of this,\" Clara said. \"Nobody ever asked,\" said Great-Aunt Inez gently. \"Most people have a story. You just have to ask them.\"",
+				"Two weeks later, Clara stood in front of her class with the battered suitcase on the table beside her. She told them about the island, the volcano, the ash that fell like snow, and the girl with the crayons. She held up the tag that said INEZ MEDEIROS, AGE 10. \"She was exactly as old as we are,\" Clara said, and the room was completely silent.",
+				"When she finished, the class had so many questions that Mr. Fenwick had to stop them so the next student could go. Afterward, Ronan came up to her desk. \"That was better than the airplanes,\" he admitted.",
+				"That weekend, Clara visited the blue house again, this time with a notebook full of new questions. Before she left, she asked one more thing. \"What happened to the soil from the farm?\" Great-Aunt Inez pointed to the window, where a great blue flower was blooming in a clay pot. \"I mixed it into the dirt of my very first flower pot,\" she said. \"And every time I've moved a plant to a new pot since, I've brought a little of the old dirt along. So a tiny piece of our farm is still growing, right there.\"",
+				"Clara looked at the flower for a long time, and then she opened her notebook and started writing."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Mr. Fenwick ask the students to bring in?",
+					"correct": "An object that tells a story about their family",
+					"wrong": [
+						"A photograph of their house",
+						"A report about a famous explorer",
+						"A plant they grew themselves"
+					],
+					"explanation": "Mr. Fenwick asked each student to bring in an object that tells a story about their family.",
+					"evidence": [
+						"each of you will bring in an object that tells a story about your family"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Clara slide down in her seat when the project was announced?",
+					"correct": "She thought her family had no interesting stories to share.",
+					"wrong": [
+						"She had forgotten to do her homework.",
+						"She did not like Mr. Fenwick.",
+						"She was too tired to listen."
+					],
+					"explanation": "While classmates described pilots and old swords, Clara was sure her family had no stories at all.",
+					"evidence": [
+						"her family, she was sure, had no stories at all"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"She came back down carrying a battered brown suitcase.\" What does battered mean?",
+					"correct": "Worn and damaged from a lot of use",
+					"wrong": [
+						"Brand new and shiny",
+						"Very large and heavy",
+						"Painted in bright colors"
+					],
+					"explanation": "The next sentences describe scuffed corners and a latch held shut with string. A battered suitcase is worn and damaged.",
+					"evidence": [
+						"Its corners were scuffed white, and one of the latches was held shut with a piece of string"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Inez's family have to leave their island?",
+					"correct": "Ash from a volcano buried their fields and filled their well.",
+					"wrong": [
+						"A storm knocked down their house.",
+						"Their cows ran away into the sea.",
+						"They wanted to live in a big city."
+					],
+					"explanation": "A volcano erupted just off the island, and the ash buried the fields and filled the well, so nothing would grow.",
+					"evidence": [
+						"It buried our fields and filled our well"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Inez bring a bag of soil from her farm?",
+					"correct": "She wanted to keep something from the home she had to leave.",
+					"wrong": [
+						"She planned to sell it in America.",
+						"Her teacher asked her to bring it.",
+						"She needed it to grow corn on the ship."
+					],
+					"explanation": "She says she wanted to bring a piece of home. The soil was from before the ash came, a reminder of the farm she was leaving.",
+					"evidence": [
+						"I wanted to bring a piece of home with me"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Great-Aunt Inez keep a box of crayons on her desk when she was a teacher?",
+					"correct": "Crayons once helped her make a friend with no shared words.",
+					"wrong": [
+						"Her students liked to draw pictures during lunch.",
+						"The school did not have any paper.",
+						"She collected crayons as a hobby."
+					],
+					"explanation": "Dolores used crayons to teach her English words on her first day. As a teacher of new arrivals, Inez knew how they felt and used the same idea.",
+					"evidence": [
+						"she pointed at a crayon and said, 'Red.'",
+						"I knew exactly how those children felt on their first day"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Clara do right after her presentation?",
+					"correct": "She answered so many questions that Mr. Fenwick had to stop them.",
+					"wrong": [
+						"She climbed up to the attic for the suitcase.",
+						"She asked about the soil from the farm.",
+						"She learned to say vermelho."
+					],
+					"explanation": "After she finished, the class had so many questions that Mr. Fenwick had to stop them. Her visit and her question about the soil came later that weekend.",
+					"evidence": [
+						"the class had so many questions that Mr. Fenwick had to stop them"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main message of the story?",
+					"correct": "Ordinary people often have important stories, if someone asks them.",
+					"wrong": [
+						"Volcanoes are the most dangerous thing in nature.",
+						"Moving to a new country is always easy.",
+						"Old suitcases should be kept in the attic."
+					],
+					"explanation": "Clara thought her family was ordinary, but asking Great-Aunt Inez revealed a remarkable story. Inez says it herself: most people have a story; you just have to ask.",
+					"evidence": [
+						"Most people have a story. You just have to ask them"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-community-fridge",
+			"title": "The Community Fridge",
+			"paragraphs": [
+				"Outside the public library on Cedar Avenue stood a refrigerator painted with bright sunflowers. A hand-lettered sign was taped to the door: TAKE WHAT YOU NEED. LEAVE WHAT YOU CAN, and anyone at all could open it. People dropped off extra groceries, bread from the bakery down the street, and vegetables from their gardens, and anyone who needed food could take it, no questions asked.",
+				"Every Saturday morning, Rafi and his dad volunteered to look after the fridge. They wiped down the shelves, threw out anything past its date, and sorted the new donations so everything was easy to find. Rafi liked the job, especially making neat rows of yogurt cups and stacking the bread so it wouldn't get squished. Most of all, he liked knowing the fridge helped people.",
+				"One Saturday in March, Rafi noticed a girl from his class walking up to the fridge. It was Sadie Ashby, who sat two rows behind him in math, and she had a big canvas bag over her shoulder. Rafi watched her fill it with two cartons of milk, three containers of soup, a loaf of bread, a bag of apples, and a block of cheese. Then she hurried off down the sidewalk without looking back.",
+				"Rafi frowned, because that seemed like a lot of food for one person. The next Saturday, Sadie came again, and again she filled her bag right to the top. The Saturday after that, she took the last carton of eggs, just as a man with a little boy was walking up to the fridge. The man looked inside, shrugged, and took a box of crackers instead.",
+				"\"It isn't fair,\" Rafi told his friend Kai on Monday. \"She takes way more than her share, and then there's nothing left for anybody else.\" Kai nodded. \"You should put up a sign,\" he said. \"One item per person. Then she'd have to stop.\"",
+				"That afternoon, Rafi made the sign, using thick black marker to write in capital letters: PLEASE TAKE ONLY ONE ITEM. On Saturday, he brought it with him, folded in his jacket pocket, along with a roll of tape.",
+				"His dad noticed him unfolding it. \"What's that?\" Rafi explained about Sadie and the full bag and the man who got only crackers. His dad read the sign and was quiet for a moment. \"Can I ask you something?\" he said. \"Do you know why she takes so much?\" Rafi shrugged. \"Because she wants it, I guess.\"",
+				"\"Maybe,\" said Dad. \"Or maybe there's a reason you can't see from here. The whole idea of this fridge is that nobody has to explain themselves. If you put up that sign, it won't just stop Sadie. It might stop someone who really needs three things from taking them.\" He handed the sign back. \"It's your choice. But I'd want to know the whole story first.\"",
+				"Rafi didn't tape up the sign, but he didn't throw it away, either. He stuffed it back into his pocket and decided he would find out the whole story himself.",
+				"An hour later, Sadie arrived with her canvas bag. She filled it the way she always did. When she left, Rafi asked his dad if he could take a short walk, and he followed her at a distance down Cedar Avenue, feeling a little like a spy and a little guilty about it.",
+				"Sadie walked two blocks and turned up the front path of a small gray house. Before she could knock, the door opened, and an elderly woman leaning on a metal walker smiled out at her. Sadie took out the soup, the milk, and the bread, and carried them inside. A minute later, she came back out with a much lighter bag and walked next door, to an apartment building. Through the glass door, Rafi watched her knock on a door on the first floor and hand an old man a carton of eggs and the bag of apples.",
+				"Rafi stood on the sidewalk, his face burning. Sadie wasn't taking food for herself. She was carrying it to people who couldn't walk to the fridge on their own.",
+				"Just then, Sadie came out of the building and saw him, and she stopped short. \"Rafi? What are you doing here?\" For a second, Rafi thought about pretending he was just out for a walk. Instead, he told her the truth: about watching her, about the sign, and about following her down the street. He pulled the folded sign out of his pocket and showed her. \"I'm sorry,\" he said. \"I thought you were just being greedy.\"",
+				"Sadie looked at the sign for a long moment, and then she shrugged. \"That's my grandma in the gray house,\" she said. \"Her legs are bad, and Mr. Tilley next door is ninety-one. My mom works on Saturdays, so I do the pickup. It's a lot to carry.\" She paused. \"We leave stuff too, you know. The tomatoes and green beans, in the summer. Those are from Grandma's garden.\"",
+				"Rafi remembered the paper bags of tomatoes that showed up every week in August, with no name on them, which he had stacked on the shelves himself. He crumpled the sign into a ball and stuffed it into the nearest trash can.",
+				"The next Saturday, when Sadie arrived at the fridge, Rafi was waiting with a second canvas bag. \"I thought maybe you could use another pair of hands,\" he said. Sadie grinned and handed him the eggs. \"Be careful with these,\" she said. \"Mr. Tilley really likes his eggs.\""
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did the sign on the fridge say?",
+					"correct": "Take what you need. Leave what you can.",
+					"wrong": [
+						"Please take only one item.",
+						"Food for library visitors only.",
+						"Open on Saturdays only."
+					],
+					"explanation": "The sign taped to the door said TAKE WHAT YOU NEED. LEAVE WHAT YOU CAN.",
+					"evidence": [
+						"TAKE WHAT YOU NEED. LEAVE WHAT YOU CAN"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Rafi decide to make the sign?",
+					"correct": "He thought Sadie was being unfair by taking too much.",
+					"wrong": [
+						"His dad asked him to make a new sign.",
+						"The old sign had fallen off the door.",
+						"The library told them to limit the food."
+					],
+					"explanation": "Rafi saw Sadie fill her bag each week and a man get only crackers. He told Kai it wasn't fair, and Kai suggested the sign.",
+					"evidence": [
+						"It isn't fair",
+						"You should put up a sign"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Rafi's dad say might happen if Rafi put up the sign?",
+					"correct": "It might stop someone who really needed food from taking it.",
+					"wrong": [
+						"It would make the fridge too crowded.",
+						"It would get the family in trouble.",
+						"It would fall off in the rain."
+					],
+					"explanation": "Dad said the sign wouldn't just stop Sadie; it might stop someone who really needs three things from taking them.",
+					"evidence": [
+						"It might stop someone who really needs three things from taking them"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Dad says, \"The whole idea of this fridge is that nobody has to explain themselves.\" What does explain themselves mean here?",
+					"correct": "Tell others the reasons for what they do",
+					"wrong": [
+						"Show others how to use the fridge",
+						"Write their names on a list",
+						"Say thank you to the volunteers"
+					],
+					"explanation": "At this fridge, people take food \"no questions asked.\" No one has to give reasons for taking what they need.",
+					"evidence": [
+						"anyone who needed food could take it, no questions asked"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Rafi's face burn when he saw where Sadie went?",
+					"correct": "He was ashamed that he had judged her unfairly.",
+					"wrong": [
+						"He was hot from walking so far.",
+						"He was angry that she had seen him.",
+						"He was embarrassed about his jacket."
+					],
+					"explanation": "He saw that she was carrying food to people who couldn't walk to the fridge. He had thought she was greedy, and he felt ashamed.",
+					"evidence": [
+						"Sadie wasn't taking food for herself",
+						"I thought you were just being greedy"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Who brought the tomatoes and green beans to the fridge in summer?",
+					"correct": "Sadie's family, from her grandmother's garden",
+					"wrong": [
+						"Rafi's dad, from the store",
+						"Mr. Tilley, from his apartment",
+						"The bakery down the street"
+					],
+					"explanation": "Sadie says the tomatoes and green beans come from her grandma's garden.",
+					"evidence": [
+						"Those are from Grandma's garden"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Rafi do right after Sadie told him about the tomatoes?",
+					"correct": "He threw the sign into a trash can.",
+					"wrong": [
+						"He taped the sign to the fridge.",
+						"He followed Sadie down Cedar Avenue.",
+						"He told Kai about the sign."
+					],
+					"explanation": "After remembering the tomatoes he had stacked, Rafi crumpled the sign and stuffed it into the nearest trash can.",
+					"evidence": [
+						"He crumpled the sign into a ball and stuffed it into the nearest trash can"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What lesson does Rafi learn?",
+					"correct": "You should learn the whole story before you judge someone.",
+					"wrong": [
+						"It is always wrong to take food from a fridge.",
+						"Signs are the best way to solve problems.",
+						"Volunteering is too much work."
+					],
+					"explanation": "Rafi judged Sadie without knowing why she took so much. His dad told him to find out the whole story first, and when he did, he saw he was wrong.",
+					"evidence": [
+						"I'd want to know the whole story first",
+						"I thought you were just being greedy"
+					]
+				}
+			]
+		},
+		{
+			"id": "behind-the-curtain",
+			"title": "Behind the Curtain",
+			"paragraphs": [
+				"Mabel had read the script for The Lantern Keeper four times before auditions. It was about a girl who tends the last lighthouse on a stormy coast, and Mabel wanted the lead role more than she had ever wanted anything. She practiced her lines in the bathroom mirror. She practiced them on the bus. She practiced them so often that her little sister could recite the first scene by heart.",
+				"On Friday, Ms. Lindgren posted the cast list on the music room door. Mabel read it from top to bottom, then read it again. Her name was not on it. At the very bottom of the page, under the heading STAGE CREW, she found it: Mabel Fry.",
+				"She walked home without speaking to anyone. That evening, she told her mother she was going to quit. \"Stage crew is for people who can't act,\" she said. \"Nobody even sees you.\" Her mother thought for a moment. \"Give it two weeks,\" she said. \"If you still hate it, then you can decide.\"",
+				"The first rehearsal was worse than Mabel had feared. While the actors read their lines on stage, the crew sat in the dusty wings, painting scenery and sorting props. Mabel slapped gray paint onto a cardboard rock and tried not to watch Zeke, who had been cast as the Lantern Keeper's brother, getting all the laughs.",
+				"But slowly, things began to change. Ms. Lindgren showed the crew how the stage worked. She explained the lighting board, with its rows of sliders that could turn a sunny morning into a stormy night in a few seconds. She showed them the strips of glow tape stuck on the stage floor, which shine faintly in the dark so the crew can find their marks during a blackout. She taught them the cue sheet, a list of every change in the show, in exact order, and when each one had to happen.",
+				"Mabel discovered that she was good at this. She had a sharp memory, and she had read the script so many times that she knew every line. She could tell exactly when a scene was about to end and the lights needed to change. Within a week, Ms. Lindgren put her in charge of all the scene changes in the second act.",
+				"The most important prop in the show was the lantern itself. In the final scene, a storm blows out the lighthouse lamp, and the Lantern Keeper must relight a small hand lantern and hold it up so a lost ship can find its way home. Ms. Lindgren asked Mabel to build it. Mabel made a frame of thin wood, covered it with yellow paper, and hid a small battery-powered light inside. When it was switched on, it glowed like a real flame.",
+				"At the dress rehearsal, the lantern glowed perfectly. But afterward, Mabel lay awake worrying. The batteries had been in the lantern for three weeks of rehearsals. What if they died during the show? The next morning, she bought a pack of new batteries with her own money and tucked them into the pocket of her black crew apron, just in case.",
+				"On opening night, the auditorium was packed. From the dark wings, Mabel could hear the audience rustling and whispering. The first act went smoothly. In the second act, Mabel moved the cardboard rocks and lighthouse stairs during each blackout, finding her marks by the faint green glow of the tape. Her heart was pounding, but her hands were steady.",
+				"Then came the last blackout before the final scene. Mabel picked up the lantern to set it in place and flicked the switch to test it. Nothing happened. She flicked it again. Dark. The batteries were dead.",
+				"The blackout would last only thirty seconds, while thunder rumbled from the speakers. In the pitch dark, Mabel crouched behind the lighthouse wall, slid open the bottom of the lantern by feel, and pulled out the old batteries. She dug the new ones out of her apron pocket. Her fingers were shaking. She found the little plus sign with her thumbnail, pushed the batteries in, snapped the lantern shut, and flicked the switch. A warm yellow glow filled her hands.",
+				"She set the lantern on its glowing mark and ducked back into the wings just as the lights came up. A moment later, the Lantern Keeper raised the glowing lantern high above her head, and the audience gasped. When the ship's horn answered from offstage, some people in the front row actually cheered.",
+				"After the final bow, the cast crowded into the hallway, laughing and hugging. Mabel was putting away the cardboard rocks when Zeke found her. \"Ms. Lindgren told me what happened with the lantern,\" he said. \"If that thing hadn't lit up, the whole ending would've been ruined. You saved the show.\"",
+				"Ms. Lindgren came over and pinned a tiny gold star to Mabel's apron. \"The audience will never know your name,\" she said. \"But the show could not have happened without you. That's what crew is.\"",
+				"That night, Mabel told her mother she wasn't quitting. \"Next year,\" she said, \"I want to be stage manager. That's the person who runs the whole show from backstage.\" Her mother smiled. \"I thought nobody even sees you back there.\" \"They don't,\" said Mabel. \"That's the best part. Everybody's watching the lantern, and only I know how it got lit.\""
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What job was Mabel given in the play?",
+					"correct": "She was on the stage crew.",
+					"wrong": [
+						"She played the Lantern Keeper.",
+						"She played the Lantern Keeper's brother.",
+						"She sold tickets at the door."
+					],
+					"explanation": "Her name appeared on the cast list under the heading STAGE CREW.",
+					"evidence": [
+						"under the heading STAGE CREW, she found it"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mabel want to quit at first?",
+					"correct": "She thought stage crew was unimportant because no one sees them.",
+					"wrong": [
+						"She was afraid of the dark backstage.",
+						"She did not like Ms. Lindgren.",
+						"The paint made her feel sick."
+					],
+					"explanation": "She told her mother that stage crew is for people who can't act and that nobody even sees you.",
+					"evidence": [
+						"Stage crew is for people who can't act",
+						"Nobody even sees you"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The story says the crew uses glow tape \"so the crew can find their marks during a blackout.\" What is a blackout in a play?",
+					"correct": "A moment when all the stage lights are turned off",
+					"wrong": [
+						"A scene where the actors wear black",
+						"The end of the play when people clap",
+						"A storm in the story of the play"
+					],
+					"explanation": "The glow tape shines faintly in the dark. A blackout is when the lights go off, often so the crew can change the scenery.",
+					"evidence": [
+						"which shine faintly in the dark so the crew can find their marks during a blackout"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Mabel good at running the scene changes?",
+					"correct": "She knew the script so well that she could tell when each scene would end.",
+					"wrong": [
+						"She was the strongest person on the crew.",
+						"She had been on stage crew many times before.",
+						"She could see in the dark."
+					],
+					"explanation": "Mabel had practiced the lead role so much that she knew every line, so she always knew when the lights needed to change.",
+					"evidence": [
+						"she had read the script so many times that she knew every line"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mabel buy new batteries before opening night?",
+					"correct": "She worried the old batteries might run out during the show.",
+					"wrong": [
+						"Ms. Lindgren told her to buy them.",
+						"The lantern was too dim at the dress rehearsal.",
+						"She needed them for her flashlight."
+					],
+					"explanation": "She lay awake worrying, because the batteries had been used for three weeks and might die during the show.",
+					"evidence": [
+						"What if they died during the show?"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Mabel do right after she found that the lantern would not light?",
+					"correct": "She took out the old batteries in the dark.",
+					"wrong": [
+						"She set the lantern on its glowing mark.",
+						"She told Ms. Lindgren what had happened.",
+						"She painted a cardboard rock gray."
+					],
+					"explanation": "During the blackout, she crouched behind the wall, opened the lantern by feel, and pulled out the old batteries before putting in the new ones.",
+					"evidence": [
+						"pulled out the old batteries"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Ms. Lindgren give Mabel after the show?",
+					"correct": "A tiny gold star pinned to her apron",
+					"wrong": [
+						"A part in next year's play",
+						"A new pack of batteries",
+						"The lantern to keep"
+					],
+					"explanation": "Ms. Lindgren pinned a tiny gold star to Mabel's apron.",
+					"evidence": [
+						"pinned a tiny gold star to Mabel's apron"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "How does Mabel change from the beginning of the story to the end?",
+					"correct": "She goes from wanting to quit stage crew to wanting to run the show from backstage.",
+					"wrong": [
+						"She goes from loving acting to hating all plays.",
+						"She goes from being shy to wanting the lead role.",
+						"She goes from building props to painting scenery."
+					],
+					"explanation": "At first she wanted to quit because nobody sees the crew. By the end, she wants to be stage manager and likes being the one only she knows about.",
+					"evidence": [
+						"she told her mother she was going to quit",
+						"I want to be stage manager"
+					]
+				}
+			]
+		},
+		{
+			"id": "letters-from-the-farm",
+			"title": "Letters from the Farm",
+			"paragraphs": [
+				"When Mr. Barlow announced that each student would have a pen pal from a school in Iowa, Xavier groaned. He lived on the ninth floor of an apartment building in Chicago, and he was fairly sure that nothing ever happened in Iowa. Still, he took the envelope with his pen pal's name inside. Her name was Noor, and she lived on a farm outside a town he had never heard of.",
+				"Xavier's first letter was short. \"Dear Noor,\" he wrote. \"I live in Chicago. It is the third-biggest city in the country. I ride the train to school. What do you do on a farm? It seems like it would be pretty boring. Do you even have the internet? From, Xavier.\"",
+				"Three weeks later, a fat envelope arrived. Noor's letter was four pages long, written in tiny, careful handwriting. \"Dear Xavier,\" it began. \"Yes, we have the internet. We also have electricity, running water, and indoor bathrooms, in case you were wondering about those too.\"",
+				"Xavier felt his ears turn red. He kept reading. \"My day starts at 5:30 in the morning, when I feed our calves. I'm raising one of them myself for the county fair. Her name is Clover, and she weighs 600 pounds, and every morning she tries to eat my jacket. I have to brush her, wash her, and teach her to walk on a halter, so that when I lead her into the show ring, she stays calm in front of the judges and hundreds of people.\"",
+				"\"After school, I help my dad check on the corn. Last spring, a storm came through with hail the size of golf balls, and we had to replant forty acres. In the summer, there's swimming in the creek, and at night there are so many fireflies over the fields that it looks like the stars came down. What do you do in the city? Is it true you can't see any stars at all? From, Noor.\"",
+				"Xavier read the letter twice. Then he read it to his grandmother, who laughed at the part about indoor bathrooms. \"Sounds like you owe that girl an apology,\" she said. \"And a better letter.\"",
+				"So Xavier tried again. This time, he wrote three pages. He apologized for the internet question. Then he told her about his city. He described the train that rattles along tracks high above the streets, so close to the buildings that you can see into people's kitchens. He told her about the rooftop garden on his building, where his grandmother grew tomatoes and peppers in buckets, nine floors up.",
+				"Then he told her about the falcons. \"You're right that we can't see many stars,\" he wrote. \"The city lights are too bright. But we have peregrine falcons. They are the fastest animals in the world. When they dive after a pigeon, they can go more than two hundred miles an hour. They used to nest on cliffs, but now some of them nest on the ledges of skyscrapers, because tall buildings are a lot like cliffs. There's a pair living on a building downtown, and every spring, people watch their chicks hatch on a camera online. I watched one learn to fly last year.\"",
+				"Noor's next letter came back even faster. \"I can't believe you have falcons,\" she wrote. \"I thought the city was all concrete. I told my whole class.\" She sent a photograph of herself kneeling beside a huge brown-and-white calf with a blue ribbon pinned to its halter. \"Clover won first place in her class at the fair,\" she wrote underneath. \"She still eats my jacket.\"",
+				"All through the spring, the letters went back and forth. Xavier learned that a calf has four parts to its stomach, that corn can grow more than an inch in a single summer day, and that Noor had once been chased across a field by an angry goose. Noor learned that Chicago had once reversed the flow of a whole river, that the train never stopped running, even at three in the morning, and that Xavier's grandmother made the best tamales on the block.",
+				"Xavier noticed something strange. The things that had seemed boring about Noor's life now seemed like adventures, and the things he had never thought twice about, like the train and the rooftop garden, seemed interesting when he explained them to someone who had never seen them.",
+				"In May, the last letter of the school year arrived. Inside was a small paper envelope of seeds. \"These are from our garden,\" Noor wrote. \"They're sunflower seeds. My mom says they'll grow in a bucket, if the bucket is big enough. Maybe your grandmother can plant them on the roof. Then you'll have a little bit of the farm in the city.\"",
+				"At the bottom of the letter was a surprise. \"My family is driving to Chicago in July to visit my aunt. Could we meet? I want to see the falcons. And I want to ride the train that goes past people's kitchens.\"",
+				"Xavier wrote back that same night. He told her that his grandmother had already picked out the biggest bucket on the roof for the sunflowers. He drew her a map of the train lines, with a star on the station closest to the falcon building. And at the bottom, he added a P.S.: \"Bring a jacket. I've heard Chicago is pretty boring, so you might need something to keep you busy. But I promise not to eat it.\""
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Where does Xavier live?",
+					"correct": "On the ninth floor of an apartment building in Chicago",
+					"wrong": [
+						"On a farm outside a small town in Iowa",
+						"In a house next to a creek",
+						"In a lighthouse by the ocean"
+					],
+					"explanation": "Xavier lived on the ninth floor of an apartment building in Chicago.",
+					"evidence": [
+						"He lived on the ninth floor of an apartment building in Chicago"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Xavier's ears turn red when he read Noor's first letter?",
+					"correct": "He was embarrassed by the rude question he had asked.",
+					"wrong": [
+						"He was cold from waiting for the mail.",
+						"He was angry that her letter was so long.",
+						"He was excited about the county fair."
+					],
+					"explanation": "Noor joked that she also had electricity and bathrooms, which showed how silly his internet question had sounded. He felt embarrassed.",
+					"evidence": [
+						"Do you even have the internet?",
+						"Xavier felt his ears turn red"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Noor writes that she must teach Clover \"to walk on a halter.\" Based on the story, what is a halter?",
+					"correct": "Straps around an animal's head used to lead it",
+					"wrong": [
+						"A fence around a field",
+						"A kind of food for calves",
+						"A ribbon given as a prize"
+					],
+					"explanation": "Noor leads Clover into the show ring by it, and Clover's blue ribbon is pinned to it. A halter is the straps on an animal's head for leading it.",
+					"evidence": [
+						"teach her to walk on a halter, so that when I lead her into the show ring"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why do some peregrine falcons nest on skyscrapers?",
+					"correct": "Tall buildings are a lot like the cliffs they used to nest on.",
+					"wrong": [
+						"People build special nests for them in parks.",
+						"The city lights keep them warm at night.",
+						"There are no trees in the city."
+					],
+					"explanation": "Xavier explains that falcons used to nest on cliffs, and tall buildings are a lot like cliffs.",
+					"evidence": [
+						"because tall buildings are a lot like cliffs"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Noor tell her whole class about the falcons?",
+					"correct": "She was surprised and excited to learn that the city had wild animals.",
+					"wrong": [
+						"Her teacher asked her to give a report on birds.",
+						"She wanted to warn her class about falcons.",
+						"Falcons had been attacking her calves."
+					],
+					"explanation": "Noor had thought the city was all concrete, so learning about falcons there amazed her.",
+					"evidence": [
+						"I thought the city was all concrete"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does Xavier notice about his own life after writing to Noor?",
+					"correct": "Things he thought were ordinary seem interesting when he explains them to someone new.",
+					"wrong": [
+						"His life in the city is more boring than he thought.",
+						"He would rather live on a farm than in a city.",
+						"He does not like writing long letters."
+					],
+					"explanation": "The story says the train and the rooftop garden seemed interesting when he explained them to someone who had never seen them.",
+					"evidence": [
+						"seemed interesting when he explained them to someone who had never seen them"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Noor send in her last letter of the school year?",
+					"correct": "Sunflower seeds for Xavier's grandmother to plant",
+					"wrong": [
+						"A photograph of Clover with a blue ribbon",
+						"A map of the train lines",
+						"A jacket for Xavier"
+					],
+					"explanation": "In May, the last letter had a small envelope of sunflower seeds inside. The photograph came earlier, and the map came from Xavier.",
+					"evidence": [
+						"Inside was a small paper envelope of seeds"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main message of the story?",
+					"correct": "Getting to know someone can change wrong ideas about how they live.",
+					"wrong": [
+						"Farms are more exciting than cities.",
+						"Letters are better than phone calls.",
+						"Falcons are the fastest animals in the world."
+					],
+					"explanation": "Xavier first thinks farm life is boring, and Noor thinks the city is all concrete. Their letters change both of their minds.",
+					"evidence": [
+						"It seems like it would be pretty boring",
+						"I thought the city was all concrete"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-panama-canal",
+			"title": "The Panama Canal: A Shortcut Between Oceans",
+			"paragraphs": [
+				"Look at a map of the Americas, and you will see that North and South America are joined by a narrow strip of land. At its thinnest point, in the country of Panama, the land is only about fifty miles wide. On one side is the Atlantic Ocean. On the other is the Pacific. For hundreds of years, people dreamed of cutting a path through it. Then ships could sail straight from one ocean to the other.",
+				"Before there was a canal, a ship traveling from New York to San Francisco had to sail all the way around the southern tip of South America. That trip was about 13,000 miles long and could take months. The seas near the tip are famous for fierce winds and giant waves. A canal through Panama would cut the trip to about 5,000 miles.",
+				"The first real attempt began in 1881. It was led by a company from France. The French had just built the Suez Canal in Egypt. They planned to dig across Panama the same way, by cutting a deep ditch from ocean to ocean. But Panama was very different from the flat, dry desert of Egypt.",
+				"Panama is covered in thick rainforest and steep hills. It rains there for much of the year. Each time the workers dug, mudslides poured back into the ditch. Even worse, mosquitoes in the swamps spread terrible diseases. Many thousands of workers fell sick. After about eight years and a huge amount of money, the French gave up.",
+				"In 1904, the United States took over the project. This time, the builders did two things differently. First, doctors had just learned that mosquitoes spread the diseases. So workers drained swamps, covered water barrels, and put screens on windows. The number of sick workers dropped sharply.",
+				"Second, the engineers changed the design. Instead of digging all the way down to sea level, they decided to lift the ships up and over the land. They built a huge dam across the Chagres River. The dam flooded a valley and made Gatun Lake. At the time, it was the largest lake ever made by people. The lake sat about eighty-five feet above the sea. Ships would cross the middle of Panama on the lake.",
+				"But how do you lift a giant ship eighty-five feet into the air? The answer was a set of locks. A lock is like a giant water elevator. It is a long concrete chamber with enormous steel gates at each end. A ship sails into the chamber, and the gates close behind it. Then water flows in from the lake above, through tunnels in the walls. The chamber slowly fills. As the water rises, the ship rises with it. When the water is level with the next chamber, the gates in front open. The ship moves forward.",
+				"The amazing thing is that the locks do not need pumps. The water simply flows downhill from Gatun Lake, pulled by gravity. To go down on the other side, it works the other way. Water drains out of the chamber, and the ship sinks gently back to sea level. Each ship that passes through uses about fifty million gallons of fresh water from the lake.",
+				"Building the canal was one of the biggest projects in history. Tens of thousands of workers from Panama, the Caribbean islands, the United States, and many other countries worked on it. The hardest part was the Culebra Cut, a nine-mile trench sliced through the mountains. Steam shovels dug day and night. Trains carried away the dirt and rock, load after load. Even so, landslides kept filling the cut back in.",
+				"On August 15, 1914, a cargo ship called the Ancon made the first official trip through the canal. The journey took less than ten hours. After more than thirty years of work by two countries, the dream of a shortcut between the oceans had come true.",
+				"The canal is still busy today. Ships pass through it every hour of every day, carrying cars, grain, oil, and many of the goods people buy in stores. Inside the locks, small electric engines called mules run on tracks along the walls. They are tied to the ships with steel cables and help keep them centered. Some ships fit with only a couple of feet to spare on each side.",
+				"For most of the twentieth century, the United States controlled the canal. In 1999, it was handed over to Panama, which runs it today. In 2016, Panama opened a new set of larger locks beside the old ones. Now even bigger ships can pass through. Each year, more than ten thousand ships cross from one ocean to the other, saving weeks of travel on every trip."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Before the canal, how did ships get from New York to San Francisco?",
+					"correct": "They sailed all the way around the southern tip of South America.",
+					"wrong": [
+						"They sailed across Gatun Lake.",
+						"They were carried across Panama on trains.",
+						"They sailed through the Suez Canal."
+					],
+					"explanation": "The passage says ships had to sail around the southern tip of South America, about 13,000 miles.",
+					"evidence": [
+						"had to sail all the way around the southern tip of South America"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the French plan work in Egypt but not in Panama?",
+					"correct": "Panama's hills, rain and disease made digging much harder.",
+					"wrong": [
+						"Panama did not have enough workers.",
+						"The ocean in Panama was too shallow.",
+						"The French had run out of steel."
+					],
+					"explanation": "Egypt is flat and dry, but Panama has rainforest, steep hills, rain that caused mudslides, and mosquitoes that spread disease.",
+					"evidence": [
+						"Panama was very different from the flat, dry desert of Egypt",
+						"Each time the workers dug, mudslides poured back into the ditch"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did workers lower the number of sick workers?",
+					"correct": "They drained swamps, covered water barrels and put screens on windows.",
+					"wrong": [
+						"They stopped working at night.",
+						"They moved all the workers to boats.",
+						"They dug the canal more quickly."
+					],
+					"explanation": "Once doctors knew mosquitoes spread the diseases, workers drained swamps, covered barrels and put up screens.",
+					"evidence": [
+						"workers drained swamps, covered water barrels, and put screens on windows"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says \"a lock is like a giant water elevator.\" What does a lock do?",
+					"correct": "It raises or lowers a ship by filling or draining a chamber with water.",
+					"wrong": [
+						"It keeps ships from leaving the canal.",
+						"It pumps water from the ocean into the lake.",
+						"It holds the ship still while it is unloaded."
+					],
+					"explanation": "A ship enters a chamber, the gates close, and the water level rises or falls, carrying the ship up or down like an elevator.",
+					"evidence": [
+						"As the water rises, the ship rises with it"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why don't the locks need pumps?",
+					"correct": "Gatun Lake is higher than the locks, so the water flows down on its own.",
+					"wrong": [
+						"The ships push the water in with their engines.",
+						"Workers carry the water in buckets.",
+						"The ocean tides fill the locks twice a day."
+					],
+					"explanation": "The lake sits about eighty-five feet above the sea. Water flows downhill from it into the chambers, pulled by gravity.",
+					"evidence": [
+						"The water simply flows downhill from Gatun Lake, pulled by gravity",
+						"The lake sat about eighty-five feet above the sea"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after the United States took over the project in 1904?",
+					"correct": "Workers fought the mosquitoes that were spreading disease.",
+					"wrong": [
+						"A company from France began to dig.",
+						"The canal was handed over to Panama.",
+						"The Ancon made the first trip through."
+					],
+					"explanation": "Taking over in 1904, the builders first dealt with the mosquitoes. The French work came before, and the Ancon and the handover came later.",
+					"evidence": [
+						"In 1904, the United States took over the project",
+						"So workers drained swamps"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What are the mules in the canal?",
+					"correct": "Small electric engines that help guide ships through the locks",
+					"wrong": [
+						"Animals that pull carts of dirt",
+						"Workers who open the gates",
+						"Boats that carry people across the lake"
+					],
+					"explanation": "The passage says mules are small electric engines on tracks that help keep ships centered.",
+					"evidence": [
+						"small electric engines called mules run on tracks along the walls"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Building the canal was very hard, but ships still use the shortcut.",
+					"wrong": [
+						"The French built the Panama Canal in 1881.",
+						"Mosquitoes are the most dangerous animals in Panama.",
+						"Ships should always sail around South America."
+					],
+					"explanation": "The passage tells of the failed first try, the new ideas that worked, and how ships use the canal every day.",
+					"evidence": [
+						"Building the canal was one of the biggest projects in history",
+						"The canal is still busy today"
+					]
+				}
+			]
+		},
+		{
+			"id": "home-in-orbit",
+			"title": "Home in Orbit: Life on the Space Station",
+			"paragraphs": [
+				"Right now, about 250 miles above your head, a few people are eating breakfast and doing science experiments. Some are looking out the window at the Earth. They live on the International Space Station. It is a giant lab that circles our planet. People have been living on board without a break since November 2000.",
+				"The space station is about as long as a football field. It was too big to launch all at once, so it was built in pieces. Starting in 1998, rockets and space shuttles carried up one part at a time. Astronauts fitted the parts together in space, like a giant set of building blocks. Many countries worked together to build it. They include the United States, Russia, Japan, Canada, and countries in Europe.",
+				"The station is always moving. It travels at about 17,500 miles an hour. That is fast enough to circle the whole Earth in about ninety minutes. So the crew sees a sunrise or a sunset about every forty-five minutes. That adds up to around sixteen of each every day. To keep track of time, the crew uses the same clock time as London, England, in winter. And they close the window shades when it is time to sleep.",
+				"Everything on the station floats. Astronauts do not walk from room to room. They push off the walls and glide. Anything that is not tied down or stuck with Velcro will drift away. Pens, tools, and spoons all have to be clipped or stuck in place. If not, they float off and get lost behind the equipment.",
+				"Sleeping in space is strange, too. There is no up or down, so astronauts can sleep in any direction. Each crew member has a tiny private cabin about the size of a phone booth. Inside, they zip themselves into a sleeping bag strapped to the wall. That way, they don't drift around and bump into things at night.",
+				"Eating takes careful planning. Most food comes in pouches or cans. Some of it is dried, and astronauts add water before eating it. Bread is not allowed, because crumbs would float into the air. They could get into the equipment or the astronauts' eyes. Instead, astronauts eat tortillas, which do not crumble. Salt and pepper come in liquid form, because grains of salt would float away. Fresh fruit is a special treat that arrives only when a supply ship visits.",
+				"Water is too heavy and costly to send up in large amounts. So the station recycles almost all of it. A special system collects water from the air. This includes the water from the crew's breath and sweat. It even cleans and recycles the astronauts' urine. After it is filtered and treated, the water is cleaner than most tap water on Earth. As one astronaut joked, \"Yesterday's coffee becomes tomorrow's coffee.\"",
+				"Living without gravity has an unexpected effect on the human body. On Earth, our bones and muscles work hard all day just to hold us up. In space, they don't have to, so they begin to grow weaker. To fight this, astronauts exercise for about two hours every day. They run on a treadmill while strapped down with bungee cords. They ride an exercise bike that has no seat. They also use a machine that lets them lift weights, using air pressure instead of heavy metal.",
+				"So why do people live in such an unusual place? The main reason is science. With so little gravity, the station is a perfect place to study things that are hard to study on Earth. Scientists on board have grown lettuce and flowers. They have studied flames that float in a ball. They have tested how the human body changes during long stays in space. What they learn helps doctors on Earth and helps plan for future trips to the Moon and Mars.",
+				"Astronauts usually stay on the station for about six months at a time. When they return to Earth, they often find that walking is hard for a few days. Their bodies have to get used to gravity again. Some astronauts say that for the first few days back, they keep letting go of things in midair. They expect them to float, and then watch in surprise as they fall to the floor.",
+				"Many astronauts say the best part of living on the station is the view. From the station's large, round window, the crew can watch hurricanes swirl over the ocean. They can see the northern lights dance over the poles and look down on whole countries at once. At night, cities glow like spilled gold. Seeing the whole planet from above, with no borders, changes the way many astronauts think about the Earth and everyone on it."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why was the space station built in pieces?",
+					"correct": "It was too big to launch all at once.",
+					"wrong": [
+						"The countries could not agree on a design.",
+						"The pieces were cheaper to buy one at a time.",
+						"The astronauts wanted to practice building."
+					],
+					"explanation": "The passage says the station was too big to launch all at once, so it was built in pieces.",
+					"evidence": [
+						"It was too big to launch all at once"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How often does the crew see a sunrise or a sunset?",
+					"correct": "About every forty-five minutes",
+					"wrong": [
+						"Once every day",
+						"Only once a week",
+						"About every six months"
+					],
+					"explanation": "The station circles Earth in about ninety minutes, so the crew sees a sunrise or sunset about every forty-five minutes.",
+					"evidence": [
+						"the crew sees a sunrise or a sunset about every forty-five minutes"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why do astronauts close the window shades when it is time to sleep?",
+					"correct": "With so many sunrises, it would be hard to sleep in the light.",
+					"wrong": [
+						"They are afraid of what they might see outside.",
+						"The rules say no one may look out at night.",
+						"The windows get much too cold at night."
+					],
+					"explanation": "With about sixteen sunrises a day, the light keeps changing. Closing the shades makes it dark enough to sleep on their schedule.",
+					"evidence": [
+						"around sixteen of each every day",
+						"they close the window shades when it is time to sleep"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why are astronauts given tortillas instead of bread?",
+					"correct": "Bread crumbs would float around and could cause problems.",
+					"wrong": [
+						"Tortillas taste better in space.",
+						"Bread is too heavy to send to space.",
+						"Astronauts are not allowed to eat wheat."
+					],
+					"explanation": "Crumbs would float into the air and could get into equipment or eyes. Tortillas do not crumble.",
+					"evidence": [
+						"Bread is not allowed, because crumbs would float into the air"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says the station recycles almost all of its water. What does recycles mean here?",
+					"correct": "Cleans used water so it can be used again",
+					"wrong": [
+						"Throws used water out into space",
+						"Freezes water to keep it fresh",
+						"Buys new water from Earth"
+					],
+					"explanation": "The system collects water from breath, sweat and urine and cleans it so it can be used again.",
+					"evidence": [
+						"It even cleans and recycles the astronauts' urine"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why must astronauts exercise for about two hours every day?",
+					"correct": "Without gravity to work against, their bones and muscles would grow weak.",
+					"wrong": [
+						"They have nothing else to do in space.",
+						"Exercise keeps the station moving.",
+						"It helps them stay warm in the cold."
+					],
+					"explanation": "In space, bones and muscles do not have to hold the body up, so they weaken. Exercise fights this.",
+					"evidence": [
+						"they begin to grow weaker",
+						"To fight this, astronauts exercise for about two hours every day"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What often happens right after astronauts return to Earth?",
+					"correct": "They find walking hard for a few days.",
+					"wrong": [
+						"They stay on the station for six months.",
+						"They zip themselves into sleeping bags on the wall.",
+						"They eat tortillas instead of bread."
+					],
+					"explanation": "When they return, walking is hard for a few days while their bodies get used to gravity again.",
+					"evidence": [
+						"When they return to Earth, they often find that walking is hard for a few days"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Living on the space station is very different from life on Earth, and it helps science.",
+					"wrong": [
+						"The space station is the size of a football field.",
+						"Astronauts do not like living in space.",
+						"Only the United States uses the space station."
+					],
+					"explanation": "The passage describes how floating changes sleeping, eating, water and exercise, and explains that people live there mainly for science.",
+					"evidence": [
+						"Everything on the station floats",
+						"The main reason is science"
+					]
+				}
+			]
+		},
+		{
+			"id": "gutenbergs-press",
+			"title": "The Machine That Changed Reading",
+			"paragraphs": [
+				"Imagine a world where every single book had to be copied by hand, one letter at a time. Before the middle of the 1400s, that was how most books in Europe were made. Skilled writers called scribes sat at slanted desks and copied each page with a feather pen and ink. Copying one long book could take months. Copying a Bible could take more than a year.",
+				"Because they took so long to make, books were rare and very costly. A large book could cost as much as a small house. Most books belonged to churches, colleges, or very rich families. Most people never owned one. In fact, most people in Europe could not read at all. There was little reason to learn when there was almost nothing to read.",
+				"Around 1440, a metalworker named Johannes Gutenberg began working on an idea. He came from the city of Mainz, in what is now Germany. He wanted to find a way to make many copies of a page quickly. His answer was a printing press that used movable metal type. It took him more than ten years to get it right.",
+				"Movable type means that each letter is a separate small block. Gutenberg made thousands of tiny metal pieces. Each had a raised letter on one end, written backward like a letter seen in a mirror. A worker called a typesetter picked out the letters one at a time. He lined them up in a frame to spell out the words of a page. Once the page was finished, it could be printed again and again. Then the letters could be taken apart and used to build a different page.",
+				"The idea of printing was not new. Hundreds of years earlier, printers in China had carved whole pages into wooden blocks. Around the year 1040, a Chinese inventor named Bi Sheng made movable type out of baked clay. Printers in Korea used metal type by the 1300s. But Gutenberg put several new ideas together. His system made printing fast and cheap enough to spread across Europe.",
+				"One of Gutenberg's ideas was a special mold. It let him make many copies of each letter quickly, all exactly the same size, so they lined up neatly. Another was a new kind of ink. The watery ink that scribes used would not stick to metal. So Gutenberg made a thick, oily ink, a little like paint, that clung to the letters.",
+				"His biggest idea was the press itself. He borrowed the design from the screw presses that farmers used to squeeze grapes for wine. A worker inked the letters and laid a damp sheet of paper on top. Then he turned a large wooden screw that pressed down hard and evenly. When the screw was raised, a printed page was ready. A team of workers could print hundreds of pages in a single day.",
+				"Gutenberg's most famous work was a Bible, finished around 1455. About 180 copies were printed, each with more than 1,200 pages. The pages were so beautifully printed that some people thought they had been copied by hand. Fewer than fifty copies survive today. They are among the most valuable books in the world.",
+				"Sadly, Gutenberg did not become rich from his invention. He had borrowed a lot of money to build his workshop. When he could not pay it back, a partner took over much of his business. But his idea could not be stopped. Printers who had learned the craft carried it to other cities. Within fifty years, there were presses in hundreds of cities across Europe. By the year 1500, they had printed millions of books.",
+				"The printing press changed the world in ways that Gutenberg could never have imagined. Books became cheaper, so more people could buy them. As more books became available, more people learned to read. Scientists could share their discoveries quickly with other scientists far away. They could all check each other's work. News, maps, and new ideas spread faster than ever before.",
+				"Printing also helped to make spelling more regular. When every scribe copied by hand, the same word might be spelled several different ways. Printers needed rules so their typesetters would spell words the same way every time. Over the years, spellings began to settle down.",
+				"Today, most books are printed by huge, fast machines or read on screens. But the basic idea behind them goes back to a metal workshop in Mainz, nearly six hundred years ago. Every time you open a book, you are holding something that Gutenberg helped to make possible."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "How were most books made in Europe before the printing press?",
+					"correct": "Scribes copied them by hand, one letter at a time.",
+					"wrong": [
+						"Machines printed them in large factories.",
+						"Artists carved them into stone.",
+						"Teachers wrote them on chalkboards."
+					],
+					"explanation": "The passage says scribes copied each page by hand with a feather pen and ink.",
+					"evidence": [
+						"Skilled writers called scribes sat at slanted desks and copied each page"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why could most people in Europe not read before printing?",
+					"correct": "Books were so rare and costly that there was little to read.",
+					"wrong": [
+						"Reading was against the law for most people.",
+						"Schools did not teach the alphabet yet.",
+						"Everyone was much too busy farming to learn."
+					],
+					"explanation": "Books cost as much as a house, so most people never had one. The passage says there was little reason to learn when there was almost nothing to read.",
+					"evidence": [
+						"A large book could cost as much as a small house",
+						"There was little reason to learn when there was almost nothing to read"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What does movable type mean?",
+					"correct": "Separate letter blocks that can be arranged and rearranged",
+					"wrong": [
+						"A machine that moves paper from place to place",
+						"A kind of handwriting used by scribes",
+						"Books that can be carried easily"
+					],
+					"explanation": "The passage explains that each letter is a separate small block that can be lined up into pages and then taken apart and reused.",
+					"evidence": [
+						"Movable type means that each letter is a separate small block"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why were the letters on the metal pieces written backward?",
+					"correct": "Pressing them onto paper flips them, so they come out the right way.",
+					"wrong": [
+						"Gutenberg made a mistake when he made them.",
+						"German was written from right to left.",
+						"It made the letters harder to steal."
+					],
+					"explanation": "The letters are like letters seen in a mirror. When the inked letters are pressed onto paper, the print is flipped, so the words read the right way.",
+					"evidence": [
+						"written backward like a letter seen in a mirror"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Gutenberg invent a new kind of ink?",
+					"correct": "The scribes' watery ink would not stick to metal.",
+					"wrong": [
+						"The old ink was too expensive to buy.",
+						"He wanted to print in many colors.",
+						"The old ink made the paper tear."
+					],
+					"explanation": "The passage says the watery ink scribes used would not stick to metal, so he made a thick, oily ink.",
+					"evidence": [
+						"The watery ink that scribes used would not stick to metal"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after Gutenberg could not pay back the money he had borrowed?",
+					"correct": "A partner took over much of his business.",
+					"wrong": [
+						"He printed his famous Bible.",
+						"He began working on his idea in Mainz.",
+						"He invented a new kind of ink."
+					],
+					"explanation": "When he could not pay back the money, a partner took over much of his business. The Bible, the ink and the start of his work all came before.",
+					"evidence": [
+						"a partner took over much of his business"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How did the printing press help scientists?",
+					"correct": "They could share discoveries quickly and check each other's work.",
+					"wrong": [
+						"It gave them machines to do experiments.",
+						"It made them rich enough to build labs.",
+						"It let them stop writing things down."
+					],
+					"explanation": "Printed copies let scientists far apart read about each other's discoveries quickly and check each other's work.",
+					"evidence": [
+						"Scientists could share their discoveries quickly with other scientists far away"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Gutenberg's printing press made books cheaper and changed how people shared ideas.",
+					"wrong": [
+						"Gutenberg was the richest inventor in history.",
+						"Printing was first invented in Germany.",
+						"Scribes were better than printing presses."
+					],
+					"explanation": "The passage explains how books were made before, how Gutenberg's press worked, and how it changed reading, science and the spread of ideas.",
+					"evidence": [
+						"The printing press changed the world",
+						"Books became cheaper"
+					]
+				}
+			]
+		}
+	]
+}

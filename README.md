@@ -93,11 +93,11 @@ and a short explanation of where the answer comes from. A story can be stopped a
 - After five stories at a grade averaging 80% or more, with at least 70% on the answers that must
   be worked out, the Reading tab offers the next reading grade (or the child moves up by
   themselves, if you tick that setting). Grades 3 to 12 have stories.
-- **Long stories** are as long as the passages on the North Carolina reading tests (600 to 900
-  words at grade 3), with eight questions each, to build the stamina a test needs. Every fourth
+- **Long stories** are as long as the passages on the North Carolina reading tests (about 600 to
+  700 words at grade 3, 700 to 800 at grade 4, 750 to 1,000 at grade 5), with eight questions each, to build the stamina a test needs. Every fourth
   story is a long one while the child's reading grade has some left. At grade 3 they come in two
   parts, as on the test: part 2 appears once the questions on part 1 are answered, and the last
-  questions need both parts. Grade 3 has eight long stories so far. They count toward moving up
+  questions need both parts. Grades 3, 4 and 5 have eight long stories each so far. They count toward moving up
   like any other story, and the Reading tab shows them apart too.
 - Reading time counts toward the same daily limit as word practice. A story already started can
   be finished after the limit is reached.
