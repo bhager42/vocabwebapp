@@ -15,6 +15,8 @@
 		sequence: 'Order of events'
 	};
 	const STATES = { open: 'Reading now', finished: 'Finished', unfinished: 'Not finished' };
+	const PARTS = { 1: 'part 1', 2: 'part 2', both: 'both parts' };
+	const split = $derived(attempt.story.partTwoStarts);
 </script>
 
 <svelte:head>
@@ -26,7 +28,10 @@
 		<a class="back" href={resolve('/parent/(app)/children/[id]/reading', { id })}>← Reading</a>
 		<h1>{attempt.story.title}</h1>
 		<p class="muted">
-			Grade {attempt.story.grade} story. Started {attempt.when}. {STATES[attempt.state]}.
+			Grade {attempt.story.grade}
+			{attempt.story.long ? 'long story' : 'story'}. Started {attempt.when}. {STATES[
+				attempt.state
+			]}.
 		</p>
 	</header>
 
@@ -38,7 +43,9 @@
 		<ol class="answers stack">
 			{#each attempt.answers.filter((entry) => entry.chosen !== null) as entry, index (index)}
 				<li class="stack">
-					<p class="kind muted">{KINDS[entry.kind]}</p>
+					<p class="kind muted">
+						{KINDS[entry.kind]}{entry.part === null ? '' : `, on ${PARTS[entry.part]}`}
+					</p>
 					<p><strong>{entry.prompt}</strong></p>
 					{#if entry.isCorrect}
 						<p class="result">
@@ -62,6 +69,9 @@
 		<summary>Read the story</summary>
 		<div class="stack story">
 			{#each attempt.story.paragraphs as paragraph, index (index)}
+				{#if split !== null && (index === 0 || index === split)}
+					<h3>Part {index === 0 ? 1 : 2}</h3>
+				{/if}
 				<p>{paragraph}</p>
 			{/each}
 		</div>

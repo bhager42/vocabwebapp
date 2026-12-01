@@ -48,6 +48,7 @@ export const load: PageServerLoad = ({ locals, params, url }) => {
 			id: attempt.id,
 			title: attempt.title,
 			grade: attempt.grade,
+			long: attempt.long,
 			when: formatDateTime(attempt.startedAt, timeZone),
 			state: attempt.state,
 			right: attempt.right,

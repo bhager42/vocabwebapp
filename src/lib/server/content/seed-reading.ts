@@ -1,7 +1,7 @@
 import { eq } from 'drizzle-orm';
 import type { Db } from '../db/client.ts';
-import { readingQuestion, readingStory } from '../db/schema.ts';
-import type { GradeStories } from './reading.ts';
+import { readingQuestion, readingStory, type ReadingPart } from '../db/schema.ts';
+import type { GradeStories, QuestionPart } from './reading.ts';
 
 export interface StorySeedResult {
 	inserted: number;
@@ -12,6 +12,9 @@ export interface StorySeedResult {
 
 const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
 
+const storedPart = (part: QuestionPart | undefined): ReadingPart | null =>
+	part === undefined ? null : part === 'both' ? 'both' : part === 1 ? '1' : '2';
+
 /**
  * Makes the built-in reading stories in the database match the content files. Safe to
  * run on every startup, like seedBuiltinWords:
@@ -20,8 +23,14 @@ const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
  * - A story's `active` flag is the parent's choice and is left alone.
  * - A story taken out of the content files is kept (answers refer to it) but switched
  *   off. So is a question past the end of a story that has become shorter.
+ * - Long stories (`longGrades`, from content/reading/long) are seeded the same way, marked
+ *   as long.
  */
-export function seedStories(db: Db, grades: GradeStories[]): StorySeedResult {
+export function seedStories(
+	db: Db,
+	grades: GradeStories[],
+	longGrades: GradeStories[] = []
+): StorySeedResult {
 	return db.transaction((tx) => {
 		const result: StorySeedResult = { inserted: 0, updated: 0, unchanged: 0, retired: 0 };
 		const existing = new Map(
@@ -32,11 +41,21 @@ export function seedStories(db: Db, grades: GradeStories[]): StorySeedResult {
 				.map((row) => [row.slug, row])
 		);
 
-		for (const { grade, stories } of grades) {
+		const sets = [
+			...grades.map((set) => ({ ...set, long: false })),
+			...longGrades.map((set) => ({ ...set, long: true }))
+		];
+		for (const { grade, stories, long } of sets) {
 			for (const story of stories) {
 				const row = existing.get(story.id);
 				existing.delete(story.id);
-				const values = { grade, title: story.title, paragraphsJson: story.paragraphs };
+				const values = {
+					grade,
+					title: story.title,
+					paragraphsJson: story.paragraphs,
+					long,
+					partTwoStarts: story.partTwoStarts ?? null
+				};
 
 				let storyId: number;
 				let changed = false;
@@ -52,7 +71,9 @@ export function seedStories(db: Db, grades: GradeStories[]): StorySeedResult {
 					if (
 						row.grade !== grade ||
 						row.title !== story.title ||
-						!same(row.paragraphsJson, story.paragraphs)
+						!same(row.paragraphsJson, story.paragraphs) ||
+						row.long !== long ||
+						row.partTwoStarts !== values.partTwoStarts
 					) {
 						tx.update(readingStory).set(values).where(eq(readingStory.id, row.id)).run();
 						changed = true;
@@ -76,6 +97,7 @@ export function seedStories(db: Db, grades: GradeStories[]): StorySeedResult {
 						correct: question.correct,
 						wrongJson: question.wrong,
 						explanation: question.explanation,
+						part: storedPart(question.part),
 						active: true
 					};
 					if (!current) {
@@ -89,6 +111,7 @@ export function seedStories(db: Db, grades: GradeStories[]): StorySeedResult {
 						current.correct !== fields.correct ||
 						!same(current.wrongJson, fields.wrongJson) ||
 						current.explanation !== fields.explanation ||
+						current.part !== fields.part ||
 						!current.active
 					) {
 						tx.update(readingQuestion).set(fields).where(eq(readingQuestion.id, current.id)).run();

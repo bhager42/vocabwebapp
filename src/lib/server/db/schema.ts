@@ -258,6 +258,10 @@ export const READING_KINDS = [
 ] as const;
 export type ReadingKind = (typeof READING_KINDS)[number];
 
+/** Stored as text: part 1, part 2, or both parts. */
+export const READING_PARTS = ['1', '2', 'both'] as const;
+export type ReadingPart = (typeof READING_PARTS)[number];
+
 /** A built-in reading story, seeded from content/reading at startup. */
 export const readingStory = sqliteTable('reading_story', {
 	id: integer('id').primaryKey({ autoIncrement: true }),
@@ -267,7 +271,11 @@ export const readingStory = sqliteTable('reading_story', {
 	title: text('title').notNull(),
 	paragraphsJson: text('paragraphs_json', { mode: 'json' }).$type<string[]>().notNull(),
 	/** The parent's on/off switch; also off for a story taken out of the content files. */
-	active: boolean('active').notNull().default(true)
+	active: boolean('active').notNull().default(true),
+	/** A test-length story, from content/reading/long (PLAN.md Phase 13). */
+	long: boolean('long').notNull().default(false),
+	/** Two-part long stories: the index in the paragraphs where part 2 begins. */
+	partTwoStarts: integer('part_two_starts')
 });
 
 export const readingQuestion = sqliteTable(
@@ -284,6 +292,8 @@ export const readingQuestion = sqliteTable(
 		correct: text('correct').notNull(),
 		wrongJson: text('wrong_json', { mode: 'json' }).$type<string[]>().notNull(),
 		explanation: text('explanation').notNull(),
+		/** Two-part long stories: which part the question is about. */
+		part: text('part', { enum: READING_PARTS }),
 		/** Off for a question taken out of the content file. */
 		active: boolean('active').notNull().default(true)
 	},

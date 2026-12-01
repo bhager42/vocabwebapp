@@ -71,6 +71,8 @@ export const actions: Actions = {
 		const result = advanceReading(getDb(), readingChild(locals), clock());
 		if (result === 'done') redirect(303, '/play/read/done');
 		if (result === 'none') redirect(303, '/');
+		// Part 2 of a two-part story has just appeared: start the child at its top.
+		if (result === 'part-two') redirect(303, '/play/read#part-2');
 		redirect(303, '/play/read#questions');
 	}
 };

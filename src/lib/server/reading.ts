@@ -15,7 +15,8 @@ import {
 	readingQuestion,
 	readingRetest,
 	readingStory,
-	type ReadingKind
+	type ReadingKind,
+	type ReadingPart
 } from './db/schema.ts';
 import type { Scope } from './metrics.ts';
 import { capReached } from './practice.ts';
@@ -38,6 +39,12 @@ export const MOVE_UP_STORIES = 5;
 export const MOVE_UP_SHARE = 0.8;
 /** ...and at least this share right on inference questions. */
 export const MOVE_UP_INFERENCE = 0.7;
+
+/**
+ * Every this many stories, one is a long story, while the grade has long stories left
+ * (PLAN.md Phase 13). Once one kind is all read, the other comes every time.
+ */
+export const LONG_EVERY = 4;
 
 type Tx = Parameters<Parameters<Db['transaction']>[0]>[0];
 type Reader = Db | Tx;
@@ -80,13 +87,13 @@ export function readingGrades(db: Reader): number[] {
 	return [...grades].sort((a, b) => a - b);
 }
 
-/** Active stories at a grade that have questions, in content order. */
+/** Active stories at a grade that have questions, in content order: regular ones, then long. */
 function storiesAt(db: Reader, grade: number) {
 	return db
-		.select({ id: readingStory.id, title: readingStory.title })
+		.select({ id: readingStory.id, title: readingStory.title, long: readingStory.long })
 		.from(readingStory)
 		.where(and(eq(readingStory.grade, grade), eq(readingStory.active, true)))
-		.orderBy(asc(readingStory.id))
+		.orderBy(asc(readingStory.long), asc(readingStory.id))
 		.all()
 		.filter((story) => questionsOf(db, story.id).length > 0);
 }
@@ -116,9 +123,32 @@ function retestQueue(db: Reader, childId: number): Set<number> {
 }
 
 /**
+ * How many regular stories at the grade the child has finished since their last long one
+ * there (or ever, if none).
+ */
+function regularSinceLong(db: Reader, childId: number, grade: number): number {
+	const finished = db
+		.select({ long: readingStory.long })
+		.from(readingAttempt)
+		.innerJoin(readingStory, eq(readingStory.id, readingAttempt.storyId))
+		.where(
+			and(
+				eq(readingAttempt.childId, childId),
+				eq(readingAttempt.completed, true),
+				eq(readingStory.grade, grade)
+			)
+		)
+		.orderBy(desc(readingAttempt.endedAt), desc(readingAttempt.id))
+		.all();
+	const lastLong = finished.findIndex((row) => row.long);
+	return lastLong === -1 ? finished.length : lastLong;
+}
+
+/**
  * The story to read next at a grade: one the parent asked to be read again, then the first
- * one never finished, in content order. Null once every story has been finished: the child
- * is then told to talk to a grown-up, who can choose what comes next.
+ * one never finished, in content order. Every LONG_EVERY-th story is a long one while there
+ * are long stories left. Null once every story has been finished: the child is then told
+ * to talk to a grown-up, who can choose what comes next.
  */
 export function nextStory(db: Reader, childId: number, grade: number): number | null {
 	const stories = storiesAt(db, grade);
@@ -126,7 +156,11 @@ export function nextStory(db: Reader, childId: number, grade: number): number | 
 	const retest = stories.find((story) => again.has(story.id));
 	if (retest) return retest.id;
 	const finished = finishedStories(db, childId);
-	return stories.find((story) => !finished.has(story.id))?.id ?? null;
+	const left = stories.filter((story) => !finished.has(story.id));
+	const regular = left.find((story) => !story.long);
+	const long = left.find((story) => story.long);
+	if (!regular || !long) return (regular ?? long)?.id ?? null;
+	return regularSinceLong(db, childId, grade) >= LONG_EVERY - 1 ? long.id : regular.id;
 }
 
 /** True when the grade has stories and the child has finished every one of them. */
@@ -237,9 +271,35 @@ export function startReading(
 
 export interface StoryText {
 	title: string;
+	/** For a two-part story while part 1's questions are asked: part 1 only. */
 	paragraphs: string[];
 	/** The reading grade the story is written for, shown above the title. */
 	grade: number;
+	long: boolean;
+	/** Two-part stories: the index in the paragraphs where part 2 begins. */
+	partTwoStarts: number | null;
+}
+
+/** Part 1, part 2 or both, as a number or 'both'; null outside two-part stories. */
+export type PartShown = 1 | 2 | 'both' | null;
+
+const partOf = (part: ReadingPart | null): PartShown =>
+	part === null ? null : part === 'both' ? 'both' : part === '1' ? 1 : 2;
+
+/**
+ * The story as the child may see it while a question about `part` is on screen: in a
+ * two-part story, part 2 stays on the server until part 1's questions are answered.
+ */
+function storyText(row: typeof readingStory.$inferSelect, part: PartShown): StoryText {
+	const split = row.partTwoStarts;
+	const twoParts = split !== null && split > 0 && split < row.paragraphsJson.length;
+	return {
+		title: row.title,
+		paragraphs: twoParts && part === 1 ? row.paragraphsJson.slice(0, split) : row.paragraphsJson,
+		grade: row.grade,
+		long: row.long,
+		partTwoStarts: twoParts ? split : null
+	};
 }
 
 export interface ReadingFeedback {
@@ -257,6 +317,10 @@ export type ReadingView =
 			story: StoryText;
 			position: number;
 			total: number;
+			/** Which part of a two-part story the question is about. */
+			part: PartShown;
+			/** True on the first question after part 2 has appeared. */
+			partTwoNew: boolean;
 			question: { id: number; prompt: string; choices: string[] };
 	  }
 	| {
@@ -264,6 +328,8 @@ export type ReadingView =
 			story: StoryText;
 			position: number;
 			total: number;
+			part: PartShown;
+			partTwoNew: false;
 			last: boolean;
 			prompt: string;
 			feedback: ReadingFeedback;
@@ -283,25 +349,34 @@ export function readingView(db: Db, childId: number, now: Date): ReadingView {
 			.from(readingStory)
 			.where(eq(readingStory.id, attempt.storyId))
 			.get()!;
-		const story = {
-			title: storyRow.title,
-			paragraphs: storyRow.paragraphsJson,
-			grade: storyRow.grade
-		};
 		const question = tx
 			.select()
 			.from(readingQuestion)
 			.where(eq(readingQuestion.id, current.questionId))
 			.get()!;
+		const part = partOf(question.part);
+		const story = storyText(storyRow, part);
 		const total = Math.max(questionsOf(tx, attempt.storyId).length, answers.length);
 		const position = answers.length;
 
 		if (current.chosen === null) {
+			const before = answers.at(-2);
+			const partBefore = before
+				? partOf(
+						tx
+							.select({ part: readingQuestion.part })
+							.from(readingQuestion)
+							.where(eq(readingQuestion.id, before.questionId))
+							.get()!.part
+					)
+				: null;
 			return {
 				kind: 'question',
 				story,
 				position,
 				total,
+				part,
+				partTwoNew: story.partTwoStarts !== null && partBefore === 1 && part !== 1,
 				question: { id: current.id, prompt: question.prompt, choices: current.choicesJson }
 			};
 		}
@@ -310,6 +385,8 @@ export function readingView(db: Db, childId: number, now: Date): ReadingView {
 			story,
 			position,
 			total,
+			part,
+			partTwoNew: false,
 			last: position >= total,
 			prompt: question.prompt,
 			feedback: {
@@ -387,6 +464,7 @@ export function answerReading(
 /**
  * "Next" on the feedback screen.
  * - question: the next question is on screen.
+ * - part-two: likewise, and part 2 of a two-part story has just appeared above it.
  * - done: the story is finished.
  * - waiting: a question is still to be answered, so nothing was done.
  * - none: there is no story open.
@@ -395,7 +473,7 @@ export function advanceReading(
 	db: Db,
 	who: ReadingChild,
 	clock: Clock
-): 'question' | 'done' | 'waiting' | 'none' {
+): 'question' | 'part-two' | 'done' | 'waiting' | 'none' {
 	const { now } = clock;
 	return db.transaction((tx) => {
 		const attempt = openAttempt(tx, who.id, now);
@@ -415,7 +493,18 @@ export function advanceReading(
 			.where(eq(readingAttempt.id, attempt.id))
 			.run();
 
-		if (serveNext(tx, updated, clock)) return 'question';
+		if (serveNext(tx, updated, clock)) {
+			const parts = tx
+				.select({ part: readingQuestion.part })
+				.from(readingAnswer)
+				.innerJoin(readingQuestion, eq(readingQuestion.id, readingAnswer.questionId))
+				.where(eq(readingAnswer.attemptId, attempt.id))
+				.orderBy(desc(readingAnswer.id))
+				.limit(2)
+				.all()
+				.map((row) => partOf(row.part));
+			return parts[1] === 1 && parts[0] !== 1 && parts[0] !== null ? 'part-two' : 'question';
+		}
 
 		tx.update(readingAttempt)
 			.set({ endedAt: now, completed: true })
@@ -558,6 +647,8 @@ export interface ReadingFigures {
 	inference: KindAccuracy;
 	/** Word meaning, main idea and order of events. */
 	other: KindAccuracy;
+	/** The long stories among them (already counted in the figures above). */
+	long: { started: number; finished: number; minutes: number; overall: KindAccuracy };
 }
 
 const accuracyOf = (rows: { isCorrect: boolean }[]): KindAccuracy => {
@@ -567,8 +658,14 @@ const accuracyOf = (rows: { isCorrect: boolean }[]): KindAccuracy => {
 
 function attemptsIn(db: Reader, scope: Scope) {
 	return db
-		.select()
+		.select({
+			id: readingAttempt.id,
+			completed: readingAttempt.completed,
+			activeMs: readingAttempt.activeMs,
+			long: readingStory.long
+		})
 		.from(readingAttempt)
+		.innerJoin(readingStory, eq(readingStory.id, readingAttempt.storyId))
 		.where(
 			and(
 				eq(readingAttempt.childId, scope.childId),
@@ -583,10 +680,19 @@ function attemptsIn(db: Reader, scope: Scope) {
 export function readingFigures(db: Reader, scope: Scope): ReadingFigures {
 	const attempts = attemptsIn(db, scope);
 	const rows = attempts.flatMap((attempt) => answerKinds(db, attempt.id));
+	const minutes = (list: typeof attempts) =>
+		Math.round(list.reduce((total, attempt) => total + attempt.activeMs, 0) / 60_000);
+	const long = attempts.filter((attempt) => attempt.long);
 	return {
 		started: attempts.length,
 		finished: attempts.filter((attempt) => attempt.completed).length,
-		minutes: Math.round(attempts.reduce((total, attempt) => total + attempt.activeMs, 0) / 60_000),
+		minutes: minutes(attempts),
+		long: {
+			started: long.length,
+			finished: long.filter((attempt) => attempt.completed).length,
+			minutes: minutes(long),
+			overall: accuracyOf(long.flatMap((attempt) => answerKinds(db, attempt.id)))
+		},
 		overall: accuracyOf(rows),
 		literal: accuracyOf(rows.filter((row) => row.kind === 'literal')),
 		inference: accuracyOf(rows.filter((row) => row.kind === 'inference')),
@@ -626,7 +732,7 @@ export function gradeEnd(db: Reader, childId: number, grade: number): GradeEnd |
 	return {
 		grade,
 		stories: storiesAt(db, grade).length,
-		withMistakes: storiesWithMistakes(db, childId, grade)
+		withMistakes: storiesWithMistakes(db, childId, grade).map(({ id, title }) => ({ id, title }))
 	};
 }
 
@@ -658,6 +764,9 @@ export interface GradeCompletion {
 	stories: number;
 	/** Of those, how many the child has finished at least once. */
 	finished: number;
+	/** The long stories among them (already counted above). */
+	longStories: number;
+	longFinished: number;
 	/** Answers in the child's finished readings of stories at the grade. */
 	right: KindAccuracy;
 }
@@ -665,10 +774,11 @@ export interface GradeCompletion {
 /** For every grade that has stories: how many the child has finished, and how well. */
 export function storiesByGrade(db: Reader, childId: number): GradeCompletion[] {
 	const stories = db
-		.select({ id: readingStory.id, grade: readingStory.grade })
+		.select({ id: readingStory.id, grade: readingStory.grade, long: readingStory.long })
 		.from(readingStory)
 		.where(eq(readingStory.active, true))
 		.all();
+	const longIds = new Set(stories.filter((story) => story.long).map((story) => story.id));
 	const finishedAttempts = db
 		.select({ id: readingAttempt.id, storyId: readingAttempt.storyId })
 		.from(readingAttempt)
@@ -678,10 +788,13 @@ export function storiesByGrade(db: Reader, childId: number): GradeCompletion[] {
 
 	return readingGrades(db).map((grade) => {
 		const attempts = finishedAttempts.filter((attempt) => gradeOf.get(attempt.storyId) === grade);
+		const done = new Set(attempts.map((attempt) => attempt.storyId));
 		return {
 			grade,
 			stories: stories.filter((story) => story.grade === grade).length,
-			finished: new Set(attempts.map((attempt) => attempt.storyId)).size,
+			finished: done.size,
+			longStories: stories.filter((story) => story.grade === grade && story.long).length,
+			longFinished: [...done].filter((id) => longIds.has(id)).length,
 			right: accuracyOf(attempts.flatMap((attempt) => answerKinds(db, attempt.id)))
 		};
 	});
@@ -691,6 +804,7 @@ export interface AttemptSummary {
 	id: number;
 	title: string;
 	grade: number;
+	long: boolean;
 	startedAt: Date;
 	endedAt: Date | null;
 	state: 'open' | 'finished' | 'unfinished';
@@ -703,19 +817,25 @@ export interface AttemptSummary {
 export function listAttempts(db: Db, childId: number, now: Date): AttemptSummary[] {
 	openAttempt(db, childId, now); // close a stale one first, so its state is right
 	return db
-		.select({ attempt: readingAttempt, title: readingStory.title, grade: readingStory.grade })
+		.select({
+			attempt: readingAttempt,
+			title: readingStory.title,
+			grade: readingStory.grade,
+			long: readingStory.long
+		})
 		.from(readingAttempt)
 		.innerJoin(readingStory, eq(readingStory.id, readingAttempt.storyId))
 		.where(eq(readingAttempt.childId, childId))
 		.orderBy(desc(readingAttempt.startedAt), desc(readingAttempt.id))
 		.all()
-		.map(({ attempt, title, grade }) => {
+		.map(({ attempt, title, grade, long }) => {
 			const answers = answersOf(db, attempt.id);
 			const answered = answers.filter((row) => row.chosen !== null);
 			return {
 				id: attempt.id,
 				title,
 				grade,
+				long,
 				startedAt: attempt.startedAt,
 				endedAt: attempt.endedAt,
 				state: !attempt.endedAt ? 'open' : attempt.completed ? 'finished' : 'unfinished',
@@ -733,6 +853,7 @@ export interface AttemptDetail {
 	state: AttemptSummary['state'];
 	answers: {
 		kind: ReadingKind;
+		part: PartShown;
 		prompt: string;
 		chosen: string | null;
 		correct: string;
@@ -759,11 +880,12 @@ export function attemptDetail(db: Db, childId: number, attemptId: number): Attem
 		.all();
 	return {
 		id: attempt.id,
-		story: { title: story.title, paragraphs: story.paragraphsJson, grade: story.grade },
+		story: storyText(story, 'both'),
 		startedAt: attempt.startedAt,
 		state: !attempt.endedAt ? 'open' : attempt.completed ? 'finished' : 'unfinished',
 		answers: answers.map(({ answer, question }) => ({
 			kind: question.kind,
+			part: partOf(question.part),
 			prompt: question.prompt,
 			chosen: answer.chosen,
 			correct: answer.correctChoice,
@@ -781,9 +903,18 @@ export interface StoryRow {
 	grade: number;
 	title: string;
 	active: boolean;
+	long: boolean;
+	/** Two-part stories: the index in the paragraphs where part 2 begins. */
+	partTwoStarts: number | null;
 	words: number;
 	paragraphs: string[];
-	questions: { kind: ReadingKind; prompt: string; correct: string; wrong: string[] }[];
+	questions: {
+		kind: ReadingKind;
+		part: PartShown;
+		prompt: string;
+		correct: string;
+		wrong: string[];
+	}[];
 }
 
 /** Every story with its questions, for the parent to review and switch on or off. */
@@ -791,7 +922,7 @@ export function listStories(db: Db): StoryRow[] {
 	return db
 		.select()
 		.from(readingStory)
-		.orderBy(asc(readingStory.grade), asc(readingStory.id))
+		.orderBy(asc(readingStory.grade), asc(readingStory.long), asc(readingStory.id))
 		.all()
 		.map((row) => ({
 			id: row.id,
@@ -799,10 +930,13 @@ export function listStories(db: Db): StoryRow[] {
 			grade: row.grade,
 			title: row.title,
 			active: row.active,
+			long: row.long,
+			partTwoStarts: storyText(row, 'both').partTwoStarts,
 			words: row.paragraphsJson.join(' ').split(/\s+/).filter(Boolean).length,
 			paragraphs: row.paragraphsJson,
 			questions: questionsOf(db, row.id).map((entry) => ({
 				kind: entry.kind,
+				part: partOf(entry.part),
 				prompt: entry.prompt,
 				correct: entry.correct,
 				wrong: entry.wrongJson

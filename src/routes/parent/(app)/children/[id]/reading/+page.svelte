@@ -133,6 +133,11 @@
 								? ' (reading now)'
 								: ''}: {grade.finished} of {grade.stories} stories finished"
 						/>
+						{#if grade.longStories > 0}
+							<p class="muted">
+								Long stories: {grade.longFinished} of {grade.longStories} finished
+							</p>
+						{/if}
 						{#if grade.right.share !== null}
 							<p class="muted">
 								{percent(grade.right.share)} right ({grade.right.correct} of {grade.right.asked}
@@ -185,7 +190,25 @@
 						<small>{figures.overall.correct} of {figures.overall.asked} questions</small>
 					</dd>
 				</div>
+				{#if figures.long.started > 0}
+					<div>
+						<dt>Long stories</dt>
+						<dd>
+							{figures.long.finished}
+							<small>
+								of {figures.long.started} started, {figures.long.minutes} min,
+								{percent(figures.long.overall.share)} right
+							</small>
+						</dd>
+					</div>
+				{/if}
 			</dl>
+			{#if figures.long.started > 0}
+				<p class="muted">
+					Long stories are as long as the passages on the North Carolina reading tests, to build the
+					stamina a test needs. They are included in the figures above.
+				</p>
+			{/if}
 
 			<section class="stack" aria-labelledby="kinds-heading">
 				<h2 id="kinds-heading">Stated and worked out</h2>
@@ -248,7 +271,9 @@
 									>
 										{attempt.title}
 									</a>
-									<small class="muted">grade {attempt.grade}</small>
+									<small class="muted">
+										grade {attempt.grade}{attempt.long ? ', long story' : ''}
+									</small>
 								</th>
 								<td>{attempt.when}</td>
 								<td>{attempt.right} of {attempt.answered}</td>

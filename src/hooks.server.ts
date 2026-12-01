@@ -48,7 +48,11 @@ export const init: ServerInit = () => {
 			`Word lists updated: ${result.inserted} added, ${result.updated} changed, ${result.deactivated} retired.`
 		);
 	}
-	const stories = seedStories(db, loadReading(path.resolve('content/reading')));
+	const stories = seedStories(
+		db,
+		loadReading(path.resolve('content/reading')),
+		loadReading(path.resolve('content/reading/long'))
+	);
 	if (stories.inserted || stories.updated || stories.retired) {
 		console.log(
 			`Reading stories updated: ${stories.inserted} added, ${stories.updated} changed, ${stories.retired} retired.`

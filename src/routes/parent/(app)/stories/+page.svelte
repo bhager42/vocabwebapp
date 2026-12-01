@@ -13,7 +13,59 @@
 		main_idea: 'Main idea',
 		sequence: 'Order of events'
 	};
+	const PARTS = { 1: 'part 1', 2: 'part 2', both: 'both parts' };
+	type StoryRow = (typeof data.stories)[number];
 </script>
+
+{#snippet storyList(stories: StoryRow[])}
+	<ul class="stories">
+		{#each stories as story (story.id)}
+			<li class="story">
+				<div class="row">
+					<details>
+						<summary>
+							<span class="title">{story.title}</span>
+							<span class="muted">{story.words} words</span>
+						</summary>
+						<div class="stack preview">
+							{#each story.paragraphs as paragraph, index (index)}
+								{#if story.partTwoStarts !== null && (index === 0 || index === story.partTwoStarts)}
+									<h4>Part {index === 0 ? 1 : 2}</h4>
+								{/if}
+								<p>{paragraph}</p>
+							{/each}
+							<ol class="stack">
+								{#each story.questions as question, index (index)}
+									<li>
+										<p>
+											<strong>{question.prompt}</strong>
+											<span class="muted">
+												({KINDS[question.kind]}{question.part === null
+													? ''
+													: `, on ${PARTS[question.part]}`})
+											</span>
+										</p>
+										<p>Answer: {question.correct}</p>
+										<p class="muted">Wrong choices: {question.wrong.join(' · ')}</p>
+									</li>
+								{/each}
+							</ol>
+						</div>
+					</details>
+					<form method="POST" action="?/toggle" class="switch" use:enhance>
+						<input type="hidden" name="id" value={story.id} />
+						<input type="hidden" name="active" value={String(!story.active)} />
+						<span>{story.active ? 'On' : 'Off'}</span>
+						<Button variant="secondary">
+							Switch {story.active ? 'off' : 'on'}
+							<span class="visually-hidden">{story.title}</span>
+						</Button>
+					</form>
+				</div>
+			</li>
+		{/each}
+	</ul>
+{/snippet}
 
 <svelte:head>
 	<title>Stories · Vocab</title>
@@ -23,8 +75,11 @@
 	<header class="stack">
 		<h1>Stories</h1>
 		<p class="muted">
-			The built-in reading stories, with five questions each. Open a story to read it with its
-			questions and answers. A story that is switched off is never given to a child.
+			The built-in reading stories, with five questions each, and the long stories, with eight. Long
+			stories are as long as the passages on the North Carolina reading tests; every fourth story a
+			child reads is a long one while their grade has some left. At grade 3 they come in two parts,
+			as on the test. Open a story to read it with its questions and answers. A story that is
+			switched off is never given to a child.
 		</p>
 	</header>
 
@@ -33,52 +88,22 @@
 	{/if}
 
 	{#each grades as grade (grade)}
-		{@const stories = data.stories.filter((story) => story.grade === grade)}
+		{@const all = data.stories.filter((story) => story.grade === grade)}
+		{@const regular = all.filter((story) => !story.long)}
+		{@const long = all.filter((story) => story.long)}
 		<section class="stack" aria-labelledby="grade-{grade}">
 			<h2 id="grade-{grade}">Grade {grade}</h2>
 			<p class="muted">
-				{stories.length} stories, {stories.filter((story) => story.active).length} switched on.
+				{regular.length} stories, {regular.filter((story) => story.active).length} switched on.
 			</p>
-			<ul class="stories">
-				{#each stories as story (story.id)}
-					<li class="story">
-						<div class="row">
-							<details>
-								<summary>
-									<span class="title">{story.title}</span>
-									<span class="muted">{story.words} words</span>
-								</summary>
-								<div class="stack preview">
-									{#each story.paragraphs as paragraph, index (index)}
-										<p>{paragraph}</p>
-									{/each}
-									<ol class="stack">
-										{#each story.questions as question, index (index)}
-											<li>
-												<p>
-													<strong>{question.prompt}</strong>
-													<span class="muted">({KINDS[question.kind]})</span>
-												</p>
-												<p>Answer: {question.correct}</p>
-												<p class="muted">Wrong choices: {question.wrong.join(' · ')}</p>
-											</li>
-										{/each}
-									</ol>
-								</div>
-							</details>
-							<form method="POST" action="?/toggle" class="switch" use:enhance>
-								<input type="hidden" name="id" value={story.id} />
-								<input type="hidden" name="active" value={String(!story.active)} />
-								<span>{story.active ? 'On' : 'Off'}</span>
-								<Button variant="secondary">
-									Switch {story.active ? 'off' : 'on'}
-									<span class="visually-hidden">{story.title}</span>
-								</Button>
-							</form>
-						</div>
-					</li>
-				{/each}
-			</ul>
+			{@render storyList(regular)}
+			{#if long.length > 0}
+				<h3 id="grade-{grade}-long">Grade {grade} long stories</h3>
+				<p class="muted">
+					{long.length} long stories, {long.filter((story) => story.active).length} switched on.
+				</p>
+				{@render storyList(long)}
+			{/if}
 		</section>
 	{/each}
 </div>

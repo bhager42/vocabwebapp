@@ -93,13 +93,21 @@ and a short explanation of where the answer comes from. A story can be stopped a
 - After five stories at a grade averaging 80% or more, with at least 70% on the answers that must
   be worked out, the Reading tab offers the next reading grade (or the child moves up by
   themselves, if you tick that setting). Grades 3 to 12 have stories.
-- Reading time counts toward the same daily limit as word practice.
+- **Long stories** are as long as the passages on the North Carolina reading tests (600 to 900
+  words at grade 3), with eight questions each, to build the stamina a test needs. Every fourth
+  story is a long one while the child's reading grade has some left. At grade 3 they come in two
+  parts, as on the test: part 2 appears once the questions on part 1 are answered, and the last
+  questions need both parts. Grade 3 has eight long stories so far. They count toward moving up
+  like any other story, and the Reading tab shows them apart too.
+- Reading time counts toward the same daily limit as word practice. A story already started can
+  be finished after the limit is reached.
 - **Stories** in the parent menu lists every story. Open one to read it with its questions and
   answers, and switch off any you do not want used.
 
 The stories are written and reviewed ahead of time, not generated while the app runs. They live in
-`content/reading/grade-N.json`; `npm run reading:check` checks them, and
-`content/reading/REVIEW.md` records the review of each one. PLAN.md Phase 12 has the rules.
+`content/reading/grade-N.json`, and the long ones in `content/reading/long/grade-N.json`;
+`npm run reading:check` checks them, and `content/reading/REVIEW.md` records the review of each
+one. PLAN.md Phases 12 and 13 have the rules.
 
 ## Placement quiz
 

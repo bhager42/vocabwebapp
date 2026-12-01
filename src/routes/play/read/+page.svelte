@@ -28,6 +28,7 @@
 
 	// ---- Focus: after each step, put the keyboard on the question or on Next ----
 	let firstScreen = true;
+	// When part 2 of a two-part story appears, the keyboard goes to its heading instead.
 	const screen = $derived(`${view.kind}-${view.position}`);
 	$effect(() => {
 		void screen;
@@ -35,8 +36,11 @@
 			firstScreen = false;
 			return;
 		}
-		document.querySelector<HTMLElement>('[data-focus-here]')?.focus();
+		const target = view.partTwoNew ? '#part-2' : '[data-focus-here]';
+		document.querySelector<HTMLElement>(target)?.focus();
 	});
+
+	const split = $derived(view.story.partTwoStarts);
 </script>
 
 <svelte:head>
@@ -46,10 +50,15 @@
 <div class="reading">
 	<article class="story" aria-labelledby="story-title">
 		<header class="story-head">
-			<p class="grade">Grade {view.story.grade} story</p>
+			<p class="grade">Grade {view.story.grade} {view.story.long ? 'long story' : 'story'}</p>
 			<h1 id="story-title">{view.story.title}</h1>
 		</header>
 		{#each view.story.paragraphs as paragraph, index (index)}
+			{#if split !== null && index === 0}
+				<h2 class="part">Part 1</h2>
+			{:else if split !== null && index === split}
+				<h2 class="part" id="part-2" tabindex="-1">Part 2</h2>
+			{/if}
 			<div class="paragraph">
 				<p>{paragraph}</p>
 				<SpeakButton text={paragraph} label="Read paragraph {index + 1} to me" />
@@ -63,6 +72,12 @@
 			max={view.total}
 			label="Question {view.position} of {view.total}"
 		/>
+
+		{#if view.kind === 'question' && view.partTwoNew}
+			<p class="notice notice-info">
+				Part 2 of the story is above. Read it, then answer the questions.
+			</p>
+		{/if}
 
 		{#if view.kind === 'question'}
 			<form method="POST" action="?/answer" class="stack" use:enhance={sendAnswer}>
@@ -142,6 +157,18 @@
 	.story h1 {
 		margin: 0;
 		font-size: var(--text-xl);
+	}
+
+	/* "Part 1" and "Part 2" in a two-part story. */
+	.part {
+		margin: 0;
+		font-size: var(--text-lg);
+		scroll-margin-block-start: var(--space-4);
+	}
+
+	.part:not(:first-of-type) {
+		padding-block-start: var(--space-4);
+		border-block-start: 2px solid var(--color-border);
 	}
 
 	.paragraph {

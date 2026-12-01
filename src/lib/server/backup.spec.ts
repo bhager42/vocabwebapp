@@ -177,7 +177,9 @@ describe('backup before a structure change', () => {
 		);
 		expect(pendingMigrations(raw, MIGRATIONS)).toBe(1);
 		// Undo what that migration added, so that it can run again.
-		raw.exec('drop table reading_retest');
+		raw.exec('alter table reading_question drop column part');
+		raw.exec('alter table reading_story drop column long');
+		raw.exec('alter table reading_story drop column part_two_starts');
 		raw.close();
 
 		const db = openDatabase(file, MIGRATIONS, backups);
@@ -188,11 +190,9 @@ describe('backup before a structure change', () => {
 		expect(copy.kind).toBe('pre-migrate');
 		const before = new Database(path.join(backups, copy.name), { readonly: true });
 		expect(before.prepare('select name from child').all()).toEqual([{ name: 'Sam' }]);
-		// The copy is from before the update: it does not have the new table.
-		const tables = before.prepare("select name from sqlite_master where type = 'table'").all() as {
-			name: string;
-		}[];
-		expect(tables.map((table) => table.name)).not.toContain('reading_retest');
+		// The copy is from before the update: it does not have the new column.
+		const columns = before.prepare('pragma table_info(reading_story)').all() as { name: string }[];
+		expect(columns.map((column) => column.name)).not.toContain('long');
 		before.close();
 	});
 });

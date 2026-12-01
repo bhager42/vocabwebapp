@@ -106,7 +106,7 @@ test('a child reads a story and the parent sees how it went', async ({ page }) =
 	await expect(page.getByRole('heading', { name: 'Reading for Sam' })).toBeVisible();
 	// Stories finished at each grade: one so far, and none at the grades above.
 	await expect(
-		page.getByRole('progressbar', { name: 'Grade 3 (reading now): 1 of 15 stories finished' })
+		page.getByRole('progressbar', { name: 'Grade 3 (reading now): 1 of 23 stories finished' })
 	).toBeVisible();
 	await expect(
 		page.getByRole('progressbar', { name: 'Grade 4: 0 of 15 stories finished' })
@@ -150,8 +150,62 @@ test('answering keeps the page on the questions', async ({ page }) => {
 	await staysOnQuestions(page);
 });
 
+/**
+ * Reads the first grade 3 long story, which comes in two parts: part 2 stays off the page
+ * until the three questions on part 1 are answered.
+ */
+async function readTwoPartStory(page: Page, javaScript: boolean) {
+	createChild('Sam');
+	// Only long stories left at grade 3, so the next story is one.
+	withDb((db) => db.exec('update reading_story set active = 0 where grade = 3 and long = 0'));
+	await enterAs(page, 'Sam');
+	await readButton(page).click();
+
+	await expect(page.getByText('Grade 3 long story')).toBeVisible();
+	await expect(page.getByRole('heading', { level: 1, name: "Nugget's Big Weekend" })).toBeVisible();
+	await expect(page.getByRole('heading', { name: 'Part 1' })).toBeVisible();
+	const partTwo = page.getByRole('heading', { name: 'Part 2' });
+	for (let number = 1; number <= 3; number++) {
+		await expect(page.getByText(`Question ${number} of 8`)).toBeVisible();
+		await expect(partTwo).toHaveCount(0);
+		expect(await page.content()).not.toContain('A hamster can');
+		await answer(page);
+		await expect(partTwo).toHaveCount(0);
+		await page.getByRole('button', { name: 'Next question' }).click();
+	}
+
+	// Part 2 appears, and the page goes to its top.
+	await expect(page).toHaveURL(/#part-2$/);
+	await expect(partTwo).toBeVisible();
+	if (javaScript) await expect(partTwo).toBeFocused();
+	await expect(page.getByText('Part 2 of the story is above.')).toBeVisible();
+	await expect(page.getByText('A hamster can')).toBeVisible();
+	await expect(page.getByText('Question 4 of 8')).toBeVisible();
+	const box = (await partTwo.boundingBox())!;
+	expect(box.y).toBeGreaterThanOrEqual(0);
+	expect(box.y).toBeLessThan(100);
+	if (javaScript) await expectAccessible(page);
+
+	for (let number = 4; number <= 8; number++) {
+		await expect(page.getByText(`Question ${number} of 8`)).toBeVisible();
+		await answer(page);
+		if (number === 5) await expect(page.getByText('Part 2 of the story is above.')).toHaveCount(0);
+		await page.getByRole('button', { name: /^(Next question|See how you did)$/ }).click();
+	}
+	await expect(page).toHaveURL(/\/play\/read\/done$/);
+	await expect(page.getByText('got 8 of 8 questions right')).toBeVisible();
+}
+
+test('a two-part long story shows part 2 once part 1 is answered', async ({ page }) => {
+	await readTwoPartStory(page, true);
+});
+
 test.describe('without JavaScript', () => {
 	test.use({ javaScriptEnabled: false });
+
+	test('a two-part long story works with plain forms', async ({ page }) => {
+		await readTwoPartStory(page, false);
+	});
 
 	test('a whole story works with plain forms', async ({ page }) => {
 		createChild('Sam');
@@ -241,7 +295,7 @@ test('the parent can switch a story off and change the reading grade', async ({ 
 	const sam = createChild('Sam');
 
 	await page.goto('/parent/stories');
-	await expect(page.getByRole('heading', { name: 'Grade 3' })).toBeVisible();
+	await expect(page.getByRole('heading', { name: 'Grade 3', exact: true })).toBeVisible();
 	await page.locator('summary', { hasText: 'The Roof Garden' }).click();
 	await expect(page.getByText('Answer: Tomato seeds')).toBeVisible();
 	await page.getByRole('button', { name: 'Switch off The Roof Garden' }).click();
@@ -345,6 +399,7 @@ test.describe('accessibility', () => {
 
 			await page.goto('/parent/stories');
 			await page.locator('summary', { hasText: 'The Fun Run' }).click();
+			await page.locator('summary', { hasText: "Nugget's Big Weekend" }).click();
 			await expectAccessible(page);
 
 			await page.goto(`/parent/children/${sam}`);

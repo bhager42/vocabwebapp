@@ -124,13 +124,41 @@ function answerAndNext(right: boolean) {
 	return advanceReading(db, fresh(), clock());
 }
 
-/** Reads a whole story, getting `right` of its five questions right (the first ones). */
-function readStory(right = 5) {
+/** Reads a whole story, getting `right` of its questions right (the first ones). */
+function readStory(right = 8) {
 	expect(startReading(db, fresh(), clock())).toBe('started');
 	let result: string = 'question';
-	for (let index = 0; result === 'question'; index++) result = answerAndNext(index < right);
+	for (let index = 0; result === 'question' || result === 'part-two'; index++) {
+		result = answerAndNext(index < right);
+	}
 	expect(result).toBe('done');
 }
+
+// A two-part long story: part 1 is two paragraphs, part 2 two more; three questions on
+// each part and two on both.
+const longStory = (id: string): Story => ({
+	id,
+	title: `Long ${id}`,
+	paragraphs: [`One of ${id}.`, `Two of ${id}.`, `Three of ${id}.`, `Four of ${id}.`],
+	partTwoStarts: 2,
+	questions: (
+		[
+			['literal', 1],
+			['vocabulary', 1],
+			['inference', 1],
+			['literal', 2],
+			['inference', 2],
+			['sequence', 2],
+			['inference', 'both'],
+			['main_idea', 'both']
+		] as const
+	).map(([kind, part], index) => ({ ...q(kind, index + 1), part }))
+});
+const long = (grades: Record<number, string[]>): GradeStories[] =>
+	Object.entries(grades).map(([grade, ids]) => ({
+		grade: Number(grade),
+		stories: ids.map(longStory)
+	}));
 
 beforeEach(() => {
 	({ db, close } = createTestDb());
@@ -489,8 +517,22 @@ describe('figures for the parent', () => {
 		readStory(3); // a again, asked for by the parent
 
 		expect(storiesByGrade(db, sam.id)).toEqual([
-			{ grade: 3, stories: 2, finished: 2, right: { asked: 15, correct: 12, share: 0.8 } },
-			{ grade: 4, stories: 1, finished: 0, right: { asked: 0, correct: 0, share: null } }
+			{
+				grade: 3,
+				stories: 2,
+				finished: 2,
+				longStories: 0,
+				longFinished: 0,
+				right: { asked: 15, correct: 12, share: 0.8 }
+			},
+			{
+				grade: 4,
+				stories: 1,
+				finished: 0,
+				longStories: 0,
+				longFinished: 0,
+				right: { asked: 0, correct: 0, share: null }
+			}
 		]);
 	});
 
@@ -523,5 +565,136 @@ describe('figures for the parent', () => {
 		const other = createChild(db, { name: 'Mia', grade: 3 }, start);
 		if (!other.ok) throw new Error();
 		expect(attemptDetail(db, other.child.id, attempt.id)).toBeNull();
+	});
+});
+
+describe('long stories', () => {
+	const titleOnScreen = () => {
+		const view = readingView(db, sam.id, now);
+		if (view.kind === 'none') throw new Error('no story');
+		return view.story.title;
+	};
+
+	it('are seeded with their parts, and seeding again changes nothing', () => {
+		const first = seedStories(db, content({ 3: ['a'] }), long({ 3: ['L'] }));
+		expect(first.inserted).toBe(2);
+		const row = db.select().from(readingStory).where(eq(readingStory.slug, 'L')).get()!;
+		expect(row).toMatchObject({ long: true, partTwoStarts: 2, grade: 3 });
+		const regular = db.select().from(readingStory).where(eq(readingStory.slug, 'a')).get()!;
+		expect(regular).toMatchObject({ long: false, partTwoStarts: null });
+		expect(
+			db
+				.select({ part: readingQuestion.part })
+				.from(readingQuestion)
+				.where(eq(readingQuestion.storyId, row.id))
+				.all()
+				.map((entry) => entry.part)
+		).toEqual(['1', '1', '1', '2', '2', '2', 'both', 'both']);
+		expect(seedStories(db, content({ 3: ['a'] }), long({ 3: ['L'] }))).toEqual({
+			inserted: 0,
+			updated: 0,
+			unchanged: 2,
+			retired: 0
+		});
+
+		const listed = listStories(db).find((entry) => entry.slug === 'L')!;
+		expect(listed).toMatchObject({ long: true, partTwoStarts: 2 });
+		expect(listed.questions.map((entry) => entry.part)).toEqual([1, 1, 1, 2, 2, 2, 'both', 'both']);
+	});
+
+	it('come every fourth story, and every time once the regular ones are read', () => {
+		seedStories(db, content({ 3: ['a', 'b', 'c', 'd', 'e'] }), long({ 3: ['L', 'M'] }));
+		const order: string[] = [];
+		for (let index = 0; index < 7; index++) {
+			expect(startReading(db, fresh(), clock())).toBe('started');
+			order.push(titleOnScreen());
+			let result: string = 'question';
+			while (result === 'question' || result === 'part-two') result = answerAndNext(true);
+			tick(60_000);
+		}
+		expect(order).toEqual([
+			'Title a',
+			'Title b',
+			'Title c',
+			'Long L',
+			'Title d',
+			'Title e',
+			'Long M'
+		]);
+		expect(gradeFinished(db, sam.id, 3)).toBe(true);
+	});
+
+	it('come after all the regular stories are read, once those run out first', () => {
+		seedStories(db, content({ 3: ['a'] }), long({ 3: ['L'] }));
+		readStory();
+		expect(nextStory(db, sam.id, 3)).toBe(
+			db.select().from(readingStory).where(eq(readingStory.slug, 'L')).get()!.id
+		);
+	});
+
+	it('keep part 2 on the server until the questions on part 1 are answered', () => {
+		seedStories(db, [{ grade: 3, stories: [] }], long({ 3: ['L'] }));
+		expect(startReading(db, fresh(), clock())).toBe('started');
+
+		for (let index = 0; index < 3; index++) {
+			const { view } = onScreen();
+			expect(view).toMatchObject({ part: 1, partTwoNew: false });
+			expect(view.story).toMatchObject({ long: true, partTwoStarts: 2 });
+			expect(view.story.paragraphs).toEqual(['One of L.', 'Two of L.']);
+			expect(JSON.stringify(view)).not.toContain('Three of L');
+			tick();
+			answerReading(db, sam.id, { questionId: view.question.id, choice: 0 }, now);
+			const feedback = readingView(db, sam.id, now);
+			expect(JSON.stringify(feedback)).not.toContain('Three of L');
+			tick();
+			expect(advanceReading(db, fresh(), clock())).toBe(index < 2 ? 'question' : 'part-two');
+		}
+
+		const { view } = onScreen();
+		expect(view).toMatchObject({ part: 2, partTwoNew: true, position: 4, total: 8 });
+		expect(view.story.paragraphs).toHaveLength(4);
+		expect(answerAndNext(true)).toBe('question');
+		expect(onScreen().view).toMatchObject({ part: 2, partTwoNew: false });
+	});
+
+	it('pick up where they left off mid-way through part 2', () => {
+		seedStories(db, [{ grade: 3, stories: [] }], long({ 3: ['L'] }));
+		startReading(db, fresh(), clock());
+		for (let index = 0; index < 4; index++) answerAndNext(true);
+		tick(60 * 60_000);
+		expect(readingStatus(db, fresh(), now, CHICAGO)).toBe('resume');
+		expect(startReading(db, fresh(), clock())).toBe('resumed');
+		const { view } = onScreen();
+		expect(view).toMatchObject({ part: 2, position: 5 });
+		expect(view.story.paragraphs).toHaveLength(4);
+	});
+
+	it('are counted apart for the parent, and in the totals too', () => {
+		seedStories(db, content({ 3: ['a', 'b', 'c'] }), long({ 3: ['L', 'M'] }));
+		readStory(5);
+		readStory(5);
+		readStory(4);
+		readStory(6); // L: 6 of 8 right
+
+		const figures = readingFigures(db, { childId: sam.id, since: null, now, timeZone: CHICAGO });
+		expect(figures).toMatchObject({ started: 4, finished: 4 });
+		expect(figures.overall).toEqual({ asked: 23, correct: 20, share: 20 / 23 });
+		expect(figures.long).toMatchObject({
+			started: 1,
+			finished: 1,
+			overall: { asked: 8, correct: 6, share: 0.75 }
+		});
+		expect(storiesByGrade(db, sam.id)[0]).toMatchObject({
+			grade: 3,
+			stories: 5,
+			finished: 4,
+			longStories: 2,
+			longFinished: 1
+		});
+		const [latest] = listAttempts(db, sam.id, now);
+		expect(latest).toMatchObject({ title: 'Long L', long: true, total: 8 });
+		const detail = attemptDetail(db, sam.id, latest.id)!;
+		expect(detail.story.paragraphs).toHaveLength(4);
+		expect(detail.answers.map((entry) => entry.part)).toEqual([1, 1, 1, 2, 2, 2, 'both', 'both']);
 	});
 });

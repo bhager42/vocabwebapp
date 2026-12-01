@@ -617,7 +617,9 @@ Ids are unique across regular and long stories alike.
 - **Parent side:** the Reading tab shows long stories apart from regular ones (stories read, minutes, accuracy), and the Stories page lists them under their grade with a "Long" label.
 - **Time:** reading time counts toward the daily limit as before. A long story takes about 20 to 30 minutes, so one that is started may be finished even when the limit is reached during it.
 
-**Choices to confirm after the pilot:**
+**Progress (2026-11-30).** The pilot was committed; at the parent's word ("commit now and continue") grade 3 was filled to 8 long stories and the app support above was built, with the defaults in the table below. A started story could already be finished past the daily limit, so that needed no change. Still to come: the parent's read-through of the grade 3 long stories and confirmation of the choices below, then grades 4 and 5, then 6 to 12.
+
+**Choices to confirm after the pilot** (the app uses the defaults until then):
 
 | Choice                                      | Default                                                        | Alternatives                                                         |
 | ------------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------- |
