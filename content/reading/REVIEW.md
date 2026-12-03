@@ -1910,7 +1910,14 @@ swapped out because they appear in other grades.
   on August 15, 1914, in under ten hours; electric "mules"; handed to Panama in 1999; new locks in
   2016; over 10,000 transits a year.
 - **Theme:** the many workers who fell sick are mentioned, as history, without deaths.
-- **Grade:** read at 6.2 at first; long sentences were split, and it now reads at 4.7.
+- **Lengthened (2026-12-03):** 788 to 1,011 words, adding William Gorgas's mosquito work (oil on
+  standing water, clearing brush, yellow fever gone by 1906, malaria reduced), the workers' lives
+  (many from Barbados and the Caribbean, ten-hour days, dynamite, lower pay and poorer housing for
+  Caribbean workers), and the 2016 locks' three water-saving basins per chamber and the low-water
+  limits on ships in dry years. A sentence on the thousands of deaths was drafted and taken out,
+  because grades 3 to 5 leave out death.
+- **Grade:** read at 6.2 at first; long sentences were split, and it read at 4.7. After the
+  additions it reads at 4.8.
 
 #### home-in-orbit: Home in Orbit: Life on the Space Station (nonfiction)
 
@@ -1921,6 +1928,10 @@ swapped out because they appear in other grades.
   salt and pepper; water recovered from humidity and urine; about two hours of exercise a day on a
   treadmill with bungee straps, a seatless bike, and a weight machine using vacuum cylinders;
   stays of about six months; trouble walking at first after landing.
+- **Lengthened (2026-12-03):** 789 to 1,009 words, adding how crews (Soyuz, Crew Dragon) and
+  uncrewed cargo ships arrive, with some cargo ships filled with trash and burned up on re-entry;
+  no showers, damp cloths, rinse-free shampoo, swallowed toothpaste and an air-flow toilet; and
+  spacewalks in pairs, tethered, often six hours or more.
 - **Grade:** read at 6.7 at first; it now reads at 4.8.
 
 #### gutenbergs-press: The Machine That Changed Reading (nonfiction)
@@ -1933,10 +1944,15 @@ swapped out because they appear in other grades.
   of European cities and millions of books by 1500; printing helped to settle spelling.
 - **Changed:** "a single book could cost as much as a house or a farm" became "a large book could
   cost as much as a small house", which is safer as a general claim.
-- **Grade:** read at 6.6 at first; it now reads at 4.9.
+- **Lengthened (2026-12-03):** 762 to 994 words, adding how hand copying spread mistakes; paper,
+  invented in China, reaching Europe through the Middle East and replacing costly parchment;
+  early type shaped like handwriting, the Bible's blank spaces for hand-painted first letters, and
+  page numbers and title pages coming later; books in everyday languages instead of Latin, and
+  William Caxton's English press of 1476 with The Canterbury Tales among its first books.
+- **Grade:** read at 6.6 at first; it read at 4.9, and 5.1 after the additions.
 
 #### Grade 5 long stories as a whole
 
-- **Length:** 758 to 980 words. NC's released grade 5 passage was 1,048; the fiction is close to
-  it, and the nonfiction is shorter.
-- **Level:** fiction reads 4.1 to 4.5, nonfiction 4.7 to 4.9.
+- **Length:** 899 to 1,011 words. NC's released grade 5 passage was 1,048. The nonfiction was
+  758 to 788 words at first and was lengthened to 994 to 1,011 on 2026-12-03.
+- **Level:** fiction reads 4.1 to 4.5, nonfiction 4.8 to 5.1.
