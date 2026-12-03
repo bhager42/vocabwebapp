@@ -1,0 +1,1067 @@
+{
+	"grade": 8,
+	"stories": [
+		{
+			"id": "the-treasurer",
+			"title": "The Treasurer",
+			"paragraphs": [
+				"When Paloma decided to run for eighth-grade class president, she persuaded Faye to run for treasurer on the same ticket. \"You're the only person I know who actually enjoys spreadsheets,\" Paloma said, and Faye could not deny it. They won easily. Paloma was the kind of person whom everyone liked immediately, and Faye was the kind of person whom everyone trusted to count the money correctly.",
+				"For most of the year, the job was exactly what Faye had expected. The class held bake sales, a car wash, and a pancake breakfast, and Faye recorded every dollar in a spreadsheet that the class advisor, Mr. Dunmore, reviewed each month. All of it was meant for one purpose: the eighth-grade trip to Washington, D.C., in May, which cost four hundred and ten dollars per student. The class fund was supposed to lower that price for everyone, and, according to the rules the class had voted on in September, to provide scholarships for students whose families could not afford the trip.",
+				"By March, the fund had grown to $3,140, more money than any eighth-grade class had raised in years, and Paloma was thrilled. At lunch one Monday, she leaned across the cafeteria table with an ambitious proposal. \"We should use six hundred dollars of it for the spring dance,\" she said, her eyes shining. \"A professional DJ, a photo booth, real decorations instead of crepe paper. Everyone worked incredibly hard this year, and they deserve something memorable, not just a slightly cheaper bus ticket.\"",
+				"Faye hesitated. She had been doing calculations of her own. Mr. Dunmore had told her privately that nine students had requested scholarship help, and that if the fund covered half of each of their costs, it would require more than eighteen hundred dollars. Whatever remained would be divided among everyone else. If they spent six hundred on the dance, either the scholarships would shrink or everyone's price would rise. Faye knew, from the anonymous request forms she had helped Mr. Dunmore organize, that for some families, a difference of fifty dollars would decide whether their child went to Washington at all.",
+				"When Faye explained her calculations, Paloma frowned and waved the numbers away. \"Nobody has to know about the scholarships,\" she said. \"We'll simply tell people the trip costs a little more than we expected, and they'll be delighted about the dance. It's not as though I'm stealing anything, Faye. It's our class's money, and I'm the president.\"",
+				"That night, Faye lay awake for hours. Paloma was her best friend, and she was not exactly wrong, since it really was the class's money. But that was precisely the problem: the class had voted on the rules in September, and the class had no idea what Paloma was proposing to change. Faye kept returning to a single thought. A treasurer was not supposed to decide privately what to do with the money. A treasurer was supposed to make sure that everyone could see where it went.",
+				"The next day, Faye asked Mr. Dunmore whether she could present the budget at the class meeting on Friday. She spent three evenings preparing two simple charts. The first showed how the money would be spent under the original plan: scholarships first, then an equal discount for everyone. The second showed what would happen if six hundred dollars went to the dance. She did not include anyone's name, and she did not say whose idea the dance had been. She simply showed the numbers.",
+				"Paloma discovered the plan on Thursday, and she was furious. \"You're going to humiliate me in front of the entire grade,\" she said, her voice tight. \"I thought we were supposed to be a team.\" Faye's voice shook, but she held her ground. \"I'm not going to say it was your idea. I'm going to show everyone both choices and let them vote, because that's what our rules require. If I quietly went along with it, I'd be making the decision for everyone without telling them, and that would be worse.\" Paloma turned and walked away without answering.",
+				"On Friday, the cafeteria was crowded and noisy, but it grew quiet when Faye put her charts on the screen. She explained each one carefully. She said that nine students had asked for help, without saying who they were, and that under the second plan, each of their scholarships would shrink by about sixty-five dollars. Then she sat down, her face burning, and waited.",
+				"For a long moment, nobody spoke. Then a boy in the back named Corbin, who almost never said anything during meetings, slowly raised his hand. \"Honestly, I'd rather everybody gets to go,\" he said. Several people around him nodded in agreement, and when the class voted, the original plan won by a wide margin.",
+				"Faye expected Paloma to avoid her for weeks. Instead, Paloma caught up with her after school the following Monday, looking uncomfortable and staring at the pavement while she talked. \"I honestly didn't think about the scholarship kids,\" she admitted. \"I was imagining how much everyone would like me if we threw an amazing dance.\" She hesitated before continuing. \"My cousin's band offered to play for free if we let them sell T-shirts, and the art club volunteered to make decorations. Would you help me figure out how to throw a dance that costs almost nothing?\"",
+				"Faye grinned and pulled out her laptop. The spring dance eventually cost ninety-two dollars, mostly for snacks and streamers, and Paloma's cousin's band turned out to be considerably louder than any professional DJ. In May, every eighth grader who wanted to go boarded the bus to Washington. Faye never learned which nine students had received assistance, and she was glad, because that, she decided, was exactly the point."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What was the class fund originally supposed to pay for?",
+					"correct": "Scholarships and a lower trip price for everyone",
+					"wrong": [
+						"A DJ and photo booth for the spring dance",
+						"New spreadsheets and supplies for the treasurer",
+						"The car wash and the pancake breakfast"
+					],
+					"explanation": "The class voted in September that the fund would lower the trip price and provide scholarships for students who needed them.",
+					"evidence": [
+						"The class fund was supposed to lower that price for everyone",
+						"to provide scholarships for students whose families could not afford the trip"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Faye worried about spending six hundred dollars on the dance?",
+					"correct": "It could mean some students would not be able to afford the trip.",
+					"wrong": [
+						"She thought dances were a waste of the class's time.",
+						"She did not want Paloma to become more popular than her.",
+						"Mr. Dunmore had forbidden the class from having a dance."
+					],
+					"explanation": "Spending on the dance would shrink scholarships or raise prices, and Faye knew a fifty-dollar difference could decide whether some students went.",
+					"evidence": [
+						"for some families, a difference of fifty dollars would decide whether their child went to Washington at all"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Faye believe the job of a treasurer was?",
+					"correct": "To let everyone see how the money was being used",
+					"wrong": [
+						"To decide by herself how the money should be spent",
+						"To agree with whatever the president wanted",
+						"To raise as much money as possible every month"
+					],
+					"explanation": "Faye decided that a treasurer should not decide what to do with the money, but should make sure everyone could see where it went.",
+					"evidence": [
+						"A treasurer was supposed to make sure that everyone could see where it went"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did Faye present the choice to the class?",
+					"correct": "With two charts showing both plans, without naming anyone",
+					"wrong": [
+						"By reading the names of students who needed help",
+						"By telling the class that Paloma's idea was selfish",
+						"By asking Mr. Dunmore to make the decision for them"
+					],
+					"explanation": "She prepared two charts comparing the plans and did not include any names or say whose idea the dance was.",
+					"evidence": [
+						"She did not include anyone's name, and she did not say whose idea the dance had been"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"Faye's voice shook, but she held her ground.\" What does held her ground mean?",
+					"correct": "Refused to give up her position",
+					"wrong": [
+						"Sat down on the floor",
+						"Ran away from the argument",
+						"Agreed to change her plan"
+					],
+					"explanation": "Even though she was nervous, Faye did not back down from presenting both choices to the class.",
+					"evidence": [
+						"Faye's voice shook, but she held her ground"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after the boy in the back said, \"I'd rather everybody gets to go\"?",
+					"correct": "The class voted for the original plan.",
+					"wrong": [
+						"Paloma found out about the presentation.",
+						"Faye stayed up late preparing her charts.",
+						"Paloma proposed spending money on a DJ."
+					],
+					"explanation": "After he spoke, several people nodded, and the class voted, choosing the original plan by a wide margin.",
+					"evidence": [
+						"When the class voted, the original plan won by a wide margin"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Faye glad she never learned which nine students received help?",
+					"correct": "Keeping it private protected those students from embarrassment.",
+					"wrong": [
+						"She did not care whether they went on the trip.",
+						"She was too busy planning the spring dance.",
+						"Mr. Dunmore had told her the wrong number."
+					],
+					"explanation": "The point of anonymous help was that no one would be singled out, so not knowing showed the plan worked as it should.",
+					"evidence": [
+						"Faye never learned which nine students had received assistance, and she was glad"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Faye was honest and open with the class even when it strained a friendship.",
+					"wrong": [
+						"Class dances should always come before class trips.",
+						"Paloma was a poor class president who could not be trusted.",
+						"Treasurers should keep the class budget a secret."
+					],
+					"explanation": "Faye refused to let the money be quietly redirected, showed the class both choices fairly, and kept her friendship by not blaming Paloma.",
+					"evidence": [
+						"I'm going to show everyone both choices and let them vote"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-last-mile",
+			"title": "The Last Mile",
+			"paragraphs": [
+				"Quinlan had been chasing one number all season: fifteen. At the conference cross-country championship, the top fifteen finishers in the eighth-grade race would qualify for the regional meet, and Quinlan had finished between twelfth and nineteenth in every race that fall. Fifteen was possible, his coach told him, if he ran the smartest race of his life. He had written the number on an index card and taped it to his bathroom mirror, where he saw it every morning while he brushed his teeth.",
+				"The championship course wound through the woods behind Ridgeview Middle School: two miles of dirt trails, roots, a creek crossing on wooden planks, and one notorious hill that runners called the Wall. Quinlan had run it twice in practice. He knew exactly where to save his energy and exactly where to push. His plan was to stay with the leading group through the first mile, survive the Wall, and then pass as many runners as possible on the long downhill toward the finish.",
+				"For a mile and a half, the plan worked perfectly. Quinlan settled into a pack of runners just behind the leaders, his breathing steady and his legs strong, and on the Wall, he overtook two runners who had started too aggressively. At the summit, he glanced at the numbers pinned to the shirts around him and performed a quick calculation. He was in fourteenth place.",
+				"Just ahead of him was Kowal, a runner from Pinecrest whom Quinlan had raced against all season. Kowal was a little faster on hills, Quinlan was a little faster on downhills, and they had traded places in nearly every race. They had never had a real conversation, but they always nodded to each other at the starting line, the way rivals do when they respect one another.",
+				"The trail curved sharply around a fallen log, where tree roots crossed the path like the knuckles of a giant hand. Kowal took the turn a little too fast. His foot caught a root, his ankle rolled sideways with an awful twist, and he went down hard, sliding across the dirt. When Quinlan reached him a second later, Kowal was clutching his ankle, his face white, trying and failing to stand up.",
+				"Quinlan's legs kept moving for three more strides before his mind caught up with them. Then he stopped. Behind him, he could hear the rhythmic thud of approaching footsteps, and thirteenth place was right there in front of him, open and waiting. If he kept running, he would almost certainly qualify, and surely someone else would help Kowal: a course marshal, perhaps, or a coach. There must be someone.",
+				"But this section of the trail was deep in the woods, out of sight of the spectators, and the nearest course marshal was posted at the creek crossing, nearly a quarter mile back. Two runners flew past without slowing, their eyes fixed on the trail ahead. A third hesitated, glanced at Kowal, and then ran on. Quinlan understood exactly how they felt. He also understood that Kowal could not walk, that he was alone, and that the runners behind them would keep passing for several more minutes.",
+				"\"I'm okay,\" Kowal insisted through clenched teeth. \"Go, or you'll lose your spot.\" Quinlan knelt beside him. \"Your ankle is definitely not okay,\" he said. \"Can you lean on me?\" When Kowal attempted to put weight on his foot, he nearly cried out in pain, so Quinlan cupped his hands around his mouth and shouted toward the creek as loudly as he possibly could, again and again, until he heard an answering shout and saw an orange vest moving toward them through the trees.",
+				"While they waited, runner after runner streamed past, and Quinlan stopped counting after twenty. He kept his attention on Kowal's ankle, which was swelling alarmingly, and tried not to think about the index card on his mirror. When the course marshal finally arrived and radioed for medical assistance, Quinlan stood up. \"Go,\" the marshal told him. \"We've got him. Go finish your race.\"",
+				"Quinlan ran the last half mile alone, his legs stiff from kneeling, and crossed the finish line in thirty-eighth place. His coach met him at the end of the finishing chute with a puzzled expression, which gradually changed as Quinlan explained what had happened. For a moment, the coach said nothing. Then he placed a hand on Quinlan's shoulder. \"You realize you just gave up your chance at regionals,\" he said quietly. Quinlan nodded, because he did realize it, and it hurt considerably more than his legs did.",
+				"Kowal's ankle turned out to be badly sprained rather than broken, and he would need crutches for three weeks. The following Monday, Quinlan's coach handed him an envelope that had arrived at the school, containing a short note in messy handwriting: \"Thanks for stopping. I would have been out there a long time. Next season, I'm going to beat you on the hills, and you're going to beat me on the downhills, and we'll see who wins.\" It was signed simply, \"Kowal.\"",
+				"Quinlan did not take down the index card. But that evening, underneath the number fifteen, he wrote a second line in pencil: \"Some races are not about the finish.\" He still desperately wanted to qualify next year. But he had discovered something about himself on that isolated trail that no finishing position could have revealed, and he realized, somewhat to his own surprise, that he did not regret his decision at all."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Quinlan need to do to qualify for the regional meet?",
+					"correct": "Finish in the top fifteen at the championship",
+					"wrong": [
+						"Win the race against Kowal",
+						"Run the course twice in practice",
+						"Finish ahead of every runner from Pinecrest"
+					],
+					"explanation": "The top fifteen finishers in the eighth-grade race would qualify for the regional meet.",
+					"evidence": [
+						"the top fifteen finishers in the eighth-grade race would qualify for the regional meet"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Quinlan and Kowal nod to each other at the start of every race?",
+					"correct": "They were rivals who respected each other.",
+					"wrong": [
+						"They were close friends from the same school.",
+						"Their coaches told them to be polite.",
+						"They wanted to trick each other into starting slowly."
+					],
+					"explanation": "They had traded places all season and never really talked, but they nodded the way rivals do when they respect one another.",
+					"evidence": [
+						"the way rivals do when they respect one another"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why didn't a course marshal help Kowal right away?",
+					"correct": "The nearest marshal was at the creek, too far back to see him.",
+					"wrong": [
+						"The marshals had already gone home before the race ended.",
+						"Kowal told the marshals that he did not need any help.",
+						"The marshals were watching the leaders at the finish line."
+					],
+					"explanation": "That part of the trail was out of sight, and the nearest marshal was nearly a quarter mile back at the creek crossing.",
+					"evidence": [
+						"the nearest course marshal was posted at the creek crossing, nearly a quarter mile back"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does it show that Quinlan's legs kept moving \"for three more strides before his mind caught up with them\"?",
+					"correct": "His habit was to keep racing, and deciding to stop took a moment.",
+					"wrong": [
+						"He did not notice that Kowal had fallen at all.",
+						"He was too tired to stop running right away.",
+						"He planned to keep going and never meant to stop."
+					],
+					"explanation": "His body was trained to keep running toward his goal, and it took his mind a moment to choose to stop.",
+					"evidence": [
+						"Quinlan's legs kept moving for three more strides before his mind caught up with them"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The course had \"one notorious hill that runners called the Wall.\" What does notorious mean?",
+					"correct": "Well known for being bad or difficult",
+					"wrong": [
+						"Very small and easy to climb",
+						"Newly built for this race",
+						"Covered with soft grass"
+					],
+					"explanation": "The hill had a nickname, the Wall, because runners knew it was hard. Two runners who started too fast were passed there.",
+					"evidence": [
+						"one notorious hill that runners called the Wall"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Quinlan do right after Kowal tried to stand on his injured foot?",
+					"correct": "He shouted toward the creek until a marshal answered.",
+					"wrong": [
+						"He finished the race in thirty-eighth place.",
+						"He passed two runners on the Wall.",
+						"He wrote a second line on his index card."
+					],
+					"explanation": "Kowal nearly cried out when he put weight on his foot, so Quinlan shouted toward the creek until a marshal came.",
+					"evidence": [
+						"So Quinlan cupped his hands around his mouth and shouted toward the creek"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the coach say nothing for a moment after hearing what happened?",
+					"correct": "He was proud of Quinlan's choice but knew what it had cost him.",
+					"wrong": [
+						"He was angry that Quinlan had stopped running.",
+						"He did not believe that Kowal had really fallen.",
+						"He was busy writing down the race results."
+					],
+					"explanation": "The coach put a hand on Quinlan's shoulder and spoke quietly, recognizing both the good choice and the lost chance at regionals.",
+					"evidence": [
+						"Then he placed a hand on Quinlan's shoulder"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Quinlan gave up his goal to help a rival and learned what mattered more to him.",
+					"wrong": [
+						"Cross-country courses are too dangerous for middle school runners.",
+						"Kowal was a faster runner than Quinlan on every part of the course.",
+						"Quinlan decided to quit running after he missed regionals."
+					],
+					"explanation": "Quinlan stopped to help an injured rival, lost his chance to qualify, and decided some races are not about the finish.",
+					"evidence": [
+						"Some races are not about the finish"
+					]
+				}
+			]
+		},
+		{
+			"id": "exhibit-b",
+			"title": "Exhibit B",
+			"paragraphs": [
+				"Every mock trial team received the same case packet, a thick stack of pages containing everything the competition allowed: witness statements, a diagram of a school parking lot, two photographs, and a printout from a security camera. The rules were strict. Students could argue about what the facts meant, but they could not invent any new facts. Everything they said in court had to come from those pages.",
+				"This year's case was called State v. Sefton. A student named Dana Sefton was accused of stealing an expensive bicycle from the rack outside Northfield High School. The prosecution's case looked strong. A teacher, Mr. Okonjo, said he had seen someone wearing a red jacket ride the bicycle away at about 5:15 in the evening. Dana owned a red jacket. And a security camera at the edge of the parking lot, labeled Exhibit B, showed a figure in a red jacket near the bike rack, with a time stamp reading 5:12 p.m.",
+				"Lazlo was assigned to the defense. On the first day of practice, he read the packet twice and felt a sinking certainty that his side would lose. \"Dana obviously did it,\" he complained to his coach, Ms. Vance. \"The witness saw the jacket, and the camera recorded the jacket. What am I supposed to argue?\"",
+				"Ms. Vance did not argue with him; instead, she asked him a question. \"In a real trial, does the defense have to prove that the defendant is innocent?\" Lazlo hesitated before answering slowly that it did not, because the prosecution has to prove that the defendant is guilty, beyond a reasonable doubt. \"Exactly,\" Ms. Vance said. \"So your job is not to prove what happened. Your job is to test whether their evidence is as strong as it looks. Go read every page again, and this time, don't read it like someone who has already decided.\"",
+				"So Lazlo read it again, slowly, with a pencil in his hand, questioning every sentence. He noticed that Mr. Okonjo had been standing at the far end of the parking lot, nearly two hundred feet from the bike rack, and that the sun had set at 5:02 that evening, according to a weather report included in the packet. He noticed that the witness described the rider's jacket as \"red or maybe dark orange.\" He noticed that Dana's statement said she had been at a dentist appointment across town until 5:30, but that the dentist's office had closed before investigators could confirm it.",
+				"None of these details proved anything by itself. But together, they raised questions. Could a teacher really identify a jacket's exact color from two hundred feet away, after sunset? Were there other red jackets at a school with more than a thousand students? Lazlo began to feel the difference between knowing what happened and proving it.",
+				"Then, on the fourth reading, he found something that made him sit straight up in his chair. Buried in a maintenance report on page nineteen was a single sentence from the school's custodian: \"The parking lot camera's clock has not been adjusted since the spring.\" Lazlo checked the date of the theft. It was the second week of November, after the clocks had been turned back an hour for the end of daylight saving time.",
+				"He worked it out on paper, twice, to be sure. The camera's clock had been set correctly in the spring, when clocks moved forward. In November, everyone else's clock moved back an hour, but the camera's clock had not been changed. That meant the camera was running one hour ahead of the real time. The figure in the red jacket recorded at \"5:12 p.m.\" had actually been there at 4:12, a full hour before the bicycle was taken. Exhibit B, the prosecution's strongest piece of evidence, might not show the thief at all.",
+				"Lazlo brought his discovery to Ms. Vance, practically bouncing with excitement. She read the custodian's report, checked his math, and nodded. Then she raised an important caution. \"This is a genuine fact from the packet, so you're allowed to use it,\" she said. \"But be careful, because it doesn't prove the figure on camera wasn't Dana, and it doesn't prove Dana was at the dentist. It only proves that the time on Exhibit B is wrong. Never claim more than the evidence shows, because judges notice when you do.\"",
+				"At the competition, Lazlo's cross-examination of the prosecution's witness about the camera lasted less than four minutes. He asked the custodian to read the sentence from the maintenance report aloud. He asked what happens to clocks in November. He asked whether anyone had adjusted the camera. Then he sat down. In his closing argument, he did not claim that Dana was innocent. He said only that the prosecution's case rested on a witness who had been two hundred feet away after sunset, and on a camera whose clock was wrong by an hour, and that this was not proof beyond a reasonable doubt.",
+				"The volunteer judge, an experienced attorney from the county courthouse, ruled for the defense. Afterward, she found Lazlo in the hallway. \"The time stamp was excellent work,\" she said. \"But what impressed me more was what you didn't say. Plenty of students would have stood up and declared that the camera proved their client completely innocent. You only claimed what you could actually support, and that's the most difficult skill in any courtroom.\"",
+				"On the bus home, Lazlo reflected on how certain he had been on the first day of practice. He had read the packet once and immediately decided what happened, and if he had stopped there, he would never have discovered page nineteen. He realized that he had learned something considerably more important than how to win a mock trial: how easily a story that seems obvious can turn out to rest on a single incorrect number."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What were students in the competition not allowed to do?",
+					"correct": "Invent new facts that were not in the case packet",
+					"wrong": [
+						"Argue about what the facts in the packet meant",
+						"Question the witnesses for the other side",
+						"Use the photographs and the camera printout"
+					],
+					"explanation": "The rules said students could argue about the facts' meaning but could not invent new facts.",
+					"evidence": [
+						"they could not invent any new facts"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Ms. Vance ask Lazlo whether the defense has to prove innocence?",
+					"correct": "She wanted him to see that he only had to test the prosecution's evidence.",
+					"wrong": [
+						"She wanted him to admit that his side would definitely lose.",
+						"She was checking whether he had read the rules of the competition.",
+						"She thought Dana should confess to the crime."
+					],
+					"explanation": "Lazlo thought he had to prove what happened. Ms. Vance helped him see that the prosecution must prove guilt, so his job was to test their evidence.",
+					"evidence": [
+						"Your job is to test whether their evidence is as strong as it looks"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "In a trial, the prosecution must prove guilt \"beyond a reasonable doubt.\" What does this mean?",
+					"correct": "So clearly that there is no sensible reason to doubt it",
+					"wrong": [
+						"With at least one witness who saw the crime",
+						"Faster than the defense can argue back",
+						"Using only photographs and video recordings"
+					],
+					"explanation": "Lazlo's closing argument said the weak witness and wrong time stamp left real reasons for doubt, so guilt was not proved to that standard.",
+					"evidence": [
+						"this was not proof beyond a reasonable doubt"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did the custodian's maintenance report say?",
+					"correct": "The parking lot camera's clock had not been adjusted since spring.",
+					"wrong": [
+						"The bike rack had been moved to a different spot.",
+						"The camera had stopped recording before five o'clock.",
+						"The parking lot lights had been broken that evening."
+					],
+					"explanation": "On page nineteen, the custodian wrote that the camera's clock had not been adjusted since the spring.",
+					"evidence": [
+						"The parking lot camera's clock has not been adjusted since the spring"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the camera's clock show a time one hour later than the real time?",
+					"correct": "It was never set back when daylight saving time ended in November.",
+					"wrong": [
+						"The custodian had set it ahead on purpose as a joke.",
+						"The camera was in a different time zone from the school.",
+						"The battery was running low and made the clock fast."
+					],
+					"explanation": "The camera was set correctly in spring, but when clocks went back an hour in November, no one changed it, so it ran an hour ahead.",
+					"evidence": [
+						"In November, everyone else's clock moved back an hour, but the camera's clock had not been changed"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Ms. Vance do right after Lazlo showed her his discovery?",
+					"correct": "She checked his math and warned him not to claim too much.",
+					"wrong": [
+						"She assigned him to the defense team.",
+						"She ruled for the defense at the competition.",
+						"She asked him to read the packet a fourth time."
+					],
+					"explanation": "She read the report, checked his math, nodded, and then cautioned him that it only proved the time stamp was wrong.",
+					"evidence": [
+						"She read the custodian's report, checked his math, and nodded. Then she raised an important caution"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the judge say Lazlo's greatest skill was \"what you didn't say\"?",
+					"correct": "He did not overstate his evidence by claiming it proved Dana innocent.",
+					"wrong": [
+						"He kept his cross-examination short so the judge could go home.",
+						"He refused to answer the other team's questions.",
+						"He forgot to give a closing argument at all."
+					],
+					"explanation": "Many students would have claimed the camera proved innocence. Lazlo only claimed what the evidence supported.",
+					"evidence": [
+						"You only claimed what you could actually support"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Careful reading and honest claims helped Lazlo see past an obvious-seeming story.",
+					"wrong": [
+						"Security cameras should never be used as evidence in court.",
+						"Mock trial competitions are always won by the defense.",
+						"Dana Sefton was proven to be innocent of stealing the bicycle."
+					],
+					"explanation": "Lazlo learned that a case that looked certain rested on a wrong time stamp, and that a good argument claims only what evidence shows.",
+					"evidence": [
+						"how easily a story that seems obvious can turn out to rest on a single incorrect number"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-interview",
+			"title": "Four Minutes",
+			"paragraphs": [
+				"The assignment sounded simple when Mr. Marchetti explained it. Every eighth grader would interview an older relative or neighbor about a moment in history they had lived through, record the conversation, and then edit it into a four-minute audio story for the class's oral history project. The best stories would be saved in the town library's archive. \"Four minutes,\" Mr. Marchetti said, \"is longer than you think and shorter than you'll want.\"",
+				"Huong knew immediately whom she would interview. Her grandmother, whom she called Bà Ngoại, had left Vietnam by boat in 1979, when Huong's mother was six years old. Huong had heard pieces of the story all her life, mostly at family dinners, mostly in passing. There had been a boat, and a camp on an island, and then, eventually, Houston. But whenever Huong asked for more, her grandmother would smile, pat her hand, and change the subject to whether Huong was eating enough.",
+				"So Huong was surprised when her grandmother agreed to the interview at once. They sat together at the kitchen table on a Sunday afternoon, with Huong's phone propped against the sugar bowl to record. Huong's mother sat nearby to help translate the words her grandmother could not find in English. Huong asked her first question, and her grandmother talked for two hours.",
+				"She described the years after the war ended in 1975, when the family's small fabric shop in Saigon was taken by the new government, and when Huong's grandfather was sent away to a reeducation camp for nearly two years. She explained how, after he returned, the family secretly saved gold for a place on a fishing boat. She described the night they left, wading out through dark water with Huong's mother on her shoulders, and the fifty-three people crowded onto a boat built for perhaps twenty.",
+				"She described five days at sea. The engine failed on the second day, leaving the boat to drift helplessly, and the drinking water ran low and then ran out entirely. Her grandmother's voice grew quieter as she described those days, and twice she stopped and gazed out the kitchen window for a long time. Huong did not interrupt. She had learned, during Mr. Marchetti's practice interviews, that silence often brought the most important answers.",
+				"On the fifth day, a fishing boat from Malaysia appeared on the horizon. Its crew could not take the refugees aboard, but an old fisherman handed across two large containers of fresh water, enough for everyone to drink, and pointed them toward land. They reached the island of Pulau Bidong, where a refugee camp held tens of thousands of people waiting for a country to accept them. The family lived there for eleven months, in a shelter of plastic sheeting and scrap wood, until a church in Houston agreed to sponsor them.",
+				"Her grandmother went on to describe arriving in Texas in winter with no coat, learning English from television game shows, working in a laundry, then attending night school for six years until she became a pharmacy technician. She talked about the day Huong's mother graduated from college. She talked about the day Huong was born.",
+				"When the interview finally ended, Huong had one hundred and twenty-three minutes of recording, and she needed exactly four.",
+				"For the next week, she listened to the recording again and again, with headphones on, taking notes. Every part seemed essential. How could she leave out the reeducation camp, or the gold, or the night her grandmother waded into the sea? How could she cut the laundry, or the night school, or the graduation? Each time she tried to choose, it felt like deciding which parts of her grandmother's life mattered and which did not.",
+				"Finally, frustrated, she asked her grandmother directly. \"If people only hear four minutes of your story, what should they hear?\"",
+				"Her grandmother considered the question for a long time. Then she said something Huong did not expect. \"The fisherman,\" she said. \"The one who gave us water. I never learned his name, and he was poor too, and he did not have to help us. Everybody remembers the hard parts of a story like ours. I want people to remember that a stranger was kind when he did not have to be.\"",
+				"So that was where Huong began. Her four-minute story opened with the sound of her grandmother's voice describing the empty water containers, then the boat on the horizon, then the old man's hands passing the water across. Only after that did Huong add, in her own words, a short summary of everything else: the shop, the camp, the island, the years of work in Houston. She ended with her grandmother's own words about the stranger's kindness.",
+				"When Mr. Marchetti played the story for the class, the room was completely silent. Afterward, a girl named Emi Takeda raised her hand and asked whether anyone had ever discovered who the fisherman was. Huong shook her head. \"No,\" she said. \"But my grandmother says that's exactly why she tells the story. If she can't thank him herself, she can at least make sure somebody remembers him.\"",
+				"That night, Huong saved the full recording, all one hundred and twenty-three minutes, in three separate places. Four minutes had been enough for the assignment. But she understood now that the rest of the story was hers to keep, and someday, perhaps, to tell."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What was the assignment for the oral history project?",
+					"correct": "Interview an older person about history and edit it to four minutes.",
+					"wrong": [
+						"Write a report about a famous person from history.",
+						"Record a four-minute speech about your own life.",
+						"Visit the town library and read about local history."
+					],
+					"explanation": "Each student would interview an older relative or neighbor about a moment in history and edit it into a four-minute audio story.",
+					"evidence": [
+						"edit it into a four-minute audio story for the class's oral history project"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why had Huong heard only pieces of her grandmother's story before the interview?",
+					"correct": "Her grandmother usually avoided talking about it in detail.",
+					"wrong": [
+						"Her grandmother had forgotten most of what happened.",
+						"Huong had never been interested in her family's past.",
+						"Her mother had told Huong not to ask any questions."
+					],
+					"explanation": "Whenever Huong asked for more, her grandmother changed the subject, which suggests the memories were hard to share.",
+					"evidence": [
+						"whenever Huong asked for more, her grandmother would smile, pat her hand, and change the subject"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why didn't Huong interrupt when her grandmother stopped and looked out the window?",
+					"correct": "She knew silence often led to the most important answers.",
+					"wrong": [
+						"She had run out of questions to ask her.",
+						"Her phone had stopped recording the interview.",
+						"She wanted the interview to end early."
+					],
+					"explanation": "Huong had learned in practice interviews that silence often brought the most important answers, so she waited.",
+					"evidence": [
+						"She had learned, during Mr. Marchetti's practice interviews, that silence often brought the most important answers"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did the Malaysian fisherman help the refugees?",
+					"correct": "He gave them fresh water and pointed them toward land.",
+					"wrong": [
+						"He towed their boat all the way to Houston.",
+						"He took all fifty-three people onto his boat.",
+						"He fixed the engine that had stopped working."
+					],
+					"explanation": "His crew could not take them aboard, but he handed across two large containers of fresh water and pointed them toward land.",
+					"evidence": [
+						"an old fisherman handed across two large containers of fresh water, enough for everyone to drink, and pointed them toward land"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "A church in Houston agreed to sponsor the family. What does sponsor mean here?",
+					"correct": "Take responsibility for helping them settle in a new country",
+					"wrong": [
+						"Pay for their trip back to Vietnam",
+						"Teach them how to speak English",
+						"Give them jobs in a laundry"
+					],
+					"explanation": "The family could leave the camp only once someone in a new country agreed to sponsor them and help them begin a new life.",
+					"evidence": [
+						"until a church in Houston agreed to sponsor them"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Huong do right after she struggled to choose which parts to keep?",
+					"correct": "She asked her grandmother what people should hear.",
+					"wrong": [
+						"She played the story for her class.",
+						"She recorded two hours of the interview.",
+						"She saved the recording in three places."
+					],
+					"explanation": "Frustrated, she asked her grandmother directly what people should hear if they only heard four minutes.",
+					"evidence": [
+						"Finally, frustrated, she asked her grandmother directly"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Huong's grandmother want people to remember the fisherman most of all?",
+					"correct": "His kindness to strangers mattered more to her than the hardships.",
+					"wrong": [
+						"She hoped someone in class would know where he lived.",
+						"The fisherman had asked her to tell his story.",
+						"She did not want anyone to hear about the camp."
+					],
+					"explanation": "She said everyone remembers the hard parts, but she wanted people to remember that a stranger was kind when he did not have to be.",
+					"evidence": [
+						"I want people to remember that a stranger was kind when he did not have to be"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Shaping her grandmother's story taught Huong what her grandmother valued most.",
+					"wrong": [
+						"Oral history projects are too long for eighth graders to finish.",
+						"Huong's grandmother wanted to forget everything about her past.",
+						"Four minutes is the right length for any family history."
+					],
+					"explanation": "Huong struggled to shorten a long life story, and by asking her grandmother, she learned that the stranger's kindness was what mattered most.",
+					"evidence": [
+						"If people only hear four minutes of your story, what should they hear?",
+						"So that was where Huong began"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-go-bag",
+			"title": "The Go-Bag",
+			"paragraphs": [
+				"In September, Greta's health teacher had assigned what everyone in class agreed was the most pointless homework of the year: pack an emergency go-bag and bring a photo of its contents. Greta had done it the night before it was due, grumbling the entire time. She stuffed a backpack with two water bottles, granola bars, a flashlight, a phone charger, a change of clothes, copies of her family's important documents in a plastic bag, a first-aid kit, and a list of phone numbers written on an index card. Then she shoved the backpack into the back of her closet and forgot about it.",
+				"She remembered it on a hot, windy afternoon in late October, when her phone and her mother's phone both began to buzz at the same moment with an alert she had never seen before. A wildfire had started in the hills east of town and was spreading quickly in the dry wind. Their neighborhood was under an evacuation warning, which meant they should be prepared to leave at any moment.",
+				"Greta went to the window. The sky over the hills had turned a strange brownish orange, and the sun looked like a dim copper coin. Ash drifted down onto the patio like gray snow. Her younger brother, Tavi, who was nine, stood beside her and said nothing, which frightened her more than anything else, because Tavi always had something to say.",
+				"Their mother moved quickly but calmly, the way she did in emergencies. She told Greta to find the go-bag, told Tavi to put his shoes on and find the cat carrier, and began loading the car with the things the family had agreed long ago were most important: medications, the laptop, a box of photo albums, and the folder of documents. Greta pulled her backpack out of the closet, brushed off the dust, and felt slightly ashamed of how she had complained about it.",
+				"Forty minutes later, the warning became an evacuation order. Leave now. As Greta carried the cat carrier to the car, she glanced next door at the small blue house where Mrs. Ogunleye lived alone. Mrs. Ogunleye was eighty-one. She had stopped driving two years earlier, and her daughter lived in another state. Greta's stomach dropped. \"Mom,\" she said. \"What about Mrs. Ogunleye?\"",
+				"Her mother looked up, and Greta saw her face change. They found Mrs. Ogunleye in her living room, sitting in her armchair with her purse on her lap and her cat, Marmalade, hiding under the sofa. She had received the alert, but she had no car and had been trying to reach a taxi company that was not answering its phone. \"I didn't want to bother anyone,\" she said. Greta's mother simply said, \"You're coming with us,\" in a voice that ended the discussion.",
+				"It took ten frantic minutes to coax Marmalade out from under the sofa and into a laundry basket with a towel over it. Then they drove away slowly in a long line of cars, headlights on in the middle of the afternoon, toward the high school on the far side of town, which had been opened as an evacuation shelter. Tavi sat in the back seat between the cat carrier and the laundry basket, holding the hand of Mrs. Ogunleye, whom he had barely spoken to before that day.",
+				"They spent two nights in the high school gym, on folding cots, among hundreds of neighbors. It was noisy and uncomfortable, and the air smelled of smoke even indoors. But Greta noticed things that surprised her. Volunteers she had never met handed out blankets and sandwiches. A man who ran a pizza restaurant arrived with forty pizzas and refused to accept payment. A group of high school students organized games for the younger children. And Greta's go-bag turned out to contain the only phone charger in their corner of the gym, which she lent to a dozen people.",
+				"On the second evening, firefighters finally gained control of the fire's edge, and the evacuation order for their neighborhood was lifted the next morning. As they drove home, Greta saw the black, scorched hillsides above town, and in several places, the burned frames of houses that had not survived. She held her breath as they turned onto their street.",
+				"Their house was standing. So was Mrs. Ogunleye's. The fire had come within half a mile, and their yards were covered with ash, but firefighters had stopped it at the ridge. Two streets over, three homes had burned. Greta learned later that one of them belonged to a boy in her math class. That afternoon, she went to his house with her mother, carrying a bag of clothes and a gift card that half the class had chipped in to buy, and stood with him for a while in silence, because neither of them knew what to say.",
+				"A week after school reopened, Greta's health teacher asked whether anyone had used their go-bag during the evacuation. Greta raised her hand. She described the alert, the ash, the forty minutes, and Mrs. Ogunleye in her armchair. Then she said something she had been thinking about all week. \"The bag helped,\" she said. \"But the most important thing we did wasn't in the bag. It was remembering who might need help.\"",
+				"That weekend, Greta packed a second go-bag and brought it next door. Mrs. Ogunleye laughed when she saw it, then stopped laughing and hugged her. Together they added her medications, her daughter's phone number, and a small bag of Marmalade's favorite treats. Then Greta wrote her own phone number on the index card, in large, clear letters, at the very top of the list."
+			],
+			"questions": [
+				{
+					"kind": "inference",
+					"prompt": "How did Greta feel about the go-bag assignment at first?",
+					"correct": "She thought it was pointless and did it unwillingly.",
+					"wrong": [
+						"She was excited and finished it weeks early.",
+						"She was scared that a fire would come soon.",
+						"She thought it was the most important homework ever."
+					],
+					"explanation": "Greta did it the night before it was due, grumbling, and then forgot about it.",
+					"evidence": [
+						"Greta had done it the night before it was due, grumbling the entire time"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What does an evacuation warning mean in the story?",
+					"correct": "Be prepared to leave at any moment.",
+					"wrong": [
+						"Leave your home immediately.",
+						"The fire has already been stopped.",
+						"Stay inside with the windows closed."
+					],
+					"explanation": "The story explains that the warning meant they should be prepared to leave at any moment, and later it became an order to leave now.",
+					"evidence": [
+						"which meant they should be prepared to leave at any moment"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Tavi's silence frighten Greta more than anything else?",
+					"correct": "Tavi always had something to say, so his silence showed how scared he was.",
+					"wrong": [
+						"Tavi was angry at Greta for not packing his bag.",
+						"Tavi had lost his voice from breathing the smoke.",
+						"Tavi did not understand what was happening."
+					],
+					"explanation": "Because Tavi always talked, his silence showed Greta that the situation was serious enough to scare him into quiet.",
+					"evidence": [
+						"because Tavi always had something to say"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why hadn't Mrs. Ogunleye already left her house?",
+					"correct": "She had no car, and the taxi company did not answer.",
+					"wrong": [
+						"She did not receive the alert on her phone.",
+						"She wanted to stay and protect her house.",
+						"Her daughter told her to wait for help."
+					],
+					"explanation": "She had stopped driving and had been trying to reach a taxi company that was not answering.",
+					"evidence": [
+						"she had no car and had been trying to reach a taxi company that was not answering its phone"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "It took \"ten frantic minutes to coax Marmalade out from under the sofa.\" What does coax mean?",
+					"correct": "Gently persuade to do something",
+					"wrong": [
+						"Pull roughly by force",
+						"Chase loudly around a room",
+						"Forget about completely"
+					],
+					"explanation": "They had to patiently encourage the frightened cat to come out so they could put it in a basket.",
+					"evidence": [
+						"It took ten frantic minutes to coax Marmalade out from under the sofa"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after the evacuation order was lifted?",
+					"correct": "The family drove home and saw the burned hillsides.",
+					"wrong": [
+						"They spent two nights in the high school gym.",
+						"Greta pulled the go-bag out of her closet.",
+						"Phones buzzed with an alert about the fire."
+					],
+					"explanation": "The order was lifted the next morning, and as they drove home Greta saw the scorched hillsides and burned houses.",
+					"evidence": [
+						"As they drove home, Greta saw the black, scorched hillsides above town"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Greta and her classmate stand together in silence?",
+					"correct": "No words seemed right for such a great loss.",
+					"wrong": [
+						"They were angry at each other about a test.",
+						"They were waiting for the fire trucks to arrive.",
+						"They did not speak the same language."
+					],
+					"explanation": "His home had burned, and neither of them knew what to say, so being there with him was the only comfort she could give.",
+					"evidence": [
+						"because neither of them knew what to say"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Being prepared helped, but caring for others mattered most in the emergency.",
+					"wrong": [
+						"Go-bags are the only thing a family needs in a wildfire.",
+						"Wildfires never reach towns if people are careful.",
+						"Greta's health teacher gave too much pointless homework."
+					],
+					"explanation": "Greta's go-bag was useful, but she realized the most important thing was remembering Mrs. Ogunleye and others who needed help.",
+					"evidence": [
+						"the most important thing we did wasn't in the bag. It was remembering who might need help"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-transcontinental-railroad",
+			"title": "Joining a Continent: The Transcontinental Railroad",
+			"paragraphs": [
+				"In the early 1860s, traveling from the East Coast of the United States to California was a long and dangerous ordeal. A traveler could spend four to six months crossing the continent by wagon. Another choice was to sail thousands of miles around South America. A third was to take a ship to Panama, cross its jungles, and catch another ship north. Many Americans dreamed of a railroad that would connect the country from coast to coast. In 1862, in the middle of the Civil War, that dream became law.",
+				"The Pacific Railway Act, signed by President Abraham Lincoln, gave two companies the task of building the line. The Central Pacific Railroad would start in Sacramento, California, and build east. The Union Pacific Railroad would start near Omaha, Nebraska, and build west. Somewhere in between, the two lines would meet. To encourage the companies, the government gave them loans and vast amounts of land along the route for every mile of track they completed. That arrangement turned construction into a race, because the more track each company laid, the more land and money it received.",
+				"The Central Pacific faced the harder challenge first. Almost immediately east of Sacramento rose the Sierra Nevada, a wall of granite mountains more than seven thousand feet high. Railroads cannot climb steep slopes, so the workers had to carve gentle grades into mountainsides and drill tunnels through solid rock. The company struggled to find enough laborers, because many men preferred to seek their fortunes in California's mines.",
+				"In 1865, the Central Pacific began hiring workers from China, many of whom had come to California during the Gold Rush. Some managers doubted that they could handle such heavy work. They were quickly proven wrong. Within a few years, Chinese immigrants made up most of the Central Pacific's workers. At the peak, there may have been twelve to twenty thousand of them. They were skilled, disciplined, and remarkably efficient. Yet they were paid less than white workers and had to provide their own food and lodging, while white workers received both.",
+				"The work in the Sierra Nevada was brutal and dangerous. Crews drilled holes into granite by hand. They packed the holes with black powder and later with nitroglycerin, an unstable explosive, and blasted the rock away. In the hardest places, they advanced only about a foot per day. The Summit Tunnel alone, more than sixteen hundred feet long, took over a year to complete. During the winter of 1866 to 1867, dozens of snowstorms buried the mountains. Workers dug tunnels through the snow to reach their worksites. Avalanches swept away camps, and some workers lost their lives. No one knows exactly how many Chinese workers died building the railroad, because the company did not keep careful records of their names.",
+				"In June 1867, about three thousand Chinese workers went on strike, demanding the same pay as white workers and shorter working hours in the tunnels. The company refused and cut off their food supplies, and after about a week, the strike ended. Historians today see it as one of the largest labor actions of its time. It was an act of courage by workers who had few legal rights in their new country.",
+				"Meanwhile, the Union Pacific was building rapidly across the Great Plains. Its workforce included many Irish immigrants, veterans of both the Union and Confederate armies, and formerly enslaved people. The flat land allowed much faster progress, sometimes several miles per day. Crews moved forward in a carefully organized system. They laid wooden ties, set the iron rails on top, and drove spikes to hold them in place. Temporary towns sprang up and disappeared along the line.",
+				"The railroad brought devastating changes to the Native nations of the Plains, including the Lakota, Cheyenne, and Arapaho. The tracks cut across their homelands and hunting grounds, often in violation of treaties. The railroad carried soldiers, settlers, and hunters west, and it carried millions of buffalo hides east. The great herds of buffalo had numbered in the tens of millions, and many Plains peoples depended on them. Within about twenty years, the herds were hunted nearly to extinction. For these nations, the railroad that joined the continent also helped to take away their land and way of life.",
+				"On May 10, 1869, the two lines finally met at Promontory Summit, in the Utah Territory. Officials gathered for a ceremony, and a special golden spike was tapped into place to mark the connection. The moment was announced across the country by telegraph with a single word: \"DONE.\" Cities celebrated with cannon fire and parades. A trip from New York to San Francisco, which had once taken months, could now be completed in about a week.",
+				"Yet the most famous photograph of the celebration shows workers and officials crowding around two locomotives. It includes almost no Chinese workers, even though they had done much of the hardest work. For more than a century, their contribution was largely left out of the story. In 2019, on the railroad's one hundred and fiftieth anniversary, descendants of Chinese railroad workers gathered at Promontory Summit. They recreated the photograph, this time with their ancestors' place in history clearly shown.",
+				"The transcontinental railroad transformed the United States. It sped up travel and trade, helped settle the West, and tied the nation's economy together. But its full history includes more than engineering triumphs and golden spikes. It is also the story of the immigrants who blasted through mountains for unequal pay, and of the Native nations who paid an enormous price for the nation's progress."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Where did the two railroad companies begin building?",
+					"correct": "The Central Pacific in Sacramento and the Union Pacific near Omaha",
+					"wrong": [
+						"Both companies started in Promontory Summit, Utah",
+						"The Central Pacific in New York and the Union Pacific in Panama",
+						"Both companies started together in Washington, D.C."
+					],
+					"explanation": "The passage says the Central Pacific started in Sacramento and built east, while the Union Pacific started near Omaha and built west.",
+					"evidence": [
+						"The Central Pacific Railroad would start in Sacramento, California, and build east",
+						"The Union Pacific Railroad would start near Omaha, Nebraska, and build west"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did building the railroad become a race between the two companies?",
+					"correct": "Each company got more land and money for every mile it built.",
+					"wrong": [
+						"The first company to reach Utah won a gold prize.",
+						"President Lincoln promised to ride on the faster train.",
+						"Workers were paid only if their company finished first."
+					],
+					"explanation": "The government gave loans and land for every mile of track, so laying more track meant more reward.",
+					"evidence": [
+						"the more track each company laid, the more land and money it received"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How were Chinese workers treated differently from white workers?",
+					"correct": "They were paid less and had to provide their own food and lodging.",
+					"wrong": [
+						"They were paid more because they did the hardest work.",
+						"They were only allowed to work on the flat Great Plains.",
+						"They were given land along the route instead of pay."
+					],
+					"explanation": "The passage says Chinese workers were paid less than white workers and had to provide their own food and lodging.",
+					"evidence": [
+						"they were paid less than white workers and had to provide their own food and lodging"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why don't historians know how many Chinese workers died building the railroad?",
+					"correct": "No one wrote down who most of the Chinese workers were.",
+					"wrong": [
+						"The workers' families asked that it be kept secret.",
+						"All of the records were lost in a later fire.",
+						"No workers died, so there was nothing to record."
+					],
+					"explanation": "The passage says the company did not keep careful records of Chinese workers' names, so the deaths were not fully counted.",
+					"evidence": [
+						"because the company did not keep careful records of their names"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage calls nitroglycerin \"an unstable explosive.\" What does unstable mean here?",
+					"correct": "Likely to blow up without warning",
+					"wrong": [
+						"Very weak and slow to burn",
+						"Easy to carry and store safely",
+						"Made only from natural materials"
+					],
+					"explanation": "Nitroglycerin was powerful and dangerous. Something unstable can change or react suddenly, which made the work in the tunnels riskier.",
+					"evidence": [
+						"nitroglycerin, an unstable explosive"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after the Chinese workers' strike in June 1867?",
+					"correct": "The company cut off food, and the strike ended after about a week.",
+					"wrong": [
+						"The company agreed to pay them the same as white workers.",
+						"The Pacific Railway Act was signed by President Lincoln.",
+						"The Central Pacific began hiring workers from China."
+					],
+					"explanation": "The company refused the workers' demands and cut off their food supplies, and the strike ended after about a week.",
+					"evidence": [
+						"The company refused and cut off their food supplies, and after about a week, the strike ended"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the passage say the railroad \"helped to take away\" the Plains nations' way of life?",
+					"correct": "It crossed their lands and helped hunters nearly wipe out the buffalo.",
+					"wrong": [
+						"It gave Plains nations jobs that took them far from home.",
+						"It made it too expensive for them to travel by horse.",
+						"It forced them to move to California and New York."
+					],
+					"explanation": "The tracks crossed homelands, often breaking treaties, and the railroad carried hunters west and buffalo hides east, until the herds many nations depended on were nearly gone.",
+					"evidence": [
+						"The tracks cut across their homelands and hunting grounds",
+						"were hunted nearly to extinction"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "The railroad united the country but came at a great cost to workers and Native nations.",
+					"wrong": [
+						"The railroad was built quickly and easily by two friendly companies.",
+						"The golden spike was the most important part of the railroad.",
+						"The Union Pacific did more of the hard work than the Central Pacific."
+					],
+					"explanation": "The passage describes the railroad's huge benefits and also the unequal treatment of Chinese workers and the harm to Plains nations.",
+					"evidence": [
+						"The transcontinental railroad transformed the United States",
+						"But its full history includes more than engineering triumphs and golden spikes"
+					]
+				}
+			]
+		},
+		{
+			"id": "rosalind-franklin",
+			"title": "Rosalind Franklin and Photo 51",
+			"paragraphs": [
+				"In 1953, two scientists at the University of Cambridge in England announced that they had discovered the structure of DNA, the molecule that carries the instructions for building and running every living thing. James Watson and Francis Crick described DNA as a double helix, two long strands twisted around each other like a spiral staircase. It was one of the most important scientific discoveries of the twentieth century. But a crucial piece of evidence behind it came from another scientist, Rosalind Franklin, and for many years, few people knew her name.",
+				"Rosalind Franklin was born in London in 1920. She was a determined student who decided as a teenager that she wanted to be a scientist, at a time when few women entered the field. She studied chemistry at the University of Cambridge, and during the Second World War, she researched the structure of coal. Her work helped explain why some kinds of coal were better than others for fuel and for gas masks, and it earned her a doctorate.",
+				"After the war, Franklin moved to Paris, where she became an expert in a technique called X-ray crystallography. In this method, scientists shine a beam of X-rays at a substance. As the X-rays pass through, they bounce off the atoms inside and scatter, forming a pattern of spots on photographic film. The pattern is not a picture of the molecule itself. Instead, it is something like a shadow or a fingerprint, and a skilled scientist can use mathematics to work backward from the pattern to the arrangement of the atoms.",
+				"In 1951, Franklin joined King's College London to study DNA with this technique. It was difficult work. DNA fibers are incredibly thin, and they change shape depending on how much moisture is in the air. Franklin designed careful methods to control the humidity of her samples, and she discovered that DNA exists in two forms, which she called A and B. With her graduate student, Raymond Gosling, she spent many hours taking X-ray photographs, some requiring exposures of many hours.",
+				"In May 1952, Franklin and Gosling produced an extraordinarily clear image of the B form of DNA. It became known as Photo 51. At its center was a distinct X-shaped pattern of dark spots. To a trained eye, that X was a powerful clue, because it is the kind of pattern a helix produces. The spacing of the spots also revealed measurements of the molecule's dimensions.",
+				"Franklin's relationship with a colleague at King's, Maurice Wilkins, was difficult. There had been confusion over whether she was his assistant or an independent researcher, and the two rarely worked well together. In early 1953, without Franklin's knowledge, Wilkins showed Photo 51 to James Watson. Watson later wrote that when he saw it, his mouth fell open and his pulse began to race. Around the same time, Watson and Crick also gained access to a report that contained some of Franklin's unpublished measurements.",
+				"With this information, Watson and Crick built their model of the double helix within a few weeks. They published it in the journal Nature in April 1953. In the same issue, Franklin and Gosling published their own paper, presenting the X-ray evidence. Readers could see that her data supported the model, but they had no way of knowing how much it had helped to create it. Franklin herself never learned that Photo 51 had been shown to Watson.",
+				"Soon after, Franklin left King's College for Birkbeck College in London, where she found a much more welcoming environment. There, she turned her expertise to viruses, studying the structure of the tobacco mosaic virus, which attacks plants, and later the polio virus. Her work there was highly respected, and she led a productive research team. Then, in 1956, she became seriously ill with cancer. She continued working through her illness, and she died in 1958, at the age of thirty-seven.",
+				"In 1962, Watson, Crick, and Wilkins were awarded the Nobel Prize for their work on the structure of DNA. Franklin could not be included, because the Nobel Prize is not awarded to people who have died. Whether she would have been honored if she had lived is a question historians still discuss. In his 1968 book about the discovery, Watson described Franklin in an unflattering and unfair way, which many readers found troubling.",
+				"In the decades since, historians, scientists, and writers have worked to give Franklin the recognition she deserves. Biographies have described her careful methods and her many achievements. Schools, research buildings, and even a Mars rover, built by the European Space Agency, have been named in her honor. Today, Photo 51 is recognized as one of the most important photographs in the history of science.",
+				"Rosalind Franklin's story raises important questions about how science works. Discoveries are rarely the work of one or two people alone; they depend on evidence gathered by many hands. Her story also shows how easily credit can be lost when data is shared without permission, and when some scientists are not taken as seriously as others. Franklin was precise, patient, and brilliant. Her careful photographs helped reveal the structure of life itself, even though, for many years, her name was left out of the story."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Watson and Crick discover in 1953?",
+					"correct": "That DNA is shaped like a double helix",
+					"wrong": [
+						"That X-rays can pass through living things",
+						"That viruses can attack plants",
+						"That coal can be used to make gas masks"
+					],
+					"explanation": "Watson and Crick described DNA as a double helix, two strands twisted like a spiral staircase.",
+					"evidence": [
+						"James Watson and Francis Crick described DNA as a double helix"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is X-ray crystallography?",
+					"correct": "A method of finding how atoms are arranged from X-ray patterns",
+					"wrong": [
+						"A way of taking photographs of the inside of the body",
+						"A technique for growing crystals in a laboratory",
+						"A type of microscope that shows living cells"
+					],
+					"explanation": "Scientists shine X-rays at a substance and use the pattern of scattered spots to work out the arrangement of its atoms.",
+					"evidence": [
+						"a skilled scientist can use mathematics to work backward from the pattern to the arrangement of the atoms"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Photo 51 such an important clue?",
+					"correct": "Its X-shaped pattern showed that DNA was a helix.",
+					"wrong": [
+						"It was the first photograph ever taken with X-rays.",
+						"It showed every atom of DNA clearly, like a picture.",
+						"It proved that DNA existed in only one form."
+					],
+					"explanation": "The passage explains that an X-shaped pattern is the kind a helix produces, and the spots also gave measurements.",
+					"evidence": [
+						"that X was a powerful clue, because it is the kind of pattern a helix produces"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did James Watson see Photo 51?",
+					"correct": "Maurice Wilkins showed it to him without Franklin knowing.",
+					"wrong": [
+						"Franklin showed it to him at a science meeting.",
+						"He found it printed in the journal Nature.",
+						"Raymond Gosling mailed him a copy of it."
+					],
+					"explanation": "In early 1953, Wilkins showed Photo 51 to Watson without Franklin's knowledge.",
+					"evidence": [
+						"without Franklin's knowledge, Wilkins showed Photo 51 to James Watson"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why didn't readers of Nature in 1953 know how much Franklin had helped?",
+					"correct": "Her data appeared beside the model, but not how it had been used to build it.",
+					"wrong": [
+						"Her paper was published many years after Watson and Crick's.",
+						"Her name was removed from her own paper by the journal.",
+						"She asked the journal to keep her work a secret."
+					],
+					"explanation": "Her paper showed that the data supported the model, but nothing explained that Watson and Crick had used her data to create it.",
+					"evidence": [
+						"Readers could see that her data supported the model, but they had no way of knowing how much it had helped to create it"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Franklin do after she left King's College?",
+					"correct": "She studied the structure of viruses at Birkbeck College.",
+					"wrong": [
+						"She studied coal during the Second World War.",
+						"She learned X-ray crystallography in Paris.",
+						"She took Photo 51 with Raymond Gosling."
+					],
+					"explanation": "After leaving King's, she went to Birkbeck College and studied the tobacco mosaic virus and the polio virus.",
+					"evidence": [
+						"Soon after, Franklin left King's College for Birkbeck College in London"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why wasn't Franklin awarded the Nobel Prize in 1962?",
+					"correct": "She had died, and the prize is not given to people who have died.",
+					"wrong": [
+						"The judges did not believe her photographs were real.",
+						"She refused to accept any prize for her work.",
+						"Women were not allowed to win Nobel Prizes at that time."
+					],
+					"explanation": "Franklin died in 1958, and the Nobel Prize is not awarded to people who have died.",
+					"evidence": [
+						"the Nobel Prize is not awarded to people who have died"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Franklin's work was essential to discovering DNA's structure, though she was long overlooked.",
+					"wrong": [
+						"Watson and Crick discovered DNA without any help from others.",
+						"X-ray crystallography is the most difficult science to learn.",
+						"Franklin was mainly famous for her research on coal."
+					],
+					"explanation": "The passage shows how Franklin's Photo 51 and measurements made the double helix discovery possible, and how she was left out of the credit for years.",
+					"evidence": [
+						"a crucial piece of evidence behind it came from another scientist, Rosalind Franklin",
+						"her name was left out of the story"
+					]
+				}
+			]
+		},
+		{
+			"id": "teenagers-and-sleep",
+			"title": "Why Teenagers Can't Fall Asleep",
+			"paragraphs": [
+				"If you are a teenager, you may have noticed something strange happening to your sleep. When you were younger, you probably grew tired at a reasonable hour and woke up easily in the morning. Now, perhaps, you lie awake at eleven o'clock feeling wide awake, and when your alarm goes off at six-thirty, you can barely drag yourself out of bed. Adults sometimes blame phones, late-night snacks, or simple stubbornness. But scientists have discovered that much of this change is biological. Your body's internal clock is actually shifting.",
+				"Every person has an internal clock, called the circadian rhythm, that runs on a cycle of about twenty-four hours. It controls when you feel alert and when you feel sleepy, along with body temperature, hunger, and many other functions. One of its most important signals is a hormone called melatonin. As evening approaches and light fades, the brain begins releasing melatonin, which tells the body it is time to prepare for sleep.",
+				"During puberty, this clock moves later. Studies have found that in teenagers, the brain begins releasing melatonin as much as two hours later than it does in children or adults. A teenager's body may simply not be ready for sleep until eleven o'clock or later, no matter how early they go to bed. Researchers call this a sleep phase delay. It appears in teenagers around the world, in very different cultures, which suggests that it is a normal part of human development rather than a bad habit.",
+				"At the same time, teenagers still need a great deal of sleep. The American Academy of Sleep Medicine recommends that people between the ages of thirteen and eighteen get eight to ten hours of sleep every night. But if a teenager cannot fall asleep until eleven-thirty and must wake at six-thirty for school, the most sleep possible is seven hours, and often it is less. According to surveys by the Centers for Disease Control and Prevention, about six in ten middle school students and about seven in ten high school students do not get enough sleep on school nights.",
+				"Missing sleep has real consequences. Sleep is when the brain sorts and stores the information it took in during the day, so students who sleep too little may find it harder to remember what they learned. Lack of sleep also affects mood, making people more irritable, anxious, or sad. It slows reaction time, which can lead to more injuries in sports and more accidents for teenagers who drive. It even affects the immune system, making people more likely to catch colds.",
+				"Some habits can make the problem worse. The screens of phones, tablets, and computers give off bright light, especially blue light, which tells the brain that it is still daytime and can delay the release of melatonin even further. Messages, videos, and games also keep the mind alert when it should be winding down. Caffeine, found in coffee, many sodas, and energy drinks, can stay in the body for hours. And sleeping much later on weekends, while it may feel good, can shift the internal clock even later, making Monday mornings especially hard.",
+				"Because of this research, many doctors and scientists have argued that the problem is not only teenagers' habits but also school schedules. In 2014, the American Academy of Pediatrics recommended that middle and high schools start no earlier than 8:30 in the morning. In 2019, California became the first state to pass a law requiring later start times. Under the law, most public high schools may not begin classes before 8:30, and middle schools may not begin before 8:00.",
+				"One well-known study took place in Seattle, Washington. In 2016, the city's public high schools moved their start time from 7:50 to 8:45. Researchers who studied students before and after the change found that the students did not simply stay up later. Instead, they slept a median of about thirty-four minutes more each school night. Their attendance improved, fewer of them were late to class, and their grades in the subject studied rose slightly.",
+				"Later start times are not simple for every community. They can affect bus schedules, after-school sports, and parents' work hours, and some families and schools have resisted the change. Supporters argue that these challenges are worth solving, because the benefits to students' health and learning are significant.",
+				"Meanwhile, sleep scientists suggest several things teenagers can do on their own. Keeping a regular sleep schedule, even on weekends, helps steady the internal clock. Turning off screens about an hour before bed allows melatonin to rise naturally. Getting bright light in the morning, such as by going outside or opening the curtains, helps reset the clock earlier. And avoiding caffeine in the afternoon and evening makes it easier to fall asleep.",
+				"Understanding the science of sleep can also change how people think about teenagers. A student who struggles to wake up for an early class is not necessarily lazy. Their body is following a biological clock that runs later during these years. Recognizing this, and adjusting habits and schedules where possible, can help teenagers get the rest their growing minds and bodies need."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What does the hormone melatonin do?",
+					"correct": "It tells the body it is time to prepare for sleep.",
+					"wrong": [
+						"It wakes the body up in the morning.",
+						"It helps the brain store new memories.",
+						"It makes the body feel hungry at night."
+					],
+					"explanation": "The passage says that as evening comes, the brain releases melatonin, which tells the body to prepare for sleep.",
+					"evidence": [
+						"which tells the body it is time to prepare for sleep"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is a circadian rhythm?",
+					"correct": "An internal clock that runs on a cycle of about a day",
+					"wrong": [
+						"A habit of going to bed at the same time",
+						"A kind of music that helps people sleep",
+						"A test that measures how tired someone is"
+					],
+					"explanation": "The passage defines the circadian rhythm as an internal clock with a cycle of about twenty-four hours.",
+					"evidence": [
+						"an internal clock, called the circadian rhythm, that runs on a cycle of about twenty-four hours"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why do scientists think the teenage sleep delay is not just a bad habit?",
+					"correct": "It happens to teenagers in many different cultures around the world.",
+					"wrong": [
+						"Teenagers do not use phones as much as adults believe.",
+						"Only teenagers who drink caffeine have the delay.",
+						"Doctors have found a medicine that cures it quickly."
+					],
+					"explanation": "Because the delay appears in teenagers everywhere, in very different cultures, it seems to be a normal part of development.",
+					"evidence": [
+						"It appears in teenagers around the world, in very different cultures, which suggests that it is a normal part of human development"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How much sleep does the American Academy of Sleep Medicine recommend for teenagers?",
+					"correct": "Eight to ten hours every night",
+					"wrong": [
+						"Five to six hours every night",
+						"Six to seven hours every night",
+						"Eleven to twelve hours every night"
+					],
+					"explanation": "The passage says the Academy recommends eight to ten hours for people aged thirteen to eighteen.",
+					"evidence": [
+						"get eight to ten hours of sleep every night"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why can sleeping much later on weekends make Monday mornings harder?",
+					"correct": "It pushes the internal clock even later, so it is harder to wake early.",
+					"wrong": [
+						"It uses up all of the sleep a person needs for the week.",
+						"It makes the body release melatonin in the morning.",
+						"It causes people to drink more caffeine on Sunday nights."
+					],
+					"explanation": "Sleeping late on weekends shifts the internal clock later, which makes waking early on Monday more difficult.",
+					"evidence": [
+						"can shift the internal clock even later, making Monday mornings especially hard"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after Seattle's high schools moved their start time later?",
+					"correct": "Students slept about thirty-four minutes more each school night.",
+					"wrong": [
+						"The American Academy of Pediatrics made its recommendation.",
+						"California passed a law about school start times.",
+						"Students began staying up much later on school nights."
+					],
+					"explanation": "Researchers found that after the 2016 change, students slept a median of about thirty-four minutes more.",
+					"evidence": [
+						"they slept a median of about thirty-four minutes more each school night"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why might some communities resist later school start times?",
+					"correct": "The change can disrupt buses, sports, and parents' work schedules.",
+					"wrong": [
+						"They do not believe that teenagers need any sleep.",
+						"Later start times have been shown to lower grades.",
+						"Students have asked to start school even earlier."
+					],
+					"explanation": "The passage says later start times can affect bus schedules, after-school sports, and parents' work hours.",
+					"evidence": [
+						"They can affect bus schedules, after-school sports, and parents' work hours"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Teenagers' body clocks shift later, so habits and school schedules affect their sleep.",
+					"wrong": [
+						"Teenagers are tired mainly because they are lazy.",
+						"Phones are the only reason teenagers stay up late.",
+						"Every school in the country now starts at 8:30."
+					],
+					"explanation": "The passage explains the biological shift in teenage sleep, its effects, and how both school schedules and personal habits can help.",
+					"evidence": [
+						"Your body's internal clock is actually shifting",
+						"adjusting habits and schedules where possible, can help teenagers get the rest"
+					]
+				}
+			]
+		}
+	]
+}

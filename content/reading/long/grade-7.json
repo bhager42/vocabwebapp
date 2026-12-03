@@ -1,0 +1,1078 @@
+{
+	"grade": 7,
+	"stories": [
+		{
+			"id": "tech-help-tuesdays",
+			"title": "Tech Help, Tuesdays",
+			"paragraphs": [
+				"Ayaan signed up to volunteer at the library's Tuesday tech help sessions for one reason: his school required twenty hours of community service, and the sessions were only two blocks from his house. He imagined spending an hour each week resetting forgotten passwords and explaining how to attach photos to emails, which sounded easy, if a little boring. He was fairly confident that he understood technology better than almost anyone over the age of sixty.",
+				"His first student was Mrs. Odessa Sundgren, who arrived precisely on time carrying a brand-new tablet still sealed in its box. She was small and silver-haired, with reading glasses on a beaded chain, and she explained her goal at once. Her granddaughter, Elin, was spending a year studying in Norway, and Mrs. Sundgren wanted to see her face when they talked, not just hear her voice on the telephone.",
+				"Ayaan unwrapped the tablet, switched it on, and began talking quickly, the way he did when he showed his friends a new game. \"Okay, so you swipe up here, then you tap settings, then you connect to the library's network, and then—\" He stopped, because Mrs. Sundgren had raised one hand, politely but firmly, like a crossing guard.",
+				"\"Young man,\" she said, \"I can follow nearly anything, but not at that speed. Show me once slowly, then let me do it myself while you watch. My hands need to learn it, not just my eyes.\"",
+				"Ayaan felt his face grow warm. He slowed down. He showed her how to swipe, and then he made himself sit on his own hands while she tried it, even when she pressed too gently and nothing happened, and even when she accidentally opened the camera and took a startled picture of her own chin. It was surprisingly difficult not to grab the tablet and simply do it for her. By the end of the hour, though, she had connected to the network, created an account, and found the video-calling app, all with her own fingers.",
+				"The next Tuesday, she returned with a list of questions written in tidy handwriting on an index card. Why did the tablet ask for a password every time it woke up? What exactly was \"the cloud,\" and where was it located? Why did the screen rotate whenever she tilted it, and could she make it stop? Ayaan answered the first two easily, but the third one stumped him until they discovered the setting together, buried three menus deep.",
+				"\"Whoever designed this,\" Mrs. Sundgren remarked, \"never watched a real person use it.\"",
+				"Ayaan laughed. \"You sound like you know something about designing things.\"",
+				"She looked at him over her glasses. \"I wrote computer programs for an insurance company for twenty-six years,\" she said. \"I started in 1968. We wrote our programs on paper first, then typed them onto punch cards, one line of code per card. If you dropped the box, you spent the whole night putting the cards back in order. A single misplaced comma could ruin an entire night's work.\"",
+				"Ayaan stared at her. He had assumed, without ever really thinking about it, that she was confused by the tablet because she did not understand computers. Now he realized it was the opposite. She understood exactly how a computer was supposed to think. What confused her were the tiny icons, the hidden menus, and the gestures that nobody bothered to explain, all designed by people who assumed every user already knew the tricks.",
+				"After that, their Tuesdays changed. Ayaan still showed her how to use the tablet, but he also asked questions of his own. She explained how her team had once spent three weeks hunting for a single error that sent thousands of customers the wrong bills. She showed him how to write out a problem in plain words before writing any code, which she called \"thinking on paper first.\" When Ayaan mentioned the coding class he was taking at school, she asked to see his homework, found a bug in it within two minutes, and refused to tell him where it was. \"Find it yourself,\" she said. \"You'll remember it longer.\" He found it after twenty minutes, and he did remember it.",
+				"On the sixth Tuesday, Mrs. Sundgren made her first video call. Ayaan sat beside her, ready to help, but she did not need him. She opened the app, found Elin's name, and pressed the green button, and after a moment, a young woman's face appeared on the screen, framed by a snowy window and laughing in surprise. \"Mormor!\" Elin cried, which Mrs. Sundgren later explained was the Swedish word for a mother's mother, the name her family had always used.",
+				"Ayaan quietly moved to another table to give them privacy. Twenty minutes later, Mrs. Sundgren came over, her eyes bright behind her glasses. \"She showed me the snow outside her window,\" she said. \"Then she showed me her whole apartment, including a very untidy kitchen, which I will be discussing with her later.\"",
+				"Ayaan finished his twenty hours in March, but he kept coming on Tuesdays anyway. These days, he helps three or four people each week, and he has noticed that he talks much more slowly than he used to. He shows each step once, and then he sits on his hands. And sometimes, when one of them sighs at a confusing screen, he hears himself saying, \"Whoever designed this never watched a real person use it.\""
+			],
+			"questions": [
+				{
+					"kind": "inference",
+					"prompt": "At the beginning, why did Ayaan expect the volunteer work to be easy?",
+					"correct": "He assumed older people knew much less about technology than he did.",
+					"wrong": [
+						"He had already taught many tech classes at his school.",
+						"The library told him he would only need to shelve books.",
+						"His friends promised to help him with every session."
+					],
+					"explanation": "Ayaan was confident that he understood technology better than almost anyone over sixty, so he expected only simple tasks.",
+					"evidence": [
+						"He was fairly confident that he understood technology better than almost anyone over the age of sixty"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Mrs. Sundgren want to be able to do with her tablet?",
+					"correct": "See her granddaughter's face when they talked",
+					"wrong": [
+						"Read the newspaper in large print",
+						"Write computer programs again",
+						"Play games with her friends"
+					],
+					"explanation": "Her granddaughter was studying in Norway, and Mrs. Sundgren wanted to see her face, not just hear her voice.",
+					"evidence": [
+						"Mrs. Sundgren wanted to see her face when they talked"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mrs. Sundgren say, \"My hands need to learn it, not just my eyes\"?",
+					"correct": "She would remember steps better by doing them herself.",
+					"wrong": [
+						"Her eyesight was too poor to see the screen.",
+						"She wanted Ayaan to stop helping her completely.",
+						"Her hands were cold and needed to warm up."
+					],
+					"explanation": "She asked Ayaan to show her once slowly and then watch while she did it, because practicing would help her learn.",
+					"evidence": [
+						"Show me once slowly, then let me do it myself while you watch"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"Ayaan answered the first two easily, but the third one stumped him.\" What does stumped mean?",
+					"correct": "Left him unable to answer",
+					"wrong": [
+						"Made him laugh out loud",
+						"Bored him completely",
+						"Made him angry"
+					],
+					"explanation": "Ayaan could not answer the question about the rotating screen until they found the setting together.",
+					"evidence": [
+						"the third one stumped him until they discovered the setting together"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did programmers write programs when Mrs. Sundgren started in 1968?",
+					"correct": "They wrote on paper, then typed each line onto a punch card.",
+					"wrong": [
+						"They spoke the code aloud into a recording machine.",
+						"They typed every program directly onto a tablet.",
+						"They copied programs from books in the library."
+					],
+					"explanation": "She explains that they wrote programs on paper first, then typed them onto punch cards, one line per card.",
+					"evidence": [
+						"We wrote our programs on paper first, then typed them onto punch cards, one line of code per card"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Ayaan realize about why the tablet confused Mrs. Sundgren?",
+					"correct": "The design hid things, not because she didn't understand computers.",
+					"wrong": [
+						"She had never used any kind of computer before.",
+						"The tablet she bought was broken from the start.",
+						"She did not want to learn and was not trying."
+					],
+					"explanation": "She understood how computers think. What confused her were hidden menus and unexplained gestures made for people who already knew the tricks.",
+					"evidence": [
+						"She understood exactly how a computer was supposed to think",
+						"What confused her were the tiny icons, the hidden menus, and the gestures that nobody bothered to explain"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after Mrs. Sundgren found a bug in Ayaan's homework?",
+					"correct": "She refused to tell him where it was.",
+					"wrong": [
+						"She made her first video call.",
+						"She took a picture of her chin.",
+						"She opened her tablet's box."
+					],
+					"explanation": "She found the bug within two minutes and told him to find it himself so he would remember it longer.",
+					"evidence": [
+						"found a bug in it within two minutes, and refused to tell him where it was"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Ayaan learned that teaching goes both ways and that patience matters.",
+					"wrong": [
+						"Tablets are too difficult for most older people to use.",
+						"Volunteering is only useful for getting school credit.",
+						"Mrs. Sundgren wanted to move to Norway to be with Elin."
+					],
+					"explanation": "Ayaan began by assuming he knew more, but he learned to slow down and discovered how much Mrs. Sundgren could teach him.",
+					"evidence": [
+						"Ayaan still showed her how to use the tablet, but he also asked questions of his own",
+						"he talks much more slowly than he used to"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-bird-count",
+			"title": "The Bird Count",
+			"paragraphs": [
+				"Linnea had lived in the same house as Augustin for eight months, and in all that time, she had found ways to avoid spending more than ten minutes alone with him. It was not that her stepfather was unkind. He was polite, he made excellent pancakes, and he never tried to act like her father. But he was also quiet in a way that made Linnea nervous, and he spent most weekends outdoors with binoculars around his neck, staring at trees for reasons she did not understand.",
+				"So when her mother came down with a terrible cold on the Friday before the Christmas Bird Count, and Augustin asked, very carefully, whether Linnea might consider taking her mother's place, she almost refused. Then she saw her mother's face, hopeful and pale above a mountain of tissues, and she heard herself agreeing.",
+				"Augustin explained the count in the car the next morning, before the sun had come up. Every year since 1900, he said, volunteers across North America had gone out in December to count every bird they could find in a circle fifteen miles wide. Each team covered one section of the circle for a whole day. Scientists used the numbers to track which birds were becoming more common and which were disappearing. \"It's one of the oldest citizen science projects in the world,\" he said. It was the longest speech Linnea had ever heard him make.",
+				"Their section included a frozen marsh, a strip of woods along a creek, and a row of backyard feeders that the homeowners had agreed to let them watch. Augustin handed Linnea a clipboard with a long list of bird names and a pencil on a string. \"You're the recorder,\" he said. \"I call out what I see, and you make a mark. If you see something, you call it out too.\"",
+				"For the first hour, Linnea mostly made marks on the clipboard while her toes went numb inside her boots: chickadee, chickadee, two cardinals, and a whole flock of dark-eyed juncos hopping in the snow beneath a hedge, which Augustin counted in groups of five while Linnea waited with her pencil ready. Gradually, though, she began noticing things on her own. She spotted a downy woodpecker before he did, a small black-and-white bird hammering at a dead branch, and when he looked where she pointed and nodded approvingly, she felt an unexpected flash of pride.",
+				"By midmorning, she had learned that Augustin talked much more outdoors than indoors. He explained that the juncos had flown south from Canada for the winter, so to them, this frozen marsh counted as a warm vacation. He showed her how to tell a crow from a raven by its call and the shape of its tail. He confessed that he had once spent four hours in a swamp waiting for a bird that never appeared, and that it had been, somehow, one of his favorite days.",
+				"Just after noon, near the creek, Linnea saw something that made her grab his sleeve. A bird the size of a robin was perched on a low branch, with an orange breast and a dark band across its chest like a necklace. It looked like a robin wearing a costume. She flipped frantically through the field guide in Augustin's backpack. \"Varied thrush,\" she whispered. \"It says they live on the West Coast. Is that—is that rare here?\"",
+				"Augustin raised his binoculars, and Linnea heard him take a sharp breath. \"Very rare,\" he murmured. \"If that's what it is, it would be the first one ever recorded in this count.\" He fumbled for his camera, but before he could lift it, the bird dropped from the branch and vanished into a thicket. They waited for twenty minutes, barely moving, but it did not return.",
+				"Linnea was thrilled. \"We saw it, though. Both of us. We should write it down.\" To her surprise, Augustin shook his head slowly. \"We should write down that we think we saw it,\" he said. \"I saw it for maybe three seconds, from the side, in bad light. If I'm wrong, and scientists use our count, then I've put a mistake into a hundred and twenty years of careful records. A rare bird needs a photo or a very clear look.\"",
+				"Linnea opened her mouth to argue, and then she closed it again. She thought about the clipboard, about all those numbers going to scientists who would never meet them, and about how easy it would be to round up a hopeful glimpse into a fact. She realized that Augustin's quietness, which had always seemed cold to her, might actually be carefulness. He did not say things he was not sure of.",
+				"At the count dinner that evening, in a church basement full of cold, cheerful birders eating chili, each team reported its totals. When their turn came, Augustin stood up and read their numbers. Then he said, \"We also had a possible varied thrush by the creek, unconfirmed. My recorder spotted it first.\" A murmur went around the room, and an old man in a wool hat turned around and gave Linnea a thumbs-up.",
+				"Three days later, a birder with a long camera lens photographed a varied thrush at a feeder less than a mile from the creek. The sighting was confirmed and added to the count. Augustin printed the photo and stuck it on the refrigerator next to Linnea's school schedule. Underneath it, in small, neat handwriting, he wrote: \"First found by L.\"",
+				"That spring, when Augustin asked whether she wanted to join him for the migration count in May, Linnea said yes before he had even finished the question."
+			],
+			"questions": [
+				{
+					"kind": "inference",
+					"prompt": "Why had Linnea avoided spending time alone with Augustin?",
+					"correct": "His quiet way made her nervous, and she didn't understand his hobby.",
+					"wrong": [
+						"He was often unkind to her and her mother.",
+						"He tried too hard to act like her father.",
+						"He wanted her to go birding every weekend."
+					],
+					"explanation": "The story says he was polite and kind, but quiet in a way that made her nervous, and she did not understand his birdwatching.",
+					"evidence": [
+						"he was also quiet in a way that made Linnea nervous"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What is the purpose of the Christmas Bird Count?",
+					"correct": "To help scientists track which birds are increasing or disappearing",
+					"wrong": [
+						"To find birds that can be sold as pets",
+						"To win a prize for the biggest bird list",
+						"To feed birds through the cold winter"
+					],
+					"explanation": "Augustin explains that scientists use the counts to track which birds are becoming more common and which are disappearing.",
+					"evidence": [
+						"Scientists used the numbers to track which birds were becoming more common and which were disappearing"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What was Linnea's job during the count?",
+					"correct": "Recording the birds that Augustin called out",
+					"wrong": [
+						"Taking photographs of every bird they saw",
+						"Filling the feeders in people's backyards",
+						"Carrying the field guide and the binoculars"
+					],
+					"explanation": "Augustin gave her a clipboard and said she was the recorder who marked down what he called out.",
+					"evidence": [
+						"You're the recorder"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Linnea feel \"an unexpected flash of pride\" when Augustin nodded?",
+					"correct": "She had spotted a bird on her own before he did.",
+					"wrong": [
+						"She had finally warmed up her frozen toes.",
+						"She had counted all of the juncos correctly.",
+						"Augustin had praised her handwriting on the list."
+					],
+					"explanation": "She saw the downy woodpecker first, and his nod showed that she had found it herself.",
+					"evidence": [
+						"She spotted a downy woodpecker before he did"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Augustin calls the varied thrush sighting \"unconfirmed.\" What does unconfirmed mean?",
+					"correct": "Not yet proven to be true",
+					"wrong": [
+						"Seen by too many people",
+						"Not worth reporting at all",
+						"Officially added to the count"
+					],
+					"explanation": "They had only a three-second look and no photo, so they could not be sure. Later a photo confirmed it.",
+					"evidence": [
+						"We also had a possible varied thrush by the creek, unconfirmed",
+						"The sighting was confirmed and added to the count"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Linnea come to understand about Augustin's quietness?",
+					"correct": "It came from being careful not to say what he was not sure of.",
+					"wrong": [
+						"It meant that he did not like spending time with her.",
+						"It was because he was too tired from waking up early.",
+						"It was a way of keeping secrets from her mother."
+					],
+					"explanation": "When he refused to record the thrush as certain, she realized his quietness might be carefulness.",
+					"evidence": [
+						"She realized that Augustin's quietness, which had always seemed cold to her, might actually be carefulness"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after the birder photographed the varied thrush?",
+					"correct": "Augustin put the photo on the refrigerator with a note.",
+					"wrong": [
+						"Linnea saw the bird perched on a low branch.",
+						"Augustin reported a possible thrush at dinner.",
+						"Linnea's mother came down with a bad cold."
+					],
+					"explanation": "Once the sighting was confirmed, Augustin printed the photo, put it on the refrigerator, and wrote \"First found by L.\"",
+					"evidence": [
+						"Augustin printed the photo and stuck it on the refrigerator"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "A day of counting birds helped Linnea understand and trust her stepfather.",
+					"wrong": [
+						"Varied thrushes are the rarest birds in North America.",
+						"Linnea decided that birdwatching was too cold and slow.",
+						"Augustin wanted to win the bird count more than anything."
+					],
+					"explanation": "By spending the day together, Linnea learned that Augustin's quietness was carefulness, and by the end she wanted to go birding with him again.",
+					"evidence": [
+						"might actually be carefulness",
+						"Linnea said yes before he had even finished the question"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-walnut-chest",
+			"title": "The Walnut Chest",
+			"paragraphs": [
+				"In April of 1847, when the Whitcomb family's wagon rolled out of Independence, Missouri, it carried everything they owned. There were barrels of flour and bacon, sacks of beans and coffee, a plow, an ax, a rifle, two spinning wheels, a crate of books, and a cast-iron stove. And wedged in the very back, wrapped in quilts, was the walnut chest.",
+				"Cordelia's great-grandfather had carved the chest in Ohio, many years before she was born. Its lid was decorated with a border of oak leaves and acorns, and inside, it smelled of cedar and of the dried lavender her mother tucked between the folded linens. Cordelia's mother had been given the chest on her wedding day, and she had told Cordelia that one day it would be hers. When Cordelia's father had first suggested leaving it behind in Ohio, her mother had looked at him with such an expression that he never mentioned it again.",
+				"The trail to Oregon was about two thousand miles long, and most families walked nearly all of it, because the wagons were too crowded and too rough to ride in for long. Cordelia, who was twelve, walked beside the oxen with her younger brother, Ezekiel, and for the first weeks, the journey felt almost like an adventure. The prairie grass was green and waist-high, wildflowers spread in every direction, and in the evenings, the wagons gathered in a circle while someone played a fiddle.",
+				"By June, the adventure had worn thin. The grass grew shorter and browner each day, the sun was merciless, and the dust raised by dozens of wagons coated everything, including their food, their clothes, and the inside of Cordelia's mouth. The oxen, which had pulled steadily across the prairie, began to struggle. Cordelia noticed that her father walked beside them more and more often, resting a hand on their necks and watching how they breathed.",
+				"As the land began to rise toward the mountains, she noticed something else. Along the side of the trail lay objects that other families had abandoned: a rocking chair, a set of iron pots, a grandfather clock with its glass door cracked, a pile of books swelling in the sun. At first, Cordelia thought the people who had left them must have been careless. Then she watched her father kneel to examine one of the oxen's hooves, and she understood that the trail itself was forcing them to choose.",
+				"The family reached Fort Laramie in the middle of June. That night, her father gathered them beside the fire. He spoke quietly, the way he did when the news was serious. The mountains ahead were steep, he said, and the oxen were already tired. If the wagon stayed this heavy, the animals might give out before they reached Oregon, and without oxen, a family on the trail was in terrible trouble. They would need to lighten the load by several hundred pounds.",
+				"They decided together what to leave. The stove went first, which Cordelia's mother said she would not miss, since they cooked over fires anyway. Then the second spinning wheel, half of the books, and a heavy iron kettle. Each object was lifted out and set by the trail, and with each one, the wagon seemed to sigh and rise a little on its wheels. Finally, there was nothing left to remove that the family did not need to survive, except the walnut chest.",
+				"Cordelia watched her mother kneel beside it. For a long moment, her mother simply rested her hand on the carved lid, tracing the acorns with one finger. Cordelia wanted to shout that it wasn't fair, that they could leave something else, that she would carry it herself if she had to. But she had seen the oxen's hooves and heard the way they breathed, and she knew her mother had seen them too.",
+				"\"It's only wood,\" her mother finally said, though her voice was unsteady. \"What matters is that we arrive.\" She opened the lid and began removing the linens one by one, packing them into a sack. When the chest was empty, she took a small knife from her apron and carefully pried off one of the wooden acorns from the border. She pressed it into Cordelia's palm and closed Cordelia's fingers around it.",
+				"Before they left the next morning, Cordelia found a scrap of paper and a stub of pencil. In her best handwriting, she wrote a note and tucked it into the empty chest: \"This chest was carved in Ohio by Jedediah Whitcomb. Please take it if you have room. It is a good chest and it deserves a home.\" Then the wagon rolled on, lighter, and Cordelia did not let herself look back until the chest was only a dark shape beside the trail.",
+				"The family reached the Willamette Valley in October, thin and exhausted, with all four oxen alive. That first winter, they lived in a rough cabin with a dirt floor, and Cordelia kept the wooden acorn on a shelf above her bed, where she could see it every morning.",
+				"Years later, when Cordelia had children of her own, she told them about the walnut chest. She never learned whether anyone had taken it, or whether it had simply weathered away beside the trail, among the clocks and the rocking chairs. But she always ended the story the same way. She would take the acorn down from its shelf, now smooth and dark from years of handling, and set it in a child's hand. \"Some things you carry,\" she would say, \"and some things carry you.\""
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did most families walk instead of riding in their wagons?",
+					"correct": "The wagons were too crowded and too rough to ride in.",
+					"wrong": [
+						"The oxen could only pull empty wagons.",
+						"Walking was faster than riding in a wagon.",
+						"The trail rules said everyone had to walk."
+					],
+					"explanation": "The story says most families walked because the wagons were too crowded and rough to ride in for long.",
+					"evidence": [
+						"the wagons were too crowded and too rough to ride in for long"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Cordelia change her mind about the people who left things beside the trail?",
+					"correct": "She saw the oxen struggling and understood that families had no choice.",
+					"wrong": [
+						"She found out the objects were broken before they were left.",
+						"Her father told her the people had been careless.",
+						"She realized the objects had been left for the fort to sell."
+					],
+					"explanation": "After watching her father examine an ox's hoof, she understood that the trail was forcing families to lighten their wagons.",
+					"evidence": [
+						"she understood that the trail itself was forcing them to choose"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "According to Cordelia's father, what could happen if the wagon stayed too heavy?",
+					"correct": "The oxen might give out before they reached Oregon.",
+					"wrong": [
+						"The wagon would sink into the prairie grass.",
+						"The fort would not allow them to pass through.",
+						"Their food would spoil before they arrived."
+					],
+					"explanation": "Her father said the oxen were tired and might give out in the mountains if the load was not lightened.",
+					"evidence": [
+						"the animals might give out before they reached Oregon"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"The grass grew shorter and browner each day, the sun was merciless, and the dust raised by dozens of wagons coated everything.\" What does merciless mean?",
+					"correct": "Harsh and showing no relief",
+					"wrong": [
+						"Pleasant and gentle",
+						"Hidden behind clouds",
+						"Low in the sky"
+					],
+					"explanation": "The sun beat down without any break, adding to the hardship of the dry, dusty trail.",
+					"evidence": [
+						"the sun was merciless"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why didn't Cordelia shout that leaving the chest was unfair?",
+					"correct": "She knew the oxen were struggling, and her mother knew it too.",
+					"wrong": [
+						"She was afraid her father would punish her.",
+						"She had never liked the walnut chest very much.",
+						"She was too tired from walking to speak at all."
+					],
+					"explanation": "Cordelia had seen the oxen's hooves and heard their breathing, and she understood the choice was necessary.",
+					"evidence": [
+						"she had seen the oxen's hooves and heard the way they breathed, and she knew her mother had seen them too"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Cordelia's mother do right after she emptied the chest?",
+					"correct": "She pried off a wooden acorn and gave it to Cordelia.",
+					"wrong": [
+						"She left the stove beside the trail.",
+						"She wrote a note and put it in the chest.",
+						"She wrapped the chest in quilts."
+					],
+					"explanation": "When the chest was empty, she used a small knife to remove one carved acorn and pressed it into Cordelia's hand.",
+					"evidence": [
+						"she took a small knife from her apron and carefully pried off one of the wooden acorns"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does Cordelia mean when she says, \"Some things you carry, and some things carry you\"?",
+					"correct": "Memories and family love can keep you going, even without the objects.",
+					"wrong": [
+						"Heavy objects should always be left behind on a journey.",
+						"Oxen are more important than furniture on a long trail.",
+						"Children should help carry their parents' belongings."
+					],
+					"explanation": "The family left the chest behind, but the acorn and the story of it stayed with Cordelia and gave her strength for the rest of her life.",
+					"evidence": [
+						"Some things you carry,\" she would say, \"and some things carry you"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "The trail forced hard choices, but the family kept what mattered most.",
+					"wrong": [
+						"The Oregon Trail was an easy and exciting adventure.",
+						"Cordelia's family should have stayed in Ohio.",
+						"Walnut is the best wood for carving furniture."
+					],
+					"explanation": "The family had to leave a treasured chest to survive the journey, but they arrived safely and kept its memory through the acorn.",
+					"evidence": [
+						"What matters is that we arrive",
+						"with all four oxen alive"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-whistle",
+			"title": "The Whistle",
+			"paragraphs": [
+				"Remy had been a certified youth soccer referee for exactly three weeks when he encountered the man in the orange jacket. He had completed the training course over two Saturdays, passed the written examination on his second attempt, and purchased a yellow shirt, a whistle, a stopwatch, and a pair of small flags. The league paid him twenty-five dollars per game, which seemed like an enormous amount of money for running around a field and doing something he already loved.",
+				"His first few games had gone smoothly. The players were nine and ten years old, the parents mostly cheered enthusiastically for everyone, and the most serious problem had been a missing shoe. Remy had begun to believe that refereeing was fundamentally simple: know the rules, watch closely, and blow the whistle with confidence. Then came the Saturday when the Hornets played the Comets.",
+				"The man in the orange jacket was standing on the Hornets' side of the field before the game even started, and Remy noticed him immediately, because he was already shouting. He shouted at his son to hustle during warm-ups, and he complained loudly to the other coach about where the cones had been placed. When Remy jogged to the center circle for the coin toss, the man called out, \"Hope you know what you're doing, kid!\" Several parents nearby laughed uncomfortably and looked away.",
+				"Throughout the first half, Remy concentrated harder than he ever had in his life, following the play, staying out of the way, and making his decisions clearly and quickly. Every time he blew the whistle against the Hornets, the man in the orange jacket made a loud noise of disgust, and every time he did not blow it, the man announced that he had missed something obvious. By halftime, Remy's shirt was soaked with sweat, and not only because of the September heat.",
+				"During the break, he walked over to the shade where Maxine was sitting. Maxine was sixteen and had been refereeing for four years, and she was supposed to be observing his game as his mentor, which meant writing notes on a clipboard and giving him advice afterward. \"He's been yelling the entire time,\" Remy said, struggling to keep his voice steady. \"I don't know what to do.\"",
+				"Maxine handed him a water bottle. \"First question,\" she said. \"Are your calls correct?\" Remy considered it carefully. \"I think so. Yes.\" \"Then he's not your problem,\" she said. \"Your job is the game. If he steps onto the field or starts yelling at the kids, stop play and talk to his coach, because the coaches are responsible for their own spectators. That's the rule, and it exists to protect you. You don't argue with parents. Ever.\"",
+				"With five minutes remaining, the score was tied, two to two. A Hornets player dribbled toward the goal, and as a Comets defender reached for the ball, the attacker stumbled and fell. The man in the orange jacket roared, \"Penalty! That's a foul!\" But Remy had been standing only ten feet away, and he had seen clearly that the defender's foot touched only the ball. The attacker had tripped over his own feet. Remy signaled with both arms that play should continue.",
+				"The man in the orange jacket exploded. He stormed to the edge of the field and began shouting at Remy, calling him blind and useless, and when that apparently did not satisfy him, he stepped across the sideline onto the grass. Several of the nine-year-olds stopped running and stared, and one of the smallest Comets players looked as though she might burst into tears.",
+				"Remy's heart was pounding so hard that he could feel it in his ears. Everything in him wanted to shout back, or to reverse the call, or simply to run away. Instead, he blew his whistle, stopped the game, and walked, not toward the man, but toward the Hornets' coach. He forced himself to speak slowly and politely. \"Coach, I need you to ask that spectator to leave the field, please. The game can't continue until he does.\"",
+				"The coach, who looked deeply embarrassed, walked over and spoke quietly with the man. For a long moment, nothing happened. Then the man turned around, walked back across the sideline, and kept walking all the way to the parking lot. The Hornets' coach returned and murmured, \"Sorry about that, ref.\" Remy nodded, restarted the game, and somehow survived the final five minutes, which ended in a tie.",
+				"Afterward, Maxine handed him her clipboard. Under the heading \"Notes,\" she had written: \"Correct call on the late play. Excellent positioning. Handled the spectator by the book. Next time, stop play sooner.\" Remy read it twice. \"Sooner?\" \"You waited until he came onto the field,\" she explained. \"The kids were scared before that. Protecting them is part of the job too.\"",
+				"Remy almost quit that night. He lay in bed replaying the shouting, and twenty-five dollars no longer seemed like very much money. But the next morning, he discovered a message from the Comets' coach, forwarded by the league. The smallest Comets player, the one who had looked as though she might cry, had asked her parents whether girls could become referees, because she wanted to be like the referee who stayed calm. Remy read the message three times. Then he put his yellow shirt in the wash for the following Saturday."
+			],
+			"questions": [
+				{
+					"kind": "inference",
+					"prompt": "Why did Remy think at first that refereeing would be simple?",
+					"correct": "His first games had gone smoothly, with friendly parents and few problems.",
+					"wrong": [
+						"His mentor told him that it was the easiest job in soccer.",
+						"He had refereed games for many years before this season.",
+						"The players in his games never broke any of the rules."
+					],
+					"explanation": "His first few games had cheerful parents and only a lost shoe as a problem, so he began to believe the job was simple.",
+					"evidence": [
+						"His first few games had gone smoothly",
+						"Remy had begun to believe that refereeing was fundamentally simple"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "According to Maxine, who is responsible for controlling the spectators?",
+					"correct": "The coaches",
+					"wrong": [
+						"The referee",
+						"The players",
+						"The league"
+					],
+					"explanation": "Maxine says the coaches are responsible for their own spectators, and that rule protects the referee.",
+					"evidence": [
+						"the coaches are responsible for their own spectators"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What really happened on the play near the end of the game?",
+					"correct": "The defender touched only the ball, and the attacker tripped on his own feet.",
+					"wrong": [
+						"The defender kicked the attacker on purpose to stop the goal.",
+						"The attacker pushed the defender and then fell on top of her.",
+						"The ball went out of bounds before anyone touched the other player."
+					],
+					"explanation": "Remy was ten feet away and saw that the defender's foot touched only the ball. The attacker tripped over his own feet.",
+					"evidence": [
+						"the defender's foot touched only the ball. The attacker had tripped over his own feet"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"The man in the orange jacket exploded.\" What does exploded mean here?",
+					"correct": "Suddenly became very angry",
+					"wrong": [
+						"Burst into pieces",
+						"Started laughing loudly",
+						"Ran away quickly"
+					],
+					"explanation": "The man began shouting insults and stormed onto the field, showing sudden, intense anger.",
+					"evidence": [
+						"The man in the orange jacket exploded",
+						"began shouting at Remy, calling him blind and useless"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Remy walk to the Hornets' coach instead of to the shouting man?",
+					"correct": "He was following Maxine's advice not to argue with parents.",
+					"wrong": [
+						"He was afraid the coach would be angry with him later.",
+						"He wanted the coach to change the call for him.",
+						"He did not know which person was the man's son."
+					],
+					"explanation": "Maxine had told him to stop play and talk to the coach if a parent stepped onto the field, and never to argue with parents.",
+					"evidence": [
+						"If he steps onto the field or starts yelling at the kids, stop play and talk to his coach",
+						"You don't argue with parents. Ever."
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after the Hornets' coach spoke with the man?",
+					"correct": "The man walked off the field and went to the parking lot.",
+					"wrong": [
+						"Remy waved his arms to let play continue.",
+						"Maxine handed Remy a bottle of water.",
+						"Remy took the referee course over two Saturdays."
+					],
+					"explanation": "After a long moment, the man turned around and walked all the way to the parking lot.",
+					"evidence": [
+						"kept walking all the way to the parking lot"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Maxine write \"Next time, stop play sooner\"?",
+					"correct": "The children were already frightened before Remy stopped the game.",
+					"wrong": [
+						"Remy had made a wrong call on the last play.",
+						"The game had run longer than it was supposed to.",
+						"The rules say a referee must stop play every ten minutes."
+					],
+					"explanation": "Maxine said the kids were scared before the man stepped onto the field, and protecting them is part of the job.",
+					"evidence": [
+						"The kids were scared before that. Protecting them is part of the job too"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Remy stayed calm and fair under pressure, and it mattered more than he knew.",
+					"wrong": [
+						"Youth soccer referees should be paid much more money.",
+						"Parents should never be allowed to watch youth soccer games.",
+						"Remy learned that refereeing was too hard for him."
+					],
+					"explanation": "Remy made the right call, handled an angry parent correctly, and learned that his calm had inspired a young player.",
+					"evidence": [
+						"because she wanted to be like the referee who stayed calm"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-wrong-label",
+			"title": "The Wrong Label",
+			"paragraphs": [
+				"The Harlan County Historical Museum occupied the first floor of an old bank building on Main Street, and on Saturday mornings, Isadora volunteered there. She dusted display cases, handed out brochures, and sometimes led visitors through the three small rooms: one for pioneer life, one for the old railroad, and one for what the museum called \"Ancient Kansas.\" The third room was her favorite, because it held the fossils.",
+				"Most of the fossils were small: shells, fish scales, and a few chunks of rock printed with leaves. But in a glass case at the center of the room sat the museum's most popular object, a curved, cone-shaped tooth nearly three inches long. Its label, typed on yellowed paper, read: \"Tooth of TYRANNOSAURUS REX, found in Harlan County, 1931.\" Children pressed their faces against the glass to look at it, and Isadora had told dozens of visitors about the mighty dinosaur that had once roamed their county.",
+				"Then, in her seventh-grade science class, Isadora's teacher showed a video about the ancient sea that once covered the middle of North America. During the time of the dinosaurs, the narrator explained, a shallow ocean called the Western Interior Seaway stretched from the Gulf of Mexico to the Arctic, splitting the continent in two. Much of Kansas lay underwater. The chalk rocks in the western part of the state were made from the shells of tiny sea creatures that had settled on the ocean floor, and they were full of fossils of sea animals, especially giant swimming reptiles called mosasaurs.",
+				"Isadora sat up straight. Harlan County was in western Kansas, and the museum's tooth had been found in chalk. She went home and spent the evening reading everything she could find. Tyrannosaurus rex, she learned, had lived on land, near the end of the age of dinosaurs, and most of its fossils came from places like Montana and the Dakotas. The chalk in western Kansas was millions of years older than any T. rex, and it had formed at the bottom of the sea, where no land dinosaur could have walked.",
+				"She found photographs of mosasaur teeth and compared them with the picture of the museum's tooth on her phone. Mosasaur teeth were cone-shaped, slightly curved, and often had a thick bony base where they had been attached to the jaw. T. rex teeth were thicker, shaped more like bananas, with tiny jagged edges. The museum's tooth had a thick bony base. It did not have jagged edges.",
+				"Isadora felt a strange mixture of excitement and dread. She was almost certain that the most famous object in the museum had the wrong label. But the label had been there for decades, and the museum's director, Mr. Bertram Halloran, had told her more than once how proud he was of \"our T. rex.\" He had been running the museum for twenty years. She was twelve, and she had learned about mosasaurs that week.",
+				"She considered saying nothing. It was only a label, after all, and visitors loved the dinosaur story. But every Saturday, she told children something she now believed was untrue, and the thought made her uncomfortable. So she decided that if she was going to say anything, she needed to be sure, and she needed more than her own opinion.",
+				"With her science teacher's help, she wrote an email to a paleontologist at the state university, attaching three photographs of the tooth from different angles. She explained where it had been found and asked, as politely as she could, whether it could be a mosasaur tooth. She did not expect an answer. But four days later, a reply arrived. The professor wrote that while she could not be completely certain from photographs, the tooth looked very much like a mosasaur's, and that a T. rex tooth found in the Kansas chalk would be \"essentially impossible.\" She added that she would be happy to examine it in person.",
+				"On Saturday, Isadora printed the email, along with her side-by-side photographs, and asked Mr. Halloran whether she could speak with him. Her hands were shaking. She explained what she had learned, step by step, and then she handed him the professor's email. She was careful not to say that anyone had been foolish. \"I think whoever wrote the label in 1931 just didn't know about the sea,\" she said. \"Maybe nobody here did yet.\"",
+				"Mr. Halloran read the email twice without speaking. His face did something complicated, and for a terrible moment, Isadora thought he was angry. Then he took off his glasses and rubbed his eyes. \"Twenty years,\" he said quietly. \"Twenty years I've been telling people that was a T. rex.\" He was silent for a moment. Then he looked at her, and to her astonishment, he smiled. \"Well. I suppose a museum is supposed to tell the truth, even when the truth is less exciting.\"",
+				"\"But it isn't less exciting,\" Isadora said quickly. \"Mosasaurs were up to forty feet long. They swam right here, over this exact spot, when Kansas was the bottom of the ocean.\"",
+				"Mr. Halloran laughed. \"Then I suppose you'd better write the new label.\" Two months later, after the professor visited and confirmed that the tooth belonged to a mosasaur, a new label appeared in the glass case. It explained the Western Interior Seaway and the giant reptiles that swam in it. Beneath it, in smaller type, was a second line that Mr. Halloran had insisted on adding: \"Identified with help from museum volunteer Isadora Reyes, age 12.\" Isadora still tells children about the tooth every Saturday. Now she just tells them a different story, and she has found that they press their faces against the glass just as hard."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did the old label say the museum's tooth was?",
+					"correct": "A tooth of a Tyrannosaurus rex",
+					"wrong": [
+						"A tooth from a giant shark",
+						"A tooth of a mosasaur",
+						"A tooth from an ancient fish"
+					],
+					"explanation": "The yellowed label read \"Tooth of TYRANNOSAURUS REX, found in Harlan County, 1931.\"",
+					"evidence": [
+						"Tooth of TYRANNOSAURUS REX, found in Harlan County, 1931"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Isadora sit up straight during the video in science class?",
+					"correct": "She realized the museum's tooth was found in rock formed under the sea.",
+					"wrong": [
+						"She recognized the museum's building in the video.",
+						"She learned that T. rex had lived in Kansas.",
+						"She had never heard of fossils before that day."
+					],
+					"explanation": "The video said western Kansas chalk formed under the sea and held fossils of sea animals, and the museum's tooth came from that chalk.",
+					"evidence": [
+						"Harlan County was in western Kansas, and the museum's tooth had been found in chalk"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did Isadora tell a mosasaur tooth from a T. rex tooth?",
+					"correct": "Mosasaur teeth have a thick bony base and no jagged edges.",
+					"wrong": [
+						"Mosasaur teeth are much larger and are always black.",
+						"Mosasaur teeth have tiny jagged edges like a saw.",
+						"Mosasaur teeth are flat and shaped like a leaf."
+					],
+					"explanation": "She learned that mosasaur teeth often have a thick bony base, while T. rex teeth have tiny jagged edges. The museum's tooth matched the mosasaur.",
+					"evidence": [
+						"The museum's tooth had a thick bony base. It did not have jagged edges"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Isadora hesitate to tell Mr. Halloran about the label?",
+					"correct": "He had run the museum for years and was proud of the T. rex.",
+					"wrong": [
+						"She was afraid she would lose her paid job at the museum.",
+						"She did not want the tooth to be moved to another museum.",
+						"She thought visitors would stop coming if she spoke up."
+					],
+					"explanation": "Mr. Halloran had been director for twenty years and was proud of \"our T. rex,\" while Isadora was twelve and had just learned about mosasaurs.",
+					"evidence": [
+						"told her more than once how proud he was of \"our T. rex.\"",
+						"He had been running the museum for twenty years"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The story says Isadora felt \"a strange mixture of excitement and dread.\" What does dread mean?",
+					"correct": "Strong worry about something that might happen",
+					"wrong": [
+						"Great happiness about a discovery",
+						"Boredom with a long task",
+						"Pride in doing a good job"
+					],
+					"explanation": "She was excited about her discovery but worried about telling the director his favorite object was wrongly labeled.",
+					"evidence": [
+						"a strange mixture of excitement and dread"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Isadora do right after she decided she needed more than her own opinion?",
+					"correct": "She emailed a paleontologist with photos of the tooth.",
+					"wrong": [
+						"She wrote the new label for the glass case.",
+						"She watched a video about the ancient sea.",
+						"She showed the email to Mr. Halloran."
+					],
+					"explanation": "With her teacher's help, she wrote to a paleontologist at the state university and attached three photographs.",
+					"evidence": [
+						"she wrote an email to a paleontologist at the state university"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Isadora careful not to say that anyone had been foolish?",
+					"correct": "She wanted to correct the mistake without embarrassing anyone.",
+					"wrong": [
+						"She thought Mr. Halloran had written the label himself.",
+						"She was not sure the professor was right.",
+						"She did not want to admit she had been wrong too."
+					],
+					"explanation": "She explained that the label's writer in 1931 probably did not know about the sea, which let Mr. Halloran accept the correction without shame.",
+					"evidence": [
+						"She was careful not to say that anyone had been foolish"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Isadora corrected a mistake by gathering evidence and speaking up respectfully.",
+					"wrong": [
+						"Tyrannosaurus rex fossils are found all over Kansas.",
+						"Museums should never change their old labels.",
+						"Mosasaurs were the largest dinosaurs that ever lived."
+					],
+					"explanation": "Isadora checked her idea, got an expert's opinion, and told the director politely, and the museum changed the label.",
+					"evidence": [
+						"she needed to be sure, and she needed more than her own opinion",
+						"a museum is supposed to tell the truth"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-sailing-stones",
+			"title": "The Sailing Stones of Death Valley",
+			"paragraphs": [
+				"In a remote corner of Death Valley National Park, in California, lies a dry lakebed called Racetrack Playa. It is almost perfectly flat, about three miles long, and covered in cracked, tan mud that bakes hard in the desert sun. Scattered across this empty surface are hundreds of rocks, some as small as a fist and others weighing hundreds of pounds. Behind many of them stretch long, shallow trails carved into the mud, some straight, some curving, and some zigzagging, as if the rocks had wandered across the playa on their own.",
+				"For most of the twentieth century, nobody had ever seen one of these rocks move. Yet the trails proved that they did. Some trails were hundreds of feet long. Some rocks had traveled side by side, leaving parallel tracks, and others had suddenly changed direction. Visitors and scientists alike were baffled. How could a heavy rock slide across flat ground with no one pushing it?",
+				"Over the decades, people proposed many explanations. Some suggested that powerful winds pushed the rocks across slick, wet mud after rare desert rains. But calculations showed that the winds would need to blow at hurricane strength to move the larger stones, and such winds are almost unknown there. Others suggested that the rocks were frozen into thick sheets of ice that floated and carried them, like barges. Still others proposed more unusual ideas, including magnetic fields and even pranksters. None of these explanations had ever been confirmed, because no one had actually watched the rocks move.",
+				"Part of the difficulty was that the rocks move very rarely, perhaps only once every few years, and only for a few minutes at a time. The playa is also extremely isolated, and the park strictly forbids disturbing the rocks or the mud. A scientist could camp beside the playa for years and never witness a single movement.",
+				"In 2011, a team led by two cousins, a marine scientist named Richard Norris and an engineer named James Norris, decided to try a new approach. With permission from the park, they placed fifteen rocks of their own on the playa, each fitted with a small GPS tracker that would record its position if it moved. They also set up a weather station and time-lapse cameras to photograph the playa automatically. Then they waited.",
+				"The answer came in December 2013. That winter, rain and snow from the nearby mountains created a shallow pond on the playa, only a few inches deep. On cold nights, a thin layer of ice formed on the surface of the pond, about as thick as a windowpane. On the morning of December 20, Richard and James Norris happened to be at the playa when the sun began to melt the ice. They heard cracking and popping sounds across the pond as the ice broke into large, flat panels, some of them many yards across.",
+				"Then a light breeze began to blow. It was not a powerful wind, just a steady breeze of about ten miles an hour. But it was enough to push the floating panels of ice across the pond. As the ice panels drifted, they shoved against the rocks sitting in the shallow water, and the rocks began to slide through the soft mud beneath them, leaving trails behind. The cousins were watching the sailing stones sail.",
+				"The movement was slow, only a few inches per second, which is slower than a person walking. It was so slow and quiet that someone standing on the playa might not notice it at all. Yet over the following weeks, the scientists recorded more than sixty rocks moving, some of them traveling more than six hundred feet. When the pond eventually dried up, the trails it left in the mud looked exactly like the mysterious trails that had puzzled people for decades.",
+				"The discovery explained several puzzles at once. Rocks could move without hurricane winds, because a large sheet of ice catches the breeze like a sail and pushes with surprising force. Neighboring rocks could travel side by side, because the same panel of ice pushed both of them. And trails could suddenly change direction, because the ice panels changed direction whenever the wind shifted or when they bumped into one another.",
+				"The explanation also showed why the rocks move so rarely. Several conditions must occur together: enough water to form a pond, cold nights to freeze it, sunny days to break the ice, and a breeze at the right moment. In some years, that combination never happens at all.",
+				"Scientists published their results in 2014, and the sailing stones were no longer a mystery. But Racetrack Playa still attracts visitors who come to see the trails for themselves. The park asks them to leave the rocks exactly where they are. Over the years, people have taken rocks as souvenirs and even driven vehicles across the fragile surface, leaving tire tracks that can last for years. The trails are a record of rare and patient forces, and once disturbed, they cannot be put back.",
+				"The story of the sailing stones is also a lesson about how science works. For decades, people offered clever guesses, but guesses alone could not settle the question. The answer came only when researchers designed a careful way to watch, gathered evidence, and waited, sometimes for years, for nature to show them what was really happening."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What proved that the rocks on Racetrack Playa moved, even though nobody had seen it?",
+					"correct": "The long trails carved into the mud behind them",
+					"wrong": [
+						"Photographs taken by park visitors",
+						"Reports from scientists who camped there",
+						"Marks left by trucks on the playa"
+					],
+					"explanation": "No one had seen the rocks move, but the trails behind them proved that they did.",
+					"evidence": [
+						"Yet the trails proved that they did"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did scientists doubt that wind alone pushed the rocks across wet mud?",
+					"correct": "The winds would have to be as strong as a hurricane, which is very rare there.",
+					"wrong": [
+						"The rocks were far too small to be moved by wind.",
+						"Wind never blows in Death Valley National Park.",
+						"The mud on the playa never gets wet at all."
+					],
+					"explanation": "Calculations showed that hurricane-strength winds would be needed for the larger stones, and such winds almost never happen there.",
+					"evidence": [
+						"the winds would need to blow at hurricane strength to move the larger stones, and such winds are almost unknown there"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did the Norris team plan to discover how the rocks moved?",
+					"correct": "They used rocks with GPS trackers, a weather station, and time-lapse cameras.",
+					"wrong": [
+						"They pushed the rocks across the playa with their hands.",
+						"They asked park visitors to send in photos of the rocks.",
+						"They dug under the rocks to look for hidden magnets."
+					],
+					"explanation": "They placed fifteen rocks with GPS trackers and set up a weather station and time-lapse cameras.",
+					"evidence": [
+						"each fitted with a small GPS tracker",
+						"They also set up a weather station and time-lapse cameras"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after the ice broke into large panels on December 20?",
+					"correct": "A light breeze pushed the ice panels against the rocks.",
+					"wrong": [
+						"Rain and snow created a shallow pond on the playa.",
+						"The cousins placed fifteen rocks on the playa.",
+						"The scientists published their results."
+					],
+					"explanation": "After the ice cracked into panels, a light breeze began to blow and pushed the floating ice into the rocks.",
+					"evidence": [
+						"Then a light breeze began to blow"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"Visitors and scientists alike were baffled.\" What does baffled mean?",
+					"correct": "Completely confused",
+					"wrong": [
+						"Very frightened",
+						"Bored and tired",
+						"Pleased and excited"
+					],
+					"explanation": "No one could explain how heavy rocks slid across flat ground, so people were puzzled.",
+					"evidence": [
+						"Visitors and scientists alike were baffled",
+						"How could a heavy rock slide across flat ground with no one pushing it?"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why could two rocks leave parallel trails side by side?",
+					"correct": "The same panel of ice was pushing both of them.",
+					"wrong": [
+						"They were tied together by the scientists.",
+						"The wind blew each one in a different direction.",
+						"They rolled down the same small hill together."
+					],
+					"explanation": "A single large panel of ice could press against more than one rock and push them along together.",
+					"evidence": [
+						"the same panel of ice pushed both of them"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the park ask visitors to leave the rocks where they are?",
+					"correct": "The trails record rare events and cannot be replaced once disturbed.",
+					"wrong": [
+						"The rocks are dangerous and could hurt visitors.",
+						"The rocks belong to the scientists who study them.",
+						"Moving the rocks would cause the pond to dry up."
+					],
+					"explanation": "The rocks move only rarely, so the trails take years to form. Taking rocks or damaging the mud destroys a record that cannot be put back.",
+					"evidence": [
+						"The trails are a record of rare and patient forces, and once disturbed, they cannot be put back"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Careful observation finally showed that thin ice and wind move the sailing stones.",
+					"wrong": [
+						"Death Valley is the hottest and driest place on Earth.",
+						"The sailing stones are moved by magnets under the ground.",
+						"Visitors should not travel to Racetrack Playa at all."
+					],
+					"explanation": "For decades people guessed, but a team that watched with trackers and cameras discovered that wind-driven ice pushes the rocks.",
+					"evidence": [
+						"The answer came only when researchers designed a careful way to watch, gathered evidence, and waited"
+					]
+				}
+			]
+		},
+		{
+			"id": "measuring-the-earth",
+			"title": "Measuring the Earth with a Shadow",
+			"paragraphs": [
+				"More than two thousand years ago, long before airplanes, satellites, or even accurate maps, a man in Egypt calculated the size of the entire Earth. He never left his country to do it. He used a stick, a shadow, a measured distance, and some clever geometry. His name was Eratosthenes, and his answer was remarkably close to the truth.",
+				"Eratosthenes was born around 276 BCE in Cyrene, a Greek city in what is now Libya. He became one of the most respected scholars of his time. Eventually, he was put in charge of the great Library of Alexandria, in Egypt. The library was the largest collection of knowledge in the ancient world, filled with scrolls on mathematics, astronomy, medicine, poetry, and history. Eratosthenes was interested in nearly all of these subjects. He made one of the earliest maps of the known world, and he is often credited with popularizing the word \"geography.\"",
+				"Educated Greeks of his time already knew that the Earth was round. They had noticed, for example, that the Earth casts a curved shadow on the Moon during a lunar eclipse, and that ships sailing away seemed to sink below the horizon hull first. But nobody knew how big the Earth was. Eratosthenes found a way to measure it.",
+				"His idea began with a report about the city of Syene, far to the south of Alexandria, near where the city of Aswan stands today. In Syene, at noon on the longest day of the year, the summer solstice, the Sun stood directly overhead. Upright objects cast almost no shadow at all, and sunlight shone straight down to the bottom of deep wells.",
+				"Eratosthenes knew that in Alexandria, on the same day and at the same time, the Sun was not directly overhead. An upright stick, or a tall pillar, still cast a short shadow. He reasoned that the difference had to come from the curve of the Earth. Because the Sun is so far away, its rays arrive at Earth almost exactly parallel to one another. If the Earth were flat, those parallel rays would strike Syene and Alexandria at the same angle, and both places would have the same shadow. The only explanation for the different shadows was that the ground itself curved between the two cities.",
+				"So Eratosthenes measured the angle of the shadow in Alexandria. He found that the Sun's rays struck the ground about 7.2 degrees away from straight up. This was the key. A full circle has 360 degrees, and 7.2 degrees is exactly one-fiftieth of 360. That meant the distance between Alexandria and Syene had to be one-fiftieth of the distance all the way around the Earth.",
+				"How did he measure the angle? According to a later writer named Cleomedes, he used a scaphe. This was a sundial shaped like a bowl, with a pointer standing upright in the middle. When the Sun shines, the pointer casts a shadow on the inside of the bowl. Lines marked on the bowl show the angle of the shadow. It is a simple tool. But in careful hands, it can give a precise answer.",
+				"Now he needed only one more number: the distance between the two cities. Travelers and surveyors had estimated that Syene lay about 5,000 stadia south of Alexandria. A stadion was a Greek unit of length, based on the length of a stadium. Eratosthenes multiplied 5,000 by 50 and concluded that the Earth's circumference, the distance around it, was about 250,000 stadia.",
+				"How close was he? That depends on exactly how long a stadion was. Historians still debate the question, because different cities used stadia of different lengths. His answer was off by somewhere between about two percent and sixteen percent. The true distance around the Earth is about 24,900 miles. Either way, it was an astonishing achievement. Using only a shadow and careful reasoning, he had measured a planet.",
+				"His measurement was not perfect, and Eratosthenes himself would have known that. Syene is not exactly due south of Alexandria. The distance between them was only an estimate. And at Syene, the Sun was not quite exactly overhead. But his method was sound. Each of his small errors could be corrected with better measurements, and the basic idea would still work.",
+				"That is why Eratosthenes is remembered today. Many ancient thinkers made bold claims about the world, but his answer did not depend on guessing or on authority. It depended on observation, on a clear assumption that could be tested, and on mathematics that anyone could check. A student in any classroom today can repeat his experiment, and schools around the world sometimes do, comparing shadow measurements taken at noon in cities hundreds of miles apart.",
+				"Eratosthenes also left his mark on mathematics in another way. He developed a simple method for finding prime numbers, which are numbers that can be divided evenly only by one and themselves. His method, called the Sieve of Eratosthenes, is still taught to students today. Yet his measurement of the Earth remains his most famous achievement, a reminder that a curious mind, a stick, and a shadow can reveal the shape of the whole world."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Eratosthenes use to calculate the size of the Earth?",
+					"correct": "A shadow, a measured distance, and geometry",
+					"wrong": [
+						"A ship that sailed around the world",
+						"A map drawn by earlier explorers",
+						"A telescope pointed at the Moon"
+					],
+					"explanation": "The passage says he used a stick, a shadow, a measured distance, and clever geometry.",
+					"evidence": [
+						"He used a stick, a shadow, a measured distance, and some clever geometry"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What happened in Syene at noon on the summer solstice?",
+					"correct": "The Sun was directly overhead, and upright objects cast almost no shadow.",
+					"wrong": [
+						"The Sun set much earlier than it did in the city of Alexandria.",
+						"A lunar eclipse showed the curved shadow of the Earth.",
+						"The shadows were longer than on any other day of the year."
+					],
+					"explanation": "The report said the Sun stood directly overhead in Syene at that time, so upright objects cast almost no shadow.",
+					"evidence": [
+						"the Sun stood directly overhead",
+						"Upright objects cast almost no shadow at all"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the different shadows in Syene and Alexandria show that the Earth is curved?",
+					"correct": "On flat ground, parallel sunlight would make the same shadow in both cities.",
+					"wrong": [
+						"The Sun is much closer to Alexandria than it is to Syene.",
+						"Alexandria had taller buildings that blocked more of the sunlight.",
+						"Shadows always change size when you travel to the south."
+					],
+					"explanation": "The Sun's rays arrive almost parallel, so on a flat Earth both places would have had the same shadow. Different shadows meant the ground curved.",
+					"evidence": [
+						"If the Earth were flat, those parallel rays would strike Syene and Alexandria at the same angle, and both places would have the same shadow"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Eratosthenes calculated the Earth's circumference. What does circumference mean?",
+					"correct": "The distance around a circle or sphere",
+					"wrong": [
+						"The distance straight down to the center",
+						"The weight of a planet",
+						"The time it takes to circle the Sun"
+					],
+					"explanation": "The passage defines the circumference as the distance around the Earth.",
+					"evidence": [
+						"the Earth's circumference, the distance around it"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Eratosthenes do right after measuring the shadow angle in Alexandria?",
+					"correct": "He used the distance to Syene to calculate the Earth's size.",
+					"wrong": [
+						"He learned that the Sun shone into wells in Syene.",
+						"He was born in the city of Cyrene.",
+						"He became head of the Library of Alexandria."
+					],
+					"explanation": "Once he knew the angle was one-fiftieth of a circle, he needed only the distance between the cities to multiply by 50.",
+					"evidence": [
+						"Now he needed only one more number: the distance between the two cities"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why don't historians know exactly how accurate his answer was?",
+					"correct": "No one is sure how long the stadion he used was.",
+					"wrong": [
+						"His original scrolls were written in a lost language.",
+						"The Earth has grown larger since ancient times.",
+						"He never wrote down the number he calculated."
+					],
+					"explanation": "Different cities used stadia of different lengths, so his answer could be off by anywhere from about two to fifteen percent.",
+					"evidence": [
+						"That depends on exactly how long a stadion was"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the passage say his method was \"sound\" even though his measurement had errors?",
+					"correct": "Better measurements could fix the errors, and the idea would still work.",
+					"wrong": [
+						"His errors happened to cancel each other out exactly.",
+						"No one has ever found any mistakes in his work.",
+						"He used the same method as modern satellites."
+					],
+					"explanation": "The passage explains that each small error could be corrected with better measurements, and the basic idea would still work.",
+					"evidence": [
+						"Each of his small errors could be corrected with better measurements, and the basic idea would still work"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Eratosthenes used observation and reasoning to measure the Earth with surprising accuracy.",
+					"wrong": [
+						"Ancient Greeks believed that the Earth was flat and small.",
+						"The Library of Alexandria was the largest library ever built.",
+						"Eratosthenes was mostly known for discovering prime numbers."
+					],
+					"explanation": "The passage explains how Eratosthenes measured the Earth with a shadow, a distance and geometry, and why his method still matters.",
+					"evidence": [
+						"Using only a shadow and careful reasoning, he had measured a planet"
+					]
+				}
+			]
+		},
+		{
+			"id": "harriet-tubman",
+			"title": "Harriet Tubman: Conductor to Freedom",
+			"paragraphs": [
+				"Harriet Tubman was born into slavery around 1822 in Dorchester County, Maryland, on the eastern shore of the Chesapeake Bay. Her parents named her Araminta Ross, and her family called her Minty. Like millions of other enslaved people in the United States, she was considered property under the law. She could be forced to work without pay, punished, or sold away from her family at any time. Three of her sisters were sold to distant plantations, and her family never saw them again.",
+				"From the time she was a small child, Minty was hired out to work for other people. She checked muskrat traps in cold marshes, worked in the fields, and hauled timber. The work made her physically strong, and it taught her the land: the forests, the rivers, and the paths through the marshes. As a teenager, she suffered a serious head injury. For the rest of her life, it caused painful headaches and sudden spells of sleep. She also had a deep religious faith, which would help her through great danger.",
+				"Around 1844, she married a free Black man named John Tubman, and she later took her mother's first name, Harriet. In 1849, after hearing that she might soon be sold, she decided to escape. She traveled alone, mostly at night. She went nearly ninety miles north to Pennsylvania, where slavery was illegal. She later described the moment she crossed the line into freedom: \"I looked at my hands to see if I was the same person.\"",
+				"Freedom brought her joy, but also loneliness, because her family was still enslaved in Maryland. She found work in Philadelphia and saved her money, and within about a year, she did something few people would dare. She went back.",
+				"Over the next decade, Harriet Tubman returned to Maryland about thirteen times. Each journey put her own freedom and her life at risk. She guided about seventy people to freedom, including her parents, several of her brothers, and their families. She also gave instructions that helped dozens of others escape on their own. She became one of the best-known conductors on the Underground Railroad. This was a secret network of people, Black and white, who helped enslaved people escape. It was not a real railroad. Its members used railroad words as a code: safe houses were \"stations,\" helpers were \"stationmasters,\" and guides like Tubman were \"conductors.\"",
+				"Tubman planned her journeys with great care. She often traveled in winter, when the nights were longer and fewer people were outdoors. She liked to leave on Saturday nights. Newspapers would not print notices about the escape until Monday, so her group got a head start. She followed the North Star, waded through streams to throw off tracking dogs, and sometimes wore disguises. She is said to have used songs to send messages. Changing the speed of a spiritual could signal whether it was safe to come out of hiding.",
+				"Her work became even more dangerous after 1850, when Congress passed the Fugitive Slave Act. The new law required people in free states to help capture people who had escaped slavery and return them to the South. Even in the North, no one who had escaped was truly safe. So Tubman began guiding people all the way to Canada, where slavery was illegal and the American law did not apply. For several years, she lived in St. Catharines, Ontario, near Niagara Falls. Many people who had escaped slavery made their homes there.",
+				"Slaveholders in Maryland were furious about the escapes, and some posted notices offering rewards for the people who had fled. Yet Tubman was never caught. Years later, she proudly said, \"I never ran my train off the track, and I never lost a passenger.\" Many people who had escaped slavery called her \"Moses,\" after the leader in the Bible who guided his people out of slavery in Egypt.",
+				"When the Civil War began in 1861, Tubman joined the Union effort. She worked as a cook and a nurse, and then as a scout and spy. She used the skills she had learned on the Underground Railroad to gather information behind enemy lines. In June 1863, she helped guide a group of Union soldiers in boats up the Combahee River in South Carolina. The raid freed more than seven hundred enslaved people. Tubman was one of the first women in American history to help lead such a mission.",
+				"After the war, Tubman settled in Auburn, New York, where she had bought a small piece of land. She had served the Union army for years, but she struggled for decades to receive a government pension. She lived simply and gave away much of what she had. She took in family members and raised money for schools for formerly enslaved people. She supported the movement for women's right to vote. Later, she opened a home on her land for elderly and poor African Americans.",
+				"Harriet Tubman lived until 1913, when she was about ninety years old. Today, her home in Auburn and the marshes and forests of her childhood in Maryland are protected as national historical parks. She is remembered not only for her courage but for the choice she made again and again. Having won her own freedom, she could have stayed safely in the North. Instead, she kept returning to the place of greatest danger. She believed her freedom was not complete while the people she loved were still enslaved."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did Harriet Tubman decide to escape in 1849?",
+					"correct": "She heard she might soon be sold.",
+					"wrong": [
+						"She was offered a job in Philadelphia.",
+						"Her husband asked her to leave with him.",
+						"The Civil War had just begun."
+					],
+					"explanation": "The passage says she decided to escape after hearing that she might soon be sold.",
+					"evidence": [
+						"after hearing that she might soon be sold, she decided to escape"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How did Tubman's childhood work later help her guide people to freedom?",
+					"correct": "It made her strong and taught her the land, rivers, and marsh paths.",
+					"wrong": [
+						"It taught her how to read maps and write letters.",
+						"It made her friends with the slaveholders in Maryland.",
+						"It gave her enough money to buy a horse and wagon."
+					],
+					"explanation": "Working outdoors made her physically strong and taught her the forests, rivers and marsh paths she later used on her journeys.",
+					"evidence": [
+						"it taught her the land: the forests, the rivers, and the paths through the marshes"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What does the word conductor mean on the Underground Railroad?",
+					"correct": "A guide who led people escaping slavery",
+					"wrong": [
+						"A person who drove a real train",
+						"A house where people could hide",
+						"A song used to send messages"
+					],
+					"explanation": "Members used railroad words as code: safe houses were stations and guides like Tubman were conductors.",
+					"evidence": [
+						"guides like Tubman were \"conductors.\""
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Tubman prefer to leave on Saturday nights?",
+					"correct": "Notices about the escape could not appear until Monday, giving her group time.",
+					"wrong": [
+						"Most of the slaveholders were away at church all weekend.",
+						"Trains to the north only ran on Saturday nights.",
+						"The North Star was easier to see on Saturdays."
+					],
+					"explanation": "Newspapers would not print escape notices until Monday, so leaving Saturday gave her group a head start.",
+					"evidence": [
+						"newspapers would not print notices about the escape until Monday"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did Tubman begin guiding people all the way to Canada?",
+					"correct": "The Fugitive Slave Act meant no one who escaped was safe in the North.",
+					"wrong": [
+						"Canada paid people who helped enslaved people escape.",
+						"Her family had decided to move to Niagara Falls.",
+						"The northern states had closed their borders to travelers."
+					],
+					"explanation": "After the 1850 law required free states to help capture people who had escaped, she went on to Canada, where the law did not apply.",
+					"evidence": [
+						"Even in the North, no one who had escaped was truly safe",
+						"So Tubman began guiding people all the way to Canada"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these happened after the Civil War began?",
+					"correct": "Tubman helped guide a raid up the Combahee River.",
+					"wrong": [
+						"Tubman escaped to Pennsylvania alone.",
+						"Congress passed the Fugitive Slave Act.",
+						"Tubman lived in St. Catharines, Ontario."
+					],
+					"explanation": "The Combahee River raid was in June 1863, during the Civil War. The other events came before the war.",
+					"evidence": [
+						"When the Civil War began in 1861",
+						"In June 1863, she helped guide a group of Union soldiers"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Tubman mean when she said, \"I never lost a passenger\"?",
+					"correct": "Everyone she guided reached freedom without being captured.",
+					"wrong": [
+						"She never forgot the name of anyone she met.",
+						"She always counted the people on real trains.",
+						"None of the people she guided ever left the group."
+					],
+					"explanation": "Using the railroad code, the passengers were the people she guided. She meant that none of them was ever caught.",
+					"evidence": [
+						"I never ran my train off the track, and I never lost a passenger"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Tubman risked her life again and again to lead others to freedom.",
+					"wrong": [
+						"The Underground Railroad was a real train line to Canada.",
+						"Tubman's life was easy after she escaped slavery.",
+						"Tubman was mainly known as a nurse during the war."
+					],
+					"explanation": "After escaping, Tubman repeatedly returned to danger to free her family and others, and she kept serving others all her life.",
+					"evidence": [
+						"Instead, she kept returning to the place of greatest danger"
+					]
+				}
+			]
+		}
+	]
+}

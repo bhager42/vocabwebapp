@@ -1956,3 +1956,305 @@ swapped out because they appear in other grades.
 - **Length:** 899 to 1,011 words. NC's released grade 5 passage was 1,048. The nonfiction was
   758 to 788 words at first and was lengthened to 994 to 1,011 on 2026-12-03.
 - **Level:** fiction reads 4.1 to 4.5, nonfiction 4.8 to 5.1.
+
+### Grade 6
+
+Eight passages (5 fiction, 3 nonfiction), one part each with all eight questions after it.
+Written and reviewed by Claude, 2026-12-03. Not yet read by the parent. Grade 6 keeps the grade 3
+to 5 theme limits. Before writing, every planned topic was searched for in the text of all other
+stories, not only their titles. That search replaced a planned debate story ("argue the side you
+disagree with"), because grades 5 and 7 already have one, both with a Ms. Abernathy. Names reused
+from other stories were changed: Felix, Mrs. Penhallow and Maple Street (the newsletter), Kenji,
+Hana and Birch Lake (the canoe trip), Rafe (the derby) and Noor (the bakery).
+
+#### the-clockmakers-riddle: The Clockmaker's Riddle
+
+- **Holds together:** yes. The puzzle (year plus steps) fails twice for clear reasons: the date
+  plaque is gone, and the steps that count are the inside ones up to the clock. 1908 + 9 + 42 =
+  1959, which fills the two missing digits. The first answer (1917) is shown to point to the pond.
+- **Bodhi:** deaf, uses American Sign Language at home, and lip-reads only some words when people
+  face him and speak slowly, which is accurate. He solves the step clue by reasoning, not by a
+  special sense; Zinnia's lesson is to stop talking and look, and to face him.
+- **Facts checked:** geocaching as described (hidden containers, posted coordinates, a logbook,
+  trinkets to trade).
+- **Grade:** 5.8.
+
+#### the-larkspur-street-monthly: The Larkspur Street Monthly
+
+- **Holds together:** yes. The rumor comes from a real sign misread; the harm (customers asking,
+  a supplier asking about deliveries) is shown, not just stated; the correction names the mistake
+  without blaming the neighbor.
+- **Answers:** Q4 (era) is a vocabulary question tied to "twenty-two years".
+- **Grade:** 5.6.
+
+#### the-portage: The Portage
+
+- **Holds together:** yes. The map's "sign on tree" and the boot-shaped island are both set up
+  before Mira uses them; the opening that Haruki picks has a stream running out of it.
+- **Facts checked:** portage from French "porter", to carry; voyageurs used portage trails; a rod
+  is sixteen and a half feet, so 380 rods is a little over a mile (about 1.19 miles).
+- **Grade:** read at 3.9 at first; sentences were joined and description added, and it now
+  reads at 5.9.
+
+#### the-golden-tag: The Golden Tag
+
+- **Holds together:** yes. The deadline is stated in the first sentence; Teo does not check his
+  watch while fishing (said twice); the 3:06 reading comes only after the announcement. The fish
+  is released, as every derby fish is.
+- **Theme:** honesty with no one watching. The ending (a store owner sells him a scratched kayak
+  for what he has, in exchange for work) rewards honesty without paying him the prize.
+- **Grade:** read at 3.9 at first; it now reads at 5.5.
+
+#### the-window-display: The Window Display
+
+- **Holds together:** yes. The bakery's overnight ovens and steam are why the gingerbread fails,
+  and why bread does not. Uncle Karim's "nobody asked" sets up the closing gift.
+- **Facts checked:** royal icing dries hard; ka'ak is a ring-shaped sesame bread from the Levant.
+- **Grade:** read at 4.8 at first, with 809 words; it now has 928 words and reads at 6.5.
+
+#### the-bicycle: Two Wheels: How the Bicycle Took Shape (nonfiction)
+
+- **Facts checked:** Karl Drais's running machine, 1817, with no pedals; his first ride was about
+  13 to 15 km (8 to 9 miles) in about an hour, so the passage says "about eight miles in about an
+  hour"; "dandy horse"; French pedal velocipedes in the 1860s ("fast feet"), "boneshakers";
+  high-wheelers in the 1870s with front wheels up to about five feet, later called
+  penny-farthings; "taking a header"; Starley's Rover safety bicycle, 1885, chain-driven rear
+  wheel; Dunlop, a Scot living in Ireland, air-filled tire for his son's tricycle, 1888; the
+  1890s craze and cyclists' campaigns for better roads; the Wright brothers' bicycle shop in
+  Dayton; Susan B. Anthony's 1896 remark (to Nellie Bly) that bicycling had "done more to
+  emancipate women than anything else in the world"; more than a billion bicycles today (an
+  estimate); a cyclist uses less energy per mile than a walker.
+- **Changed:** a mention of doctors riding to patients was taken out, to keep illness out of
+  grade 6.
+- **Grade:** read at 7.0 at first, at the top of the range; long sentences were split, and it now
+  reads at 6.6.
+
+#### the-axolotl: The Axolotl: A Salamander That Never Grows Up (nonfiction)
+
+- **Facts checked:** a salamander that keeps its larval gills and tail fin as an adult
+  (neoteny); three pairs of feathery gills, simple lungs, some breathing through the skin;
+  regrows limbs, tail, and parts of the eyes, heart and brain without scarring; cells gather at
+  the wound and rebuild the right part (the blastema); shipped to Paris in 1864 and bred there;
+  wild native range only Xochimilco in Mexico City; Nahuatl name often given as "water monster";
+  on Mexico's 50-peso polymer note, issued in 2021; drained and polluted habitat, carp and tilapia
+  eating eggs and young, far fewer found than in the 1990s, critically endangered; chinampa
+  refuges with farmers, where filters of water plants clean the inflow and help keep out the large
+  fish, and a UNAM label for their produce.
+- **Changed:** the first draft said the filters were made of "plants and stones" and that farmers
+  sell vegetables as "axolotl-friendly"; the sources describe filters of water plants and a
+  university label, so the passage now says that.
+- **Theme:** fish eating eggs is said once, plainly.
+- **Grade:** read at 7.1 at first; it now reads at 6.6.
+
+#### why-leaves-change-color: Why Leaves Change Color (nonfiction)
+
+- **Facts checked:** chlorophyll is broken down by light and replaced all summer; shorter days
+  and cooler nights start the separation layer at the base of the stem; nitrogen is pulled back
+  first; carotenoids (yellow, orange) are there all summer; anthocyanins (red, purple) are made new
+  in fall from sugar trapped in the leaf, in trees such as red and sugar maples; the sunscreen idea
+  is presented as a leading idea still studied; tannins make oaks brown, and oak leaves often stay
+  on into winter; sunny days and cool nights above freezing give the brightest reds; most
+  evergreens keep needles with a waxy coating; momijigari, Japan's custom of viewing autumn
+  leaves, goes back more than a thousand years.
+- **Grade:** 6.4, with 876 words after a paragraph on famous fall-color places was added.
+
+#### Grade 6 long stories as a whole
+
+- **Length:** 867 to 977 words. NC released no grade 6 prose passage, only a 322-word poem, so
+  grade 6 sits between grades 5 and 7.
+- **Level:** fiction reads 5.5 to 6.5, nonfiction 6.4 to 6.6. Fiction first drafts read 3.9 to
+  5.0, low as before.
+
+### Grade 7
+
+Eight passages (5 fiction, 3 nonfiction). Written and reviewed by Claude, 2026-12-03. Not yet read
+by the parent. Grade 7 may take on loss, illness, moving and historical hardship, handled gently.
+The topic search changed three plans before writing: a lighthouse keeper's daughter (grade 5's
+Behind the Curtain is a play about one), a friend moving away (grade 7's New Kid, Old Map is about
+moving), and two friends drifting apart over a comic (grade 8's Drifting is that story). Names
+changed after the check: Lindqvist, Josiah and the Falcons.
+
+#### tech-help-tuesdays: Tech Help, Tuesdays
+
+- **Holds together:** yes. Ayaan's assumption is stated in the first paragraph and overturned by
+  the punch-card reveal. "Whoever designed this never watched a real person use it" comes back at
+  the end in Ayaan's mouth.
+- **Facts checked:** programs written on paper and keyed onto punch cards, one line per card, in
+  the late 1960s; "mormor" is the Swedish (and Norwegian) word for a mother's mother.
+- **Grade:** 7.0.
+
+#### the-bird-count: The Bird Count
+
+- **Facts checked:** the Christmas Bird Count began in 1900; each count covers a circle fifteen
+  miles across; data are used to track population changes; dark-eyed juncos winter south of their
+  Canadian breeding grounds; ravens have wedge-shaped tails and croaking calls; a varied thrush
+  belongs to the West Coast and is a rare vagrant in the east; rare birds need documentation.
+- **Theme:** a stepfamily getting to know each other; no conflict beyond awkwardness.
+- **Grade:** read at 5.9 at first; it now reads at 6.5.
+
+#### the-walnut-chest: The Walnut Chest
+
+- **Facts checked:** wagons left from Independence, Missouri, in spring; about 2,000 miles; most
+  emigrants walked; trains reached Fort Laramie around June; the trail was lined with abandoned
+  stoves, furniture and books as oxen tired; arrival in the Willamette Valley in autumn.
+- **Theme:** historical hardship, gently. No one dies; the loss is an heirloom.
+- **Grade:** 7.8.
+
+#### the-whistle: The Whistle
+
+- **Holds together:** yes. Maxine's two rules (coaches control their spectators; never argue
+  with parents) are given before Remy needs them. The no-foul call is shown from ten feet away.
+- **Facts checked:** youth referees can certify at about thirteen; leagues hold coaches
+  responsible for their spectators.
+- **Grade:** read at 4.9 at first; it now reads at 6.3.
+
+#### the-wrong-label: The Wrong Label
+
+- **Facts checked:** the Western Interior Seaway ran from the Gulf of Mexico to the Arctic; the
+  western Kansas chalk (Niobrara, about 87 to 82 million years old) formed on the sea floor from
+  tiny shells and is famous for mosasaurs; T. rex lived 68 to 66 million years ago on land, with
+  fossils mainly in Montana and the Dakotas; mosasaur teeth are conical and set on a bony base,
+  while T. rex teeth are thick and finely serrated; mosasaurs reached about forty feet.
+- **Changed:** the first draft dated the new label "2025"; the year was taken out.
+- **Grade:** 7.3.
+
+#### the-sailing-stones: The Sailing Stones of Death Valley (nonfiction)
+
+- **Facts checked:** Racetrack Playa, about three miles long, nearly flat; trails hundreds of feet
+  long; earlier ideas (strong wind on wet mud, thick ice rafts); the Norris cousins' GPS rocks,
+  weather station and time-lapse cameras from 2011; the movement seen on December 20, 2013: a
+  shallow pond, thin "windowpane" ice breaking up in the sun, a light wind of about ten miles an
+  hour, rocks moving a few inches per second; more than sixty rocks moved, some over six hundred
+  feet; published in 2014; the park asks visitors not to take rocks or drive on the playa.
+- **Changed:** "panels hundreds of feet wide" became "many yards across", which the reports
+  support.
+- **Grade:** 7.8.
+
+#### measuring-the-earth: Measuring the Earth with a Shadow (nonfiction)
+
+- **Facts checked:** Eratosthenes, born about 276 BCE in Cyrene, head of the Library of
+  Alexandria; popularized "geography"; Syene (Aswan), sun overhead at noon on the solstice;
+  7.2 degrees, one-fiftieth of a circle; 5,000 stadia, so 250,000 stadia; the stadion's length is
+  uncertain, so the error is between about 2 and 16 percent; Syene is not due south nor exactly on
+  the tropic; the scaphe is from Cleomedes' account; the Sieve of Eratosthenes.
+- **Grade:** read at 8.5 with 785 words at first; long sentences were split and the scaphe
+  paragraph added, and it now reads at 7.5 with 851 words.
+
+#### harriet-tubman: Harriet Tubman: Conductor to Freedom (nonfiction)
+
+- **Facts checked:** born Araminta Ross about 1822 in Dorchester County; three sisters sold; a
+  head injury as a teenager with lifelong spells of sleep; married John Tubman about 1844 and took
+  her mother's name; escaped in 1849, about ninety miles to Pennsylvania; "I looked at my hands to
+  see if I was the same person" (Sarah Bradford); about thirteen trips, about seventy people
+  guided and others given instructions; winter and Saturday-night departures; the 1850 Fugitive
+  Slave Act and St. Catharines, Ontario; "I never ran my train off the track, and I never lost a
+  passenger"; scout, spy and nurse in the Civil War; the Combahee River raid of June 1863 freed
+  more than 700; Auburn, a long fight for a pension, a home for the aged; died 1913; two national
+  historical parks.
+- **Changed:** the first draft said slaveholders offered rewards for the unknown guide. The large
+  bounty on Tubman is a myth, so the passage now says only that slaveholders posted rewards for
+  the people who fled.
+- **Theme:** the head injury is given without saying how it happened; the war is described by her
+  roles, not by fighting.
+- **Grade:** read at 8.7 at first; it now reads at 7.1.
+
+#### Grade 7 long stories as a whole
+
+- **Length:** 851 to 953 words. NC's released grade 7 passages were 912 to 994.
+- **Level:** fiction reads 6.3 to 7.8, nonfiction 7.1 to 7.8.
+
+### Grade 8
+
+Eight passages (5 fiction, 3 nonfiction). Written and reviewed by Claude, 2026-12-03. Not yet read
+by the parent. The topic search replaced a lifeguard story (grade 9's The Drill is one), and a
+lunch-ordering app story was dropped as too close to grade 7's Tech Help, Tuesdays. A cat named
+Biscuit became Marmalade (Biscuit is a name at grade 3).
+
+#### the-treasurer: The Treasurer
+
+- **Holds together:** yes. The numbers work: half of $410 for each of nine students is $1,845,
+  "more than eighteen hundred dollars", and $600 taken for the dance would cut each of the nine
+  scholarships by about $67, which the story gives as "about sixty-five dollars". Faye never
+  names the students.
+- **Grade:** read at 5.7 at first; it now reads at 7.4.
+
+#### the-last-mile: The Last Mile
+
+- **Holds together:** yes. The marshal's position at the creek, out of sight, is why no one else
+  helps; the cost (thirty-eighth place) is real and not undone.
+- **Facts checked:** middle school cross-country races are about two miles; ankle sprains of this
+  kind mean weeks on crutches.
+- **Grade:** read at 5.4 at first; it now reads at 7.2.
+
+#### exhibit-b: Exhibit B
+
+- **Holds together:** yes. The camera was set in spring (daylight time) and not changed when
+  clocks fell back in November, so it runs an hour fast; 5:12 on the camera is 4:12. Sunset just
+  after five in mid-November fits much of the northern United States.
+- **Facts checked:** the prosecution must prove guilt beyond a reasonable doubt; mock trial teams
+  may not invent facts outside the case packet.
+- **Grade:** read at 6.0 at first; it now reads at 7.2.
+
+#### the-interview: Four Minutes
+
+- **Facts checked:** after 1975, private businesses in the South were seized and many former
+  officials and soldiers were held in reeducation camps; families paid in gold for places on
+  boats; Pulau Bidong in Malaysia held tens of thousands of refugees; churches sponsored refugee
+  families in the United States.
+- **Theme:** hardship at sea is told gently; no deaths are described.
+- **Grade:** read at 6.9 at first; it now reads at 7.4.
+
+#### the-go-bag: The Go-Bag
+
+- **Facts checked:** an evacuation warning means be ready to leave, and an order means leave now;
+  high schools are used as shelters; a go-bag's usual contents.
+- **Theme:** homes burn (a classmate's), but no one is hurt; the fear is shown through the
+  younger brother's silence.
+- **Grade:** 7.1.
+
+#### the-transcontinental-railroad: Joining a Continent: The Transcontinental Railroad (nonfiction)
+
+- **Facts checked:** the Pacific Railway Act of 1862; Central Pacific from Sacramento, Union
+  Pacific from near Omaha; land grants and loans per mile; Chinese workers hired from 1865, most of
+  the Central Pacific workforce, paid less and without board; hand drilling, black powder and
+  nitroglycerin; about a foot a day in the hardest rock; the Summit Tunnel (1,659 feet); the
+  winter of 1866 to 1867; the strike of June 1867, about 3,000 workers, ended when food was cut
+  off; Union Pacific crews of Irish immigrants, veterans of both armies and freedmen; harm to the
+  Lakota, Cheyenne and Arapaho, broken treaties, and the near-extinction of the buffalo within
+  about twenty years; Promontory Summit on May 10, 1869, and the telegraph's "DONE"; the coast to
+  coast trip in about a week; Chinese workers missing from the famous photograph, and the 2019
+  recreation by descendants.
+- **Changed:** Q4's right answer was the story's own sentence, which the inference rule forbids;
+  it was reworded.
+- **Grade:** read at 9.6 at first; long sentences were split, and it now reads at 8.2.
+
+#### rosalind-franklin: Rosalind Franklin and Photo 51 (nonfiction)
+
+- **Facts checked:** born in London in 1920; Cambridge; wartime coal research and her doctorate;
+  X-ray crystallography learned in Paris; King's College London from 1951; the A and B forms; Photo
+  51 with Raymond Gosling in May 1952; Wilkins showed it to Watson without her knowledge in early
+  1953, and Watson's "my mouth fell open and my pulse began to race"; the Medical Research Council
+  report; the Nature papers of April 1953 in the same issue; Birkbeck, tobacco mosaic virus and
+  polio; cancer from 1956, death in 1958 at thirty-seven; the 1962 Nobel Prize, not given after
+  death; Watson's 1968 book; the ESA Mars rover named for her.
+- **Changed:** the draft gave "exposures of over sixty hours"; sources differ, so it says "many
+  hours".
+- **Theme:** her illness and death are stated once, plainly, as grade 8 allows.
+- **Grade:** 8.8.
+
+#### teenagers-and-sleep: Why Teenagers Can't Fall Asleep (nonfiction)
+
+- **Facts checked:** circadian rhythm and melatonin; the delay of melatonin onset at puberty, up
+  to about two hours, seen across cultures; eight to ten hours recommended for ages 13 to 18
+  (American Academy of Sleep Medicine); CDC surveys, about 58 percent of middle schoolers and 73
+  percent of high schoolers short of sleep; the 2014 American Academy of Pediatrics recommendation
+  of 8:30; California's 2019 law (most high schools 8:30, middle schools 8:00); the Seattle
+  change of 2016 from 7:50 to 8:45, with a median of 34 minutes more sleep, better attendance and
+  punctuality, and slightly higher grades in the class studied.
+- **Grade:** 8.9.
+
+#### Grade 8 long stories as a whole
+
+- **Length:** 854 to 975 words. NC's released grade 8 prose passages were 752 to 794.
+- **Level:** fiction reads 7.1 to 7.4, nonfiction 8.2 to 8.9. Fiction first drafts read 5.4 to
+  6.9.

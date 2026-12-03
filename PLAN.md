@@ -606,7 +606,7 @@ Ids are unique across regular and long stories alike.
 - **Questions:** 8 per long story: at least 2 `literal`, at least 2 `inference`, and at least one other kind.
 - **Two parts:** at least 2 questions on part 1, 2 on part 2 and 2 on both. A part 1 question's evidence is all in part 1 (part 2 is not on screen yet), a part 2 question's is in part 2, and a "both" question has evidence from each part.
 
-**Review.** As in Phase 12, Claude reviews every long story in `content/reading/REVIEW.md`, and the parent reviews each grade. One more check for two-part stories: a part 1 question cannot need part 2. Lessons from grades 7 to 12 apply: first drafts of fiction read low and of nonfiction read high, so the readability is checked on every draft; names, ids and topics are not reused from other stories.
+**Review.** As in Phase 12, Claude reviews every long story in `content/reading/REVIEW.md`, and the parent reviews each grade. One more check for two-part stories: a part 1 question cannot need part 2. Lessons from grades 7 to 12 apply: first drafts of fiction read low and of nonfiction read high, so the readability is checked on every draft; names, ids and topics are not reused from other stories, and topics are checked against every story's text, not only titles (several planned topics turned out to repeat existing stories).
 
 **Pilot first.** Three grade 3 long stories (two fiction, one nonfiction) with the format, the rules and their tests, before any app code. The parent reads them and judges the length, the two-part split and the number of questions. Then grade 3 is filled to 8, and the app is built.
 
@@ -617,7 +617,7 @@ Ids are unique across regular and long stories alike.
 - **Parent side:** the Reading tab shows long stories apart from regular ones (stories read, minutes, accuracy), and the Stories page lists them under their grade with a "Long" label.
 - **Time:** reading time counts toward the daily limit as before. A long story takes about 20 to 30 minutes, so one that is started may be finished even when the limit is reached during it.
 
-**Progress (2026-11-30).** The pilot was committed; at the parent's word ("commit now and continue") grade 3 was filled to 8 long stories and the app support above was built, with the defaults in the table below. A started story could already be finished past the daily limit, so that needed no change. Grades 4 and 5 (8 each) followed the same day, at the parent's request. Still to come: the parent's read-through of the grade 3 to 5 long stories and confirmation of the choices below, then grades 6 to 12.
+**Progress (2026-11-30, 2026-12-03).** The pilot was committed; at the parent's word ("commit now and continue") grade 3 was filled to 8 long stories and the app support above was built, with the defaults in the table below. A started story could already be finished past the daily limit, so that needed no change. Grades 4 and 5 (8 each) followed the same day, at the parent's request. On 2026-12-03 the grade 5 nonfiction was lengthened to NC length (994 to 1,011 words), and grades 6, 7 and 8 got 8 long stories each. For those, every planned topic was first searched for in the text of all other stories, which replaced five plans that repeated existing stories; names were checked across all stories and across the new batch. Still to come: the parent's read-through of the grade 3 to 8 long stories and confirmation of the choices below, then grades 9 to 12.
 
 **Choices to confirm after the pilot** (the app uses the defaults until then):
 

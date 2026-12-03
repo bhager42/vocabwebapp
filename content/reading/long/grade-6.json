@@ -1,0 +1,1095 @@
+{
+	"grade": 6,
+	"stories": [
+		{
+			"id": "the-clockmakers-riddle",
+			"title": "The Clockmaker's Riddle",
+			"paragraphs": [
+				"Zinnia had found forty-six geocaches, and she kept a record of every one in a spiral notebook. Geocaching is a kind of worldwide treasure hunt. People hide small waterproof containers in parks, forests, and even on city streets, and then they post each location online as a set of map coordinates. Anyone with a phone or a GPS unit can go looking. Inside each cache is a tiny logbook for finders to sign, and sometimes a few small trinkets to trade.",
+				"The forty-seventh cache on Zinnia's list had defeated her three times. It was called the Clockmaker's Riddle, and it was hidden somewhere in Calloway Park. Its online page did not give the real location. Instead, it offered a puzzle: \"Find the year the clock first rang. Add the number of steps you climb to reach it. The answer will point the way.\" Below the puzzle was a set of coordinates with the last two digits missing.",
+				"The clock itself was easy to find. It stood at the top of an old stone gatehouse at the north end of the park, with a short flight of stone steps leading up to the door. But the bronze plaque beside the door had been stolen years ago, and nothing else on the building showed a date. Zinnia had searched the library's website, counted the steps four times, and tried every year she could think of, and still the numbers did not work.",
+				"That spring, a family moved into the empty house next door, and on the first warm Saturday, Zinnia noticed a boy about her age sitting on their porch steps, sorting a pile of trading cards. She waved and called out, \"Hi! I'm Zinnia!\" The boy did not look up. She called again, louder, and felt foolish when he went on sorting. Then his mother came out the door, touched his shoulder, and said something with her hands. The boy looked up, saw Zinnia, and waved.",
+				"His name was Bodhi, and he was deaf. His family used American Sign Language at home, his mother explained, and he could understand some words by reading people's lips, but only if they faced him and did not talk too fast. \"He loves puzzles,\" his mother added. \"Any kind of puzzle. He'll work on them all day if you let him.\" Zinnia thought about the Clockmaker's Riddle and grinned.",
+				"At first, talking with Bodhi was slow. Zinnia kept forgetting to look at him when she spoke, and she kept starting sentences while he was studying the map. So they typed back and forth on her mother's phone, passing it between them. Bodhi taught her a few signs, including \"clock,\" \"find,\" \"wait,\" and \"again,\" which she ended up using a lot. By the end of the afternoon, Zinnia had explained the whole puzzle, and Bodhi typed, \"Show me the clock.\"",
+				"The next morning, they walked to the gatehouse together. Zinnia immediately started describing everything she had already tried, until she noticed that Bodhi was not looking at her at all. He was walking slowly around the building, studying every stone. So she stopped talking. It felt strange at first, standing there in silence, but after a while she began to look too, and she realized how much she had missed while she was busy talking. There were initials scratched into the door frame, a bird's nest tucked under the gutter, and a row of rusty iron hooks along one wall, where a sign might once have hung.",
+				"Bodhi stopped at the bottom of the steps and pointed. Zinnia had counted these steps four times, and there were nine. But Bodhi was pointing at something else. Half-hidden by ivy at the base of the wall, a small square stone had been set into the building, and carved into it were four numbers: 1908. Zinnia pulled the ivy aside with trembling fingers. \"That's the year,\" she breathed, and then she remembered to face Bodhi and sign \"find\" with an enormous grin.",
+				"But when they added the nine steps to 1908 and filled in the missing digits, the coordinates pointed to the middle of the duck pond. They checked their arithmetic and got the same answer. Zinnia slumped onto the steps in frustration. Bodhi sat beside her, frowning at the puzzle on the phone. Then he typed: \"You climb steps to reach the CLOCK. Not the door.\"",
+				"Zinnia stared at him. Of course: the clock was not at the door but at the top of the tower. Through the gatehouse window, she could just make out a narrow wooden staircase spiraling up inside. The park office opened the gatehouse to visitors on weekend afternoons, so that afternoon they returned, climbed the spiral staircase to the clock room, and counted every step together, each of them tapping the railing as they went. There were forty-two.",
+				"Nine steps outside and forty-two inside made fifty-one, and 1908 plus fifty-one was 1959. The last two digits finished the coordinates, which pointed to a hollow oak tree at the edge of the park, not far from the gatehouse. Tucked deep inside the hollow, behind a loose piece of bark, was a small green box. Inside it was a logbook with only eleven names. The Clockmaker's Riddle had been hidden for six years, and in all that time, only eleven people had solved it.",
+				"Zinnia signed the logbook and handed the pen to Bodhi. He wrote his name under hers, and then, after a moment, he drew a tiny clock beside both of them. On the walk home, Zinnia wanted to tell him how happy she was, but she did not know enough signs yet, so she held up her notebook, now with forty-seven caches, and pointed at him and then at herself. Bodhi laughed and signed something back. Later, his mother told Zinnia what it meant: \"Again.\""
+			],
+			"questions": [
+				{
+					"kind": "vocabulary",
+					"prompt": "What is geocaching?",
+					"correct": "A treasure hunt for hidden containers using map coordinates",
+					"wrong": [
+						"A game of signing words with your hands",
+						"A way of measuring old clocks and towers",
+						"A contest to climb the most steps in a park"
+					],
+					"explanation": "The story explains that people hide containers and post their locations online as map coordinates for others to find.",
+					"evidence": [
+						"Geocaching is a kind of worldwide treasure hunt",
+						"post each location online as a set of map coordinates"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why had Zinnia been unable to solve the puzzle on her own?",
+					"correct": "She could not find the year, because the plaque was gone.",
+					"wrong": [
+						"She did not have a phone to read the coordinates.",
+						"The park was closed every time she went.",
+						"She could not find the clock in the park."
+					],
+					"explanation": "The plaque beside the door had been stolen, and nothing else she found showed a date.",
+					"evidence": [
+						"the bronze plaque beside the door had been stolen years ago, and nothing else on the building showed a date"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why didn't Bodhi look up when Zinnia first called to him?",
+					"correct": "He could not hear her.",
+					"wrong": [
+						"He was angry with her.",
+						"He wanted to finish sorting.",
+						"He was too shy to wave."
+					],
+					"explanation": "Bodhi is deaf. He looked up only when his mother touched his shoulder, and then he waved.",
+					"evidence": [
+						"The boy did not look up",
+						"His name was Bodhi, and he was deaf"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Bodhi's mother say helps him understand people by reading their lips?",
+					"correct": "People facing him and not talking too fast",
+					"wrong": [
+						"People writing everything down on paper",
+						"People speaking as loudly as they can",
+						"People using only very short words"
+					],
+					"explanation": "His mother said he could read some words on people's lips if they faced him and did not talk too fast.",
+					"evidence": [
+						"only if they faced him and did not talk too fast"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Zinnia discover when she stopped talking at the gatehouse?",
+					"correct": "Looking quietly helped her notice details she had missed.",
+					"wrong": [
+						"Bodhi did not want to look for the cache after all.",
+						"The gatehouse was much bigger than she remembered.",
+						"Someone else had already found the cache that day."
+					],
+					"explanation": "When she stopped talking and looked, she saw initials, a nest and iron hooks, and she realized how much she had missed.",
+					"evidence": [
+						"she realized how much she had missed while she was busy talking"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after their first answer pointed to the middle of the duck pond?",
+					"correct": "Bodhi realized they had to count the steps up to the clock.",
+					"wrong": [
+						"Zinnia found the stone with 1908 carved on it.",
+						"They signed the logbook in the hollow oak tree.",
+						"Zinnia counted the outside steps for the first time."
+					],
+					"explanation": "After the pond answer, Bodhi typed that you climb steps to reach the clock, not the door.",
+					"evidence": [
+						"You climb steps to reach the CLOCK. Not the door"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why had only eleven people found the cache in six years?",
+					"correct": "The puzzle was hard, and its clues were easy to miss.",
+					"wrong": [
+						"The green box was too small to hold more names.",
+						"Most people did not know where Calloway Park was.",
+						"The owner removed names from the logbook each year."
+					],
+					"explanation": "The year was hidden under ivy, and the steps to count were inside the tower, so most people never found the answer.",
+					"evidence": [
+						"Half-hidden by ivy",
+						"only eleven people had solved it"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Zinnia and Bodhi solved the puzzle together by finding ways to understand each other.",
+					"wrong": [
+						"Geocaching is too difficult for children to do alone.",
+						"Zinnia wanted to find more caches than anyone else in town.",
+						"The clock in Calloway Park had stopped working in 1959."
+					],
+					"explanation": "The two learned to communicate, Bodhi's careful looking found the clues, and together they solved a puzzle few people had.",
+					"evidence": [
+						"they typed back and forth on her mother's phone",
+						"counted every step together"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-larkspur-street-monthly",
+			"title": "The Larkspur Street Monthly",
+			"paragraphs": [
+				"Silas Amari had published eleven issues of the Larkspur Street Monthly, and he was proud of every one. It was only a single sheet of paper, printed on both sides on his family's printer and folded in half, but thirty-two households on Larkspur Street read it. He knew, because he delivered every copy himself on the first Saturday of each month, and people stopped him on the sidewalk to talk about it.",
+				"The newsletter had a little of everything. There was a \"Pet of the Month,\" with a photo. There was a weather report, which Silas wrote by checking three different forecasts and choosing the one he liked best. There was a puzzle, and there was a column called \"Street Talk,\" where he shared news he had heard around the neighborhood: a new baby at number fourteen, a lost cat found in a garage, a lemon tree that had finally grown lemons.",
+				"For the twelfth issue, Silas wanted something big. So when he overheard Mrs. Thistlewood telling his mother that Szabo's Corner Market was closing, his heart jumped. Everybody on Larkspur Street shopped at Szabo's. Mr. Szabo had run the store for twenty-two years, and he knew which kids liked which flavor of freeze pop without even asking. \"I saw a sign go up in the window,\" Mrs. Thistlewood said. \"Something about the last day. Such a shame.\"",
+				"Silas wrote the story that night. He called it \"End of an Era: Szabo's to Close,\" and he put it right at the top of the front page. He wrote about how much the store meant to the street, and he asked readers to stop by and say goodbye. It was, he thought, the best thing he had ever written. On Saturday morning, he delivered all thirty-two copies before lunch.",
+				"By Monday, Silas knew something had gone terribly wrong. His mother came home from work holding a copy of the newsletter. \"Silas,\" she said carefully, \"did you talk to Mr. Szabo before you wrote this?\" Silas's stomach tightened. \"Mrs. Thistlewood saw the sign.\" \"The sign,\" his mother said, \"says the store will close for two weeks in March while they put in new floors. Mr. Szabo is not going anywhere. But since Saturday, half the street has been asking him where they are supposed to shop now. And one of his suppliers heard the news and called to ask whether he should stop sending deliveries.\"",
+				"Silas felt his face grow hot. He thought about pretending it was not a big deal. Newsletters made mistakes sometimes, and maybe everyone would forget about it. But then he pictured Mr. Szabo answering the same question over and over, all day long, because of something Silas had written without checking.",
+				"After school, Silas walked to the market. The bell over the door jingled, and Mr. Szabo looked up from the register. He did not smile the way he usually did. \"Ah,\" he said. \"The reporter.\" Silas's voice came out smaller than he wanted it to. \"I'm sorry. I got it wrong. I should have asked you first.\" Mr. Szabo was quiet for a moment. Then he sighed and pointed at the stool behind the counter. \"Sit. If you are going to write about my store, you should at least get it right. Ask me anything.\"",
+				"So Silas took out his notebook and asked. He learned that the floors were the original ones from 1961, and they had been patched so many times that they looked like a map. He learned that Mr. Szabo's daughter, Ilona, was going to help run the store after the work was done, and that they planned to add a shelf of fresh bread from a bakery across town. He learned that Mr. Szabo had come to this country with one suitcase and had worked in another man's store for nine years before he could buy his own. Silas wrote until his hand ached.",
+				"The next issue of the Larkspur Street Monthly came out two weeks early. Across the top of the front page, in the biggest letters Silas could fit, it said: \"CORRECTION: Szabo's Is NOT Closing.\" Underneath, Silas explained exactly what he had gotten wrong and how it had happened. He did not blame Mrs. Thistlewood. He wrote that a reporter is responsible for checking every fact, no matter who tells it to him, and that he had not done his job.",
+				"The rest of the front page was a new story, called \"Twenty-Two Years on the Corner,\" with everything Mr. Szabo had told him and a photo of the patched floor. On the back, Silas added a new rule to the box that listed the newsletter's staff, which was just himself: \"Every story in this newsletter is checked with at least two sources, including the person it is about.\"",
+				"When Silas delivered the special issue, something happened that had never happened before. People read it right there on their porches. Mrs. Thistlewood walked down to the market that same afternoon and bought a jar of honey she did not need. Mr. Szabo's supplier saw the correction too, because Mr. Szabo mailed him a copy.",
+				"A week later, Silas stopped by the market for a freeze pop. Mr. Szabo handed him a grape one without asking, and then he pointed to a copy of the correction, which was taped to the wall behind the register. \"Twenty-two years,\" he said, \"and that is the first time anyone ever wrote my story. Next time, though, ask me first.\" Silas grinned. \"That's the rule now,\" he said."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why was Szabo's Corner Market really going to close for two weeks?",
+					"correct": "To put in new floors",
+					"wrong": [
+						"Because Mr. Szabo was retiring",
+						"Because a supplier stopped sending food",
+						"So Mr. Szabo could take a vacation"
+					],
+					"explanation": "Silas's mother explains that the sign says the store will close for two weeks in March while new floors go in.",
+					"evidence": [
+						"the store will close for two weeks in March while they put in new floors"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Silas believe the story without checking it?",
+					"correct": "He wanted a big story, and a neighbor said she had seen a sign.",
+					"wrong": [
+						"Mr. Szabo had told him the news himself.",
+						"He had read about it in the town newspaper.",
+						"His mother asked him to write about the store."
+					],
+					"explanation": "Silas wanted something big for his twelfth issue, and Mrs. Thistlewood's report about the sign seemed like enough.",
+					"evidence": [
+						"For the twelfth issue, Silas wanted something big",
+						"I saw a sign go up in the window"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What trouble did the false story cause Mr. Szabo?",
+					"correct": "Customers kept asking where to shop, and a supplier asked about stopping deliveries.",
+					"wrong": [
+						"Customers stopped buying freeze pops, and the floor work was delayed.",
+						"The bakery across town refused to sell him any more bread.",
+						"His daughter, Ilona, decided not to help run the store after all."
+					],
+					"explanation": "Silas's mother says half the street has been asking Mr. Szabo where to shop, and a supplier asked whether to stop deliveries.",
+					"evidence": [
+						"half the street has been asking him where they are supposed to shop now",
+						"called to ask whether he should stop sending deliveries"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Silas called his story \"End of an Era.\" What does era mean?",
+					"correct": "A long period of time known for something",
+					"wrong": [
+						"A short newspaper story",
+						"A sign in a store window",
+						"A mistake in a piece of writing"
+					],
+					"explanation": "Silas thought twenty-two years of Mr. Szabo's store was a long, special period of time that was ending.",
+					"evidence": [
+						"End of an Era",
+						"Mr. Szabo had run the store for twenty-two years"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why didn't Mr. Szabo smile when Silas walked in?",
+					"correct": "He was upset about the false story Silas had written.",
+					"wrong": [
+						"He did not recognize Silas at all.",
+						"He was busy fixing the floors.",
+						"He had just lost a customer's order."
+					],
+					"explanation": "Mr. Szabo usually smiled, but he greeted Silas as \"the reporter,\" because Silas's story had caused him problems.",
+					"evidence": [
+						"He did not smile the way he usually did",
+						"The reporter"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Silas do right after he apologized to Mr. Szabo?",
+					"correct": "He sat on the stool and interviewed Mr. Szabo.",
+					"wrong": [
+						"He delivered the first story to thirty-two houses.",
+						"He overheard Mrs. Thistlewood talking to his mother.",
+						"He bought a grape freeze pop."
+					],
+					"explanation": "Mr. Szabo pointed at the stool and told Silas to ask him anything, so Silas took out his notebook and asked.",
+					"evidence": [
+						"So Silas took out his notebook and asked"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does Silas's new rule show that he learned?",
+					"correct": "A reporter must check facts with the people a story is about.",
+					"wrong": [
+						"A newsletter should only print good news.",
+						"Reporters should never write about stores.",
+						"It is better to print news before anyone else."
+					],
+					"explanation": "His new rule says every story is checked with at least two sources, including the person it is about, which he had not done before.",
+					"evidence": [
+						"including the person it is about"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Silas learned to check his facts and made up for his mistake honestly.",
+					"wrong": [
+						"Small stores are always closing in neighborhoods like Larkspur Street.",
+						"Silas decided to stop writing the Larkspur Street Monthly.",
+						"Mrs. Thistlewood was to blame for spreading a false story."
+					],
+					"explanation": "Silas printed a false story, apologized, printed a clear correction, and made a rule to check facts from then on.",
+					"evidence": [
+						"CORRECTION: Szabo's Is NOT Closing",
+						"a reporter is responsible for checking every fact"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-portage",
+			"title": "The Portage",
+			"paragraphs": [
+				"Every summer, Aunt Ruthie took Haruki and Mira on one canoe trip, and every summer, without anyone ever deciding it, Haruki was in charge. He was fourteen, three years older than Mira, so he sat in the stern, the back seat of the canoe, where the person who steers always sits. He held the map, he decided when they would stop for lunch, and whenever Mira offered an opinion about anything, he usually explained, patiently and at length, why she was wrong.",
+				"This year, the plan was their most ambitious trip yet: across Loon Lake, through a narrow channel, and then over a portage to Kestrel Lake, where Aunt Ruthie had promised them the best swimming rock in the entire state. A portage, Aunt Ruthie had explained, is a trail between two lakes or rivers. Travelers pull the canoe out of the water, carry it and all their equipment over land, and launch it again on the other side. The word comes from a French word that means \"to carry,\" and fur traders called voyageurs carried their canoes over trails like this one three hundred years ago.",
+				"Aunt Ruthie paddled her own small canoe alongside them. \"Today,\" she announced at the launch, adjusting her enormous straw hat, \"I am officially just a passenger. You two are the guides, and I won't say a word unless somebody is about to tip over.\"",
+				"The morning was perfect. The lake was so still that the canoe seemed to glide across a mirror, and Mira watched a loon dive beneath the surface and reappear, astonishingly, much farther away than she had expected. They crossed Loon Lake in about an hour and located the channel easily, because Haruki had circled its entrance on the map in red pen. Inside the channel, the water was shallow and crowded with lily pads, and Mira spotted a painted turtle sunning itself on a half-sunken log.",
+				"According to the map, the portage began at the far end of a little bay on the left side of the channel. Haruki steered confidently toward an opening in the trees. \"There,\" he said. \"That's it.\" Mira studied the opening, and then she looked down at the map in its waterproof bag, which was lying on the equipment pack between them. On the map, the portage trail was marked with a small yellow square, and beside it, Aunt Ruthie had written \"sign on tree\" in tiny letters. Mira searched the shoreline carefully, but there was no sign on any tree near the opening.",
+				"\"I don't think that's it,\" Mira said. Haruki sighed the long, tired sigh he always used for her ideas. \"It's exactly where it's supposed to be: the bay, the left side. Just trust me.\" Mira almost let it go. She always let it go. But she could see the map, and she could see the shore, and the two simply did not match. \"The map says there's a sign on a tree,\" she said. \"And look, that isn't a trail. It's where a little stream comes out of the woods.\"",
+				"Haruki opened his mouth to argue. Then he looked, really looked, and slowly closed it again. Water was trickling out of the opening and over a jumble of mossy rocks, and a trail made by people does not usually have a stream running down the middle of it. \"Okay,\" he admitted. \"So where is it?\"",
+				"Mira unfolded the map across her knees and traced their route with her finger. On the map, the bay with the yellow square came after an island shaped like a boot, and they had not passed any island yet. \"I think it's farther,\" she said. \"Past the island.\" Haruki turned the canoe without another word, and they paddled on. Behind them, Aunt Ruthie was humming to herself and gazing at the clouds, as if none of this had anything whatsoever to do with her.",
+				"Ten minutes later, just beyond a boot-shaped island, they discovered a second bay, and in it a wide, sandy landing. Nailed to a pine tree was a weathered wooden sign that read \"PORTAGE: 380 RODS.\" Haruki let out a long breath. \"A rod is an old measurement, about sixteen and a half feet,\" Aunt Ruthie said, breaking her silence for the first time. \"So that trail is a little more than a mile. Good find, guides.\"",
+				"Carrying the canoe turned out to be the most difficult part of the day. On short trails, Haruki usually carried it alone, balanced upside down on his shoulders, but this trail was long and tangled with roots, and halfway across he had to set it down, breathing hard. \"Want to try it together?\" Mira asked. They lifted it with one of them at each end, and they discovered that if they called out warnings like \"Root!\" and \"Rock!\" to each other, they hardly stumbled at all. By the end, they were laughing so hard at their own shouting that they could barely walk.",
+				"The swimming rock at Kestrel Lake was everything Aunt Ruthie had promised, a smooth granite shelf that sloped gently into deep, clear water. While they dried off in the sun afterward, Haruki was quiet for a long time. Then he handed Mira the map. \"You navigate on the way back,\" he said. \"I'll steer, but you have to tell me what you see.\" Mira accepted the map, and this time she did not even try to hide her grin.",
+				"On the drive home, Aunt Ruthie caught Mira's eye in the rearview mirror. \"You know,\" she said, \"I noticed that stream long before either of you did.\" Mira stared at her. \"Then why didn't you say anything?\" Aunt Ruthie smiled. \"Because nobody was about to tip over.\""
+			],
+			"questions": [
+				{
+					"kind": "vocabulary",
+					"prompt": "What is a portage?",
+					"correct": "A trail where you carry a canoe from one lake to another",
+					"wrong": [
+						"A narrow channel full of lily pads",
+						"A sign nailed to a tree beside a lake",
+						"The seat where the person who steers sits"
+					],
+					"explanation": "Aunt Ruthie explains that a portage is a trail between two lakes, where you carry the canoe and gear over land.",
+					"evidence": [
+						"A portage, Aunt Ruthie had explained, is a trail between two lakes or rivers"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did the map say would be at the start of the portage trail?",
+					"correct": "A sign on a tree",
+					"wrong": [
+						"A sandy beach",
+						"A swimming rock",
+						"A red circle"
+					],
+					"explanation": "Next to the yellow square on the map, Aunt Ruthie had written \"sign on tree.\"",
+					"evidence": [
+						"Aunt Ruthie had written \"sign on tree\""
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mira almost say nothing when she thought Haruki was wrong?",
+					"correct": "She was used to Haruki being in charge and telling her she was wrong.",
+					"wrong": [
+						"She was afraid that Aunt Ruthie would be angry.",
+						"She had not looked at the map at all that day.",
+						"She wanted to get to the swimming rock quickly."
+					],
+					"explanation": "Haruki was always in charge and usually explained why Mira was wrong, so she always let things go.",
+					"evidence": [
+						"he usually explained, patiently and at length, why she was wrong",
+						"She always let it go"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did Mira know the gap in the trees was not the portage?",
+					"correct": "It had no sign, and a stream was running out of it.",
+					"wrong": [
+						"It was on the right side of the channel.",
+						"Haruki had circled a different spot in red pen.",
+						"A turtle was sitting on a log in front of it."
+					],
+					"explanation": "Mira saw no sign on any tree, and she noticed a little stream coming out of the gap.",
+					"evidence": [
+						"there was no sign on any tree near the opening",
+						"It's where a little stream comes out"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Aunt Ruthie hum and look at the clouds while the kids figured out where to go?",
+					"correct": "She wanted them to solve the problem on their own.",
+					"wrong": [
+						"She did not know how to read the map.",
+						"She was tired and was not paying attention.",
+						"She was looking for signs of a storm."
+					],
+					"explanation": "Aunt Ruthie said she would stay quiet unless someone was about to tip over, and later she admitted she had seen the stream first.",
+					"evidence": [
+						"I won't say a word unless somebody is about to tip over",
+						"I noticed that stream long before either of you did"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after they found the sign that said \"PORTAGE: 380 RODS\"?",
+					"correct": "Aunt Ruthie explained how long the trail was.",
+					"wrong": [
+						"Mira spotted a turtle on a log.",
+						"Haruki steered toward the gap in the trees.",
+						"Haruki handed Mira the map."
+					],
+					"explanation": "When they found the sign, Aunt Ruthie broke her silence to say that 380 rods is a little more than a mile.",
+					"evidence": [
+						"Aunt Ruthie said, breaking her silence for the first time"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Haruki hand Mira the map at the swimming rock?",
+					"correct": "He had learned that her careful observations could be trusted.",
+					"wrong": [
+						"He was too tired to read it on the way back.",
+						"Aunt Ruthie told him that he had to.",
+						"He wanted to blame Mira if they got lost again."
+					],
+					"explanation": "Mira had noticed what Haruki missed. He asked her to navigate and to tell him what she saw.",
+					"evidence": [
+						"You navigate on the way back",
+						"you have to tell me what you see"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "When Mira spoke up, she showed she could lead, and Haruki learned to listen.",
+					"wrong": [
+						"Canoe trips are too dangerous for children to take alone.",
+						"Haruki was a better paddler than Mira and Aunt Ruthie.",
+						"A portage is the hardest part of any canoe trip."
+					],
+					"explanation": "Mira trusted what she saw and spoke up, which kept them on course, and Haruki began to share the job of guiding.",
+					"evidence": [
+						"I don't think that's it",
+						"You navigate on the way back"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-golden-tag",
+			"title": "The Golden Tag",
+			"paragraphs": [
+				"The Heron Lake Kids' Fishing Derby began at seven o'clock in the morning and ended at precisely three o'clock in the afternoon. Every fish a participant caught had to be carried to the judges' tent on the dock, where volunteers measured it, recorded its length, and released it back into the lake unharmed. Prizes went to the longest fish in each age group, but the prize everyone talked about was the golden tag.",
+				"Each year, a week before the derby, the park rangers caught one largemouth bass, clipped a small gold tag to its fin, and released it into the lake. Whoever caught the tagged fish during the derby would win five hundred dollars. In the eleven-year history of the derby, nobody had ever caught it.",
+				"Teo Ocampo had entered the derby every year since he was six, always accompanied by his grandfather, whom he called Lolo. Lolo had grown up fishing off a wooden pier in the Philippines, and he could tell from the slightest twitch of a line whether it was a fish or a clump of weeds. He did not care much about prizes. \"Fishing is mostly waiting,\" he liked to say. \"The fish is a bonus.\"",
+				"This year, though, Teo cared about prizes. He had been saving for a secondhand kayak that cost four hundred and eighty dollars, and after months of mowing lawns and walking a neighbor's dog, he had collected only sixty-two. He did the depressing arithmetic every night in bed. Even first place in his age group would only win a new fishing rod, so the golden tag was the only prize that could change everything.",
+				"The morning passed slowly. Teo caught three sunfish and a small yellow perch, and he carried each one to the judges' tent in a bucket of lake water, knowing that none of them would win anything. By lunchtime, the sun was blazing and the fish had stopped biting entirely. Lolo dozed off in his folding chair with his hat over his face, so Teo wandered to a shady spot farther down the shore, where an enormous fallen tree lay half submerged in the water.",
+				"He didn't look at his watch. Later, he would wish that he had. He was watching his bobber drift lazily beside the fallen tree when it suddenly vanished, yanked straight down. His rod bent nearly in half. Whatever was on the line was heavy and powerful, and it swam straight toward the tree, where it could wrap the line around a submerged branch and escape. Teo pulled back, reeled, let it run, and reeled again, exactly the way Lolo had taught him, until his arms were trembling. The struggle lasted longer than with any fish he had ever caught.",
+				"When he finally lifted it out of the water, he nearly dropped the net. It was the biggest bass he had ever seen, and clipped to its back fin was a small gold tag.",
+				"Teo yelled so loudly that Lolo woke with a start and came hurrying down the shore with his hat in his hand. Together they eased the fish into the big bucket, and Teo started toward the dock, water sloshing over the sides. Then he heard an announcement echoing across the lake from the loudspeaker on the dock: \"Lines out of the water, everyone! The derby ended at three o'clock. Please bring in your last fish!\"",
+				"Teo stopped. He looked at his watch for the first time all afternoon. It said 3:06.",
+				"For a long moment, he stood motionless with the bucket in his hands. Nobody had seen him catch the fish, and nobody knew exactly when he had hooked it. He could walk up to the tent and claim he had caught it at 2:58, and the judges would believe him, because why wouldn't they? Five hundred dollars. The kayak. He could practically feel the paddle in his hands.",
+				"Lolo said nothing. He simply stood beside Teo and waited, in the same patient way he waited for a fish. \"I caught it after three,\" Teo finally said, and his voice cracked. \"Didn't I?\" \"I don't know,\" Lolo replied. \"I was asleep. You're the only one who knows.\"",
+				"That was the worst part: Teo was the only one who knew. He imagined holding the kayak's paddle, and he realized that every time he held it, he would remember 3:06. Then he walked to the judges' tent, set the bucket down carefully, and told the head ranger exactly what had happened.",
+				"The ranger listened, examined the fish, and then studied Teo's face for a long time. \"The rules are the rules,\" she said gently. \"I'm sorry, but I can't give you the prize.\" She photographed Teo holding the bass, with the gold tag glinting in the sunlight, and then the two of them released it together off the end of the dock. Teo watched it sink out of sight, taking his five hundred dollars along with it.",
+				"But the story did not end there. The following week, the photo appeared on the park's website under the headline \"The Honest Angler.\" A woman who owned a sporting goods store two towns away saw it and called the park, and the park called Teo. She had a used kayak in her storeroom, she explained, with a long scratch down one side. She would sell it to him for the sixty-two dollars he had saved, if he would help her stock shelves on two Saturdays. \"See?\" said Lolo, on the drive to pick it up. \"Mostly waiting. Then a bonus.\""
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did someone have to do to win the five hundred dollars?",
+					"correct": "Catch the bass with the gold tag during the derby",
+					"wrong": [
+						"Catch the longest fish in their age group",
+						"Catch more fish than anyone else that day",
+						"Catch a fish from the end of the dock"
+					],
+					"explanation": "The rangers tagged one bass, and whoever caught it during the derby would win five hundred dollars.",
+					"evidence": [
+						"Whoever caught the tagged fish during the derby would win five hundred dollars"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did the golden tag matter so much to Teo this year?",
+					"correct": "Its prize could pay for the kayak he was saving for.",
+					"wrong": [
+						"He wanted to win a new fishing rod.",
+						"Lolo had told him to win it.",
+						"He wanted his photo on the website."
+					],
+					"explanation": "Teo was saving for a $480 kayak and had only $62, so only the golden tag prize could pay for it.",
+					"evidence": [
+						"He had been saving for a secondhand kayak",
+						"the golden tag was the only prize that could change everything"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"He was watching his bobber drift beside the fallen tree when it suddenly vanished, yanked straight down.\" What does yanked mean?",
+					"correct": "Pulled suddenly and hard",
+					"wrong": [
+						"Floated gently",
+						"Tied tightly",
+						"Lifted slowly"
+					],
+					"explanation": "A strong fish grabbed the bait and pulled the bobber under all at once, bending the rod nearly in half.",
+					"evidence": [
+						"yanked straight down",
+						"His rod bent nearly in half"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Teo later wish he had looked at his watch?",
+					"correct": "He would have known whether he hooked the fish in time.",
+					"wrong": [
+						"He would have known when to wake up Lolo.",
+						"He wanted to know how long the fish took to catch.",
+						"He needed to be home for dinner by three."
+					],
+					"explanation": "The fish only counted if it was caught before three o'clock, and Teo did not know exactly when he had hooked it.",
+					"evidence": [
+						"He didn't look at his watch. Later, he would wish that he had",
+						"It said 3:06"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Lolo say, \"You're the only one who knows\"?",
+					"correct": "He wanted Teo to make the honest choice for himself.",
+					"wrong": [
+						"He was angry that Teo had woken him up.",
+						"He did not care what happened to the fish.",
+						"He wanted Teo to lie to the judges."
+					],
+					"explanation": "Lolo did not tell Teo what to do. He left the decision to Teo, who was the only one who knew the truth.",
+					"evidence": [
+						"Lolo said nothing",
+						"You're the only one who knows"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after Teo told the head ranger the truth?",
+					"correct": "She photographed him with the fish, and they released it.",
+					"wrong": [
+						"He heard the derby end over the loudspeaker.",
+						"A store owner called the park about him.",
+						"Lolo fell asleep in his folding chair."
+					],
+					"explanation": "The ranger said she could not give him the prize, took his photo with the bass, and they released it off the dock.",
+					"evidence": [
+						"She photographed Teo holding the bass"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Teo think about remembering 3:06 every time he held the paddle?",
+					"correct": "He knew a kayak won by lying would always make him feel guilty.",
+					"wrong": [
+						"He wanted to remember the best day of fishing he ever had.",
+						"He was worried that the kayak would be too heavy for him.",
+						"He thought the judges would take the kayak back later."
+					],
+					"explanation": "If he lied, the kayak would always remind him that he had won it dishonestly.",
+					"evidence": [
+						"every time he held it, he would remember 3:06"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Teo chose to be honest even though no one would have known.",
+					"wrong": [
+						"Tagged fish are almost impossible to catch.",
+						"Lolo was the best fisherman at Heron Lake.",
+						"Derby rules should allow fish caught late."
+					],
+					"explanation": "Teo could have lied about the time and won the money, but he told the truth even though only he knew.",
+					"evidence": [
+						"Teo was the only one who knew",
+						"told the head ranger exactly what had happened"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-window-display",
+			"title": "The Window Display",
+			"paragraphs": [
+				"Every December, the shops along Front Street competed in the Winter Window Walk. For one week, each store decorated its front window, and in the evenings, families strolled up and down the street, voting for their favorite by dropping a wooden token into a box outside the library. The winner received a blue ribbon to hang in its window and a photograph in the local newspaper. In nineteen years, Uncle Karim's bakery had never once entered.",
+				"\"Windows are for displaying bread,\" Uncle Karim declared when Yasmin asked him about it. He was shaping loaves at the long wooden table, and he was dusted with flour all the way up to his elbows. \"People can see my bread perfectly well. That is enough.\"",
+				"Yasmin was spending her winter vacation helping at the bakery, mostly folding pastry boxes and wiping tables, but she had an idea she could not stop thinking about. At the far end of Front Street stood an old brick clock tower, and Yasmin wanted to build a model of it out of gingerbread, as tall as she was, with a little clock face in the middle. After two days of persistent asking, Uncle Karim finally waved a floury hand in surrender. \"Fine. Use the corner table. But remember, the bread comes first.\"",
+				"For four days, Yasmin worked on the tower during every spare minute. She baked flat sheets of gingerbread and cut them into walls using cardboard patterns she had measured and traced. She glued the walls together with royal icing, a thick white frosting that dries as hard as cement, and then she piped tiny windows, a balcony, and neat rows of bricks. Customers paused to watch her progress, and a little boy asked politely whether he could eat the roof. Even Uncle Karim, who insisted he was not interested, wandered over every hour or so to inspect it.",
+				"On the night before the judging, Yasmin positioned the finished tower in the front window, stepped outside to admire it under the streetlights, and went home exhausted and happy.",
+				"When she arrived the next morning, the tower was leaning like a sleepy person. The bakery's ovens ran all night, and the air inside the shop was warm and heavy with steam from the rising dough. The moisture had soaked into the gingerbread walls and softened the icing that held them together. As Yasmin watched in dismay, the entire top of the tower slid sideways and crumbled onto the window ledge.",
+				"Yasmin did not cry, exactly, but her eyes stung. The judging would begin at five o'clock that evening. There was no time to bake another tower, and even if there were, it would only collapse again in the same steamy air. She sank down onto a sack of flour and stared miserably at the broken pieces.",
+				"Uncle Karim considered the wreckage for a long moment. Then he wiped his hands on his apron. \"Gingerbread is the wrong material for this window,\" he said. \"It does not like my bakery. But bread does.\" Yasmin looked up. \"What do you mean?\" \"Come,\" he said. \"I will show you.\"",
+				"For the rest of the day, Yasmin and Uncle Karim worked side by side. He demonstrated how to roll dough into long ropes and braid them into elaborate shapes. Together they created a round sun out of a braided loaf and a crescent moon out of a curved one. They baked thin, crisp breadsticks and stacked them like logs to construct a new clock tower, fastened together with strips of dough that baked hard in the oven. For the clock face, Uncle Karim shaped a large ring of sesame bread called ka'ak, and Yasmin pressed raisins into it to mark the hours.",
+				"As they worked, Uncle Karim described the bakery where he had learned his craft as a boy, in a city across the ocean, where his teacher had made bread shaped like birds and flowers for weddings and celebrations. Yasmin had worked beside her uncle for an entire week without knowing any of this. \"Why don't you make shapes like that here?\" she asked. He shrugged. \"Nobody asked.\"",
+				"Yasmin thought about that while she pressed the last raisin into place. Customers came into the bakery every day, bought their bread, and left again, with no idea that the quiet man behind the counter could braid a loaf into a bird. Maybe, she thought, a window could do more than show bread. Maybe it could also tell people something about the person who had made it.",
+				"At half past four, they arranged the new display in the window. It was not as tall as the gingerbread tower had been, and it was not nearly as neat, but it smelled wonderful, and the bread glowed golden under the lights. Beside it, Yasmin placed a small card she had lettered by hand: \"Everything in this window is real bread. Ask us how we made it.\"",
+				"The bakery did not win the blue ribbon, which went to the toy store and its model train winding through a snowy village. But all week long, people stopped at the bakery window, and many of them came inside to ask about the braided sun and the sesame clock. Uncle Karim, who usually said as little as possible, explained his bread to every one of them.",
+				"On the last day of vacation, he handed Yasmin a gift wrapped in a paper bakery bag. Inside was a small loaf braided into the shape of a bird. \"For next year,\" he said. \"Next year, we start planning in November.\""
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did the gingerbread tower fall apart?",
+					"correct": "Steam from the bakery softened the gingerbread and the icing.",
+					"wrong": [
+						"A customer bumped into the window while shopping.",
+						"The little boy ate part of the roof.",
+						"Yasmin did not let the icing dry overnight."
+					],
+					"explanation": "The ovens ran all night, and the warm, steamy air soaked into the walls and softened the icing.",
+					"evidence": [
+						"The moisture had soaked into the gingerbread walls and softened the icing that held them together"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is royal icing?",
+					"correct": "A thick frosting that dries very hard",
+					"wrong": [
+						"A thin glaze that stays soft",
+						"A kind of bread for weddings",
+						"A sweet filling for pastries"
+					],
+					"explanation": "The story says royal icing is a thick white frosting that dries as hard as cement.",
+					"evidence": [
+						"royal icing, a thick white frosting that dries as hard as cement"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Uncle Karim said he was not interested in the tower. What do his actions show?",
+					"correct": "He was curious about it and checked on it often.",
+					"wrong": [
+						"He was worried it would scare away customers.",
+						"He wanted Yasmin to stop working on it.",
+						"He was annoyed that it used his corner table."
+					],
+					"explanation": "Even though he said he was not interested, he came over every hour or so to look at it.",
+					"evidence": [
+						"Even Uncle Karim, who insisted he was not interested, wandered over every hour or so to inspect it"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Uncle Karim say gingerbread was \"the wrong material for this window\"?",
+					"correct": "The steamy bakery ruins gingerbread, but bread can stand it.",
+					"wrong": [
+						"Gingerbread is too expensive for a small bakery.",
+						"The contest did not allow gingerbread.",
+						"Gingerbread is only for houses, not towers."
+					],
+					"explanation": "The steam from his ovens softened the gingerbread, but bread is made in that heat and steam, so it would hold up.",
+					"evidence": [
+						"It does not like my bakery. But bread does"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Yasmin and her uncle use for the clock face?",
+					"correct": "A ring of sesame bread with raisins for the hours",
+					"wrong": [
+						"A paper plate with numbers drawn on it",
+						"A real clock from the clock tower",
+						"A gingerbread circle with white icing"
+					],
+					"explanation": "Uncle Karim shaped a ring of sesame bread called ka'ak, and Yasmin pressed in raisins to mark the hours.",
+					"evidence": [
+						"Uncle Karim shaped a large ring of sesame bread called ka'ak"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Uncle Karim do after he looked at the broken tower?",
+					"correct": "He offered to show Yasmin how to build with bread.",
+					"wrong": [
+						"He told Yasmin to throw the pieces away.",
+						"He entered the toy store's display instead.",
+						"He gave Yasmin a loaf shaped like a bird."
+					],
+					"explanation": "After looking at the wreck, he said bread would work in his bakery and told Yasmin he would show her.",
+					"evidence": [
+						"I will show you"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does Uncle Karim's answer, \"Nobody asked,\" suggest?",
+					"correct": "He had special skills he never shared because no one showed interest.",
+					"wrong": [
+						"He did not know how to make shaped bread anymore.",
+						"He thought shaped bread was a waste of flour.",
+						"He was angry that Yasmin asked so many questions."
+					],
+					"explanation": "He had learned to make bread shaped like birds and flowers but never did it here, because no one had asked about it.",
+					"evidence": [
+						"his teacher had made bread shaped like birds and flowers for weddings",
+						"Nobody asked"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "When Yasmin's plan failed, working with her uncle led to something better.",
+					"wrong": [
+						"Gingerbread is the best material for a holiday display.",
+						"The toy store always wins the Winter Window Walk.",
+						"Uncle Karim did not want his bakery in the contest."
+					],
+					"explanation": "The gingerbread tower collapsed, but building a bread display together brought Yasmin and her uncle closer and drew people into the bakery.",
+					"evidence": [
+						"Yasmin and Uncle Karim worked side by side",
+						"explained his bread to every one of them"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-bicycle",
+			"title": "Two Wheels: How the Bicycle Took Shape",
+			"paragraphs": [
+				"Today, a bicycle seems like a simple machine: two wheels of the same size, a seat, handlebars, pedals, and a chain. But it took inventors about seventy years of experiments, mistakes, and some very strange designs to arrive at that shape. And when they finally did, the bicycle changed the way people lived.",
+				"The story begins in Germany in 1817. An inventor named Karl Drais built a wooden machine with two wheels, one behind the other, and a seat between them. The front wheel could be steered, but the machine had no pedals at all. The rider sat on the seat and pushed against the ground with both feet, taking long, gliding strides. Drais called it a \"running machine.\" On one of his first rides, he traveled about eight miles in about an hour, far faster than walking.",
+				"For a few years, Drais's machine was a fad. In England, people called it the \"dandy horse,\" and fashionable young men raced them in parks. But the machines were heavy, and the roads of the time were rough and muddy. Riders wore out their boots, and some cities banned the machines from sidewalks because riders kept bumping into people. Before long, most people gave them up.",
+				"In the 1860s, inventors in France tried a new idea. They attached pedals directly to the front wheel. Now a rider could keep both feet off the ground and push the pedals around, as if turning a crank. These machines were called velocipedes, which means \"fast feet.\" They had wooden wheels with iron rims, and on stone streets, they shook so hard that people in England nicknamed them \"boneshakers.\"",
+				"The pedals-on-the-wheel design had a problem. Each time a rider pushed the pedals around once, the front wheel turned around once too. A small wheel meant a lot of pedaling to go a short distance. To go faster, inventors simply made the front wheel bigger, and then bigger again. By the 1870s, many bicycles had a giant front wheel, sometimes five feet tall, and a tiny wheel behind. In England, this design was later nicknamed the \"penny-farthing,\" after a large coin and a small one.",
+				"The high-wheeler was fast and, on a smooth road, thrilling to ride. But it was also dangerous. The rider sat high above the front wheel, and if the wheel struck a rock or a hole, the bicycle could stop suddenly and throw the rider forward over the handlebars. Riders called this \"taking a header.\" Getting on and off took practice and courage. Most riders were young men, and many people would not even try.",
+				"The solution came in 1885, when an English inventor named John Kemp Starley built a bicycle he called the Rover. It had two wheels of about the same size, and the rider sat between them, much closer to the ground. The pedals were not attached to a wheel at all. Instead, they turned a large gear. A chain connected that gear to a smaller one on the back wheel. Because the gear at the pedals was bigger, one turn of the pedals made the back wheel turn more than once. That meant the bicycle could go fast without a giant wheel. People called it the \"safety bicycle,\" and its basic design is the one we still ride today.",
+				"One more invention made riding far more comfortable. In 1888, a Scottish inventor named John Boyd Dunlop, who was living in Ireland, made an air-filled rubber tire for his young son's tricycle. Air-filled tires cushioned the bumps much better than solid rubber or iron, and within a few years, they were on bicycles everywhere.",
+				"With the safety bicycle and air-filled tires, cycling became a craze in the 1890s. Millions of people bought bicycles in Europe and the United States. Riders formed clubs and pushed governments to build smoother, paved roads, years before cars arrived to use them. In Dayton, Ohio, two brothers named Wilbur and Orville Wright opened a bicycle shop, and they later used what they had learned about balance and light, strong machines to build their first airplane.",
+				"The bicycle may have mattered most of all to women. In the 1890s, many women could not easily travel far on their own. A bicycle gave a woman a cheap way to go where she wanted, when she wanted, without asking anyone for a ride. Long, heavy skirts got caught in the chain, so many women began to wear shorter skirts or loose trousers called bloomers. In 1896, the women's rights leader Susan B. Anthony said that bicycling had \"done more to emancipate women than anything else in the world.\"",
+				"Bicycles helped workers, too. A person who could not afford a horse might be able to afford a bicycle, which needed no food and no stable. Factory workers rode them to jobs that had been too far away to walk to, and mail carriers used them on their routes.",
+				"Today, there are thought to be more than a billion bicycles in the world. In cities such as Amsterdam and Copenhagen, bicycles are one of the most common ways to get to work or school. Bicycles are also among the most efficient machines ever built. A person on a bicycle uses less energy to travel a mile than a person walking. Two hundred years after Karl Drais pushed his running machine down a German road, the idea is still the same: a person, two wheels, and the freedom to go."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "How did a rider make Karl Drais's running machine move?",
+					"correct": "By pushing against the ground with both feet",
+					"wrong": [
+						"By turning pedals attached to the front wheel",
+						"By turning a chain connected to the back wheel",
+						"By pulling on a rope tied to the handlebars"
+					],
+					"explanation": "The running machine had no pedals. The rider pushed against the ground with both feet.",
+					"evidence": [
+						"pushed against the ground with both feet"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did inventors keep making the front wheel of the velocipede bigger?",
+					"correct": "A bigger wheel went farther each time the pedals went around.",
+					"wrong": [
+						"Bigger wheels made the bicycle safer to ride.",
+						"Bigger wheels were cheaper to build.",
+						"Riders wanted to sit lower to the ground."
+					],
+					"explanation": "The front wheel turned once for each turn of the pedals, so a bigger wheel covered more ground with every turn.",
+					"evidence": [
+						"Each time a rider pushed the pedals around once, the front wheel turned around once too",
+						"To go faster, inventors simply made the front wheel bigger"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did riders mean by \"taking a header\"?",
+					"correct": "Being thrown forward over the handlebars",
+					"wrong": [
+						"Riding a bicycle down a steep hill",
+						"Getting on a very tall bicycle",
+						"Racing other riders in a park"
+					],
+					"explanation": "If the high front wheel hit a rock or hole, the rider could be thrown forward over the handlebars.",
+					"evidence": [
+						"throw the rider forward over the handlebars. Riders called this \"taking a header.\""
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Susan B. Anthony said bicycling had \"done more to emancipate women than anything else in the world.\" What does emancipate mean?",
+					"correct": "To set free",
+					"wrong": [
+						"To tire out",
+						"To dress up",
+						"To teach"
+					],
+					"explanation": "The passage explains that bicycles let women travel where and when they wanted on their own, which gave them more freedom.",
+					"evidence": [
+						"done more to emancipate women than anything else in the world",
+						"without asking anyone for a ride"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was the Rover called the \"safety bicycle\"?",
+					"correct": "Its rider sat low between two same-size wheels, so falls were less likely.",
+					"wrong": [
+						"It was the first bicycle to have air-filled tires.",
+						"It could only be ridden very slowly.",
+						"It came with a helmet and a bell."
+					],
+					"explanation": "Unlike the high-wheeler, the Rover kept the rider close to the ground between two wheels of the same size, so riders were not thrown over the front.",
+					"evidence": [
+						"the rider sat between them, much closer to the ground"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which design came right after the high-wheeler?",
+					"correct": "The safety bicycle with a chain",
+					"wrong": [
+						"The running machine",
+						"The velocipede",
+						"The boneshaker"
+					],
+					"explanation": "High-wheelers were common in the 1870s, and the Rover safety bicycle came in 1885.",
+					"evidence": [
+						"By the 1870s, many bicycles had a giant front wheel",
+						"The solution came in 1885"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How did the bicycle craze of the 1890s help prepare the way for cars?",
+					"correct": "Cyclists pushed for smooth, paved roads that cars could later use.",
+					"wrong": [
+						"Bicycle shops sold the first cars to their customers.",
+						"Cars were built with bicycle wheels and chains.",
+						"Cyclists stopped riding and began driving instead."
+					],
+					"explanation": "Riders pushed for paved roads \"years before cars arrived to use them,\" so the roads were already there when cars came.",
+					"evidence": [
+						"Riders formed clubs and pushed governments to build smoother, paved roads, years before cars arrived to use them"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "The bicycle took many inventions to perfect, and it changed how people lived.",
+					"wrong": [
+						"Karl Drais invented the bicycle that we ride today.",
+						"High-wheelers were the most popular bicycles ever made.",
+						"Bicycles were only important to people in the 1890s."
+					],
+					"explanation": "The passage follows the bicycle from the running machine to the safety bicycle and shows how it gave people, especially women, new freedom.",
+					"evidence": [
+						"it took inventors about seventy years",
+						"the bicycle changed the way people lived"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-axolotl",
+			"title": "The Axolotl: A Salamander That Never Grows Up",
+			"paragraphs": [
+				"In the canals on the southern edge of Mexico City lives a strange little animal that looks as if it is always smiling. It has a wide, flat head, tiny eyes, and a long tail. On each side of its head are three feathery branches that wave gently in the water like a frilly collar. This animal is the axolotl (pronounced ACK-suh-lah-tul). Scientists around the world have been studying it for more than a hundred and fifty years.",
+				"The axolotl is a kind of salamander, a relative of frogs and toads. Most salamanders begin life in the water as larvae, the way frogs begin as tadpoles. A larva has gills for breathing underwater and a fin along its tail for swimming. As it grows, it goes through a big change called metamorphosis. It loses its gills, develops lungs, and crawls out onto land as an adult.",
+				"The axolotl almost never makes that change. It grows to full adult size, usually nine to twelve inches long. It can have young of its own. But it keeps the gills and tail fin of a larva for its whole life, and it never leaves the water. Scientists call this neoteny, which means keeping young features as an adult. In a way, the axolotl is a salamander that never grows up.",
+				"Those feathery branches on its head are its gills. They are full of tiny blood vessels that take in oxygen from the water. The axolotl also has simple lungs, and now and then it swims up to the surface to gulp a bit of air. It can even take in some oxygen through its skin.",
+				"The most amazing thing about the axolotl, though, is what happens when it is hurt. If an axolotl loses a leg, it can grow a whole new one, complete with bones, muscles, and nerves. And legs are not the only thing it can regrow. Axolotls can rebuild their tails, parts of their eyes, and even parts of their hearts and brains. The new parts work as well as the old ones, and they heal without leaving a scar.",
+				"People cannot do anything like this. When we are badly hurt, our bodies close the wound with scar tissue, which keeps germs out but cannot rebuild what was lost. That is why the axolotl is so interesting to scientists. They have found that when an axolotl is hurt, cells near the wound gather into a small bump. These cells seem to \"remember\" which part of the body they came from, and they build exactly the right part to replace what is missing. If scientists can learn exactly how this works, perhaps someday they will find ways to help people heal better.",
+				"Axolotls have been kept in laboratories for a long time. In 1864, a group of them was shipped from Mexico to Paris, where scientists bred them. Since then, they have been raised in captivity with great success. Today they live in labs and home aquariums all over the world. Pet axolotls come in colors that are rare in the wild, such as pale pink with bright red gills, or gold. Wild axolotls are usually dark brown or greenish with speckles. Those colors help them hide on the muddy bottom of a canal.",
+				"The axolotl also has a long history in Mexico. Its name comes from Nahuatl, the language of the Aztecs, and it is often translated as \"water monster.\" The Aztecs built their great city, Tenochtitlan, on an island in a lake, and axolotls lived in the lakes and canals all around it. Today, the axolotl appears in Mexican art and children's books, and in 2021, it appeared on Mexico's new fifty-peso bill.",
+				"But while axolotls are common in tanks, they have become very rare in the wild. They live naturally in only one place on Earth: the lake and canals of Xochimilco (so-chee-MEEL-ko), in Mexico City. As the city grew, much of the old lake was drained. The water that remains has become polluted. Fish such as carp and tilapia, which people brought into the lake, eat axolotl eggs and young. Scientists who survey the canals now find far fewer axolotls than they did in the 1990s, and the axolotl is listed as critically endangered.",
+				"People in Xochimilco are working to protect it. For centuries, farmers there have grown crops on chinampas, small islands of rich soil built up in the shallow water. Some of these farmers now work with scientists to create safe places for axolotls in the canals beside their fields. Simple filters made of water plants clean the water flowing in and help keep out the larger fish. In return, the farmers' vegetables can carry a special label, so shoppers know they come from farms that protect axolotls.",
+				"The axolotl's future depends on whether its home can be cleaned up and protected. Millions of axolotls live in tanks, but scientists say that is not the same as saving them. The wild axolotls of Xochimilco have lived in those waters for thousands of years, as part of a whole community of plants and animals, and part of Mexico's history. Saving them means saving the place where they belong."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Where do axolotls live in the wild?",
+					"correct": "Only in the lake and canals of Xochimilco, in Mexico City",
+					"wrong": [
+						"In rivers and ponds all over North America",
+						"In the ocean near the coast of Mexico",
+						"In laboratories and aquariums in Paris"
+					],
+					"explanation": "The passage says they live naturally in only one place on Earth: the lake and canals of Xochimilco.",
+					"evidence": [
+						"They live naturally in only one place on Earth: the lake and canals of Xochimilco"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What does neoteny mean?",
+					"correct": "Keeping young features as an adult",
+					"wrong": [
+						"Growing a new leg after an injury",
+						"Breathing through the skin",
+						"Moving from water onto land"
+					],
+					"explanation": "The passage explains that neoteny means keeping young features as an adult, like the axolotl's gills and tail fin.",
+					"evidence": [
+						"Scientists call this neoteny, which means keeping young features as an adult"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the passage call the axolotl \"a salamander that never grows up\"?",
+					"correct": "As an adult, it still has the gills and tail fin of a young salamander.",
+					"wrong": [
+						"It stays smaller than a frog for its whole life.",
+						"It is never able to have young of its own.",
+						"It only lives for a few weeks."
+					],
+					"explanation": "Other salamanders lose their gills and move onto land, but the axolotl keeps its larva's gills and fin as an adult.",
+					"evidence": [
+						"it keeps the gills and tail fin of a larva for its whole life"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What parts of its body can an axolotl regrow?",
+					"correct": "Its legs, tail, and parts of its eyes, heart, and brain",
+					"wrong": [
+						"Only its tail and the tips of its toes",
+						"Only its gills and the skin on its back",
+						"Only its teeth and the fin on its tail"
+					],
+					"explanation": "The passage lists legs, tails, and parts of the eyes, hearts and brains.",
+					"evidence": [
+						"Axolotls can rebuild their tails, parts of their eyes, and even parts of their hearts and brains"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How do the plant-and-stone filters in the chinampa canals help axolotls?",
+					"correct": "They clean the water and keep out fish that eat axolotl eggs.",
+					"wrong": [
+						"They give the farmers a place to keep pet axolotls.",
+						"They make the canals deeper for boats.",
+						"They feed the axolotls with fresh vegetables."
+					],
+					"explanation": "Polluted water and fish that eat eggs and young are two dangers. The filters clean the water and keep out the larger fish.",
+					"evidence": [
+						"Fish such as carp and tilapia, which people brought into the lake, eat axolotl eggs and young",
+						"clean the water flowing in and help keep out the larger fish"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these happened first?",
+					"correct": "Axolotls were shipped from Mexico to Paris.",
+					"wrong": [
+						"Axolotls appeared on a fifty-peso bill.",
+						"Axolotls were listed as critically endangered.",
+						"Scientists found far fewer axolotls than in the 1990s."
+					],
+					"explanation": "The shipment to Paris was in 1864. The others came much later.",
+					"evidence": [
+						"In 1864, a group of them was shipped from Mexico to Paris"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why do scientists say millions of axolotls in tanks are not the same as saving them?",
+					"correct": "Wild axolotls belong to a natural home and community that must be saved too.",
+					"wrong": [
+						"Pet axolotls cannot regrow their legs.",
+						"Pet axolotls are a different animal from wild ones.",
+						"Tanks are too small for axolotls to live in."
+					],
+					"explanation": "The passage says wild axolotls are part of a whole community of plants and animals in Xochimilco, so saving them means saving that place.",
+					"evidence": [
+						"Saving them means saving the place where they belong"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "The axolotl is an amazing animal that scientists study, but it is in danger in the wild.",
+					"wrong": [
+						"Axolotls make the best pets because they come in many colors.",
+						"The Aztecs were the first people to keep axolotls as pets.",
+						"Axolotls are growing more common in Mexico City every year."
+					],
+					"explanation": "The passage describes the axolotl's unusual body and powers of healing, then explains how its only wild home is threatened.",
+					"evidence": [
+						"The most amazing thing about the axolotl",
+						"they have become very rare in the wild"
+					]
+				}
+			]
+		},
+		{
+			"id": "why-leaves-change-color",
+			"title": "Why Leaves Change Color",
+			"paragraphs": [
+				"Every autumn, in many parts of the world, whole hillsides seem to catch fire with color. Maples turn scarlet and orange, birches and aspens turn gold, and oaks turn red or deep brown. Millions of people travel just to see it. But what is actually happening inside a leaf when it changes color? The surprising answer is that many of the colors were there all along.",
+				"Some places are especially famous for their fall colors. The forests of New England and eastern Canada, the mountains of the southern Appalachians, and the hills of Japan and Korea all fill with visitors each autumn. These regions have many different kinds of broad-leaved trees, so their hillsides turn many shades at once. In Japan, people have taken trips to admire autumn leaves for more than a thousand years, and the custom even has its own name: momijigari.",
+				"A leaf is like a small food factory. During spring and summer, it uses sunlight, water, and carbon dioxide from the air to make sugar, which feeds the tree. This process is called photosynthesis. The key ingredient is a green substance called chlorophyll, which captures the energy in sunlight. Leaves contain so much chlorophyll that its green color covers up every other color inside them.",
+				"Chlorophyll does not last very long. Sunlight slowly breaks it down, so all summer the leaf keeps making new chlorophyll to replace what is lost. As long as the tree keeps making it, the leaf stays green.",
+				"In late summer and fall, the days grow shorter and the nights grow cooler. The tree senses these changes and begins to get ready for winter. Winter is a hard season for a broad, flat leaf. There is less sunlight to make food, and when the ground freezes, the tree cannot easily pull up water through its roots. Meanwhile, a broad leaf would keep losing water into the dry winter air. So many trees drop their leaves and rest until spring.",
+				"Before a leaf falls, the tree takes back as much as it can from it. Useful materials, such as nitrogen, are pulled out of the leaf and stored in the branches and roots, to be used again in spring. At the same time, a layer of special cells begins to grow across the base of the leaf stem, where it joins the twig. Little by little, this layer seals the leaf off from the rest of the tree.",
+				"Once the tree stops sending water and materials to the leaf, the leaf stops making new chlorophyll. The green fades away, and other colors that were hidden underneath can finally be seen. Yellows and oranges come from substances called carotenoids, the same substances that give carrots and corn their color. They were in the leaf all summer, helping to capture sunlight, but the chlorophyll hid them.",
+				"Reds and purples work differently. They come from substances called anthocyanins, which also give color to cherries, cranberries, and red apples. Most leaves do not contain anthocyanins in summer. Instead, certain trees, such as red maples and sugar maples, make them new in the fall. As the leaf stem begins to seal off, sugar gets trapped in the leaf, and on bright days, the leaf turns some of that sugar into red anthocyanins.",
+				"Why would a tree spend energy making a new color in a leaf it is about to drop? Scientists are still studying this question. One leading idea is that the red works like sunscreen. While the tree is pulling nitrogen and other materials out of the leaf, the red layer may shield the leaf from bright sunlight and cold, giving the tree more time to finish the job.",
+				"Browns come from yet another group of substances, called tannins. Tannins remain in the leaf after the other colors fade. Oak leaves contain a great deal of them, which is why many oaks turn brown, and their dry leaves often cling to the branches deep into winter.",
+				"The weather decides how bright the colors will be each year. The best displays usually come after a fall with a long string of warm, sunny days and cool nights that stay above freezing. The sunny days help leaves make plenty of sugar, and the cool nights help keep that sugar in the leaf, so the trees can make more red. A very dry summer, an early hard frost, or a long spell of cloudy, rainy weather can make the colors duller or cause the leaves to fall early.",
+				"Not every tree changes color. Most evergreens, such as pines and spruces, keep their needles all winter. Their needles are narrow and covered with a waxy coating, which helps them hold on to water in the cold. They do lose old needles, but only a few at a time, so they always look green.",
+				"Once the seal at the base of the stem is complete, the leaf hangs on by only a few thin strands. A gust of wind or a heavy rain is enough to bring it down. On the ground, fallen leaves break down slowly and return their nutrients to the soil, where the tree's roots can take them up again. So even after it falls, a leaf is still helping to feed the forest."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What does chlorophyll do in a leaf?",
+					"correct": "It captures the energy in sunlight.",
+					"wrong": [
+						"It stores water for the winter.",
+						"It makes the leaf turn red.",
+						"It seals the leaf off from the twig."
+					],
+					"explanation": "The passage says chlorophyll is a green substance that captures the energy in sunlight.",
+					"evidence": [
+						"a green substance called chlorophyll, which captures the energy in sunlight"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"Little by little, this layer seals the leaf off from the rest of the tree.\" What does seals off mean?",
+					"correct": "Closes off completely",
+					"wrong": [
+						"Paints a bright color",
+						"Feeds with sugar",
+						"Pulls water into"
+					],
+					"explanation": "The layer of cells grows across the base of the stem until nothing can pass between the leaf and the tree.",
+					"evidence": [
+						"this layer seals the leaf off from the rest of the tree"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does a leaf's green color fade once its stem is sealed off?",
+					"correct": "No new chlorophyll is made to replace what sunlight breaks down.",
+					"wrong": [
+						"The leaf fills up with water and loses its color.",
+						"Cold air freezes the chlorophyll and turns it orange.",
+						"The tree pulls the chlorophyll into its roots."
+					],
+					"explanation": "Sunlight breaks chlorophyll down all the time. When the leaf stops making new chlorophyll, the green is not replaced.",
+					"evidence": [
+						"Sunlight slowly breaks it down",
+						"the leaf stops making new chlorophyll"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Where do the reds and purples in fall leaves come from?",
+					"correct": "Anthocyanins that some trees make new in the fall",
+					"wrong": [
+						"Carotenoids that were in the leaf all summer",
+						"Tannins that remain after other colors fade",
+						"Chlorophyll that changes color when it is cold"
+					],
+					"explanation": "The passage says reds and purples come from anthocyanins, which certain trees make new in the fall.",
+					"evidence": [
+						"They come from substances called anthocyanins",
+						"make them new in the fall"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why are the reds brightest after a fall of sunny days and cool nights?",
+					"correct": "Sunny days make sugar, and cool nights keep it in the leaf to make red.",
+					"wrong": [
+						"Cool nights freeze the leaves and turn them red.",
+						"Sunny days dry the leaves so they look darker.",
+						"Cool nights help the tree make more chlorophyll."
+					],
+					"explanation": "Red anthocyanins are made from sugar trapped in the leaf, so weather that makes and keeps more sugar gives more red.",
+					"evidence": [
+						"The sunny days help leaves make plenty of sugar, and the cool nights help keep that sugar in the leaf"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happens to a leaf right after the tree stops sending it water and materials?",
+					"correct": "The leaf stops making chlorophyll, and the green fades.",
+					"wrong": [
+						"The leaf begins making sugar for the first time.",
+						"The tree grows a new leaf in the same spot.",
+						"The leaf turns green again for a few days."
+					],
+					"explanation": "Once the tree stops sending water and materials, the leaf stops making new chlorophyll and the green fades away.",
+					"evidence": [
+						"Once the tree stops sending water and materials to the leaf, the leaf stops making new chlorophyll"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the passage say that \"many of the colors were there all along\"?",
+					"correct": "The yellows and oranges were in the leaf all summer, hidden by green.",
+					"wrong": [
+						"Leaves are painted by the weather each fall.",
+						"Trees make every fall color during the summer.",
+						"People only imagine the colors are different."
+					],
+					"explanation": "Carotenoids were in the leaf all summer but covered by chlorophyll's green. When the green fades, they show.",
+					"evidence": [
+						"They were in the leaf all summer, helping to capture sunlight, but the chlorophyll hid them"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Leaves change color as trees get ready for winter and the green fades away.",
+					"wrong": [
+						"Evergreens are the only trees that stay healthy in winter.",
+						"Red leaves are the most common color in every forest.",
+						"Leaves fall because strong winds blow them off in autumn."
+					],
+					"explanation": "The passage explains how trees prepare for winter by sealing off their leaves, which lets hidden colors show and new ones form.",
+					"evidence": [
+						"The tree senses these changes and begins to get ready for winter",
+						"The green fades away"
+					]
+				}
+			]
+		}
+	]
+}
