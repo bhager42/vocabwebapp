@@ -1,0 +1,1072 @@
+{
+	"grade": 10,
+	"stories": [
+		{
+			"id": "cape-race",
+			"title": "Cape Race, 1912",
+			"paragraphs": [
+				"The wireless station at Cape Race stood on a bare, windswept headland at the southeastern tip of Newfoundland, where the cold Labrador Current met the warmer waters of the Gulf Stream and fog rolled in so often that the lighthouse foghorn sometimes sounded for days without stopping. In the spring of 1912, Ansel Fenn was sixteen years old and had worked at the station for seven months as a junior assistant, sweeping floors, carrying coal for the stove, copying out messages, and, when the senior operators allowed it, sitting at the receiver with the heavy headphones clamped over his ears.",
+				"The station's purpose was simple but essential. Ships crossing the North Atlantic between Europe and North America passed within range of Cape Race, and their wireless operators sent messages to the station by Morse code: passenger telegrams, weather reports, notices of ice. The Cape Race operators relayed those messages onward by landline telegraph to New York, Montreal, and the rest of the world. For many travelers, a brief greeting tapped out from the middle of the ocean and delivered to a relative ashore within hours still seemed like a kind of miracle.",
+				"On the night of April 14, the air was clear and unusually calm, and the station was busy. The great new liner Titanic, on her maiden voyage from Southampton to New York, had come within range that evening, and her operators were sending a long backlog of passenger messages. Ansel sat beside the senior operator, copying the messages as they were received, his pencil racing to keep up with the rapid stream of dots and dashes: greetings, travel arrangements, a businessman's instructions to his office.",
+				"At about half past ten by Newfoundland time, a louder, closer signal broke into the channel. Ansel recognized the call letters of the Californian, a smaller ship lying stopped somewhere to the north, surrounded by ice. Her operator was trying to warn the Titanic about the ice field. The Titanic's operator, buried in the work of sending passenger messages to Cape Race, cut him off sharply. Ansel, listening, copied the reply automatically: \"Shut up, I am busy. I am working Cape Race.\" The senior operator snorted. \"Busy night for them,\" he said, and the passenger traffic resumed.",
+				"Ansel did not think about the exchange again for more than an hour. Then, shortly before midnight, a different kind of signal came through. It was the Titanic again, but this message was not addressed to Cape Race, and it was not a passenger's greeting. It was the distress call CQD, followed by the ship's position, followed by the newer distress signal, SOS. The message said the ship had struck an iceberg and was sinking.",
+				"For a moment, nobody in the station moved. Then the senior operator sent Ansel running to wake the station manager. Within minutes, every operator was awake and listening. They could do nothing directly to help, since Cape Race was hundreds of miles from the ship's position, but they could listen, record, and relay. Through the long hours that followed, Ansel copied fragments of messages that grew more urgent and then more faint: the Titanic calling for help, a ship called the Carpathia replying that she was coming at full speed, other ships asking for the Titanic's position, and finally, a little before two o'clock, silence.",
+				"Ansel would later remember the silence more vividly than any of the messages. One moment, the signal was there, ragged and weakening, and then there was nothing in his headphones but the soft crackle of static. He kept listening for a long time afterward, hoping, until the senior operator gently lifted the headphones off his head and told him to go and get some sleep.",
+				"He could not sleep. By morning, the station had been flooded with requests from newspapers and anxious families. Rumors filled the gaps in the information. Some newspapers reported that the Titanic was being towed to Halifax and that all aboard were safe, confusing fragments of unrelated messages into a hopeful story. For a day, many families believed it. Then, slowly, the truth arrived. The Carpathia had rescued about seven hundred people from the lifeboats. More than fifteen hundred had died in the freezing water.",
+				"In the weeks that followed, Ansel thought often about the night's first message, the one he had copied without thinking: \"Shut up, I am busy.\" He knew that the warning from the Californian had not been the only one the Titanic had received, and he understood why an exhausted operator, overwhelmed with work, had brushed it aside. But he also understood something he had never considered before. A wireless station was not simply a machine for passing messages along. It was a place where information could save lives or be lost in the noise, depending on what people chose to pay attention to.",
+				"Within months, governments began to change the rules. In the United States, a new law required large passenger ships to keep a wireless operator on duty twenty-four hours a day, so that no distress call or warning would go unheard while an operator slept. Ships were also required to carry enough lifeboats for everyone aboard. An international patrol was established to track icebergs in the North Atlantic and warn ships of their positions.",
+				"Ansel stayed at Cape Race for six more years, eventually becoming a senior operator himself. He trained many junior assistants, and he told each of them the same thing on their first night shift. Pay attention to every warning, he said, even the inconvenient ones, even when you are busy. \"The message you brush aside,\" he would tell them, \"might be the one that matters most.\""
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What was the main job of the wireless station at Cape Race?",
+					"correct": "To relay messages from ships at sea to the rest of the world",
+					"wrong": [
+						"To guide ships through the fog with its lighthouse",
+						"To build wireless equipment for new passenger ships",
+						"To rescue passengers from ships in trouble"
+					],
+					"explanation": "Ships sent messages to the station, and its operators relayed them onward by landline telegraph.",
+					"evidence": [
+						"The Cape Race operators relayed those messages onward by landline telegraph"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was the Titanic's operator so busy on the night of April 14?",
+					"correct": "He had a large backlog of passenger messages to send to Cape Race.",
+					"wrong": [
+						"He was trying to fix a broken wireless machine.",
+						"He was sending distress calls to many ships.",
+						"He was sending weather reports to New York."
+					],
+					"explanation": "The ship had come within range that evening and was sending a long backlog of passenger messages.",
+					"evidence": [
+						"her operators were sending a long backlog of passenger messages"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What was the Californian's operator trying to do?",
+					"correct": "Warn the Titanic about the ice field",
+					"wrong": [
+						"Send a passenger telegram to New York",
+						"Ask Cape Race for a weather report",
+						"Call for help because it was sinking"
+					],
+					"explanation": "The Californian was stopped in ice, and its operator was trying to warn the Titanic.",
+					"evidence": [
+						"Her operator was trying to warn the Titanic about the ice field"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after the Titanic's distress call reached the station?",
+					"correct": "Ansel was sent to wake the station manager.",
+					"wrong": [
+						"The Californian warned the Titanic about ice.",
+						"Newspapers reported that the ship was being towed.",
+						"A new law required operators on duty all night."
+					],
+					"explanation": "For a moment no one moved, and then the senior operator sent Ansel running to wake the manager.",
+					"evidence": [
+						"the senior operator sent Ansel running to wake the station manager"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Ansel remember the silence more vividly than any of the messages?",
+					"correct": "The silence meant the ship had gone down and no more help could be called.",
+					"wrong": [
+						"He had fallen asleep and missed the final messages.",
+						"The station's equipment had broken during the night.",
+						"He was relieved that the long night was finally over."
+					],
+					"explanation": "The signal grew faint and then stopped a little before two o'clock, which meant the Titanic had sunk.",
+					"evidence": [
+						"finally, a little before two o'clock, silence"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says rumors filled \"the gaps in the information.\" What are rumors?",
+					"correct": "Unconfirmed stories that spread from person to person",
+					"wrong": [
+						"Official reports from the ship's captain",
+						"Coded messages sent by wireless",
+						"Lists of survivors printed by newspapers"
+					],
+					"explanation": "Newspapers reported the ship was being towed and everyone was safe, a story built from confused fragments that turned out to be false.",
+					"evidence": [
+						"Rumors filled the gaps in the information",
+						"confusing fragments of unrelated messages into a hopeful story"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Ansel come to understand about a wireless station?",
+					"correct": "Lives could depend on which messages people chose to pay attention to.",
+					"wrong": [
+						"Wireless stations would soon be replaced by telephones.",
+						"Operators should never send passenger messages at all.",
+						"The Californian was to blame for the entire disaster."
+					],
+					"explanation": "He realized that information could save lives or be lost in the noise, depending on what people chose to notice.",
+					"evidence": [
+						"information could save lives or be lost in the noise, depending on what people chose to pay attention to"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "A night of tragedy taught Ansel that every warning deserves attention.",
+					"wrong": [
+						"The Titanic was the fastest ship ever to cross the Atlantic.",
+						"Wireless operators were mainly responsible for passenger greetings.",
+						"Cape Race was the station that rescued the Titanic's passengers."
+					],
+					"explanation": "Hearing the ignored ice warning and then the sinking shaped how Ansel trained others: never brush aside a warning.",
+					"evidence": [
+						"The message you brush aside",
+						"might be the one that matters most"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-college-essay",
+			"title": "The College Essay",
+			"paragraphs": [
+				"The prompt on the application seemed harmless enough: \"Describe a challenge, setback, or failure you have faced. How did it affect you, and what did you learn from the experience?\" Bexley first read it in September of her senior year, sitting in the guidance office while her counselor, Mr. Strand, explained that admissions officers read thousands of these essays every season and remembered only a handful. \"The ones that stand out,\" he said, \"usually involve real adversity, real struggle. Something that changed you.\"",
+				"Bexley went home and stared at a blank document for two hours, because the trouble was that she could not identify any genuine adversity in her life. Her parents were healthy and still married, her family was neither wealthy nor poor, and she had never been seriously ill, never moved across the country, and never lost anyone close to her. Her most significant setback, if she was being honest, had been failing her first driving test after clipping a traffic cone while parallel parking, which hardly seemed like the kind of experience that transforms a person.",
+				"Over the following week, she read sample essays online, and her anxiety deepened. The writers described surviving natural disasters, caring for dying parents, immigrating alone as children, overcoming serious illness. Next to their stories, her own life seemed embarrassingly smooth. She began to wonder whether a comfortable life was itself a disadvantage in this particular competition.",
+				"It was her friend Jessamy who suggested the solution over lunch, only half joking. \"Just make it more dramatic,\" Jessamy said, stirring her yogurt. \"Your dad lost his job that one time, didn't he? Write about that, and say you had to work to help pay the bills, because honestly, nobody checks.\"",
+				"Bexley laughed, but the idea lodged in her mind. It was technically true that her father had lost his job, two years earlier, when his company closed its local office. He had been out of work for about four months before he found a new position, and those months had been tense. Her parents had argued quietly in the kitchen about money, and the family had canceled its summer vacation. Bexley had taken a part-time job at a frozen yogurt shop, although she had spent most of her earnings on clothes and concert tickets rather than on the household.",
+				"That night, she wrote a draft in which her father's four months of unemployment stretched into a long, grinding year. The tense kitchen conversations became desperate late-night discussions about whether the family could afford to keep the house, and her frozen yogurt job became a necessity, the paycheck she handed to her mother every week to buy groceries. The essay was moving and skillfully written, and when she read it aloud to herself, she almost believed it.",
+				"She showed it to her older cousin, Rosalba, a college sophomore who had survived the application process recently. Rosalba read it twice, slowly, and then set it down on the table between them. \"It's good,\" she said. \"It's really good. Is it true?\" Bexley hesitated a second too long, and Rosalba nodded, as if confirming a suspicion. \"I'm not going to tell you what to do,\" she said, \"but consider this. If you get in because of this essay, you'll be there because of someone who doesn't exist, and if you ever meet people who actually lived through what you described, you'll know the difference.\"",
+				"Bexley considered that warning for days. She also thought about her father, who had applied for more than sixty positions during those four months without once complaining in her presence, and turning his genuine, quiet struggle into a fictional catastrophe for her own benefit suddenly felt like a kind of theft. Finally, she reconsidered the essay prompt itself, which asked what she had learned, and she wondered what anyone could learn from an exaggeration, except how to exaggerate more convincingly.",
+				"She deleted the draft. Then, for the first time, she asked herself a fundamentally different question, not \"What dramatic thing has happened to me?\" but \"What actually changed the way I think?\" The answer, when it eventually arrived, surprised her with how small it was.",
+				"It was the driving test. Not the failure itself, but what came after. She had been so humiliated by clipping the cone that she had refused to practice parallel parking for weeks. Her grandfather, a retired mechanic, had finally taken her to an empty church parking lot every Sunday morning and set up a row of plastic buckets. He made her park between them over and over, sometimes thirty times in a morning, offering almost no advice except, \"Again.\" Somewhere around the fortieth attempt, she realized that she had been treating failure as a verdict on who she was, rather than as information about what she needed to practice. That realization had quietly changed how she approached chemistry, the violin, and nearly everything else difficult in her life.",
+				"She wrote about the buckets. The essay was not dramatic, and nothing in it was tragic, but every sentence was true, and as she wrote, she rediscovered details she had forgotten: the aroma of her grandfather's coffee thermos, the hollow clatter of toppling buckets, and the way he had applauded, slowly and seriously, the first time she parked perfectly. When she showed the essay to Mr. Strand, he read it and then looked up with an expression she had never seen on his face before. \"I've read about forty essays this month about overcoming tragedy,\" he said. \"This is the first one I'll remember.\"",
+				"Bexley was not admitted to every college she applied to, but she was accepted by several, including the one she most wanted to attend. She never learned exactly what role the essay had played in those decisions. She knew, however, that whoever had been admitted was genuinely her, and that, she decided, mattered more than she had anticipated."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Mr. Strand say usually makes an essay stand out?",
+					"correct": "Real adversity or struggle that changed the writer",
+					"wrong": [
+						"Using many difficult vocabulary words",
+						"Describing a list of the writer's awards",
+						"Writing about a famous person the writer admires"
+					],
+					"explanation": "He said the essays that stand out usually involve real adversity and struggle, something that changed you.",
+					"evidence": [
+						"usually involve real adversity, real struggle. Something that changed you"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Bexley begin to see her comfortable life as a disadvantage?",
+					"correct": "Compared with sample essays about hardship, her own story seemed unimpressive.",
+					"wrong": [
+						"Her counselor told her she would not get into college.",
+						"Her friends had all been accepted by top colleges already.",
+						"She thought colleges only admitted students from poor families."
+					],
+					"explanation": "After reading essays about disasters, illness and immigration, her life seemed embarrassingly smooth by comparison.",
+					"evidence": [
+						"Next to their stories, her own life seemed embarrassingly smooth"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did Bexley's draft change the facts about her father's job loss?",
+					"correct": "It stretched four months into a year and made her job pay for groceries.",
+					"wrong": [
+						"It said her father had found a better job right away.",
+						"It said her mother had also lost her job at the same time.",
+						"It said the family had to move across the country."
+					],
+					"explanation": "In the draft, four months of unemployment became a long year, and her yogurt-shop pay supposedly bought groceries.",
+					"evidence": [
+						"her father's four months of unemployment stretched into a long, grinding year",
+						"the paycheck she handed to her mother every week to buy groceries"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Rosalba mean by \"you'll be there because of someone who doesn't exist\"?",
+					"correct": "The person described in the essay would be invented, not Bexley.",
+					"wrong": [
+						"Bexley's father would not be allowed to visit the college.",
+						"The college would discover that Bexley had a twin.",
+						"Admissions officers would forget Bexley's name."
+					],
+					"explanation": "The essay's version of Bexley, who lived through a year of hardship, was made up, so she would be admitted as someone she was not.",
+					"evidence": [
+						"If you get in because of this essay, you'll be there because of someone who doesn't exist"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Bexley decides that exaggerating her father's struggle \"felt like a kind of theft.\" What is a theft?",
+					"correct": "Taking something that belongs to someone else",
+					"wrong": [
+						"Telling a funny story about someone",
+						"Giving a gift without being asked",
+						"Forgetting an important event"
+					],
+					"explanation": "Turning her father's real hardship into a fiction for her own benefit felt like taking something that was his.",
+					"evidence": [
+						"suddenly felt like a kind of theft"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Bexley do right after she deleted the dramatic draft?",
+					"correct": "She asked what had actually changed the way she thinks.",
+					"wrong": [
+						"She showed the draft to her cousin Rosalba.",
+						"She read sample essays online for a week.",
+						"She took a part-time job at a yogurt shop."
+					],
+					"explanation": "After deleting it, she asked a different question: what actually changed the way she thinks?",
+					"evidence": [
+						"she asked herself a fundamentally different question"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Bexley learn from practicing parallel parking with her grandfather?",
+					"correct": "Failure is information about what to practice, not a judgment of who you are.",
+					"wrong": [
+						"Driving is too difficult for most teenagers to learn.",
+						"Grandparents are always the best driving teachers.",
+						"It is better to avoid things you are bad at."
+					],
+					"explanation": "Around the fortieth attempt, she realized she had treated failure as a verdict on herself instead of as information.",
+					"evidence": [
+						"she had been treating failure as a verdict on who she was, rather than as information about what she needed to practice"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Bexley chose a small, true story over an impressive, false one.",
+					"wrong": [
+						"College essays should always describe a great tragedy.",
+						"Bexley's father never found another job.",
+						"Bexley's essay was rejected by every college."
+					],
+					"explanation": "Tempted to exaggerate, Bexley wrote instead about a real, modest experience, and she valued being admitted as herself.",
+					"evidence": [
+						"But every sentence was true",
+						"whoever had been admitted was genuinely her"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-red-tail",
+			"title": "The Red-Tail",
+			"paragraphs": [
+				"The red-tailed hawk arrived at the Briar Hollow Wildlife Rehabilitation Center in a cardboard box, delivered by a highway maintenance worker who had found it on the shoulder of the interstate, struggling to fly with one wing dragging. Ilse, who had volunteered at the center every Saturday for a year, was cleaning cages when the box was carried into the examination room. Through the air holes, she could see a fierce golden eye, unblinking, watching everything.",
+				"The center's director, a veterinarian named Dr. Margit Graff, examined the hawk while Ilse held a towel over its head to keep it calm. The diagnosis was serious but not hopeless: the bird had almost certainly been struck by a car while hunting mice along the highway, a common fate for red-tails, which hunt from roadside poles and fence posts. Its left wing was fractured near the shoulder. Dr. Graff splinted the wing, administered medication for pain, and placed the hawk in a quiet, darkened enclosure. \"The next few weeks will tell us,\" she said, \"because wing fractures near a joint are notoriously tricky, and even when the bone heals, the bird may never fly well enough to survive in the wild.\"",
+				"Ilse asked whether she could help care for the hawk, and Dr. Graff agreed, while warning her firmly not to become attached. \"We are not raising pets,\" she said. \"Our responsibility is returning wild animals to the wild, and the less this bird associates people with comfort, the better its chances.\" So Ilse learned to work quickly and silently, wearing heavy leather gloves, entering the enclosure only to deliver food or clean, and never speaking to the bird or lingering to admire it. That discipline proved harder than she had anticipated, because the hawk was magnificent, with a broad, rust-colored tail and a pale, speckled breast, and every Saturday she longed to stay longer.",
+				"Over six weeks, the bone healed. The splint came off, and the hawk began to stretch its wing in the enclosure, then to hop and flap from perch to perch. Ilse found herself checking the center's records every evening at home, reading Dr. Graff's notes about its progress. She began, privately, to imagine the release: a hillside in the open country near where it had been found, the box opened, the hawk launching itself into the sky and climbing in wide circles until it vanished. She had seen the center release other animals, rabbits and turtles and songbirds, but never a raptor, and she wanted to see this one more than anything.",
+				"The decisive test came in the eighth week. Dr. Graff transferred the hawk to a flight cage more than a hundred feet long, where it could practice sustained flight, and then, on a calm morning, she tested it outdoors on a creance, a long, light line attached to leg straps, which allowed the bird to fly freely across a field without being able to escape. Ilse stood at the edge of the field, watching and holding her breath.",
+				"The hawk flew, but even Ilse, with her limited experience, could see that something was wrong. It flew low and unevenly, tilting slightly to the left, and it could not gain height; after thirty or forty yards, it landed heavily in the grass, breathing hard. Dr. Graff repeated the test the following week, and the week after that, with identical results. The fractured joint had healed, but it had healed stiffly, permanently limiting the wing's range of motion.",
+				"\"It can't hunt like this,\" Dr. Graff finally told Ilse in the office, with the door closed. \"A red-tail needs to soar for hours and drop onto prey with precision, so this bird would starve within weeks if we released it, or it would end up back on the highway.\" She paused before continuing. \"That leaves us two choices. Some birds that can't be released are humanely euthanized, and that isn't a failure, because sometimes it is the kindest option available. But this hawk is calm and otherwise healthy, and the nature center in Ashgrove has requested an education bird. It could live there for many years, visiting schools.\"",
+				"Ilse had expected to feel relieved by the second option, but instead she felt confused and unexpectedly sad. She had imagined the hawk spiraling into the sky, free, and now she pictured it perched on a leather glove in a classroom, its fierce eyes surveying rows of children, its entire existence confined to a perch and an enclosure. \"Is that a good life for it?\" she asked. \"It's a wild animal.\"",
+				"Dr. Graff did not answer immediately. \"I've asked myself that question for twenty years,\" she said eventually, \"and I don't believe there's a perfect answer. A hawk in an education program lives longer than most wild hawks, never goes hungry, and receives excellent care. It won't hunt or soar again, and that is a genuine loss. But I've also watched children who have never looked closely at any wild animal see a hawk six feet away and fall completely silent with wonder. Some of them grow up to protect habitat, or become biologists, or simply slow down when they notice a hawk on a fence post beside the highway. This bird can't return to the wild, but it might still do something for the wild.\"",
+				"The hawk was transferred to the nature center in Ashgrove the following month. Ilse chose not to accompany it, because she did not want to see it in its new enclosure; she preferred to remember it in the field, struggling and trying.",
+				"In the spring, however, her younger brother's fourth-grade class visited the nature center on a field trip, and he came home breathless with excitement. He described, at considerable length, the hawk he had seen up close, with its broad, rust-colored tail and golden, unblinking eyes. A woman had held it on her glove, he reported, and explained that it had been struck by a car and could never fly properly again. She had told the class that people should never throw food out of car windows, because discarded food attracts mice to the roadside, and the mice attract hawks. \"Did you know that?\" he demanded. \"I'm never doing that, and I'm telling Dad.\"",
+				"Ilse listened, smiling, and discovered that the sadness she had carried for months had transformed into something more complicated and more gentle. The hawk would never soar again, but it was still out there, in its own way, changing what people noticed."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "How had the hawk most likely been injured?",
+					"correct": "It was hit by a car while hunting along the highway.",
+					"wrong": [
+						"It flew into a window at the rehabilitation center.",
+						"It was caught in a fence while chasing a rabbit.",
+						"It was attacked by another hawk near its nest."
+					],
+					"explanation": "Dr. Graff said the bird had almost certainly been struck by a car while hunting mice along the highway.",
+					"evidence": [
+						"The bird had almost certainly been struck by a car while hunting mice along the highway"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Dr. Graff warn Ilse not to become attached to the hawk?",
+					"correct": "A wild bird has a better chance if it does not link people with comfort.",
+					"wrong": [
+						"She wanted to keep the hawk as her own pet instead.",
+						"She thought Ilse was too young to handle a hawk.",
+						"The hawk was dangerous and might attack Ilse."
+					],
+					"explanation": "Dr. Graff said their job was returning animals to the wild, and the less the bird associated people with comfort, the better.",
+					"evidence": [
+						"The less this bird associates people with comfort, the better its chances"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is a creance?",
+					"correct": "A long, light line that lets a bird fly without escaping",
+					"wrong": [
+						"A large cage where birds practice flying",
+						"A splint used to heal a broken wing",
+						"A leather glove for holding a hawk"
+					],
+					"explanation": "The passage describes a creance as a long, light line attached to leg straps for testing flight outdoors.",
+					"evidence": [
+						"a creance, a long, light line attached to leg straps"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What went wrong when the hawk was tested on the creance?",
+					"correct": "It flew low and unevenly and could not gain height.",
+					"wrong": [
+						"It escaped and flew away over the trees.",
+						"It refused to leave the glove at all.",
+						"It broke its wing again when it landed."
+					],
+					"explanation": "The hawk flew low and unevenly, tilting left, could not gain height, and landed heavily after a short distance.",
+					"evidence": [
+						"It flew low and unevenly, tilting slightly to the left, and it could not gain height"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why couldn't the hawk be released even though its bone had healed?",
+					"correct": "Its stiff wing meant it could not soar or hunt well enough to survive.",
+					"wrong": [
+						"The weather was too cold to release it that year.",
+						"The law does not allow injured hawks to be released.",
+						"It had forgotten how to find its way home."
+					],
+					"explanation": "The joint had healed stiffly, and Dr. Graff explained that a red-tail must soar and drop on prey precisely, or it would starve.",
+					"evidence": [
+						"it had healed stiffly, permanently limiting the wing's range of motion",
+						"This bird would starve within weeks if we released it"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after the hawk was sent to the nature center in Ashgrove?",
+					"correct": "Ilse's brother saw it on a school field trip.",
+					"wrong": [
+						"Dr. Graff splinted its fractured wing.",
+						"It was tested on a creance in a field.",
+						"A highway worker brought it in a box."
+					],
+					"explanation": "The hawk moved to the nature center the following month, and in the spring Ilse's brother's class visited and saw it.",
+					"evidence": [
+						"her younger brother's fourth-grade class visited the nature center on a field trip"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Dr. Graff mean by \"It might still do something for the wild\"?",
+					"correct": "As an education bird, it could inspire people to protect wildlife.",
+					"wrong": [
+						"It might someday heal and be released back into nature.",
+						"It could help scientists study how wings heal.",
+						"It could be used to breed more hawks in captivity."
+					],
+					"explanation": "She described children who, after seeing a hawk up close, grew up to protect habitat or become more careful around wildlife.",
+					"evidence": [
+						"Some of them grow up to protect habitat, or become biologists"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Ilse learned that a hawk that cannot fly free can still matter.",
+					"wrong": [
+						"Injured hawks should always be released, no matter what.",
+						"Wildlife rehabilitation centers rarely help any animals.",
+						"Ilse decided to become a veterinarian like Dr. Graff."
+					],
+					"explanation": "Ilse was sad the hawk could not be released, but seeing its effect on her brother showed her it was still changing what people noticed.",
+					"evidence": [
+						"it was still out there, in its own way, changing what people noticed"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-doorframe",
+			"title": "The Doorframe",
+			"paragraphs": [
+				"For as long as Elspeth could remember, the doorframe between her grandmother's kitchen and the back hallway had been covered with pencil marks. Each mark was a short horizontal line with a name and a date beside it, written in her grandmother's looping handwriting. There were dozens of them, climbing the white-painted wood like the rungs of a ladder. Every grandchild who had ever visited had been measured there, standing straight with their heels against the baseboard while Grandma Edith pressed a ruler flat on top of their heads. The oldest marks, near the bottom, belonged to Elspeth's mother and uncles, from the years when they were children growing up in the house.",
+				"Grandma Edith died in February, at eighty-nine, after a brief illness. In the weeks following the funeral, the family gathered at the house on weekends to sort through her belongings, which should have been an occasion for shared memories. Instead, it rapidly became tense and painful, because her three children could not agree on what to do with the house.",
+				"Elspeth's mother wanted to sell it. The house was old and needed a new roof, new wiring, and a great deal of other work, and none of the three siblings lived in the town anymore. Her Uncle Bernard wanted to keep it as a vacation home that the whole family could share, though he had no clear plan for paying for the repairs. Her Uncle Tad, the youngest, said very little at first, but when he finally spoke, it was to accuse the others of caring more about money than about their mother's memory. The arguments began politely and became less polite each weekend.",
+				"Elspeth, who was fifteen, observed these conversations from the edges of rooms, uncertain whether she was supposed to be listening. She had loved the house her entire life, with its creaky staircase, its garden crowded with peonies, and the attic where her grandmother stored boxes of old photographs. But she could also see that her mother was exhausted, that her uncles were grieving in ways that made them angry, and that the house itself had become a battlefield. Every room seemed to contain an argument.",
+				"On the fourth weekend, the arguing reached its lowest point. Elspeth was in the kitchen, wrapping dishes in newspaper, when she heard voices rising in the living room. Uncle Tad said something cutting about her mother wanting to \"cash in,\" and her mother replied with something even sharper about Tad never visiting Grandma Edith during her final year. Then there was a terrible silence, and Elspeth heard her mother crying.",
+				"Elspeth set down the plate she was holding and found herself staring at the doorframe, which she had looked at a thousand times without ever really noticing its details. Near the bottom, the marks for her mother, Bernard, and Tad were crowded together, recorded repeatedly in the same years, sometimes only months apart. Beside one of Tad's marks, her grandmother had added a tiny annotation, \"Tad, after the chicken pox,\" and beside one of her mother's, \"Winnie, first day of high school, nervous.\" Beside one of Bernard's was written \"Bernie, broke his arm but grew anyway.\" Higher up, among the grandchildren's marks, Elspeth discovered her own name repeated eleven times, from age two to age fourteen.",
+				"She stood motionless for a long moment, and then she walked into the living room, where the adults were sitting in miserable silence, and asked whether everyone would come into the kitchen for a minute.",
+				"They came, puzzled and wary, and Elspeth pointed to the doorframe. \"I don't know what should happen to the house,\" she said, her voice trembling slightly, \"but whatever happens, I don't think Grandma would want this to be the last thing we did here.\" She indicated the note about the broken arm, and then the one about the first day of high school. \"She kept track of all of you. Every single year.\"",
+				"Nobody spoke. Uncle Bernard knelt to read the lowest marks, and after a moment, he laughed softly, recalling that he had broken his arm falling out of the maple tree while trying to rescue Tad's kite. Uncle Tad touched the line beside his own name and confessed that he had been furious when his sister grew taller than him, and that he used to stand on his toes whenever their mother wasn't looking. Elspeth's mother wiped her eyes and laughed too, unsteadily. \"She always caught you,\" she said, \"and she always made you do it over.\"",
+				"For the next hour, they stood in the kitchen reading the doorframe together, exchanging stories that Elspeth had never heard, and none of them mentioned the house, the roof, or the money. When the conversation eventually returned to those subjects, later that evening, it was noticeably different. Nobody shouted. They agreed to request an honest estimate of the repairs from a contractor before deciding anything, and to make the final decision together, and Uncle Tad apologized to Elspeth's mother, who apologized in return.",
+				"In the end, they decided to sell the house. Bernard was disappointed, but he acknowledged that none of them could afford to maintain it. Before the sale, however, Uncle Tad, who was a carpenter, devoted an entire Saturday to carefully removing the doorframe, piece by piece, without damaging a single pencil mark, and he replaced it with new wood so that the buyers would never know.",
+				"The doorframe now hangs in Elspeth's family's hallway, mounted on the wall beside the front door. Every year at Thanksgiving, the entire family gathers in that hallway, the youngest cousins stand with their heels against a small board at the bottom, and someone presses a ruler flat on top of their heads. Elspeth keeps the pencil, and beside each new mark, in handwriting she has practiced to resemble her grandmother's, she writes a short note."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What were the pencil marks on the doorframe?",
+					"correct": "Records of each grandchild's and child's height over the years",
+					"wrong": [
+						"Measurements for a new door to be built",
+						"Notes about which rooms needed repairs",
+						"Lines showing where the paint had faded"
+					],
+					"explanation": "Each mark was a line with a name and a date, made when Grandma Edith measured a child's height against the frame.",
+					"evidence": [
+						"Every grandchild who had ever visited had been measured there"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did sorting through Grandma Edith's house become tense and painful?",
+					"correct": "Her children disagreed about the house, and their grief made them angry.",
+					"wrong": [
+						"The house had been damaged by a storm after the funeral.",
+						"The grandchildren wanted to keep all of the furniture.",
+						"A buyer was pressuring them to sell quickly."
+					],
+					"explanation": "The three siblings could not agree on what to do with the house, and Elspeth saw her uncles grieving in ways that made them angry.",
+					"evidence": [
+						"her three children could not agree on what to do with the house",
+						"her uncles were grieving in ways that made them angry"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The story says the house \"had become a battlefield.\" What does this mean?",
+					"correct": "It had become a place of constant conflict",
+					"wrong": [
+						"It had been damaged in a war",
+						"It was being used for games",
+						"It was too dangerous to enter"
+					],
+					"explanation": "Every room seemed to contain an argument, so the house was full of fighting, though not real battles.",
+					"evidence": [
+						"the house itself had become a battlefield. Every room seemed to contain an argument"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Grandma Edith write beside one of Bernard's marks?",
+					"correct": "That he broke his arm but grew anyway",
+					"wrong": [
+						"That he was nervous on his first day",
+						"That he had just had the chicken pox",
+						"That he was taller than his sister"
+					],
+					"explanation": "Beside one of Bernard's marks, she wrote \"Bernie, broke his arm but grew anyway.\"",
+					"evidence": [
+						"Bernie, broke his arm but grew anyway"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Elspeth bring everyone into the kitchen?",
+					"correct": "She hoped the marks would remind them of their shared love for their mother.",
+					"wrong": [
+						"She wanted them to help her wrap the dishes.",
+						"She wanted to show them damage to the doorframe.",
+						"She hoped they would agree to give her the house."
+					],
+					"explanation": "She said Grandma kept track of all of them every year, reminding them of what they had shared instead of what they were fighting over.",
+					"evidence": [
+						"I don't think Grandma would want this to be the last thing we did here",
+						"She kept track of all of you. Every single year."
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after the family spent an hour reading the doorframe?",
+					"correct": "They talked about the house again, calmly, and agreed to decide together.",
+					"wrong": [
+						"Uncle Tad accused the others of wanting money.",
+						"Uncle Tad removed the doorframe from the house.",
+						"Grandma Edith measured Elspeth for the last time."
+					],
+					"explanation": "Later that evening the conversation returned to the house, but no one shouted, and they agreed to get an estimate and decide together.",
+					"evidence": [
+						"When the conversation eventually returned to those subjects, later that evening, it was noticeably different"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Uncle Tad replace the doorframe with new wood before the sale?",
+					"correct": "He wanted to keep the family's marks without leaving damage for the buyers.",
+					"wrong": [
+						"He wanted to raise the price of the house.",
+						"The buyers had asked for a new doorframe.",
+						"The old doorframe was rotten and unsafe."
+					],
+					"explanation": "He removed the marked frame carefully to keep it and put in new wood so the buyers would never know.",
+					"evidence": [
+						"He replaced it with new wood so that the buyers would never know"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Shared memories helped a grieving family stop fighting and carry on a tradition.",
+					"wrong": [
+						"Old houses should always be kept in the family.",
+						"Elspeth's uncles never forgave each other.",
+						"Measuring children's height is an important scientific record."
+					],
+					"explanation": "The doorframe reminded the family of their mother's love, which let them decide calmly, and Elspeth now continues the tradition.",
+					"evidence": [
+						"For the next hour, they stood in the kitchen reading the doorframe together",
+						"she writes a short note"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-inspection",
+			"title": "The Inspection",
+			"paragraphs": [
+				"The robot was called Gristle, a name chosen by a team vote that nobody could quite explain, and it had taken the twelve members of the Lakeview High School robotics team four months of evenings and weekends to build. It was a squat, wheeled machine about the size of a kitchen table, designed to scoop foam balls from the floor and launch them into a raised goal. At the regional competition, thirty-six teams would compete in matches throughout a long Saturday, and the top teams would qualify for the state championship. Lakeview had never qualified before. This year, for the first time, they believed they might.",
+				"Before any robot could compete, it had to pass inspection. Volunteer inspectors in orange vests checked every machine against a thick rulebook, measuring its size and weight, examining its wiring, and verifying that every motor was one of the models the rules permitted. The rules were strict about motors for a reason: more powerful motors would give a team an unfair advantage, and certain models could overheat or create safety hazards. Gristle passed inspection on Saturday morning without a single problem, and the team cheered as an inspector pressed a green sticker onto its frame.",
+				"Gristle won its first three matches, and by the lunch break, Lakeview was ranked fourth out of thirty-six teams, the highest position the school had ever achieved. The team's mentor, a physics teacher named Ms. Thornbury, kept cautioning everyone not to get ahead of themselves, but she was grinning as broadly as anyone.",
+				"During the lunch break, Odile, the team's programmer, was sitting beside Gristle in the pit area, updating its software on her laptop, when she noticed something peculiar: one of the motors powering the launcher was slightly different from the others. The label had been partially peeled away, but she could read enough of the model number to feel her stomach lurch. She consulted the rulebook on her phone, then consulted it again. The motor was not on the list of permitted models; it was a higher-powered version, the kind that would make the launcher noticeably faster.",
+				"She knew immediately who had installed it. Two weeks before the competition, the original launcher motor had burned out, and a senior named Barnaby had volunteered to replace it. He had brought in a motor from his older brother's old robotics kit. Nobody had double-checked it, because Barnaby was the team's most experienced builder. And the inspector that morning, working quickly through dozens of robots, had apparently missed the partly hidden label.",
+				"Odile found Barnaby at the concession stand and pulled him aside. When she explained, he turned pale and then defensive, insisting that he had genuinely believed it was the same model. After a pause, he lowered his voice. \"Look, it passed inspection, and it's not our fault the inspector missed it. If we report it now, they'll disqualify us from the matches we already won, and we'll lose our chance at state. Everyone worked so hard for this, so can't we just keep quiet until today's over and fix it afterward?\"",
+				"Odile understood the temptation completely. She had spent as many late nights in the workshop as anyone, and she wanted to go to state so badly that she could almost taste it. And Barnaby was right that the mistake had been an honest one. But she also thought about the teams they had beaten that morning, teams that had followed the rules and lost, perhaps partly because Gristle's launcher was faster than it was supposed to be. One of them, a small team from a rural school, had been in tears after losing to Lakeview in the second match.",
+				"\"It wasn't intentional,\" she said slowly, \"but we know now, and if we keep quiet, it isn't an accident anymore. It's a decision.\"",
+				"They brought the problem to Ms. Thornbury, who listened without interrupting and then gathered the entire team around the robot. She explained the situation plainly, without identifying who had installed the motor. \"I'm not going to make this decision for you,\" she said, \"but I want you to consider what you would want another team to do if you were the ones who had lost to them.\"",
+				"The discussion was painful. Some team members argued that the motor had made little difference and that their strategy and driving, not a slightly faster launcher, had won the matches, while others pointed out that they had no way of proving that claim. A few were simply angry at the inspector, at the rules, and at the sheer bad luck of it all. But when the team finally voted, the result was nearly unanimous; even Barnaby raised his hand. They would report it.",
+				"The head inspector, a retired engineer, examined the motor and confirmed that it was not permitted. Under the rules, Lakeview's three morning victories were forfeited. The team was allowed to substitute a legal motor, borrowed from a sympathetic rival, and to continue competing in the afternoon, but by then it had fallen far down the rankings, finishing nineteenth by the end of the day and failing to qualify for state.",
+				"The bus ride home was subdued. At the awards ceremony that evening, however, something happened that none of them had anticipated. The competition presented several awards beyond the rankings, including one for gracious professionalism, voted on by the judges and the other teams, and when the announcer read the winner's name, it was Lakeview. The head inspector stood and explained the reason. Afterward, the rural team that had lost to them that morning came over and shook every one of their hands, and their captain, a girl with braces, told Odile that they had moved into a qualifying position after Lakeview's forfeits. \"We're going to state,\" she said, almost apologetically. \"Thank you.\"",
+				"Odile kept the award certificate on the wall above her desk. She had wanted the state championship more than almost anything. But when she looked at the certificate, she found that she was proud of it in a way she had not expected, and in a way she suspected she would not have been proud of a trophy won with a motor that should not have been there."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why were the competition rules strict about which motors could be used?",
+					"correct": "More powerful motors would give an unfair advantage and could be unsafe.",
+					"wrong": [
+						"Some motors were too expensive for small schools to buy.",
+						"Only one company was allowed to sell robot motors.",
+						"Older motors were too heavy for the robots to carry."
+					],
+					"explanation": "The rules limited motors because more powerful ones would be unfair and some models could overheat or create hazards.",
+					"evidence": [
+						"more powerful motors would give a team an unfair advantage, and certain models could overheat or create safety hazards"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did the illegal motor end up on Gristle?",
+					"correct": "Barnaby used one from his brother's old kit to replace a burned-out motor.",
+					"wrong": [
+						"Another team secretly swapped it in during the lunch break.",
+						"The inspector gave it to them during the morning inspection.",
+						"Ms. Thornbury ordered it by mistake from the wrong company."
+					],
+					"explanation": "When the original motor burned out, Barnaby brought in a motor from his older brother's robotics kit, and no one double-checked it.",
+					"evidence": [
+						"He had brought in a motor from his older brother's old robotics kit"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Barnaby want to keep quiet until the competition ended?",
+					"correct": "Reporting it would cost the team its wins and its chance at state.",
+					"wrong": [
+						"He was afraid the inspector would be fired.",
+						"He thought the motor was actually allowed.",
+						"He wanted to sell the motor to another team."
+					],
+					"explanation": "Barnaby said reporting would mean disqualification from the matches they had won and losing their chance at state.",
+					"evidence": [
+						"If we report it now, they'll disqualify us from the matches we already won, and we'll lose our chance at state"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Odile mean by \"If we keep quiet, it isn't an accident anymore. It's a decision\"?",
+					"correct": "Once they knew, staying silent would make them responsible for the cheating.",
+					"wrong": [
+						"The team had planned to cheat from the very beginning.",
+						"The inspector would decide whether it was an accident.",
+						"Accidents are always more serious than decisions."
+					],
+					"explanation": "The motor was put in by mistake, but knowing about it and hiding it would be a deliberate choice.",
+					"evidence": [
+						"If we keep quiet, it isn't an accident anymore. It's a decision."
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "When the team voted, the result \"was nearly unanimous.\" What does unanimous mean?",
+					"correct": "Agreed on by everyone",
+					"wrong": [
+						"Decided by the mentor",
+						"Kept completely secret",
+						"Split evenly in half"
+					],
+					"explanation": "Almost everyone, even Barnaby, voted to report the motor, so the vote was nearly all on one side.",
+					"evidence": [
+						"the result was nearly unanimous; even Barnaby raised his hand"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after the head inspector confirmed the motor was not permitted?",
+					"correct": "Lakeview's three morning wins were taken away.",
+					"wrong": [
+						"Gristle passed inspection and got a green sticker.",
+						"Odile noticed the peeled label during lunch.",
+						"The team voted to report the motor."
+					],
+					"explanation": "Under the rules, Lakeview's three morning victories were forfeited once the motor was confirmed illegal.",
+					"evidence": [
+						"Under the rules, Lakeview's three morning victories were forfeited"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the rural team's captain thank Odile almost apologetically?",
+					"correct": "Lakeview's honest choice cost Lakeview its place but sent her team to state.",
+					"wrong": [
+						"She felt bad that her team had beaten Lakeview fairly.",
+						"She was sorry that she had cried after the second match.",
+						"She had reported Lakeview's motor to the inspector herself."
+					],
+					"explanation": "After Lakeview forfeited its wins, the rural team moved into a qualifying spot, so their gain came from Lakeview's loss.",
+					"evidence": [
+						"they had moved into a qualifying position after Lakeview's forfeits"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "The team gave up its chance at state to correct an honest mistake fairly.",
+					"wrong": [
+						"Robotics competitions are unfair to small rural schools.",
+						"Barnaby deliberately cheated to help his team win.",
+						"Inspectors should be blamed for any rule a team breaks."
+					],
+					"explanation": "Discovering the illegal motor, the team chose to report it, lost their place, and still felt proud of competing honestly.",
+					"evidence": [
+						"They would report it",
+						"a trophy won with a motor that should not have been there"
+					]
+				}
+			]
+		},
+		{
+			"id": "chernobyl",
+			"title": "Chernobyl: The Night a Reactor Exploded",
+			"paragraphs": [
+				"At 1:23 in the morning on April 26, 1986, a nuclear reactor exploded at the Chernobyl power plant in what was then the Soviet Union, near the border between present-day Ukraine and Belarus. The explosion blew the heavy lid off the reactor, started a fire that burned for days, and released enormous quantities of radioactive material into the air. It remains the worst accident in the history of nuclear power, and its consequences are still felt today.",
+				"A nuclear power plant produces electricity by splitting atoms of uranium inside a reactor. This process, called fission, releases heat, which turns water into steam, and the steam spins turbines that generate electricity. To keep the reaction under control, reactors use control rods, which absorb the particles that cause fission and can slow or stop the reaction when lowered into the core. If the reaction is not controlled, the heat can build up faster than it can be removed, with catastrophic results.",
+				"The reactor that exploded, Unit 4, was a Soviet design known as the RBMK. It had serious weaknesses that were not widely understood, even by many of the people who operated it. Under certain conditions, especially at low power, the reactor could become unstable, so that a small increase in heat led to a faster reaction, which produced more heat, in a dangerous cycle. In addition, the design of its control rods contained a flaw: when they were first inserted, their tips could briefly increase the reaction before slowing it down.",
+				"On the night of the accident, the operators were conducting a safety test, ironically designed to see whether the plant could keep cooling water flowing during a power failure. The test had been delayed for hours, and the reactor had been run at very low power, where it was most unstable. To carry out the test, several safety systems had been switched off. When the operators finally tried to shut the reactor down, the control rods' flaw caused a sudden surge of power. Within seconds, the heat rose so rapidly that the reactor exploded.",
+				"Firefighters from the plant and the nearby town of Pripyat arrived within minutes. Many of them had no idea that the burning debris scattered across the roofs was intensely radioactive. They fought the flames without protective equipment, and within hours, many became seriously ill from radiation exposure. Two plant workers died on the night of the explosion, and twenty-eight more, including firefighters, died from radiation sickness in the following months.",
+				"The Soviet government at first said little about the accident. Pripyat was a city of about forty-nine thousand people, only a few miles from the plant. It was not evacuated until about thirty-six hours after the explosion. Residents were told to pack for a short absence and were taken away by a long line of buses. Most never returned. The rest of the world learned that something had gone wrong only when, two days after the explosion, workers at a nuclear plant in Sweden, more than six hundred miles away, set off radiation alarms. Investigation showed that the radioactive particles were not from their own plant; they had blown in on the wind from the Soviet Union.",
+				"Over the following months, the Soviet government mobilized hundreds of thousands of workers to contain the disaster. Helicopters dropped sand, clay, and other materials onto the burning reactor. Miners dug a tunnel beneath it. Workers cleared radioactive debris and built a huge concrete and steel shelter around the ruined reactor, known as the sarcophagus. An exclusion zone stretching about eighteen miles in every direction was established, and over the years, more than three hundred thousand people were relocated from contaminated areas.",
+				"Measuring the full human cost of Chernobyl has proven difficult and controversial. One clear effect was a sharp rise in thyroid cancer among people who had been children at the time. Many of them had drunk milk contaminated with radioactive iodine. Thousands of cases were diagnosed in the following decades, although most were successfully treated. Estimates of the total number of deaths eventually caused by the radiation vary widely, from several thousand to far more, depending on the methods and assumptions used. Beyond the physical effects, many relocated families suffered lasting harm from losing their homes, communities, and ways of life.",
+				"Chernobyl also had political consequences. The government's initial secrecy angered many Soviet citizens and damaged public trust. The Soviet leader at the time, Mikhail Gorbachev, later wrote that the disaster was a turning point that pushed him toward greater openness in government. Some historians believe that the accident contributed, in a small way, to the collapse of the Soviet Union just five years later.",
+				"Today, the original sarcophagus has been covered by a new, enormous arch-shaped structure, built with international funding and slid into place in 2016, designed to contain the ruined reactor for at least a century. Inside the exclusion zone, an unexpected thing has happened. With people gone, wildlife has returned in large numbers. Wolves, deer, elk, lynx, and even a herd of rare wild horses now roam the abandoned forests and the empty streets of Pripyat. Scientists continue to study how radiation affects these animals, but the absence of human activity seems to have mattered more to them than the contamination.",
+				"Chernobyl offers lessons that reach beyond nuclear power. A dangerous design flaw, a poorly planned test, safety systems switched off, and a culture of secrecy all combined to turn a technical mistake into a catastrophe. Engineers around the world studied the accident closely and redesigned reactors and safety procedures in response. The disaster serves as a reminder that complex technology demands not only good engineering, but also honesty, careful procedures, and the willingness to admit when something has gone wrong."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What do control rods do in a nuclear reactor?",
+					"correct": "They absorb particles to slow or stop the reaction.",
+					"wrong": [
+						"They turn water into steam for the turbines.",
+						"They split uranium atoms to make heat.",
+						"They carry electricity out of the plant."
+					],
+					"explanation": "Control rods absorb the particles that cause fission and can slow or stop the reaction.",
+					"evidence": [
+						"reactors use control rods, which absorb the particles that cause fission and can slow or stop the reaction"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the passage call the safety test \"ironic\"?",
+					"correct": "A test meant to improve safety caused the worst nuclear accident ever.",
+					"wrong": [
+						"The test was carried out during the daytime instead of at night.",
+						"The workers running the test had no training in safety.",
+						"The test was cancelled before it could even begin."
+					],
+					"explanation": "The test was designed to check a safety function, yet carrying it out led directly to the explosion.",
+					"evidence": [
+						"ironically designed to see whether the plant could keep cooling water flowing during a power failure"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did the rest of the world first learn that something had gone wrong?",
+					"correct": "Radiation alarms went off at a nuclear plant in Sweden.",
+					"wrong": [
+						"The Soviet government announced it the next morning.",
+						"Firefighters from Pripyat called foreign newspapers.",
+						"Satellites photographed the fire from space."
+					],
+					"explanation": "Two days later, workers at a Swedish plant set off radiation alarms caused by particles blown in from the Soviet Union.",
+					"evidence": [
+						"workers at a nuclear plant in Sweden, more than six hundred miles away, set off radiation alarms"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did many firefighters become seriously ill?",
+					"correct": "They fought the fire without knowing the debris was intensely radioactive.",
+					"wrong": [
+						"They breathed in thick smoke from burning plastic.",
+						"They were injured when the reactor exploded a second time.",
+						"They worked in the freezing cold for several days."
+					],
+					"explanation": "Many did not know the burning debris was radioactive and fought without protective equipment.",
+					"evidence": [
+						"Many of them had no idea that the burning debris scattered across the roofs was intensely radioactive"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "An exclusion zone was set up around the plant. What is an exclusion zone?",
+					"correct": "An area people are kept out of",
+					"wrong": [
+						"A place where people are tested",
+						"An area set aside for farming",
+						"A shelter built over the reactor"
+					],
+					"explanation": "The zone stretched about eighteen miles around the plant, and hundreds of thousands of people were relocated out of contaminated areas.",
+					"evidence": [
+						"An exclusion zone stretching about eighteen miles in every direction was established"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after the original sarcophagus was built?",
+					"correct": "A huge new arch was slid over it in 2016.",
+					"wrong": [
+						"Helicopters dropped sand on the burning reactor.",
+						"Pripyat's residents were taken away on buses.",
+						"Operators ran the reactor at very low power."
+					],
+					"explanation": "The original sarcophagus was later covered by a new arch-shaped structure slid into place in 2016.",
+					"evidence": [
+						"the original sarcophagus has been covered by a new, enormous arch-shaped structure"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why has wildlife returned to the exclusion zone in large numbers?",
+					"correct": "The absence of people has mattered more to the animals than the radiation.",
+					"wrong": [
+						"Scientists brought in new animals to replace those that died.",
+						"The radiation helped plants and animals grow larger.",
+						"Hunting has been encouraged in the zone since 2016."
+					],
+					"explanation": "With people gone, animals returned, and scientists say the absence of human activity seems to matter more than contamination.",
+					"evidence": [
+						"the absence of human activity seems to have mattered more to them than the contamination"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Design flaws, poor decisions, and secrecy turned a mistake into a lasting disaster.",
+					"wrong": [
+						"Nuclear power is always too dangerous to use.",
+						"The Chernobyl disaster had no effects outside the Soviet Union.",
+						"Wildlife has been harmed more than people by Chernobyl."
+					],
+					"explanation": "The passage explains the causes of the explosion, its human and political effects, and the lessons it taught.",
+					"evidence": [
+						"A dangerous design flaw, a poorly planned test, safety systems switched off, and a culture of secrecy all combined"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-code-talkers",
+			"title": "The Navajo Code Talkers",
+			"paragraphs": [
+				"During the Second World War, American forces fighting in the Pacific faced a serious problem. Japanese intelligence officers were skilled at intercepting and decoding American radio messages, and many of the codes the military relied on could be broken. A message about troop movements or an upcoming attack, if decoded by the enemy, could cost hundreds of lives. The military needed a code that was fast, accurate, and impossible to break. It found one in an unexpected place: the language of the Navajo people.",
+				"The idea came from Philip Johnston, the son of a missionary, who had grown up on the Navajo Nation in the American Southwest and was one of very few outsiders who spoke the language fluently. In 1942, he proposed to the United States Marine Corps that Navajo speakers could transmit messages in their own language. Navajo had several advantages. It was an extremely complex language, with sounds and grammar very different from those of European or Asian languages. It had no written alphabet at the time that was widely known outside the community. And outside the Navajo Nation, almost no one in the world could speak or understand it.",
+				"The Marines were skeptical but agreed to a demonstration, and they were impressed by the results. In May 1942, the first group of twenty-nine Navajo recruits, many of them young men who had never before left the reservation, began training. Their first assignment was to create the code itself. They did not simply speak ordinary Navajo, since a captured Navajo prisoner might be forced to translate. Instead, they built a code within their language.",
+				"The code had two parts. The first was an alphabet in which each English letter was represented by a Navajo word for something beginning with that letter in English. The letter A, for example, could be represented by the Navajo word for \"ant.\" To make the code harder to break, the most common letters had several possible words, so that patterns would not repeat. The second part was a vocabulary of more than two hundred terms for military words that did not exist in Navajo. A submarine became \"iron fish.\" A fighter plane became \"hummingbird.\" A bomb became \"egg.\" A tank became \"tortoise.\" The code talkers memorized the entire system; nothing was written down in the field.",
+				"The code proved remarkably effective. Code talkers could transmit, receive, and translate a three-line English message in about twenty seconds, compared with as long as thirty minutes for the machines then in use. And the code was never broken. Japanese intelligence officers were baffled by the strange sounds on the radio and never succeeded in understanding them.",
+				"Eventually, about four hundred Navajo men served as code talkers, taking part in every major Marine operation in the Pacific from 1942 to 1945, including battles on Guadalcanal, Saipan, and Okinawa. Their work was dangerous. They often served on the front lines, carrying heavy radio equipment and transmitting messages under fire. Some were killed in action. At the Battle of Iwo Jima in 1945, six code talkers worked around the clock during the first two days of the battle, sending and receiving more than eight hundred messages without a single error. A Marine signal officer later said that without the Navajos, the Marines would never have taken Iwo Jima.",
+				"There was a painful irony in their service. For decades, many Navajo children had been sent to government boarding schools, where they were often punished for speaking their own language. Teachers had tried to replace Navajo with English entirely. Some of the code talkers had themselves been punished as children for speaking the very language that now protected American lives. Yet they chose to serve a country that had often treated their people unjustly, and many later explained that they did so to defend their homeland and their families.",
+				"When the war ended, the code talkers returned home, but they could not tell anyone what they had done. The military considered the code so valuable that it remained classified, in case it might be needed again. Many code talkers could not even tell their own families. It was not until 1968 that the program was declassified, and even then, public recognition came slowly.",
+				"Finally, in 2001, more than half a century after the war, the original twenty-nine code talkers were awarded the Congressional Gold Medal, one of the nation's highest civilian honors. The other code talkers received silver medals. By then, most of the original twenty-nine had died; only a few were still alive to receive the honor in person, and the medals for the others were accepted by their families.",
+				"The Navajo were not the only Native Americans who served as code talkers. During the First World War, Choctaw soldiers had used their language to transmit messages on the battlefields of France. During the Second World War, Comanche, Meskwaki, Hopi, and other Native American soldiers also served in similar roles. In 2008, Congress passed a law recognizing the contributions of code talkers from many tribes.",
+				"Today, the Navajo Code Talkers are remembered as heroes, and their story is taught in schools across the country. It is a story of courage on the battlefield, but also of the value of a language that others had tried to erase. The code talkers proved that their language, which they had been told was worthless, could help save a nation. In doing so, they gave the Navajo people, and many other Native communities, a powerful reason to preserve and take pride in their languages for generations to come."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did the military need a new code during the Second World War?",
+					"correct": "Japanese intelligence officers could intercept and break many existing codes.",
+					"wrong": [
+						"The radios being used were too heavy to carry into battle.",
+						"Most American soldiers could not read written messages.",
+						"The old codes were too slow for the Navy's ships."
+					],
+					"explanation": "Japanese intelligence was skilled at intercepting and decoding American messages, and many codes could be broken.",
+					"evidence": [
+						"Japanese intelligence officers were skilled at intercepting and decoding American radio messages"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was the Navajo language a good basis for a code?",
+					"correct": "It was complex, unwritten, and understood by almost no one outside the Navajo Nation.",
+					"wrong": [
+						"It used the same alphabet as the Japanese language.",
+						"It had many words for modern military equipment.",
+						"It was easy for any soldier to learn in a few weeks."
+					],
+					"explanation": "Navajo was very complex, had no widely known written form, and almost no outsiders could speak it.",
+					"evidence": [
+						"It was an extremely complex language",
+						"outside the Navajo Nation, almost no one in the world could speak or understand it"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why didn't the code talkers simply speak ordinary Navajo?",
+					"correct": "A captured Navajo prisoner might be forced to translate it.",
+					"wrong": [
+						"Ordinary Navajo was too slow to speak on the radio.",
+						"The Marines did not allow any other languages.",
+						"Ordinary Navajo had no words for numbers."
+					],
+					"explanation": "The passage says they built a code within the language because a captured Navajo speaker could be forced to translate ordinary Navajo.",
+					"evidence": [
+						"since a captured Navajo prisoner might be forced to translate"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "In the code, what did \"iron fish\" stand for?",
+					"correct": "A submarine",
+					"wrong": [
+						"A bomb",
+						"A tank",
+						"A fighter plane"
+					],
+					"explanation": "The passage lists \"iron fish\" as the code term for a submarine.",
+					"evidence": [
+						"A submarine became \"iron fish.\""
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The code remained classified after the war. What does classified mean here?",
+					"correct": "Kept secret by the government",
+					"wrong": [
+						"Sorted into groups",
+						"Printed in textbooks",
+						"Translated into English"
+					],
+					"explanation": "The military kept the code secret in case it was needed again, so code talkers could not even tell their families.",
+					"evidence": [
+						"The military considered the code so valuable that it remained classified",
+						"Many code talkers could not even tell their own families"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What was the \"painful irony\" in the code talkers' service?",
+					"correct": "Their language had been punished in schools, yet it helped protect the country.",
+					"wrong": [
+						"They fought for Japan even though they lived in America.",
+						"They were paid more than other Marines for less work.",
+						"They spoke English better than they spoke Navajo."
+					],
+					"explanation": "Many had been punished as children for speaking Navajo, the same language that later protected American lives.",
+					"evidence": [
+						"Some of the code talkers had themselves been punished as children for speaking the very language that now protected American lives"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after the code talker program was declassified in 1968?",
+					"correct": "The original twenty-nine were later awarded the Congressional Gold Medal.",
+					"wrong": [
+						"The first twenty-nine recruits began their training.",
+						"Code talkers fought at the Battle of Iwo Jima.",
+						"Philip Johnston proposed the idea to the Marines."
+					],
+					"explanation": "The program was declassified in 1968, and in 2001 the original twenty-nine received the Congressional Gold Medal.",
+					"evidence": [
+						"in 2001, more than half a century after the war, the original twenty-nine code talkers were awarded the Congressional Gold Medal"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Navajo code talkers used their language to create an unbreakable code that helped win the war.",
+					"wrong": [
+						"The Navajo language was invented during the Second World War.",
+						"The code talkers were recognized as heroes right after the war.",
+						"Only Navajo soldiers ever served as code talkers."
+					],
+					"explanation": "The passage explains how the Navajo code was made, how effective it was, and how the code talkers were finally honored.",
+					"evidence": [
+						"And the code was never broken",
+						"The code talkers proved that their language, which they had been told was worthless, could help save a nation"
+					]
+				}
+			]
+		},
+		{
+			"id": "norman-borlaug",
+			"title": "Norman Borlaug and the Green Revolution",
+			"paragraphs": [
+				"In the middle of the twentieth century, many experts feared that the world was heading toward famine on an enormous scale. The global population was growing rapidly, especially in Asia and Latin America, and farmers in many countries were struggling to produce enough food. In the 1960s, some scientists predicted that hundreds of millions of people would starve in the coming decades. That those predictions did not come true is due in large part to a dramatic increase in crop yields known as the Green Revolution, and to the work of a plant scientist from Iowa named Norman Borlaug.",
+				"Borlaug was born in 1914 and grew up on a small family farm in northeastern Iowa, during years when farm work was still done largely by hand and by horse. He studied forestry and then plant pathology, the science of plant diseases, at the University of Minnesota, where he earned a doctorate. In 1944, he accepted a position with a program in Mexico, funded by the Rockefeller Foundation and the Mexican government, that aimed to improve the country's wheat harvests.",
+				"Mexico's wheat crops at the time were being devastated by a fungal disease called stem rust, which could destroy entire fields. Borlaug's first goal was to breed varieties of wheat that could resist it. Breeding new varieties is slow work. A scientist crosses two plants, grows their offspring, selects the best ones, and repeats the process for many generations, usually one generation per year.",
+				"Borlaug found a way to speed this up. He grew one generation in the highlands near Mexico City during the summer and a second generation in the northern state of Sonora during the winter, taking advantage of the two regions' different climates. This method, called shuttle breeding, cut the time needed to develop a new variety roughly in half. It also produced wheat that grew well in many different conditions.",
+				"His second breakthrough came from an unexpected direction. As Borlaug's improved wheat varieties produced more grain, a new problem appeared: the heavy heads of grain made the tall stalks bend and fall over, a problem called lodging, which ruined much of the harvest. To solve it, Borlaug crossed his wheat with a short-stemmed variety that had been developed in Japan. The result was a semi-dwarf wheat with short, sturdy stalks that could support heavy heads of grain without falling over. When given fertilizer and enough water, these new varieties produced dramatically larger harvests than traditional wheat.",
+				"The results in Mexico were striking. By the early 1960s, Mexico was producing far more wheat than it had two decades earlier, and the country had gone from importing much of its wheat to producing enough to export some. Borlaug then turned his attention to South Asia, where India and Pakistan faced severe food shortages in the mid-1960s. Despite political resistance, bureaucratic delays, and even a war between the two countries, shipments of his high-yield seed arrived in 1965 and 1966. Within a few years, wheat production in both countries rose sharply. Pakistan became largely self-sufficient in wheat, and India's harvests grew so quickly that some towns ran out of space to store the grain.",
+				"Similar methods were soon applied to rice and other crops. In 1968, an American official coined the term \"Green Revolution\" to describe this transformation of agriculture in developing countries. In 1970, Norman Borlaug was awarded the Nobel Peace Prize, in recognition of the idea that providing food to the hungry was a foundation of peace. He is often credited with having helped prevent famine for hundreds of millions of people, though such estimates are difficult to calculate precisely.",
+				"Yet the Green Revolution has also attracted serious criticism, and Borlaug himself acknowledged some of its problems. The new varieties performed best with large amounts of chemical fertilizer, pesticides, and irrigation. Wealthier farmers who could afford these inputs often benefited the most, while poorer farmers sometimes fell further behind. Heavy use of irrigation has drained underground water supplies in parts of India and elsewhere, and heavy fertilizer use has polluted rivers and soils. Planting large areas with a small number of high-yield varieties has also reduced the diversity of crops, making harvests more vulnerable to new diseases.",
+				"Borlaug responded to many critics by pointing out the alternative. Without the increased yields, he argued, much more forest and wild land would have been cleared for farming, and millions more people would have gone hungry. He insisted that technology should be combined with good policy and support for small farmers, and he continued working on agricultural projects in Africa well into his eighties.",
+				"Norman Borlaug died in 2009, at the age of ninety-five. His legacy is complicated, as the legacies of large transformations often are. The Green Revolution fed billions of people and changed the course of the twentieth century. It also created environmental and social challenges that farmers and scientists are still working to solve. Today, as the world's population continues to grow and climate change threatens harvests, researchers face a challenge similar to the one Borlaug faced: how to grow enough food for everyone, while protecting the land, water, and communities that make farming possible."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What disease was destroying Mexico's wheat when Borlaug arrived?",
+					"correct": "Stem rust, a fungal disease",
+					"wrong": [
+						"Lodging, a disease of the roots",
+						"A virus spread by insects",
+						"A disease carried by birds"
+					],
+					"explanation": "Mexico's wheat was being devastated by stem rust, a fungal disease that could destroy entire fields.",
+					"evidence": [
+						"a fungal disease called stem rust"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How did shuttle breeding speed up the development of new wheat?",
+					"correct": "Growing crops in two regions allowed two generations per year instead of one.",
+					"wrong": [
+						"It allowed scientists to skip the step of selecting the best plants.",
+						"It used special machines to make the wheat grow faster.",
+						"It moved the seeds to Japan, where they grew more quickly."
+					],
+					"explanation": "Borlaug grew one generation in the highlands in summer and another in Sonora in winter, doubling the usual one generation per year.",
+					"evidence": [
+						"usually one generation per year",
+						"He grew one generation in the highlands near Mexico City during the summer and a second generation in the northern state of Sonora during the winter"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is lodging in wheat?",
+					"correct": "When heavy grain makes tall stalks bend and fall over",
+					"wrong": [
+						"When wheat is stored in a barn for winter",
+						"When a disease spreads from field to field",
+						"When seeds are shipped to another country"
+					],
+					"explanation": "The passage defines lodging as heavy heads of grain making tall stalks bend and fall over.",
+					"evidence": [
+						"the heavy heads of grain made the tall stalks bend and fall over, a problem called lodging"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did Borlaug solve the problem of lodging?",
+					"correct": "He crossed his wheat with a short-stemmed Japanese variety.",
+					"wrong": [
+						"He planted the wheat much farther apart.",
+						"He harvested the wheat before it was ripe.",
+						"He sprayed the fields with a special chemical."
+					],
+					"explanation": "Borlaug crossed his wheat with a short-stemmed variety from Japan, creating semi-dwarf wheat with sturdy stalks.",
+					"evidence": [
+						"Borlaug crossed his wheat with a short-stemmed variety that had been developed in Japan"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after Borlaug's wheat succeeded in Mexico?",
+					"correct": "He brought high-yield seed to India and Pakistan.",
+					"wrong": [
+						"He studied plant diseases at the University of Minnesota.",
+						"He grew up on a family farm in Iowa.",
+						"He accepted a position with a program in Mexico."
+					],
+					"explanation": "After the results in Mexico, Borlaug turned to South Asia, and shipments of seed arrived in 1965 and 1966.",
+					"evidence": [
+						"Borlaug then turned his attention to South Asia"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Borlaug's Nobel Prize come in peace rather than in science?",
+					"correct": "Feeding the hungry was seen as a foundation of peace.",
+					"wrong": [
+						"There was no Nobel Prize for science at that time.",
+						"He had ended the war between India and Pakistan.",
+						"He refused to accept a prize for his research."
+					],
+					"explanation": "The passage says the prize recognized the idea that providing food to the hungry was a foundation of peace.",
+					"evidence": [
+						"in recognition of the idea that providing food to the hungry was a foundation of peace"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did poorer farmers sometimes fall further behind during the Green Revolution?",
+					"correct": "The new varieties needed costly fertilizer, pesticides, and irrigation.",
+					"wrong": [
+						"The new wheat could only grow in Iowa and Mexico.",
+						"Poorer farmers were not allowed to buy the seeds.",
+						"The new crops tasted worse and sold for less."
+					],
+					"explanation": "The varieties performed best with expensive inputs, so wealthier farmers who could afford them benefited most.",
+					"evidence": [
+						"The new varieties performed best with large amounts of chemical fertilizer, pesticides, and irrigation",
+						"Wealthier farmers who could afford these inputs often benefited the most"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Borlaug's wheat helped prevent famine, though the Green Revolution also caused new problems.",
+					"wrong": [
+						"The Green Revolution solved every problem in world farming.",
+						"Borlaug's work mainly helped farmers in the United States.",
+						"Famine was never a real danger in the twentieth century."
+					],
+					"explanation": "The passage describes how Borlaug's breeding fed many people and also the environmental and social costs critics point to.",
+					"evidence": [
+						"His legacy is complicated",
+						"It also created environmental and social challenges"
+					]
+				}
+			]
+		}
+	]
+}

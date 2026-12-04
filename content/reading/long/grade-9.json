@@ -1,0 +1,1069 @@
+{
+	"grade": 9,
+	"stories": [
+		{
+			"id": "the-outlier",
+			"title": "The Outlier",
+			"paragraphs": [
+				"For six weeks, Teodora and her lab partner, Lukas, had been growing radish seeds in plastic dishes lined with paper towels, carefully watering each dish with a different concentration of salt water. Their question, for the regional science fair, was straightforward: how does increasing salinity affect seed germination? Their hypothesis was equally straightforward. The saltier the water, they predicted, the fewer seeds would sprout, since salt makes it harder for seeds to absorb the water they need to begin growing.",
+				"For the most part, the results cooperated beautifully. The dishes watered with plain water showed nearly every seed sprouting within three days. As the salt concentration increased, the number of sprouted seeds declined in a smooth, satisfying slope, exactly the kind of graph that impresses judges. There was only one problem. Dish number seven, which had received a moderate concentration of salt, showed a germination rate almost as high as the dishes with no salt at all. On the graph, it sat far above the line like a balloon that had escaped from a child's hand.",
+				"\"It's an outlier,\" Lukas said, tapping the screen of his laptop with obvious impatience. \"Something went wrong with that dish; maybe somebody bumped it, or the paper towel dried out differently from the others. Let's just leave it out, because the graph looks perfect without it, and the regional fair is only nine days away.\"",
+				"Teodora stared at the graph. Lukas was probably right that something had gone wrong, and she understood the appeal of his suggestion. Without dish seven, their results told a clean story that matched their hypothesis exactly. With dish seven, the story had an awkward gap in the middle, the kind that invites a judge to ask questions they could not answer. And yet something about simply deleting it made her uneasy. Their biology teacher, Dr. Ferraro, had said something at the beginning of the year that Teodora had written on the inside cover of her notebook: \"Data you don't like is still data. If you throw it away, you have to be able to explain exactly why.\"",
+				"\"We can't simply leave it out because it's inconvenient,\" Teodora said. \"If we exclude it, we need a reason we can actually defend in front of the judges.\" Lukas sighed and insisted that the reason was obvious, since salt does not suddenly stop working in a single dish. \"Then something specific happened to that dish,\" Teodora replied, \"so let's find out what.\"",
+				"Lukas agreed, reluctantly, to spend one afternoon investigating before deciding. They began with their lab notebook, in which they had recorded every step of the experiment: the date each dish was prepared, the volume of water added, and the concentration of each salt solution. Everything about dish seven appeared normal. They examined the dish itself, which was still sitting on the classroom windowsill among the others. It looked identical. They checked whether it had received more sunlight, more warmth, or a different batch of seeds, and found nothing unusual.",
+				"Then Teodora noticed something on the bottle shelf. They had mixed their salt solutions at the start of the project and stored them in labeled plastic bottles, one for each concentration. The label on the bottle marked for dish seven was written in Lukas's handwriting, while all the others were in hers. She remembered, suddenly, that Lukas had been absent on the day they mixed the solutions and had made that one bottle himself the following morning.",
+				"With Dr. Ferraro's permission, they tested the solution's salt concentration using the conductivity meter in the chemistry lab, comparing it against freshly mixed samples. The results were unmistakable. The bottle labeled for dish seven contained only about a tenth of the salt it was supposed to contain. Lukas, working quickly and alone that morning, had apparently measured the salt with the wrong scoop, one designed for a much smaller quantity.",
+				"Lukas groaned and lowered his head onto the lab bench, mumbling that the entire problem had apparently been his fault.",
+				"\"It was a mistake,\" Teodora said, \"and now we know exactly what it was, which means we can actually use it.\" She pointed out something that neither of them had noticed before. Since dish seven had received a much weaker solution, its high germination rate was not an outlier at all. When they moved its data point to the correct position on the graph, it fit almost perfectly on the curve, near the dishes with the lowest salt concentrations.",
+				"They had just enough time to repeat the dish with a correctly mixed solution, and they did so, keeping both sets of results in their notebook. On their poster at the science fair, they included a small section titled \"An Unexpected Result,\" which explained the mistake, the conductivity test, and the corrected graph. Teodora worried that admitting an error publicly would cost them points with the judges. Instead, it became the part of the project that the judges discussed the longest.",
+				"One judge, a retired chemist with thick glasses, spent ten minutes questioning them about how they had discovered the problem, and then she told them something Teodora never forgot. \"Every scientist makes mistakes,\" she said. \"Most of the important ones are discovered by people who refused to ignore a number that didn't make sense. Plenty of students would have deleted that dish, and their graph would have been prettier and slightly dishonest. Yours is better than pretty. It's true.\"",
+				"They did not win first place, but they received an award for scientific practice, which neither of them had known existed. On the bus home, Lukas admitted that he had expected the investigation to be a complete waste of an afternoon, because he had only wanted the graph to look right. Teodora gazed out the window at the passing fields. \"It does look right now,\" she said. \"The difference is that now it actually is.\""
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Teodora and Lukas expect to find in their experiment?",
+					"correct": "The saltier the water, the fewer seeds would sprout.",
+					"wrong": [
+						"Salt water would help seeds sprout faster than plain water.",
+						"Sunlight mattered more than salt for growing radishes.",
+						"All of the seeds would sprout no matter what water they got."
+					],
+					"explanation": "Their hypothesis was that saltier water would mean fewer seeds sprouting, because salt makes it harder for seeds to absorb water.",
+					"evidence": [
+						"The saltier the water, they predicted, the fewer seeds would sprout"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Lukas calls dish seven an outlier. What is an outlier?",
+					"correct": "A result that is far away from the pattern of the others",
+					"wrong": [
+						"A dish kept outside the classroom window",
+						"A result that proves the hypothesis is correct",
+						"A mistake in the spelling of a label"
+					],
+					"explanation": "On the graph, dish seven sat far above the line that the other dishes formed.",
+					"evidence": [
+						"On the graph, it sat far above the line"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Teodora feel uneasy about deleting dish seven?",
+					"correct": "She believed data could only be removed with a reason that could be defended.",
+					"wrong": [
+						"She was afraid that Lukas would take credit for the project.",
+						"She thought the judges would notice the missing dish number.",
+						"She had already printed the poster with dish seven on it."
+					],
+					"explanation": "Dr. Ferraro had taught that data you don't like is still data and that you must explain exactly why you remove it.",
+					"evidence": [
+						"Data you don't like is still data. If you throw it away, you have to be able to explain exactly why."
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did the conductivity test show about the solution for dish seven?",
+					"correct": "It had only about a tenth of the salt it should have had.",
+					"wrong": [
+						"It had ten times as much salt as the solution should have had.",
+						"It had been mixed with water from the chemistry lab sink.",
+						"It had exactly the right amount of salt in it."
+					],
+					"explanation": "The bottle labeled for dish seven contained only about a tenth of the intended salt.",
+					"evidence": [
+						"contained only about a tenth of the salt it was supposed to contain"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Teodora notice right before they tested the solution's salt concentration?",
+					"correct": "One bottle's label was in Lukas's handwriting.",
+					"wrong": [
+						"The dish had received extra sunlight.",
+						"The judges wanted to discuss their poster.",
+						"The graph looked perfect without dish seven."
+					],
+					"explanation": "She saw that the label for dish seven's bottle was in Lukas's handwriting and remembered he had mixed it alone.",
+					"evidence": [
+						"The label on the bottle marked for dish seven was written in Lukas's handwriting"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did dish seven turn out not to be an outlier after all?",
+					"correct": "It got a much weaker solution, so its result fit the pattern.",
+					"wrong": [
+						"The seeds in that dish were a stronger kind of radish.",
+						"Dr. Ferraro had secretly watered it with plain water.",
+						"The judges decided to change how the graph was drawn."
+					],
+					"explanation": "Once they knew the dish had received far less salt, its high germination matched the low-salt dishes on the curve.",
+					"evidence": [
+						"When they moved its data point to the correct position on the graph, it fit almost perfectly on the curve"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did the retired chemist mean by \"Yours is better than pretty. It's true\"?",
+					"correct": "An honest graph that explains its mistakes is worth more than a neat one.",
+					"wrong": [
+						"Their poster was the most colorful one at the fair.",
+						"Their graph was better because it had more data points.",
+						"Science fair projects should never contain any mistakes."
+					],
+					"explanation": "She explained that deleting the dish would have made a prettier but dishonest graph, while theirs showed what really happened.",
+					"evidence": [
+						"their graph would have been prettier and slightly dishonest"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Investigating a puzzling result honestly made the project better than hiding it would have.",
+					"wrong": [
+						"Science fair projects are judged mainly on how their graphs look.",
+						"Lukas was careless and should have done the project alone.",
+						"Salt water has no real effect on how radish seeds grow."
+					],
+					"explanation": "Instead of deleting the odd result, Teodora investigated, found the real cause, and presented it openly, which the judges valued.",
+					"evidence": [
+						"So let's find out what",
+						"it became the part of the project that the judges discussed the longest"
+					]
+				}
+			]
+		},
+		{
+			"id": "plot-fourteen",
+			"title": "Plot Fourteen",
+			"paragraphs": [
+				"Kasimir's grandfather died in March, quietly, in his sleep, three weeks before the beginning of the growing season. In the confused, heavy days that followed, Kasimir hardly thought about the community garden at all. It was his mother who eventually mentioned it, sitting at the kitchen table surrounded by paperwork. \"The garden association called,\" she said wearily. \"Dziadek's plot is paid for through October, and they want to know whether we'll keep it or give it to the next family on the waiting list.\" She rubbed her eyes. \"I don't have the time, and honestly, I don't know anything about gardening.\"",
+				"Kasimir heard himself say, \"I'll do it,\" although he was not entirely sure why. He had visited the garden with his grandfather perhaps a dozen times, mostly when he was younger, and mostly to eat sun-warmed cherry tomatoes straight off the vine while his grandfather worked. He could not distinguish a weed from a seedling. But the idea of a stranger digging up his grandfather's rows felt unbearable, in a way he could not have explained.",
+				"Plot fourteen was a rectangle of dark soil twelve feet wide and twenty feet long, surrounded by other plots that belonged to people Kasimir had never really noticed. On his first Saturday there, he stood at the edge of it holding a borrowed shovel, overwhelmed by everything he did not know. The soil was bare except for a few stubborn stems left over from last fall. In the corner sat his grandfather's old wooden toolbox, its lid held shut with a loop of wire.",
+				"Inside the toolbox, beneath a trowel and a tangle of string, Kasimir found a notebook with a cracked green cover. Every page was filled with his grandfather's small, slanted handwriting, partly in English and partly in Polish. There were diagrams of the plot for every year going back more than a decade, with each row labeled. There were notes about planting dates, about which tomatoes had split in the rain, about the summer the rabbits ate every bean. On one page, his grandfather had written, in English: \"Beets do not like to be rushed. Neither do people.\"",
+				"Kasimir sat on the toolbox and read the notebook for an hour while the sun moved slowly across the garden, laughing at some entries and pausing at others when his throat tightened. When he finally looked up, a woman from the neighboring plot was watching him over the low fence, leaning thoughtfully on a rake. She was small and gray-haired, with a wide-brimmed sunhat tied beneath her chin.",
+				"\"You must be Kasimir,\" she said. \"Your grandfather talked about you constantly. I'm Mrs. Okoye, and I've tended plot thirteen for nine years.\" She paused, glancing at the notebook in his hands. \"I was very sorry about Tadeusz. The whole garden was.\" Kasimir had not known that his grandfather talked about him to anyone, let alone constantly, and because he did not trust his voice, he only nodded.",
+				"Over the following weeks, he discovered that Mrs. Okoye was only the first of many. Mr. Castellanos from plot nine showed him how to tell the difference between young carrot leaves and the weeds that resembled them. A college student named Sorrel, who grew nothing but flowers, lent him a hose attachment that his grandfather had apparently borrowed from her and forgotten to return. An elderly man who spoke very little English pointed at the notebook, then at the soil, then at a particular spot near the fence, and mimed planting something; Kasimir checked the diagrams and discovered that his grandfather had grown pole beans there every single year.",
+				"Gradually, using the notebook as his guide, Kasimir planted the plot exactly as his grandfather had planted it the previous spring. He made plenty of mistakes: he sowed the lettuce too thickly and had to thin out half of it, he forgot to water during a heat wave and lost an entire row of seedlings, and a late frost blackened his first tomato plants, forcing him to start over with replacements from the garden center. Each time something went wrong, he added a note to the notebook in his own handwriting, underneath his grandfather's entries, so that the next person would know.",
+				"Somewhere in the middle of the summer, without noticing exactly when, he stopped thinking of the garden as a task he was completing for his grandfather's sake. He began to look forward to Saturday mornings, to the smell of the wet soil and the sound of Mrs. Okoye humming over the fence. He found that he could think about his grandfather there more easily than anywhere else. The grief did not disappear. But in the garden, it felt less like a weight and more like a kind of company.",
+				"In August, the plot produced far more tomatoes than his family could possibly eat. Kasimir wondered what his grandfather would have done with them, and then he knew, because the answer was written in the notebook: \"Extra tomatoes to the shelter on Mattox Street.\" He loaded three boxes into his mother's car and delivered them himself. The woman who accepted them at the door recognized the boxes immediately. \"Tadeusz used to bring these every summer,\" she said quietly. \"We wondered whether they would come this year.\"",
+				"When October arrived, the garden association mailed a letter asking whether the family wished to renew plot fourteen for another season. Kasimir's mother handed it to him without a word. He completed it at the kitchen table, signed his own name, and then opened the green notebook to a fresh page. At the top, in careful letters, he wrote the following year's date, and underneath it, after a moment's consideration, he copied a line from the very first page: \"Beets do not like to be rushed. Neither do people.\""
+			],
+			"questions": [
+				{
+					"kind": "inference",
+					"prompt": "Why did Kasimir offer to take care of the garden plot?",
+					"correct": "He could not bear the thought of a stranger digging up his grandfather's rows.",
+					"wrong": [
+						"He had always wanted to become a professional gardener.",
+						"His mother told him that he had no other choice.",
+						"He needed community service hours for school."
+					],
+					"explanation": "Kasimir did not know much about gardening, but the idea of a stranger taking over his grandfather's plot felt unbearable.",
+					"evidence": [
+						"the idea of a stranger digging up his grandfather's rows felt unbearable"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Kasimir find inside his grandfather's toolbox?",
+					"correct": "A notebook with diagrams and notes about the plot",
+					"wrong": [
+						"A key to a storage shed at the garden",
+						"A packet of seeds for next year's beans",
+						"A letter addressed to Kasimir's mother"
+					],
+					"explanation": "Beneath a trowel and some string was a notebook filled with diagrams and notes going back more than a decade.",
+					"evidence": [
+						"Kasimir found a notebook with a cracked green cover"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Read this sentence: \"On his first Saturday there, he stood at the edge of it holding a borrowed shovel, overwhelmed by everything he did not know.\" What does overwhelmed mean?",
+					"correct": "Feeling that there is too much to handle",
+					"wrong": [
+						"Feeling bored and ready to leave",
+						"Feeling proud of what he had done",
+						"Feeling angry at the other gardeners"
+					],
+					"explanation": "Kasimir knew almost nothing about gardening, and facing the bare plot, the amount he had to learn felt like too much.",
+					"evidence": [
+						"overwhelmed by everything he did not know"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Kasimir only nod after Mrs. Okoye spoke?",
+					"correct": "He was too moved to speak, learning his grandfather had talked about him so often.",
+					"wrong": [
+						"He did not understand what Mrs. Okoye had said to him.",
+						"He thought Mrs. Okoye was being rude about his grandfather.",
+						"He had been told not to speak to the other gardeners."
+					],
+					"explanation": "He had not known his grandfather talked about him constantly, and he did not trust his voice, which shows strong emotion.",
+					"evidence": [
+						"because he did not trust his voice, he only nodded"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Kasimir do each time something went wrong in the garden?",
+					"correct": "He wrote a note in the notebook under his grandfather's entries.",
+					"wrong": [
+						"He asked Mrs. Okoye to fix the problem for him.",
+						"He bought new plants without telling his mother.",
+						"He tore out the page that described the problem."
+					],
+					"explanation": "Each time, he added a note in his own handwriting below his grandfather's entries so the next person would know.",
+					"evidence": [
+						"Each time something went wrong, he added a note to the notebook in his own handwriting"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How did Kasimir's grief change during the summer?",
+					"correct": "Being in the garden made his grief feel more like company than a weight.",
+					"wrong": [
+						"He forgot about his grandfather completely by August.",
+						"He became angry that he had to work in the garden.",
+						"He decided to stop visiting the garden on Saturdays."
+					],
+					"explanation": "The story says the grief did not disappear, but in the garden it felt less like a weight and more like company.",
+					"evidence": [
+						"it felt less like a weight and more like a kind of company"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Kasimir do right after he read the note about extra tomatoes?",
+					"correct": "He delivered three boxes of tomatoes to the shelter.",
+					"wrong": [
+						"He renewed plot fourteen for another year.",
+						"He met Mrs. Okoye for the first time.",
+						"He planted new tomatoes after the frost."
+					],
+					"explanation": "Following his grandfather's note, he loaded three boxes into the car and delivered them to the shelter on Mattox Street.",
+					"evidence": [
+						"He loaded three boxes into his mother's car and delivered them himself"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Caring for his grandfather's garden helped Kasimir grieve and carry on his grandfather's ways.",
+					"wrong": [
+						"Community gardens are too difficult for teenagers to manage.",
+						"Kasimir's grandfather was the best gardener in the city.",
+						"Tomatoes grow better when they are planted near pole beans."
+					],
+					"explanation": "Through the notebook and the other gardeners, Kasimir learned to garden, found comfort, and continued his grandfather's habits.",
+					"evidence": [
+						"he stopped thinking of the garden as a task",
+						"he wrote the following year's date"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-placard",
+			"title": "The Placard, 1918",
+			"paragraphs": [
+				"On the last Saturday of September in 1918, two hundred thousand people crowded the sidewalks of Broad Street in Philadelphia to watch the Liberty Loan parade. Fifteen-year-old Agnes Doherty stood among them with her younger brothers, waving a small paper flag as soldiers, sailors, marching bands, and floats rolled past to encourage people to buy bonds for the war. There had been rumors of a sickness among the sailors at the Navy Yard, but the city's health director had decided the parade should go on. Agnes remembered, later, how close together everyone had stood, shoulder to shoulder, cheering.",
+				"Within three days, the hospitals were full.",
+				"The illness that swept through Philadelphia that October was influenza, but it was nothing like the ordinary flu that made people miserable for a week each winter. It struck suddenly, with fever, aching, and a deep cough, and it seemed to target healthy young adults as often as the very old or very young. On October 3, the city closed its schools, churches, theaters, and saloons. Public gatherings were banned. Agnes's school became an emergency hospital, its classrooms filled with cots.",
+				"Agnes's mother had trained as a nurse before her marriage, and on the fourth day of the epidemic, she put on her old white apron and went to volunteer at the emergency hospital. Her father, who worked exhausting hours at a shipyard that was still building vessels for the war, made Agnes responsible for her brothers and the household. \"Keep them inside,\" her mother instructed, tying her apron strings at the door, \"and wash your hands every time you come in from anywhere. Help where you can, Agnes, but be careful.\"",
+				"Within a week, a white cardboard placard appeared on the door of the Kowalczyk family across the street, printed with the word INFLUENZA in large black letters. The health department nailed the signs to homes where someone was sick, warning others to stay away. More placards followed. By the middle of October, there was one on nearly every house on Agnes's block. The street, which had always been loud with children and peddlers and neighbors calling to one another, fell strangely silent.",
+				"The silence was the hardest part. Families behind the placards could not go out, and in many of them, everyone was sick at once, with no one well enough to cook or fetch water. Agnes learned this from a newspaper notice appealing for volunteers to deliver meals from neighborhood kitchens that the city and the churches had established. She read it twice. Then she asked Mrs. Brennan, the widow who lived upstairs and was recovering from a mild case herself, whether she would be willing to watch the boys for two hours each afternoon, and Mrs. Brennan agreed.",
+				"So every afternoon in October, Agnes walked to the kitchen at the parish hall, tied a gauze mask over her nose and mouth as the volunteers had been instructed, and collected a basket of soup in covered tins, along with bread and a few eggs. Then she made her rounds. She never entered the placarded houses; instead, she knocked, set the food on the step, and waited at a distance until someone opened the door. Sometimes it was a mother, pale and unsteady; sometimes it was a child of six or seven, the only member of the family well enough to stand. Once, no one answered at all, and Agnes had to alert the parish nurse, who went inside.",
+				"Not every family on her route recovered. The Kowalczyks' father, a strong, cheerful man who had carried Agnes on his shoulders when she was small, died on the twelfth of October. In a single week that month, more than four thousand people in Philadelphia died of the disease, and the city could not keep up. Agnes did not let herself think about those numbers for long. She thought instead about the next door on her route, and the one after that, because those were things she could do something about.",
+				"Her mother came home only to sleep, often after midnight, her face gray with exhaustion. One night, Agnes heard her crying quietly in the kitchen and hesitated in the doorway, uncertain whether to go to her. In the end, she sat down beside her mother without saying anything, and after a while her mother put an arm around her shoulders. \"You've been delivering food,\" her mother said, and it was not a question. Agnes nodded, expecting to be told to stop. Instead, her mother held her more tightly and said, \"Good. Keep your mask on, and keep going.\"",
+				"By the end of October, the number of new cases had begun to decline. At the end of October, the ban on gatherings was lifted, and churches and theaters reopened their doors. On November 11, the war in Europe ended, and Philadelphia celebrated with factory whistles, church bells, and enormous crowds once again filling the streets. Agnes stood at the window and watched, but she did not go out to join them.",
+				"In the weeks that followed, the placards came down from the doors one by one, and the Kowalczyks' placard was the last to be removed. A few days later, Mrs. Kowalczyk crossed the street and knocked on Agnes's door, holding a small cloth bag. Inside were six of the soup tins, washed and polished until they gleamed, along with a note written in careful English: \"For the girl who came every day.\"",
+				"Agnes kept the note for the rest of her life. Decades later, when her own grandchildren asked her about the year of the great influenza, she rarely talked about the fear or the staggering numbers. She described instead the silent street, the placards, and the doors that opened, slowly and hesitantly, when she knocked. \"When everything is terrible,\" she told them, \"you don't have to fix all of it. You only have to find the next door.\""
+			],
+			"questions": [
+				{
+					"kind": "inference",
+					"prompt": "Why does Agnes later remember how close together everyone stood at the parade?",
+					"correct": "The crowded parade helped the sickness spread through the city.",
+					"wrong": [
+						"She lost her younger brothers in the crowd that day.",
+						"The soldiers asked everyone to move closer to the street.",
+						"It was the last time she ever saw a parade."
+					],
+					"explanation": "There were rumors of sickness, and within three days the hospitals were full. Crowding together helped the influenza spread.",
+					"evidence": [
+						"how close together everyone had stood, shoulder to shoulder",
+						"Within three days, the hospitals were full."
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Philadelphia close on October 3?",
+					"correct": "Schools, churches, theaters, and saloons",
+					"wrong": [
+						"The shipyards and the Navy Yard",
+						"Only the hospitals and pharmacies",
+						"The parish kitchens and food markets"
+					],
+					"explanation": "The passage says the city closed its schools, churches, theaters, and saloons and banned public gatherings.",
+					"evidence": [
+						"On October 3, the city closed its schools, churches, theaters, and saloons"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What was the purpose of the placards nailed to people's doors?",
+					"correct": "To warn others that someone inside was sick",
+					"wrong": [
+						"To show which families had bought war bonds",
+						"To give directions to the nearest hospital",
+						"To announce that the school had closed"
+					],
+					"explanation": "The health department nailed the signs to homes where someone was sick, warning others to stay away.",
+					"evidence": [
+						"The health department nailed the signs to homes where someone was sick, warning others to stay away"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did families behind the placards need food delivered?",
+					"correct": "They could not go out, and often everyone inside was too sick to cook.",
+					"wrong": [
+						"The city had closed every grocery store and market for good.",
+						"They had no money left after buying war bonds.",
+						"Their stoves had been taken for the war effort."
+					],
+					"explanation": "Families under a placard could not go out, and in many of them everyone was sick at once, with no one well enough to cook.",
+					"evidence": [
+						"Families behind the placards could not go out, and in many of them, everyone was sick at once"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did Agnes deliver food without going inside the houses?",
+					"correct": "She set it on the step and waited at a distance.",
+					"wrong": [
+						"She passed it through an open window.",
+						"She left it with a neighbor next door.",
+						"She sent her brothers in with the basket."
+					],
+					"explanation": "She knocked, set the food on the step, and waited at a distance until someone opened the door.",
+					"evidence": [
+						"she knocked, set the food on the step, and waited at a distance until someone opened the door"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after Agnes sat down beside her crying mother?",
+					"correct": "Her mother put an arm around her and told her to keep going.",
+					"wrong": [
+						"Her mother put on her apron and went to volunteer.",
+						"Mrs. Kowalczyk brought back the washed soup tins.",
+						"The war in Europe ended on November 11."
+					],
+					"explanation": "After a while, her mother put an arm around her, guessed about the deliveries, and told her to keep her mask on and keep going.",
+					"evidence": [
+						"after a while her mother put an arm around her shoulders"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why didn't Agnes go out to join the celebration on November 11?",
+					"correct": "After all the loss she had seen, she did not feel like celebrating.",
+					"wrong": [
+						"Her mother had forbidden her to leave the house.",
+						"She did not know that the war had ended.",
+						"She was sick with influenza herself."
+					],
+					"explanation": "Agnes had seen her neighbors suffer and die, so even as the city celebrated, she watched quietly from the window.",
+					"evidence": [
+						"Agnes stood at the window and watched, but she did not go out to join them"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "In a terrible epidemic, Agnes helped by doing the small things she could, one door at a time.",
+					"wrong": [
+						"The 1918 parade was the main cause of the end of the war.",
+						"Agnes's mother was the most important nurse in Philadelphia.",
+						"Influenza in 1918 was a mild illness that passed quickly."
+					],
+					"explanation": "Agnes could not stop the epidemic, but she brought food to sick families every day, which she later summed up as finding the next door.",
+					"evidence": [
+						"you don't have to fix all of it. You only have to find the next door"
+					]
+				}
+			]
+		},
+		{
+			"id": "small-talk",
+			"title": "Small Talk",
+			"paragraphs": [
+				"Delaney had been looking forward to hosting an exchange student for months. She had imagined it vividly: a new friend from another country, late-night conversations about everything, shopping trips, inside jokes, maybe even an invitation to visit the following summer. When the program matched her family with Aino, a sixteen-year-old from a small town in central Finland, Delaney spent a week decorating the guest room and making a list of local places to show her.",
+				"The real Aino turned out to be very different from the imaginary one. She was polite, tall, and serious, with straight blond hair and an expression that rarely changed. On the drive home from the airport, Delaney chattered enthusiastically about school, the town, her friends, and the football game on Friday. Aino listened, nodded, and answered every question in as few words as possible. When Delaney asked whether she was excited to be in America, Aino considered the question carefully and said, \"Yes.\" Then she looked out the window for the rest of the drive.",
+				"The first two weeks did not improve much. At dinner, Aino ate quietly while Delaney's family talked around her. At school, she sat in the back of her classes and spoke only when a teacher asked her something directly. When Delaney introduced her to friends, Aino shook their hands firmly, said \"Nice to meet you,\" and then said nothing else while everyone else laughed and talked. Afterward, one of Delaney's friends whispered, \"Is she mad at us or something?\"",
+				"Delaney began to wonder the same thing. She tried harder, asking Aino more questions, suggesting more activities, and filling every silence with stories and jokes, but the harder she tried, the quieter Aino seemed to become. By the third week, Delaney had privately concluded that Aino simply did not like her, and she was beginning to resent it.",
+				"The turning point came from an unexpected direction. Delaney's grandmother, who had lived in Minnesota for decades among many families of Scandinavian descent, arrived for a weekend visit. At dinner, she observed Aino for a while with an amused expression, and then she asked a question that no one else had thought to ask. \"In Finland,\" she said, \"is it rude to talk too much?\"",
+				"For the first time since her arrival, Aino smiled broadly. \"Not rude, exactly,\" she said. \"But in Finland, we don't say things unless we mean them, and if there is nothing important to say, we are quiet, and the quiet is comfortable. Here, everyone talks constantly, even when there is nothing to say. When people ask, 'How are you?' they don't wait for the answer, and when I tried to answer honestly, people looked at me strangely.\" She hesitated before continuing. \"I thought perhaps Americans found me boring. So I talked even less.\"",
+				"Delaney stared at her. It had never occurred to her that Aino's silence might be a sign of comfort rather than dislike, or that Aino might be as confused by Delaney as Delaney was by her. All her chatter, which she had intended as friendliness, might have seemed to Aino like pressure to fill every moment with words.",
+				"Her grandmother laughed and told a story about her first winter in Minnesota, when her Finnish-American neighbor had visited every Sunday, sat in her kitchen drinking coffee for an hour, and said almost nothing. \"It took me months to understand that he was being friendly,\" she said. \"In his family, sitting together quietly was what friends did.\"",
+				"After that dinner, Delaney tried an experiment. The next time she and Aino were alone together, walking home from school, she did not fill the silence. She simply walked. At first, the quiet felt awkward, almost painful, and Delaney had to resist the urge to say something. But after several blocks, she noticed that it felt less strange. Then, unexpectedly, Aino began to talk, not in short answers, but in long, thoughtful sentences. She described the lake near her town, where the ice in winter was thick enough to drive a car across. She explained the Finnish word sisu, which meant something like stubborn courage in hard times. She admitted that she was homesick, especially for the sauna her family used every Saturday evening.",
+				"Delaney learned more about Aino on that twenty-minute walk than she had in the previous three weeks combined. She realized that she had been so busy talking that she had left no room for Aino to say anything at all.",
+				"Their friendship did not turn out to be the one Delaney had imagined before Aino arrived. It was quieter, and it took longer to build. But by spring, the two of them had developed a rhythm. They could study together for an hour without speaking, and it felt companionable rather than tense. Aino, for her part, began to answer \"How are you?\" with a simple \"Good, thanks,\" and once, to Delaney's delight, even started a conversation with a stranger in line at the grocery store.",
+				"When Aino left in June, she gave Delaney a small wooden cup carved from birch, called a kuksa, which Finns traditionally carry when hiking. Tucked inside was a card with a single line written in careful English: \"Thank you for learning to be quiet with me.\" Delaney read it several times. It was, she thought, the most meaningful thing anyone had ever written to her, and it was exactly nine words long."
+			],
+			"questions": [
+				{
+					"kind": "inference",
+					"prompt": "Why did Delaney think Aino might be angry or unfriendly at first?",
+					"correct": "Aino spoke very little, even when others were talking and laughing.",
+					"wrong": [
+						"Aino refused to go to school with Delaney.",
+						"Aino complained about the guest room.",
+						"Aino told Delaney's friends that she disliked them."
+					],
+					"explanation": "Aino answered in as few words as possible and said nothing while others talked, which Delaney's friends read as anger.",
+					"evidence": [
+						"answered every question in as few words as possible",
+						"Is she mad at us or something?"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What question did Delaney's grandmother ask Aino at dinner?",
+					"correct": "Whether it is rude to talk too much in Finland",
+					"wrong": [
+						"Whether Aino was homesick for her family",
+						"Whether Aino liked American food",
+						"Whether Aino planned to visit Minnesota"
+					],
+					"explanation": "Her grandmother asked, \"In Finland, is it rude to talk too much?\"",
+					"evidence": [
+						"In Finland,\" she said, \"is it rude to talk too much?"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Aino talk even less as Delaney tried harder?",
+					"correct": "She thought Americans found her boring, so she pulled back.",
+					"wrong": [
+						"She was trying to make Delaney stop asking questions.",
+						"She did not understand English well enough to answer.",
+						"She had been told by her program to stay quiet."
+					],
+					"explanation": "Aino explains that people looked at her strangely when she answered honestly, so she thought they found her boring and talked even less.",
+					"evidence": [
+						"I thought perhaps Americans found me boring. So I talked even less."
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Aino explains the Finnish word sisu. What does sisu mean?",
+					"correct": "Stubborn courage in hard times",
+					"wrong": [
+						"A sauna used on Saturdays",
+						"A quiet visit between friends",
+						"A lake frozen thick enough to drive on"
+					],
+					"explanation": "The story says sisu means something like stubborn courage in hard times.",
+					"evidence": [
+						"the Finnish word sisu, which meant something like stubborn courage in hard times"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after Delaney stopped filling the silence on the walk home?",
+					"correct": "At first it felt awkward, and then Aino began to talk at length.",
+					"wrong": [
+						"Aino gave Delaney a carved birch cup.",
+						"Delaney's grandmother told a story about Minnesota.",
+						"Aino started talking to a stranger at the store."
+					],
+					"explanation": "The quiet felt awkward for several blocks, then grew less strange, and then Aino began talking in long, thoughtful sentences.",
+					"evidence": [
+						"Then, unexpectedly, Aino began to talk"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did the grandmother's story about her Finnish-American neighbor show?",
+					"correct": "Sitting together quietly can be a sign of friendship in some cultures.",
+					"wrong": [
+						"Finnish people do not enjoy drinking coffee with others.",
+						"Her neighbor did not like her and visited only to be polite.",
+						"People in Minnesota visit each other only on Sundays."
+					],
+					"explanation": "She learned that her quiet neighbor was being friendly, because in his family, sitting together quietly was what friends did.",
+					"evidence": [
+						"In his family, sitting together quietly was what friends did"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Delaney realize after the walk home?",
+					"correct": "She had been talking so much that Aino had no room to speak.",
+					"wrong": [
+						"Aino did not want to stay with her family any longer.",
+						"Aino had already made many other friends at school.",
+						"Finnish was much easier to learn than she had thought."
+					],
+					"explanation": "She realized she had been so busy talking that she had left no room for Aino to say anything.",
+					"evidence": [
+						"she had been so busy talking that she had left no room for Aino to say anything at all"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Delaney learned that understanding someone from another culture can mean changing how you communicate.",
+					"wrong": [
+						"Exchange students should always try to talk as much as Americans do.",
+						"Aino and Delaney never became real friends during the year.",
+						"Finland is a much colder country than the United States."
+					],
+					"explanation": "Delaney misread Aino's quiet as dislike, and by learning to be quiet herself, she built a real friendship.",
+					"evidence": [
+						"Thank you for learning to be quiet with me"
+					]
+				}
+			]
+		},
+		{
+			"id": "search-pattern",
+			"title": "Search Pattern",
+			"paragraphs": [
+				"The call came at 4:40 on a Sunday afternoon in late October. A seven-year-old boy named Jonas had wandered away from his family's picnic site in Halverson State Forest about ninety minutes earlier, and the rangers had not been able to find him. The sun would set in a little over an hour. The temperature that night was forecast to drop into the thirties. Within minutes, Corwin's phone buzzed with the county search and rescue team's alert, and he was pulling on his boots before he had finished reading it.",
+				"Corwin was fifteen and had been a member of the team's youth program for eight months. He had completed the required training: navigation with a map and compass, first aid, radio procedures, and dozens of practice searches in which volunteers pretended to be lost hikers. But this was the first real search he had ever joined, and his hands shook slightly as he buckled his pack.",
+				"At the command post, a folding table set up beside the parking lot, the search manager, a composed woman named Gwendolyn Thackeray, divided the volunteers into teams and assigned each team a section of the forest marked on a map. Corwin joined a team of five led by a veteran searcher named Mr. Hollister. Their assignment was a strip of woods along a creek, about half a mile from where Jonas had last been seen. \"Kids his age often follow water,\" Mr. Hollister explained as they hiked toward it. \"They also hide when they're scared, even from people calling their name, so look low, and look under things.\"",
+				"The team spread out in a line, each searcher about twenty feet from the next, and began walking slowly through the woods in a straight line parallel to the creek. This was called a line search, and Corwin had practiced it many times. The rule was simple and absolute: stay in line, keep your spacing, and report anything you find by radio before moving toward it. A line was only effective if every searcher stayed in place. A single person rushing ahead could leave a gap where a child might be missed.",
+				"For forty minutes, they found nothing but leaves, fallen branches, and a rusted soda can. The light grew golden and then gray. Every few minutes, Mr. Hollister called Jonas's name and paused to listen, but the only reply was the wind in the branches. Corwin's legs ached from clambering over logs, and the cold was beginning to seep through his jacket. He kept thinking about how small a seven-year-old was, and how enormous the forest seemed by comparison.",
+				"Then, in a patch of soft mud near the creek bank, Corwin noticed it: a small shoe print, approximately the right size for a child, pointing upstream, away from the line's direction of travel. His heart leaped. He wanted, more intensely than he had ever wanted anything, to follow it immediately, because if he ran upstream right now, he might find Jonas within minutes, and he might be the one who carried the boy back to his parents.",
+				"He took one step toward it, and then he stopped, because he suddenly remembered what would happen if he continued. The line would have a gap, and the searchers on either side of him would have no idea where he had gone. If he slipped or became disoriented in the fading light, the team would have to stop searching for Jonas in order to search for him instead. Moreover, he did not actually know that the print belonged to Jonas; it could have been made by some other child who had walked along the creek days earlier.",
+				"So Corwin did exactly what he had been trained to do, although every part of him resisted it. He stood still, raised his radio, and reported precisely what he saw and where: \"Team Three, I have a possible child's shoe print in mud by the creek, pointing upstream. Marking it now.\" He tied a strip of orange flagging tape to a branch above the print. Mr. Hollister halted the line, walked over, crouched to examine the print, photographed it, and radioed the command post.",
+				"What happened next was not what Corwin had imagined. Mr. Hollister did not send him upstream. Instead, the command post dispatched a dog team, consisting of a handler and a search dog trained to follow a person's scent, to begin from Corwin's flagged print, while Corwin's team was instructed to continue its line search exactly as assigned. Corwin walked on, swallowing his disappointment and scanning the ground ahead of him, while the dog team worked somewhere behind them in the dusk.",
+				"Twenty-five minutes later, the radio crackled. The dog team had followed the scent upstream nearly a quarter of a mile and found Jonas curled up under a fallen pine tree, cold, scared, and unhurt. He had been hiding, the handler reported, because he thought he was in trouble for wandering off. Corwin's whole team stopped walking to listen, and Corwin felt his eyes sting with relief.",
+				"At the debriefing afterward, Gwendolyn Thackeray reviewed the search step by step, and when she reached the shoe print, she looked directly at Corwin. \"That print changed the search, because it gave us a direction when we didn't have one,\" she said. \"But I want everyone to notice what Corwin didn't do. He didn't run off after it alone. If he had, we might have lost track of him in the darkness, and we'd have had two people to find instead of one. Instead, he reported it, marked it, and allowed the appropriate resource to follow it. That's how we find people.\"",
+				"Corwin did not carry Jonas back to his parents. He never even saw the boy, who was already in an ambulance being warmed up when the team returned to the parking lot. But as he drove home with his father, he realized that he did not mind as much as he would have expected. He had imagined being a hero as a single dramatic moment. What he had learned instead was that in a real search, heroism was spread out among many people, each one doing a small part exactly right, so that the whole team could do something none of them could have done alone."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did the searchers need to find Jonas quickly?",
+					"correct": "The sun would soon set, and the night would be near freezing.",
+					"wrong": [
+						"His parents were leaving the forest in an hour.",
+						"A storm was about to flood the creek.",
+						"The rangers had to close the park at five."
+					],
+					"explanation": "The sun would set in a little over an hour, and the temperature was forecast to drop into the thirties.",
+					"evidence": [
+						"The sun would set in a little over an hour",
+						"forecast to drop into the thirties"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mr. Hollister tell the team to \"look low\" and \"look under things\"?",
+					"correct": "Scared children often hide, even from people calling for them.",
+					"wrong": [
+						"Small animals in the forest might be hurt.",
+						"The searchers were looking for lost equipment.",
+						"Tall trees made it hard to see anything up high."
+					],
+					"explanation": "Mr. Hollister explained that kids Jonas's age hide when they are scared, even from people calling their name.",
+					"evidence": [
+						"They also hide when they're scared, even from people calling their name"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is a line search?",
+					"correct": "Searchers walking in a spaced line through an assigned area",
+					"wrong": [
+						"A search that follows a creek using a boat",
+						"Searchers calling a child's name over a loudspeaker",
+						"A search that uses only dogs and their handlers"
+					],
+					"explanation": "The team spread out in a line, each about twenty feet apart, and walked slowly through their section.",
+					"evidence": [
+						"The team spread out in a line, each searcher about twenty feet from the next",
+						"This was called a line search"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was it important that no searcher rushed ahead of the line?",
+					"correct": "A gap in the line could leave a place where a child might be missed.",
+					"wrong": [
+						"Rushing ahead would scare away the search dogs.",
+						"The leader wanted to be the first to find Jonas.",
+						"Running in the woods is against the park's rules."
+					],
+					"explanation": "The passage explains that one person rushing ahead could leave a gap where a child might be missed.",
+					"evidence": [
+						"A single person rushing ahead could leave a gap where a child might be missed"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Corwin do when he found the shoe print?",
+					"correct": "He reported it by radio and marked it with orange tape.",
+					"wrong": [
+						"He followed it upstream until he found Jonas.",
+						"He called Jonas's parents to tell them the news.",
+						"He ignored it because it was probably old."
+					],
+					"explanation": "Corwin stood still, reported the print by radio, and tied orange flagging tape above it.",
+					"evidence": [
+						"He tied a strip of orange flagging tape to a branch above the print"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after Mr. Hollister radioed the command post about the print?",
+					"correct": "A dog team was sent to follow the scent from the print.",
+					"wrong": [
+						"Corwin was sent upstream to look for Jonas.",
+						"Jonas was carried to the ambulance.",
+						"The search manager divided volunteers into teams."
+					],
+					"explanation": "The command post sent a dog team to start from Corwin's flagged print, while his team continued its line search.",
+					"evidence": [
+						"the command post dispatched a dog team"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "According to Gwendolyn Thackeray, what would have happened if Corwin had followed the print alone?",
+					"correct": "He might have gotten lost too, leaving two people to find.",
+					"wrong": [
+						"He would have found Jonas much more quickly.",
+						"The dog team would have refused to help.",
+						"Jonas's parents would have been very angry."
+					],
+					"explanation": "She said they might have lost track of him in the dark and had two people to find instead of one.",
+					"evidence": [
+						"we'd have had two people to find instead of one"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "In a real search, success comes from many people each doing a careful part well.",
+					"wrong": [
+						"Search dogs are more important than human searchers.",
+						"Young volunteers should not join real searches.",
+						"Corwin was disappointed that he never became a hero."
+					],
+					"explanation": "Corwin learned that following procedure and trusting the team found Jonas, and that heroism was shared among many people.",
+					"evidence": [
+						"heroism was spread out among many people, each one doing a small part exactly right"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-molasses-flood",
+			"title": "The Great Molasses Flood",
+			"paragraphs": [
+				"Shortly after noon on January 15, 1919, people in Boston's crowded North End neighborhood heard a sound that some later compared to machine-gun fire: a rapid series of sharp cracks, followed by a deep rumble. Moments later, a wall of thick brown liquid surged through the streets. It was molasses, more than two million gallons of it, released all at once when a giant storage tank burst apart. The disaster that followed was one of the strangest in American history, and also one of the deadliest industrial accidents of its time.",
+				"The tank belonged to the Purity Distilling Company, part of a larger firm called United States Industrial Alcohol. It stood fifty feet tall and about ninety feet wide on the city's waterfront. Ships from the Caribbean filled it with molasses, which the company then turned into industrial alcohol. During the First World War, that alcohol had been in high demand, because it was used to make explosives.",
+				"From the beginning, the tank had problems. It had been built quickly in 1915, at a time when the company wanted to expand production rapidly. The man in charge of construction was not an engineer or an architect, and he could not read blueprints. The tank was never tested by filling it with water before molasses was added, a basic safety check that would have revealed weaknesses. Almost as soon as it was filled, it began to leak. Neighbors collected the dripping molasses in buckets and took it home. The company's response was to paint the tank brown, which made the leaks harder to see.",
+				"On the day of the disaster, the weather had warmed suddenly. After days of bitter cold, temperatures rose to the low forties. The tank had been filled almost to capacity only two days earlier with a fresh shipment of warmer molasses. Investigators later suggested that the temperature changes may have added to the stress on the tank's thin steel walls, which had been too weak from the start.",
+				"When the tank failed, the molasses rushed out in a wave estimated to be as high as twenty-five feet, moving at around thirty-five miles per hour. It knocked buildings off their foundations, bent the steel supports of an elevated railway, and swept people, horses, and wagons into its path. Children on their way home for lunch, city workers in a nearby paving yard, and drivers with their horses were all caught by the flood. Molasses is far denser than water. Once people were caught in it, they found it nearly impossible to move, and as the January air cooled the molasses, it grew even thicker.",
+				"Sailors from a Navy training ship docked nearby were among the first to rush in to help, along with police officers, firefighters, and Red Cross volunteers. Rescuers waded through waist-deep molasses for hours, searching for survivors. In all, twenty-one people died, including several children who had been playing near the tank, and about one hundred and fifty were injured. Cleanup crews worked for weeks, washing the streets with salt water from the harbor. For decades afterward, longtime residents said that on hot summer days, the neighborhood still smelled faintly of molasses.",
+				"At first, the company claimed that the tank had been destroyed by an explosive planted by anarchists, political radicals who had carried out bombings in other cities. Many people believed this explanation, since it was a time of fear about political violence. But more than one hundred families and businesses sued the company, and the case became one of the first large class-action lawsuits in Massachusetts.",
+				"The trial lasted years. A court-appointed auditor named Hugh Ogden heard testimony from about three thousand witnesses, along with engineers and scientists who examined fragments of the tank. In 1925, Ogden issued his conclusion. The tank, he found, had simply not been strong enough to hold the weight of the molasses, and its builders had ignored clear warning signs. The company was held responsible and paid about six hundred and twenty-eight thousand dollars to the victims and their families, a very large sum at the time.",
+				"The disaster had lasting effects beyond the courtroom. It helped persuade Massachusetts, and later many other states, to require that engineers and architects check and sign the plans for large construction projects, certifying that their calculations were correct. Rules like these, which may seem obvious today, became common in part because of what happened in the North End. A structure that holds millions of gallons of liquid, or supports a bridge, or houses thousands of people, depends on people with the knowledge to judge whether it is safe.",
+				"Today, a small plaque near a park on Commercial Street marks the site where the tank once stood. Visitors sometimes laugh when they first hear about a flood of molasses, because it sounds like a story invented for a cartoon. But for the people who lived through it, there was nothing funny about it. The Great Molasses Flood is a reminder that disasters are often not sudden accidents at all. They are the end result of many smaller decisions, each one cutting a corner, each one ignoring a warning, until the warnings can no longer be ignored."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What was the molasses in the tank used to make?",
+					"correct": "Industrial alcohol, which was used to make explosives",
+					"wrong": [
+						"Candy and baked goods for the city's stores",
+						"Fuel for the elevated railway's trains",
+						"Medicine for the soldiers fighting in the war"
+					],
+					"explanation": "The company turned the molasses into industrial alcohol, which was in demand during the war for making explosives.",
+					"evidence": [
+						"the company then turned into industrial alcohol",
+						"it was used to make explosives"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does the company's decision to paint the tank brown suggest?",
+					"correct": "It wanted to hide the leaks instead of fixing the problem.",
+					"wrong": [
+						"It wanted the tank to match the color of the harbor.",
+						"It was trying to protect the steel from rusting.",
+						"It wanted neighbors to collect more molasses."
+					],
+					"explanation": "Painting the tank brown made leaks harder to see, rather than repairing the weak tank.",
+					"evidence": [
+						"The company's response was to paint the tank brown, which made the leaks harder to see"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What basic safety check was never done on the tank?",
+					"correct": "It was never tested by filling it with water first.",
+					"wrong": [
+						"It was never inspected by the city's fire department.",
+						"It was never painted to protect it from the weather.",
+						"It was never measured to see how tall it was."
+					],
+					"explanation": "The passage says the tank was never tested with water before molasses was added, which would have shown its weaknesses.",
+					"evidence": [
+						"The tank was never tested by filling it with water before molasses was added"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says molasses is \"far denser than water.\" What does denser mean?",
+					"correct": "Heavier and thicker for the same amount",
+					"wrong": [
+						"Sweeter and more pleasant",
+						"Lighter and easier to move",
+						"Colder and more watery"
+					],
+					"explanation": "Because molasses is so much heavier and thicker than water, people caught in it found it nearly impossible to move.",
+					"evidence": [
+						"Molasses is far denser than water",
+						"they found it nearly impossible to move"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did many people at first believe the company's claim about anarchists?",
+					"correct": "People were already afraid of political bombings at that time.",
+					"wrong": [
+						"Witnesses had seen anarchists near the tank that morning.",
+						"The auditor had proven that a bomb was found.",
+						"The tank had never shown any signs of trouble."
+					],
+					"explanation": "Anarchists had carried out bombings elsewhere, and it was a time of fear about political violence, so the claim seemed believable.",
+					"evidence": [
+						"since it was a time of fear about political violence"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after Hugh Ogden issued his conclusion in 1925?",
+					"correct": "The company was held responsible and paid the victims.",
+					"wrong": [
+						"The tank was filled with a new shipment.",
+						"Navy sailors rushed in to help rescue people.",
+						"The company built the tank on the waterfront."
+					],
+					"explanation": "After Ogden found the tank was too weak, the company was held responsible and paid about $628,000.",
+					"evidence": [
+						"The company was held responsible and paid about six hundred and twenty-eight thousand dollars"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the disaster lead states to require engineers to sign building plans?",
+					"correct": "The tank failed partly because no qualified person checked that it was safe.",
+					"wrong": [
+						"Engineers wanted to be paid more for their work.",
+						"The anarchists had been trained as engineers.",
+						"Molasses tanks were banned in every state."
+					],
+					"explanation": "The tank's builder could not read blueprints and no one tested it. Requiring engineers to certify plans would prevent this.",
+					"evidence": [
+						"The man in charge of construction was not an engineer or an architect",
+						"require that engineers and architects check and sign the plans"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "The molasses flood was a deadly disaster caused by ignored warnings, and it changed safety rules.",
+					"wrong": [
+						"The molasses flood was a funny event that harmed no one.",
+						"Anarchists destroyed the tank with a hidden bomb.",
+						"Boston still smells strongly of molasses every day."
+					],
+					"explanation": "The passage explains how cutting corners caused the disaster, how the court found the company responsible, and how rules changed.",
+					"evidence": [
+						"disasters are often not sudden accidents at all",
+						"require that engineers and architects check and sign the plans"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-golden-record",
+			"title": "A Message in a Bottle: The Voyager Golden Record",
+			"paragraphs": [
+				"In the late summer of 1977, NASA launched two spacecraft, Voyager 1 and Voyager 2, on a grand tour of the outer planets. Their main mission was scientific: to fly past Jupiter and Saturn, and in Voyager 2's case, Uranus and Neptune too, sending back photographs and measurements. But each spacecraft also carried something unusual, attached to its side. It was a twelve-inch phonograph record made of gold-plated copper, and it was meant for an audience that might never exist: intelligent beings somewhere beyond our solar system.",
+				"The idea came from a small committee chaired by the astronomer Carl Sagan. NASA gave the committee only about six weeks to decide what to include. Their challenge was enormous. How do you introduce an entire planet, with all its people, cultures, and history, on a single record? And how do you make it understandable to someone who does not speak any human language, may not hear sound the way we do, and may not even know what a record is?",
+				"The committee decided to include several kinds of messages. The record contains spoken greetings in fifty-five languages, from ancient Sumerian to modern English, Mandarin, and Zulu. It includes a collection of the sounds of Earth: wind, rain, thunder, birds, whales, a heartbeat, footsteps, laughter, a kiss, a train, and a rocket launch. There is even a recording of a person's brain waves, made while she sat quietly thinking. The record also contains one hundred and fifteen images encoded as sound signals, showing everything from the structure of DNA to people eating, children in a classroom, and a supermarket.",
+				"The record also includes about ninety minutes of music, chosen to represent many cultures and traditions. There is music by Bach, Mozart, and Beethoven, along with Chuck Berry's rock-and-roll song \"Johnny B. Goode.\" There are songs from Indigenous peoples, including a Navajo night chant; panpipes from Peru; bagpipes from Azerbaijan; and a Georgian choir, among many others. The committee debated the choices intensely. Some members worried that rock music was too informal for such a serious purpose. Others argued that leaving it out would present a false picture of humanity.",
+				"Making the record understandable was perhaps the hardest problem. The committee could not include written instructions, since any alien reader would not know any human language. Instead, the record's protective cover is engraved with diagrams. They show how to play the record with the needle that was included, at what speed it should spin, and how to turn its signals into pictures. To express time and distance, the diagrams use the behavior of hydrogen, the most common element in the universe. Scientists reasoned that any civilization advanced enough to find the spacecraft would understand hydrogen.",
+				"The cover also includes a map showing the location of our Sun in relation to fourteen pulsars, which are spinning stars that send out regular pulses of radiation. Each pulsar has a unique rhythm, almost like a fingerprint. In theory, someone who understood the map could use those rhythms to locate our solar system and even to calculate approximately when the spacecraft was launched.",
+				"Will anyone ever find the record? Almost certainly not anytime soon. Space is vast and mostly empty. Voyager 1 left the region dominated by the Sun's influence in 2012 and entered interstellar space, the first human-made object to do so. Voyager 2 followed in 2018. Even so, at their tremendous speeds, it will take them tens of thousands of years to come anywhere near another star. Scientists estimate that the golden records, protected from erosion in the emptiness of space, could last for a billion years or more, long after everything humans have built on Earth has crumbled.",
+				"Carl Sagan himself admitted that the chance of the record ever being found was small. He wrote that the launch of this \"bottle\" into the cosmic \"ocean\" said something very hopeful about life on this planet. To him, the record's true audience may have been people on Earth as much as anyone in space. Deciding what to include forced its creators to think about what humanity is, what we value, and how we want to be remembered.",
+				"That question raises difficult issues. The committee chose not to include images of war, disease, or poverty, wanting to present humanity at its best. Some critics have argued that this offered an incomplete picture. Others have pointed out that the selection reflected the views of a small group of people in one country at one moment in history. These debates are part of the record's lasting interest. Any attempt to sum up humanity in ninety minutes of music and one hundred and fifteen pictures will inevitably leave much out.",
+				"More than four decades after their launch, both Voyager spacecraft continued to send faint signals back to Earth from more than ten billion miles away, though their power supplies are slowly running down. Eventually, they will fall silent forever. But the golden records will continue their journey through the darkness between the stars, carrying greetings, music, and the sounds of a living world, a message from a small blue planet to anyone who might someday be listening."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Who was the record meant for?",
+					"correct": "Intelligent beings beyond our solar system",
+					"wrong": [
+						"Scientists working at NASA in the future",
+						"Astronauts living on the space station",
+						"Students learning about the planets"
+					],
+					"explanation": "The record was meant for an audience that might never exist: intelligent beings beyond our solar system.",
+					"evidence": [
+						"intelligent beings somewhere beyond our solar system"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was choosing what to put on the record such a hard challenge?",
+					"correct": "It had to represent a whole planet to beings who might not understand any human language.",
+					"wrong": [
+						"The committee had several years to argue about every single choice.",
+						"NASA wanted the record to include only American music.",
+						"The spacecraft were too small to carry anything heavy."
+					],
+					"explanation": "The committee had to introduce all of Earth on one record and make it understandable to someone with no human language.",
+					"evidence": [
+						"How do you introduce an entire planet",
+						"may not hear sound the way we do"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How many languages are the spoken greetings on the record in?",
+					"correct": "Fifty-five",
+					"wrong": [
+						"Fourteen",
+						"Ninety",
+						"One hundred fifteen"
+					],
+					"explanation": "The record contains spoken greetings in fifty-five languages.",
+					"evidence": [
+						"spoken greetings in fifty-five languages"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the diagrams on the cover use hydrogen to show time and distance?",
+					"correct": "Any advanced civilization would likely understand hydrogen, the most common element.",
+					"wrong": [
+						"Hydrogen was the fuel used by the Voyager rockets.",
+						"The committee members were all experts in chemistry.",
+						"Hydrogen is the only element that can be engraved on gold."
+					],
+					"explanation": "Scientists reasoned that any civilization able to find the spacecraft would understand hydrogen, the most common element in the universe.",
+					"evidence": [
+						"Scientists reasoned that any civilization advanced enough to find the spacecraft would understand hydrogen"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says pulsars send out regular pulses of radiation, and each has a unique rhythm. What does unique mean?",
+					"correct": "Different from every other one",
+					"wrong": [
+						"Very bright and easy to see",
+						"Old and slowly fading",
+						"Exactly the same as the others"
+					],
+					"explanation": "Each pulsar's rhythm is described as almost like a fingerprint, something that belongs to only one.",
+					"evidence": [
+						"Each pulsar has a unique rhythm, almost like a fingerprint"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after Voyager 1 entered interstellar space in 2012?",
+					"correct": "Voyager 2 also entered interstellar space in 2018.",
+					"wrong": [
+						"NASA launched both spacecraft toward Jupiter.",
+						"Carl Sagan's committee chose the music.",
+						"The committee engraved diagrams on the cover."
+					],
+					"explanation": "Voyager 1 entered interstellar space in 2012, and Voyager 2 followed in 2018.",
+					"evidence": [
+						"Voyager 2 followed in 2018"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Sagan suggest the record's true audience might be people on Earth?",
+					"correct": "Making it forced people to think about who humanity is and what it values.",
+					"wrong": [
+						"He knew aliens would never be able to play the record.",
+						"The record was going to be sold in stores on Earth.",
+						"NASA planned to bring the spacecraft back home."
+					],
+					"explanation": "Deciding what to include made its creators consider what humanity is and how it wants to be remembered.",
+					"evidence": [
+						"Deciding what to include forced its creators to think about what humanity is"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "It tried to sum up Earth for unknown listeners and raises questions about what we value.",
+					"wrong": [
+						"The Voyager spacecraft were launched mainly to carry music into space.",
+						"Aliens have already found and played the Golden Record.",
+						"The Golden Record shows every part of human life, including war."
+					],
+					"explanation": "The passage describes what the record contains, how it was designed to be understood, and the debates about how it represents humanity.",
+					"evidence": [
+						"a message from a small blue planet to anyone who might someday be listening",
+						"These debates are part of the record's lasting interest"
+					]
+				}
+			]
+		},
+		{
+			"id": "mary-anning",
+			"title": "Mary Anning: The Fossil Hunter of Lyme Regis",
+			"paragraphs": [
+				"Along the southern coast of England, near the small seaside town of Lyme Regis, crumbling cliffs of gray and blue rock rise above the beaches. Every winter, storms and landslides tear away pieces of these cliffs, exposing the remains of creatures that lived in the ocean nearly two hundred million years ago. In the early nineteenth century, a young woman from a poor family walked these beaches almost every day, searching the fallen rock for fossils. Her name was Mary Anning, and her discoveries helped change what scientists understood about the history of life on Earth.",
+				"Mary was born in Lyme Regis in 1799. Her father, Richard, was a cabinetmaker who collected fossils from the cliffs and sold them to tourists as \"curiosities\" to earn extra money. He taught Mary and her brother, Joseph, how to find and clean them. The work was dangerous. The cliffs could collapse without warning, and the best time to search was right after a storm, when fresh rock had fallen but more might follow. When Richard died in 1810, he left the family deeply in debt, and fossil hunting became one of the main ways they survived.",
+				"In 1811, when Mary was about twelve, Joseph found a strange skull, about four feet long, sticking out of the cliff. Over the following months, Mary carefully uncovered the rest of the skeleton. It belonged to an animal that looked something like a cross between a fish and a lizard. Scientists later named it an ichthyosaur, which means \"fish lizard.\" It was not the first ichthyosaur fossil ever found, but it was one of the most complete, and it attracted the attention of scientists in London.",
+				"At the time, many people believed that every kind of animal God had created still existed somewhere on Earth. The idea that entire groups of creatures might have died out completely, a process called extinction, was still new and controversial. Fossils like the ones found at Lyme Regis offered powerful evidence that the world had once been home to animals very different from any alive today.",
+				"Mary Anning continued to make remarkable discoveries. In 1823, she found the first complete skeleton of a plesiosaur, a sea reptile with a small head, a very long neck, and four large flippers. The fossil was so strange that the famous French scientist Georges Cuvier at first suspected it was a fake, assembled from the bones of different animals. After examining the evidence more carefully, he accepted that it was real. In 1828, Anning found the first pterosaur skeleton discovered in Britain, a flying reptile with wings made of skin.",
+				"Anning was more than a skilled collector. Over the years, she taught herself geology and anatomy, reading scientific papers and dissecting fish and other animals to understand how their bodies were built. Visiting scientists were often astonished by how much she knew. One visitor wrote that the young woman seemed to understand more of the science than anyone else in the kingdom. She also helped show that certain small, stone-like objects found in the cliffs were coprolites, fossilized animal droppings. These revealed what ancient creatures had eaten.",
+				"Yet Anning received little official credit for her work during her lifetime. As a woman, she was not allowed to join the Geological Society of London, which did not admit women as members until 1919. As someone from a poor, working-class family, she was often treated as a supplier rather than a scientist. Wealthy collectors bought her fossils and displayed them in museums, and scientists described them in papers, often without mentioning her name at all. A young friend recorded her bitter complaint that the world had used her ill, and that men of learning had published works based on her discoveries while she received none of the rewards.",
+				"Her financial situation was often difficult. In the 1830s, after a bad investment cost her most of her savings, a group of scientists who respected her work arranged a small annual payment to support her. Later, the Geological Society itself contributed to that support. When Mary Anning died of cancer in 1847, at the age of forty-seven, the Society did something unusual. Its president delivered a tribute to her at a meeting, an honor normally reserved for its members. It was the first time the Society had honored a woman in that way.",
+				"In the years since, Anning's reputation has grown steadily. A stained-glass window in her memory was placed in the parish church in Lyme Regis. In 2010, the Royal Society named her one of the ten British women who had most influenced the history of science. It is often said, though it cannot be proven, that the tongue twister \"She sells seashells by the seashore\" was inspired by her. And in 2022, after a campaign started by a young girl from the area, a bronze statue of Mary Anning was unveiled in Lyme Regis, showing her on the beach with her hammer and her dog.",
+				"Today, the cliffs near Lyme Regis are part of a protected area called the Jurassic Coast, and visitors still walk the beaches searching for fossils. Mary Anning's story reminds us that important knowledge can come from unexpected places. A poor young woman with little schooling, working on a dangerous shoreline, helped reveal a lost world of ancient sea creatures. Her life also shows how easily the people who do the work of science can be left out of its history, and how important it is to remember them."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did Mary Anning's family begin depending on fossil hunting?",
+					"correct": "Her father died and left the family deeply in debt.",
+					"wrong": [
+						"Her father wanted her to become a famous scientist.",
+						"The town paid families to clean up the beaches.",
+						"Her brother was hurt and could no longer work."
+					],
+					"explanation": "When Richard died in 1810, he left the family in debt, and fossil hunting became a main way to survive.",
+					"evidence": [
+						"When Richard died in 1810, he left the family deeply in debt, and fossil hunting became one of the main ways they survived"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was the best time to search right after a storm, even though it was dangerous?",
+					"correct": "Storms knocked fresh rock and new fossils down from the cliffs.",
+					"wrong": [
+						"Tourists stayed away from the beach during storms.",
+						"The wet sand made fossils easier to carry home.",
+						"The storms washed fossils in from the ocean."
+					],
+					"explanation": "Storms and landslides tore pieces off the cliffs, exposing fossils, though more rock might still fall.",
+					"evidence": [
+						"the best time to search was right after a storm, when fresh rock had fallen but more might follow"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What does the word ichthyosaur mean?",
+					"correct": "Fish lizard",
+					"wrong": [
+						"Flying reptile",
+						"Long neck",
+						"Stone dropping"
+					],
+					"explanation": "The passage explains that ichthyosaur means \"fish lizard.\"",
+					"evidence": [
+						"an ichthyosaur, which means \"fish lizard.\""
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why were the fossils from Lyme Regis important to the debate about extinction?",
+					"correct": "They showed animals unlike any alive, suggesting some kinds had died out.",
+					"wrong": [
+						"They proved that every animal ever created still lived somewhere.",
+						"They showed that fish and lizards were the same animal.",
+						"They were the first fossils that anyone had ever found."
+					],
+					"explanation": "Many believed all created animals still existed. Fossils of creatures unlike any living animal were evidence that some had died out.",
+					"evidence": [
+						"Fossils like the ones found at Lyme Regis offered powerful evidence that the world had once been home to animals very different from any alive today"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did Georges Cuvier first react to Anning's plesiosaur?",
+					"correct": "He suspected it was a fake made from different animals' bones.",
+					"wrong": [
+						"He bought it immediately for a museum in Paris.",
+						"He named it after Mary Anning to honor her.",
+						"He said it was the bones of an ordinary fish."
+					],
+					"explanation": "Cuvier at first suspected it was a fake assembled from different animals, but later accepted it was real.",
+					"evidence": [
+						"at first suspected it was a fake, assembled from the bones of different animals"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Anning receive little credit for her discoveries during her lifetime?",
+					"correct": "As a poor woman, she was shut out of scientific societies and treated as a supplier.",
+					"wrong": [
+						"She refused to let scientists write about her fossils.",
+						"Her fossils were not considered important at the time.",
+						"She sold all her fossils to tourists instead of scientists."
+					],
+					"explanation": "Women could not join the Geological Society, and her class led people to see her as a supplier; her name was often left out.",
+					"evidence": [
+						"As a woman, she was not allowed to join the Geological Society of London",
+						"she was often treated as a supplier rather than a scientist"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after Mary Anning died in 1847?",
+					"correct": "The Geological Society's president delivered a tribute to her.",
+					"wrong": [
+						"She found the first complete plesiosaur skeleton.",
+						"Her father taught her how to clean fossils.",
+						"Her brother found a four-foot skull in the cliff."
+					],
+					"explanation": "After her death, the Society's president delivered a tribute, an honor normally given only to members.",
+					"evidence": [
+						"Its president delivered a tribute to her at a meeting"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Mary Anning made major fossil discoveries but was long denied the credit she deserved.",
+					"wrong": [
+						"Lyme Regis is the most dangerous beach in England.",
+						"Mary Anning invented the science of geology by herself.",
+						"Fossil hunting is an easy way for poor families to earn money."
+					],
+					"explanation": "The passage describes her important discoveries and knowledge, and how her class and gender kept her from recognition until much later.",
+					"evidence": [
+						"her discoveries helped change what scientists understood",
+						"how easily the people who do the work of science can be left out of its history"
+					]
+				}
+			]
+		}
+	]
+}

@@ -2258,3 +2258,313 @@ Biscuit became Marmalade (Biscuit is a name at grade 3).
 - **Length:** 854 to 975 words. NC's released grade 8 prose passages were 752 to 794.
 - **Level:** fiction reads 7.1 to 7.4, nonfiction 8.2 to 8.9. Fiction first drafts read 5.4 to
   6.9.
+
+### Grades 9 to 12: how they were checked
+
+Written and reviewed by Claude, 2026-12-03, at the parent's request ("option 3"); not yet read by
+the parent, though the parent has read a few long stories from earlier grades and found them
+decent. Grades 9 to 12 may deal with war, injustice, a death and moral dilemmas; nothing is
+graphic, there is no romance, and nothing touches self-harm, drugs or abuse. As for grades 6 to 8,
+every planned topic was searched for in the text of all other stories before writing. That
+replaced two plans: a hospice volunteer (grade 10's The Last Assignment is one) and a gap year
+against a parent's wishes (grade 11's The Luthier's Bench defers university). A scholarship
+interview was also dropped as too close to grade 10's The College Essay, and a jury-room story was
+avoided because it would echo a well-known play. Names were checked against all stories, parts of
+hyphenated names included; about twenty were changed. Fiction first drafts at grades 9 and 10 read
+two to three grades low, so most fiction paragraphs were rewritten with longer sentences and
+reported speech; from grade 11 on, drafts were written that way from the start.
+
+### Grade 9
+
+#### the-outlier: The Outlier
+
+- **Holds together:** yes. The mislabeled bottle explains the "outlier"; once its true salinity is
+  known, the point falls on the curve. The conductivity meter is a sensible way to check salt.
+- **Grade:** read at 7.4 at first; it now reads at 8.7.
+
+#### plot-fourteen: Plot Fourteen
+
+- **Theme:** a grandfather's death, gently; grief eases through the garden and his notebook.
+- **Grade:** read at 7.0 at first; it now reads at 8.6.
+
+#### the-placard: The Placard, 1918
+
+- **Facts checked:** Philadelphia's Liberty Loan parade on September 28, 1918, with about two
+  hundred thousand watching despite warnings; closures on October 3; placards on houses with
+  influenza; emergency kitchens and gauze masks; more than four thousand deaths in the week ending
+  October 16; the ban lifted at the end of October; the Armistice on November 11.
+- **Changed:** the first draft lifted the ban "in early November"; it was the end of October.
+- **Theme:** a neighbor's death and the week's toll are stated once, without detail.
+- **Grade:** read at 6.8 at first; it now reads at 8.2.
+
+#### small-talk: Small Talk
+
+- **Facts checked:** Finnish conversational norms (comfort with silence, literal answers to "How
+  are you?"); sisu; the kuksa, a carved birch cup.
+- **Answers:** Q1's evidence was corrected to the exact wording of the story.
+- **Grade:** read at 7.7 at first; it now reads at 8.4.
+
+#### search-pattern: Search Pattern
+
+- **Facts checked:** youth members on search and rescue teams; line searches with fixed spacing;
+  marking clues with flagging tape and reporting by radio; dog teams following a scent; lost
+  children often hiding from searchers.
+- **Grade:** read at 6.0 at first; it now reads at 8.1.
+
+#### the-molasses-flood: The Great Molasses Flood (nonfiction)
+
+- **Facts checked:** January 15, 1919, Boston's North End; Purity Distilling (US Industrial
+  Alcohol); a tank about 50 feet tall and 90 feet wide holding over two million gallons; built in
+  1915, never tested with water, the builder unable to read blueprints, leaks painted brown; a
+  warm day after cold weather; a wave up to 25 feet at about 35 mph; 21 dead, about 150 injured;
+  Navy sailors among the first rescuers; the anarchist claim; auditor Hugh Ogden's 1925 finding,
+  about 3,000 witnesses, about $628,000 paid; engineers' sign-off on plans; the plaque on
+  Commercial Street.
+- **Grade:** read at 9.1 with 843 words at first; it now has 868 words and reads at 9.0.
+
+#### the-golden-record: A Message in a Bottle: The Voyager Golden Record (nonfiction)
+
+- **Facts checked:** launches in August and September 1977; gold-plated copper records; Carl
+  Sagan's committee and its short deadline; greetings in 55 languages, sounds of Earth, a person's
+  brain waves, 115 images, about 90 minutes of music (Bach, Chuck Berry, a Navajo night chant,
+  Peruvian panpipes, Azerbaijani bagpipes, a Georgian choir); the cover's hydrogen unit and map of
+  14 pulsars; Voyager 1 in interstellar space in 2012 and Voyager 2 in 2018; a billion-year life;
+  Sagan's "bottle" into the cosmic "ocean"; no images of war or disease.
+- **Grade:** 9.4, with 855 words.
+
+#### mary-anning: Mary Anning: The Fossil Hunter of Lyme Regis (nonfiction)
+
+- **Facts checked:** born 1799; her father's death in 1810 and the family's debt; the
+  ichthyosaur skull found by Joseph in 1811 and the body by Mary; the first complete plesiosaur in
+  1823, Cuvier's doubt; the first British pterosaur in 1828; coprolites; women kept out of the
+  Geological Society until 1919; an annuity arranged by scientists; her death from cancer in
+  1847 and the Society's tribute; the Royal Society's 2010 list; the 2022 statue after a
+  schoolgirl's campaign; the seashells tongue twister given as unproven.
+- **Changed:** a visitor's praise now follows Lady Silvester's 1824 words, and the complaint
+  about "men of learning" is attributed to a young friend's record of it, as the sources show.
+- **Grade:** 9.2.
+
+#### Grade 9 long stories as a whole
+
+- **Length:** 855 to 1,052 words. **Level:** fiction 8.1 to 8.7, nonfiction 9.0 to 9.4.
+
+### Grade 10
+
+#### cape-race: Cape Race, 1912
+
+- **Facts checked:** the Marconi station at Cape Race relaying ship messages by landline; the
+  Titanic's backlog of passenger messages; Jack Phillips's reply to the Californian, "Shut up, I
+  am busy. I am working Cape Race"; CQD and SOS; the Carpathia; false reports that the ship was
+  being towed to Halifax; about 700 rescued and more than 1,500 dead; round-the-clock radio
+  watches, lifeboats for all, and the ice patrol afterward.
+- **Changed:** the first draft used the Titanic's ship time; the times are now Newfoundland time
+  (about 10:30 for the Californian exchange, before midnight for the distress call, before two
+  for the last signals).
+- **Grade:** 9.6.
+
+#### the-college-essay: The College Essay
+
+- **Grade:** read at 7.0 at first; it now reads at 9.6.
+
+#### the-red-tail: The Red-Tail
+
+- **Facts checked:** red-tailed hawks hunting from roadside poles and being struck by cars;
+  fractures near a joint often ending flight; creance flight tests; non-releasable raptors
+  either euthanized or placed as education birds; litter thrown from cars drawing rodents and
+  then hawks to roads.
+- **Theme:** euthanasia is named once as an option, plainly.
+- **Grade:** read at 6.4 at first; it now reads at 9.1.
+
+#### the-doorframe: The Doorframe
+
+- **Theme:** a grandmother's death and a family's grief; it ends in reconciliation.
+- **Grade:** read at 7.2 at first; it now reads at 9.6.
+
+#### the-inspection: The Inspection
+
+- **Grade:** read at 7.0 at first; it now reads at 9.5.
+
+#### chernobyl: Chernobyl: The Night a Reactor Exploded (nonfiction)
+
+- **Facts checked:** 1:23 a.m. on April 26, 1986, Unit 4; RBMK instability at low power and the
+  control rod tip flaw; the delayed test with safety systems off; 2 deaths that night and 28 from
+  radiation sickness; Pripyat's 49,000 evacuated after about 36 hours; alarms at Sweden's
+  Forsmark plant; the sarcophagus and the 2016 arch; an 18-mile exclusion zone and over 300,000
+  relocated; childhood thyroid cancer from contaminated milk; Gorbachev's view of the disaster as
+  a turning point; wildlife, including Przewalski's horses, in the zone.
+- **Grade:** read at 11.0 at first, at the top of the range; it now reads at 10.7.
+
+#### the-code-talkers: The Navajo Code Talkers (nonfiction)
+
+- **Facts checked:** Philip Johnston's 1942 proposal; the first 29 recruits in May 1942; the
+  alphabet code and over 200 military terms (iron fish, hummingbird, egg, tortoise); about 20
+  seconds per message against up to 30 minutes for machines; never broken; about 400 code
+  talkers; Iwo Jima, six code talkers and over 800 messages; boarding-school punishment for
+  speaking Navajo; declassified in 1968; Congressional Gold Medals in 2001; Choctaw code talkers
+  in the First World War and others in the Second; the 2008 recognition act.
+- **Grade:** 9.3.
+
+#### norman-borlaug: Norman Borlaug and the Green Revolution (nonfiction)
+
+- **Facts checked:** born 1914 in Iowa; plant pathology at Minnesota; Mexico from 1944; stem rust;
+  shuttle breeding between the highlands and Sonora; semi-dwarf wheat from a Japanese variety;
+  Mexico exporting wheat by the early 1960s; seed to India and Pakistan in 1965 and 1966 despite
+  the war; the term "Green Revolution" in 1968; the 1970 Nobel Peace Prize; critiques about
+  fertilizer, irrigation, groundwater, inequality and crop diversity; his death in 2009.
+- **Grade:** 10.9.
+
+#### Grade 10 long stories as a whole
+
+- **Length:** 857 to 1,088 words. **Level:** fiction 9.1 to 9.6, nonfiction 9.3 to 10.9.
+
+### Grade 11
+
+#### two-stars: Two Stars
+
+- **Grade:** 11.0.
+
+#### the-ninth-floor: The Ninth Floor
+
+- **Facts checked:** the Triangle Waist Company on the top three floors of the Asch Building;
+  about 500 workers, mostly young Italian and Jewish immigrant women; charges for needles and
+  fines; the 1909 strike and the owners' refusal of the union; locked doors; the fire on March 25,
+  1911, from a scrap bin on the eighth floor; the tenth floor escaping over the roof; the ninth
+  floor's late warning, blocked stairs and locked door; the collapsing fire escape; ladders to the
+  sixth floor; 146 dead, some aged fourteen; identification at the East River pier; the April 5
+  procession; the Factory Investigating Commission, with Frances Perkins as an investigator, and
+  dozens of new laws; the owners' acquittal and the $75 settlement.
+- **Changed:** Perkins was the commission's investigator, not a member; the wording was fixed.
+- **Theme:** deaths at the windows are stated in one sentence, without detail.
+- **Grade:** read at 9.6 at first; it now reads at 10.1.
+
+#### first-light: First Light
+
+- **Facts checked:** amateur supernova discoveries by comparing images; ruling out asteroids,
+  satellites, sensor flaws and variable stars; the Transient Name Server; Type Ia supernovae from
+  white dwarfs, used to measure distances.
+- **Grade:** 10.9.
+
+#### the-walkout: The Walkout
+
+- **Facts checked:** King's "Letter from Birmingham Jail" (1963) and its line that one who breaks
+  an unjust law must do so "openly, lovingly, and with a willingness to accept the penalty".
+- **Answers:** Q8's right answer was shortened to meet the answer-length rule.
+- **Grade:** 11.2.
+
+#### the-shift-lead: The Shift Lead
+
+- **Theme:** a coworker's wife's chronic illness is mentioned as his reason, without detail.
+- **Grade:** read at 9.6 at first; it now reads at 10.4.
+
+#### the-dreyfus-affair: The Dreyfus Affair (nonfiction)
+
+- **Facts checked:** the bordereau found in September 1894; Dreyfus, the only Jewish officer on
+  the general staff; the secret file; the January 1895 degradation; Devil's Island; Picquart and
+  Esterhazy in 1896; Henry's forgery; Esterhazy's acquittal and Zola's "J'Accuse...!" in January
+  1898; Zola's libel conviction and flight; the forgery exposed in August 1898; Rennes in 1899,
+  guilty "with extenuating circumstances", and the pardon; exoneration in 1906; the 1905 law
+  separating church and state; Herzl's possible influence, given as debated. Henry's death in
+  prison is left out.
+- **Grade:** 12.0.
+
+#### rachel-carson: Rachel Carson and Silent Spring (nonfiction)
+
+- **Facts checked:** born 1907 in Pennsylvania; a master's in zoology; the Bureau of Fisheries and
+  the Fish and Wildlife Service; The Sea Around Us in 1951; DDT's wartime and postwar use; Silent
+  Spring in 1962; biomagnification and insect resistance; that she did not call for banning all
+  pesticides; the industry's attacks and parody; her cancer kept private; her 1963 testimony and
+  the President's Science Advisory Committee report; her death in 1964; the EPA in 1970 and the
+  1972 ban on DDT for crops; the recovery of eagles and peregrines; the malaria debate.
+- **Changed:** the "relentless war on life" line is attributed to her later remarks, not the
+  book.
+- **Grade:** 11.7.
+
+#### the-placebo-effect: The Power of Expectation: The Placebo Effect (nonfiction)
+
+- **Facts checked:** "I shall please"; Henry Beecher's 1955 paper and the wartime story, given as
+  often repeated; double-blind placebo-controlled trials; natural recovery and fluctuation
+  inflating early estimates; effects strongest on subjective symptoms; the 1978 naloxone study
+  after dental surgery; two pills, injections and price affecting response; the nocebo effect; the
+  2010 open-label placebo study in irritable bowel syndrome.
+- **Grade:** 11.2.
+
+#### Grade 11 long stories as a whole
+
+- **Length:** 855 to 1,043 words. **Level:** fiction 10.1 to 11.2, nonfiction 11.2 to 12.0.
+
+### Grade 12
+
+#### the-little-ships: The Little Ships
+
+- **Facts checked:** Operation Dynamo, May 26 to June 4, 1940; gently sloping beaches; small
+  craft requisitioned, many gathered at Teddington and sailing from Ramsgate; mostly naval crews,
+  some owners aboard; paddle steamers sunk by aircraft; over 330,000 evacuated; Churchill's June 4
+  speech ("a miracle of deliverance"; "wars are not won by evacuations"); the Dunkirk Jack flown
+  by boats that took part.
+- **Changed:** a brass plaque, which could not be confirmed, became the Dunkirk Jack.
+- **Theme:** war and loss at sea are told without graphic detail.
+- **Grade:** read at 10.6 at first; it now reads at 11.9.
+
+#### responsible-disclosure: Responsible Disclosure
+
+- **Facts checked:** a portal that checks login but not ownership of a record (an insecure direct
+  object reference); coordinated disclosure practice; people who reported flaws sometimes being
+  threatened; vulnerability disclosure policies at companies and government agencies.
+- **Grade:** 12.2.
+
+#### the-speech: The Speech
+
+- **Facts checked:** students keep free-speech rights at school, but schools may control
+  school-sponsored speech that bears the school's endorsement, such as a graduation address.
+- **Grade:** read at 9.8 at first; it now reads at 11.7.
+
+#### the-match: The Match
+
+- **Facts checked:** registry joining by cheek swab, from 18 to 40; most members never called;
+  peripheral blood stem cell donation after several days of injections, with bone aches, and
+  collection over several hours; marrow taken from the pelvic bone under anesthesia; anonymous
+  letters in the first year and contact after a year if both agree; match odds depending on
+  ancestry and lower for under-represented groups.
+- **Theme:** the recipient's leukemia is stated plainly; no one dies.
+- **Grade:** read at 10.6 at first; it now reads at 11.6.
+
+#### the-video: The Video
+
+- **Facts checked:** what deepfakes are and the tell-tale flaws in some; the risk that fakes make
+  people doubt real evidence.
+- **Grade:** read at 9.7 at first; it now reads at 11.4.
+
+#### the-manhattan-project: The Manhattan Project and the Scientists' Dilemma (nonfiction)
+
+- **Facts checked:** the Einstein-Szilard letter of August 1939 and its phrase "extremely
+  powerful bombs of a new type"; fission discovered in Germany; Groves, Oppenheimer, Los Alamos,
+  Oak Ridge and Hanford; over 120,000 workers; Chicago Pile-1 on December 2, 1942; Trinity on
+  July 16, 1945, and the Bhagavad Gita line; Germany's surrender in May; the Franck Report and
+  Szilard's petition of about seventy signers; Hiroshima and Nagasaki; Japan's surrender on
+  August 15; Oppenheimer's opposition to the hydrogen bomb, the 1954 revocation and its 2022
+  vacating; downwinders and the Hanford cleanup.
+- **Theme:** the bombings' toll is given as numbers and debate, not description.
+- **Grade:** read at 13.1 at first; it now reads at 12.6.
+
+#### after-the-black-death: After the Black Death (nonfiction)
+
+- **Facts checked:** Messina in October 1347; 30 to 50 percent of Europe dead by 1351; Yersinia
+  pestis, fleas and pneumonic spread; the massacres of Jews in Strasbourg, Basel and Mainz despite
+  the papal bull; the 1349 ordinance and 1351 Statute of Labourers; the 1381 Peasants' Revolt;
+  the decline of serfdom in the West and its persistence in the East; better diets; the Dance of
+  Death; the Renaissance link given as debated.
+- **Changed:** "physicists" (an anachronism) was removed, and English wages are said to have risen
+  sharply, "in some places roughly doubling".
+- **Grade:** 12.1.
+
+#### where-is-everybody: Where Is Everybody? The Fermi Paradox (nonfiction)
+
+- **Facts checked:** Fermi's 1950 lunch at Los Alamos; 100 to 400 billion stars; most stars with
+  planets; a galaxy about 13 billion years old; colonization in a few million years; the Drake
+  equation of 1961; Rare Earth; Hanson's Great Filter; the zoo hypothesis; SETI since 1960 and the
+  glass-of-water comparison.
+- **Grade:** read at 13.5 at first; it now reads at 12.8.
+
+#### Grade 12 long stories as a whole
+
+- **Length:** 938 to 1,097 words. **Level:** fiction 11.4 to 12.2, nonfiction 12.1 to 12.8.

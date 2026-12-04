@@ -94,10 +94,10 @@ and a short explanation of where the answer comes from. A story can be stopped a
   be worked out, the Reading tab offers the next reading grade (or the child moves up by
   themselves, if you tick that setting). Grades 3 to 12 have stories.
 - **Long stories** are as long as the passages on the North Carolina reading tests (about 600 to
-  700 words at grade 3, 700 to 800 at grade 4, 850 to 1,000 at grades 5 to 8), with eight questions each, to build the stamina a test needs. Every fourth
+  700 words at grade 3, 700 to 800 at grade 4, 850 to 1,000 at grades 5 to 8, and up to about 1,100 at grades 9 to 12, which have no NC reading test and continue the pattern), with eight questions each, to build the stamina a test needs. Every fourth
   story is a long one while the child's reading grade has some left. At grade 3 they come in two
   parts, as on the test: part 2 appears once the questions on part 1 are answered, and the last
-  questions need both parts. Grades 3 to 8 have eight long stories each so far. They count toward moving up
+  questions need both parts. Every grade, 3 to 12, has eight long stories. They count toward moving up
   like any other story, and the Reading tab shows them apart too.
 - Reading time counts toward the same daily limit as word practice. A story already started can
   be finished after the limit is reached.

@@ -1,0 +1,1061 @@
+{
+	"grade": 12,
+	"stories": [
+		{
+			"id": "the-little-ships",
+			"title": "The Little Ships",
+			"paragraphs": [
+				"On the evening of May 30, 1940, Edmund Ashcombe was seventeen years old and had never been farther from home than the mouth of the Thames estuary. His father owned a thirty-foot motor launch called the Marigold, which spent its summers carrying tourists on pleasure trips along the river and its winters tied up at a boatyard in Teddington, southwest of London. So when a naval officer arrived at the boatyard that afternoon with a list of small vessels needed urgently for what he described only as a special operation across the Channel, Edmund assumed, at first, that there must be some mistake.",
+				"There was no mistake. Across the Channel, on the beaches surrounding the French port of Dunkirk, hundreds of thousands of British and French soldiers were trapped, their backs to the sea, as German forces closed in around them. The harbor had been heavily bombed, and the beaches sloped so gradually that large naval ships could not approach close enough to take the soldiers aboard. Small boats were needed to ferry men from the shallows to the larger vessels waiting offshore, and the Admiralty had begun requisitioning almost anything that could float and travel under its own power: fishing boats, ferries, yachts, lifeboats, and river launches like the Marigold.",
+				"Most of the small vessels were crewed by naval personnel, but some owners insisted on accompanying their boats, and Edmund's father was among them, declaring that he would not surrender his boat to strangers unfamiliar with her temperamental engine. Edmund's mother argued fiercely that her son was too young to go, and his father agreed with her. Edmund, however, observed quietly that the engine required two people to manage properly, that he had maintained it since he was twelve, and that no one else at the boatyard understood its peculiarities as thoroughly as he did. After a long and painful silence, his father relented.",
+				"They joined a convoy of small craft that departed from Ramsgate early on the morning of May 31, and Edmund would remember that crossing for the rest of his life. The flotilla stretched across the water as far as he could see, an extraordinary procession of vessels never designed for war, some flying the flags of yacht clubs, others still bearing the names of seaside resorts. As they approached the French coast, a vast column of black smoke rose from the burning oil tanks of Dunkirk, and the sound of aircraft and distant gunfire grew steadily louder.",
+				"The beach itself was unlike anything Edmund had imagined. Long columns of soldiers stretched from the sand dunes into the sea, some standing waist-deep or chest-deep in the water, waiting with remarkable discipline for their turn to be rescued. The Marigold could carry perhaps twenty men at a time, so for hour after hour, Edmund and his father steered toward the waiting lines, helped exhausted soldiers clamber over the side, ferried them to a destroyer anchored offshore, and returned for more. Edmund lost count of the trips; his hands blistered on the wheel, and his ears rang incessantly from the engine and the aircraft overhead.",
+				"The soldiers they carried were soaked, filthy, and often silent with exhaustion. Some had walked for days to reach the coast. One, a Scottish corporal not much older than Edmund, sat beside him during a crossing and said almost nothing, except to ask, in a hoarse voice, whether it was true that ordinary people had come from England in their own boats to fetch them. When Edmund confirmed that it was, the corporal looked across the water at the hundreds of small craft moving between the beach and the ships and said quietly that he would never forget it.",
+				"Not every vessel survived. During the afternoon of their second day, German aircraft attacked the ships offshore, and Edmund watched helplessly as a paddle steamer not far from them was struck and began to sink. Small boats rushed to pull survivors from the water, the Marigold among them. Edmund would later find himself incapable of describing those minutes in any detail, even to his own children; he knew only that they had pulled six men from the oil-slicked sea, and that there had been others they could not reach.",
+				"On the evening of June 1, a chief petty officer on the destroyer called down that the Marigold's engine was overheating badly and ordered them home. They made the crossing back to Ramsgate at a crawl, with Edmund nursing the engine every mile of the way, and they arrived after midnight to a harbor crowded with returning vessels and exhausted men. Edmund's father had not slept for nearly three days. When they finally tied up, he put his hand on his son's shoulder and left it there for a long time without speaking.",
+				"By the time the operation ended on June 4, more than three hundred and thirty thousand soldiers had been evacuated from Dunkirk, far more than anyone had dared to hope when it began. Most were carried by naval destroyers and larger ships, but the small boats had played an essential role in carrying men from the beaches. That same day, Prime Minister Winston Churchill addressed Parliament, praising the rescue as a miracle of deliverance, while warning soberly that wars are not won by evacuations. The British army had survived, but it had left behind nearly all its equipment, and France would fall within weeks.",
+				"In the years that followed, the story of the little ships became part of Britain's national memory, sometimes romanticized and simplified in ways that Edmund found uncomfortable. He objected when people described the evacuation as a triumph, pointing out that it had been a desperate retreat from a military disaster, and that many men had not come home. But he also understood why the story mattered. In a moment of overwhelming danger, ordinary people with ordinary boats had chosen to sail toward the fighting rather than away from it.",
+				"The Marigold carried tourists on the Thames for another forty years. Edmund eventually inherited her, and every summer he took passengers along the same quiet stretches of river his father had once navigated. From her bow flew a small flag, the Dunkirk Jack, which only boats that had taken part in the evacuation are permitted to fly, and when curious passengers asked about it, he would tell them a little, though never too much. Most of all, he would tell them about the Scottish corporal, and about the question he had asked, and about how strange it had felt, at seventeen, to be part of the answer."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why were small boats needed at Dunkirk?",
+					"correct": "The beaches sloped so gradually that large ships could not come close to shore.",
+					"wrong": [
+						"The large naval ships had all been sunk before the rescue began.",
+						"Small boats were faster than any ship in the British navy.",
+						"The soldiers refused to board the large naval ships."
+					],
+					"explanation": "The beaches sloped too gradually for large ships, so small boats ferried soldiers from the shallows to ships offshore.",
+					"evidence": [
+						"the beaches sloped so gradually that large naval ships could not approach close enough to take the soldiers aboard"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Edmund's father finally agree to let him go?",
+					"correct": "Edmund knew the boat's difficult engine better than anyone else available.",
+					"wrong": [
+						"The naval officer ordered that Edmund must come along.",
+						"Edmund's mother changed her mind and asked him to go.",
+						"Edmund threatened to take the boat across by himself."
+					],
+					"explanation": "Edmund pointed out that the engine needed two people and that he had tended it since he was twelve.",
+					"evidence": [
+						"no one else at the boatyard understood its peculiarities as thoroughly as he did"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The Admiralty began \"requisitioning almost anything that could float.\" What does requisitioning mean?",
+					"correct": "Officially taking for use, usually by a government",
+					"wrong": [
+						"Repairing damaged boats in a boatyard",
+						"Selling boats to the highest bidder",
+						"Painting boats to hide them from aircraft"
+					],
+					"explanation": "The navy officially called up private boats for the operation, as the naval officer did when he arrived with his list.",
+					"evidence": [
+						"the Admiralty had begun requisitioning almost anything that could float"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the Scottish corporal say he would never forget it?",
+					"correct": "He was deeply moved that ordinary people had come in their own boats to rescue them.",
+					"wrong": [
+						"He was angry that the rescue had taken so long to arrive.",
+						"He was frightened by the noise of the aircraft overhead.",
+						"He was surprised that Edmund was not a real sailor."
+					],
+					"explanation": "He asked whether ordinary people had really come from England in their own boats, and seeing the many small craft, he was moved.",
+					"evidence": [
+						"whether it was true that ordinary people had come from England in their own boats to fetch them"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why did the Marigold return to England on June 1?",
+					"correct": "Its engine was overheating badly.",
+					"wrong": [
+						"It had run out of fuel.",
+						"The operation had ended.",
+						"It was damaged by aircraft."
+					],
+					"explanation": "A chief petty officer saw that the engine was overheating badly and ordered them home.",
+					"evidence": [
+						"the Marigold's engine was overheating badly and ordered them home"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened on June 4, the day the operation ended?",
+					"correct": "Churchill praised the rescue but warned that evacuations do not win wars.",
+					"wrong": [
+						"The Marigold joined a convoy leaving Ramsgate.",
+						"A naval officer arrived at the boatyard in Teddington.",
+						"A paddle steamer was struck and began to sink."
+					],
+					"explanation": "On the same day the operation ended, Churchill addressed Parliament, calling it a miracle while warning that wars are not won by evacuations.",
+					"evidence": [
+						"That same day, Prime Minister Winston Churchill addressed Parliament"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Edmund object when people called the evacuation a triumph?",
+					"correct": "It was a desperate retreat from defeat, and many men did not come home.",
+					"wrong": [
+						"He felt that the little ships had received too much credit.",
+						"He believed the navy had done nothing to help the soldiers.",
+						"He thought the operation had rescued very few soldiers."
+					],
+					"explanation": "He pointed out that it had been a desperate retreat from a military disaster, and that many men had not come home.",
+					"evidence": [
+						"it had been a desperate retreat from a military disaster, and that many men had not come home"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Ordinary people risked their lives to rescue soldiers, in a retreat Edmund remembered honestly.",
+					"wrong": [
+						"The evacuation of Dunkirk ended the Second World War.",
+						"Small boats carried every soldier home from Dunkirk.",
+						"Edmund regretted going and never spoke of it again."
+					],
+					"explanation": "Edmund and his father joined the civilian boats that rescued soldiers, and he remembered both the courage and the cost.",
+					"evidence": [
+						"ordinary people with ordinary boats had chosen to sail toward the fighting rather than away from it"
+					]
+				}
+			]
+		},
+		{
+			"id": "responsible-disclosure",
+			"title": "Responsible Disclosure",
+			"paragraphs": [
+				"Rafferty discovered the flaw by accident, on a Tuesday evening in February, while checking his chemistry grade on the school district's online student portal. He had clicked a link to view a detailed report of his assignments, and the address that appeared in his browser ended with a long number. Out of idle curiosity, the kind of curiosity that had made him the most capable student in his computer science class, he changed the last digit of that number and pressed enter. The page that loaded displayed the complete grade report of a student he had never met, a sophomore at a different high school in the district.",
+				"He sat motionless for a long moment, his heart pounding. He changed the number again, and another student's report appeared, then another. Each page included not only grades but also attendance records, disciplinary notes, and, in some cases, notes about special education services. The system was supposed to show each student only his or her own information, but it apparently checked only whether a user was logged in, not whether the record being requested belonged to that user. Anyone with an account, Rafferty realized, could view the private records of nearly twenty thousand students simply by changing a number in the address bar.",
+				"He closed the browser immediately, and then he sat in his room trying to decide what to do. He was aware of several possibilities, some of them tempting in ways he did not like to admit. He could say nothing, which would leave every student's information exposed. He could tell his friends, which would almost certainly spread the flaw throughout the school within a day. He could report it to the school, which seemed obviously correct, yet which also carried risks he had read about. In several widely publicized cases, people who had reported security flaws to organizations had been accused of hacking, threatened with legal action, or punished rather than thanked, because the organizations were embarrassed or did not understand what had happened.",
+				"Rafferty spent the evening researching how security professionals handled such situations. He learned that the accepted practice was called responsible, or coordinated, disclosure: reporting a vulnerability privately to the organization responsible, giving it a reasonable opportunity to fix the problem before anyone else learned of it, and avoiding any further access to the exposed information. He also learned that he should document exactly what he had done, without exaggerating or concealing anything, so that no one could misinterpret his actions later.",
+				"He decided not to go to the vice principal, who had a reputation for treating technology primarily as a source of discipline problems. Instead, he asked his computer science teacher, Ms. Navarro-Healy, for advice. She listened carefully, asked him to write down precisely which pages he had viewed and when, and then suggested that they bring the report together to the district's director of information technology, a man named Mr. Oyelaran, whom she knew and trusted.",
+				"Mr. Oyelaran took the report seriously from the first minute. He confirmed the flaw within an hour, disabled the affected page that same afternoon, and asked his team to review whether anyone else had exploited it. Rafferty felt an enormous sense of relief. That relief lasted until the following morning, when he was summoned to the vice principal's office and informed that he was being considered for suspension for unauthorized access to a computer system.",
+				"The meeting was tense. The vice principal argued that Rafferty had viewed confidential records that did not belong to him, which was, strictly speaking, true. Rafferty explained, as calmly as he could, that he had viewed only a few pages before recognizing the problem, that he had stopped immediately, that he had told no one except his teacher and the director, and that he had written a detailed account of exactly what he had done. Ms. Navarro-Healy, who had come with him, pointed out that a student who intended harm would not have reported the problem at all.",
+				"The decision was ultimately resolved by Mr. Oyelaran, who arrived halfway through the meeting with the results of his team's review. The server logs, he explained, showed exactly the access Rafferty had described and nothing more. They also showed something more troubling: the flaw had existed for nearly three years, and at least one other account had used it to view hundreds of records the previous autumn. If Rafferty had not reported it, he said, the district would still not know. Punishing him, Mr. Oyelaran argued, would teach every student in the district that the safest response to discovering a security flaw was silence.",
+				"The vice principal agreed, somewhat reluctantly, not to pursue the suspension. But the incident led to a longer conversation at the district level. Over the following months, with Mr. Oyelaran's encouragement, the district adopted a formal vulnerability disclosure policy, a written commitment, now common among technology companies and government agencies, stating that people who report security flaws in good faith, following clear guidelines, would not face punishment. The policy explained how to submit a report and what reporters must not do, such as accessing more information than necessary or sharing what they found. The district also notified families whose records had been viewed by the unknown account.",
+				"Rafferty was asked to help write a section of the policy explaining, in plain language, how students should report problems they discovered. He found the task more difficult than writing code. He had to think carefully about the gray areas: what counted as good faith, how much testing was reasonable, and how to encourage curiosity without encouraging recklessness.",
+				"In the spring, he presented the policy at a district technology meeting, standing beside Mr. Oyelaran. Afterward, an older man in the audience, who worked in security for a bank, approached him and remarked that he had seen experienced professionals handle similar discoveries far less carefully. Rafferty thanked him, but on the drive home, he thought about how close the situation had come to ending differently. Doing the right thing, he had learned, was not always enough by itself. It also mattered how carefully you did it, whom you trusted, and whether the institutions around you were prepared to recognize honesty when they saw it."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What was the flaw in the student portal?",
+					"correct": "It checked only whether users were logged in, not whose records they requested.",
+					"wrong": [
+						"It showed every student's password on the main page.",
+						"It deleted grades whenever a student logged in.",
+						"It sent private records to students by email."
+					],
+					"explanation": "The system checked only whether a user was logged in, not whether the requested record belonged to that user.",
+					"evidence": [
+						"it apparently checked only whether a user was logged in, not whether the record being requested belonged to that user"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did reporting the flaw seem risky to Rafferty, even though it was right?",
+					"correct": "Some people who reported flaws had been accused of hacking or punished.",
+					"wrong": [
+						"He was afraid his friends would be angry with him.",
+						"He thought the school would make him fix it himself.",
+						"He had already shared the flaw with other students."
+					],
+					"explanation": "He had read about people who reported flaws being accused of hacking, threatened, or punished.",
+					"evidence": [
+						"people who had reported security flaws to organizations had been accused of hacking, threatened with legal action, or punished"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is responsible disclosure?",
+					"correct": "Privately reporting a flaw so it can be fixed before others learn of it",
+					"wrong": [
+						"Publishing a security flaw online for everyone to see",
+						"Selling information about a flaw to the highest bidder",
+						"Fixing a flaw secretly without telling anyone"
+					],
+					"explanation": "Rafferty learned that responsible disclosure means reporting privately, giving time to fix, and avoiding further access.",
+					"evidence": [
+						"reporting a vulnerability privately to the organization responsible, giving it a reasonable opportunity to fix the problem"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Rafferty go to Ms. Navarro-Healy instead of the vice principal?",
+					"correct": "The vice principal tended to treat technology as a discipline problem.",
+					"wrong": [
+						"Ms. Navarro-Healy was in charge of the district's computers.",
+						"The vice principal had asked students not to contact him.",
+						"Ms. Navarro-Healy had designed the student portal herself."
+					],
+					"explanation": "The vice principal had a reputation for treating technology primarily as a source of discipline problems.",
+					"evidence": [
+						"who had a reputation for treating technology primarily as a source of discipline problems"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did the server logs show besides Rafferty's own access?",
+					"correct": "Another account had used the flaw to view hundreds of records.",
+					"wrong": [
+						"Rafferty had viewed thousands of records secretly.",
+						"Nobody had ever used the flaw before Rafferty.",
+						"The vice principal had caused the flaw by accident."
+					],
+					"explanation": "The logs confirmed Rafferty's account and showed that at least one other account had viewed hundreds of records.",
+					"evidence": [
+						"at least one other account had used it to view hundreds of records the previous autumn"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Mr. Oyelaran mean when he said punishing Rafferty would teach students that silence was safest?",
+					"correct": "Students would hide flaws rather than report them, leaving everyone at risk.",
+					"wrong": [
+						"Students should never talk about computers at school.",
+						"Students would learn to keep their grades secret.",
+						"Students would stop taking computer science classes."
+					],
+					"explanation": "If reporting led to punishment, students who found flaws would keep quiet, and problems like this would go unfixed.",
+					"evidence": [
+						"would teach every student in the district that the safest response to discovering a security flaw was silence"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after the vice principal agreed not to pursue the suspension?",
+					"correct": "The district adopted a formal vulnerability disclosure policy.",
+					"wrong": [
+						"Rafferty changed the number in the address bar.",
+						"Mr. Oyelaran disabled the affected page.",
+						"Rafferty researched how professionals handle flaws."
+					],
+					"explanation": "Over the following months, the district adopted a formal policy protecting people who report flaws in good faith.",
+					"evidence": [
+						"the district adopted a formal vulnerability disclosure policy"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Reporting a flaw honestly worked because Rafferty acted carefully and found trustworthy allies.",
+					"wrong": [
+						"Students should never look for problems in school computer systems.",
+						"The vice principal was right to suspend Rafferty for hacking.",
+						"Security flaws are impossible to fix once they are found."
+					],
+					"explanation": "Rafferty followed responsible disclosure, documented his actions, and worked with people who understood, leading to a better policy.",
+					"evidence": [
+						"It also mattered how carefully you did it, whom you trusted"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-speech",
+			"title": "The Speech",
+			"paragraphs": [
+				"Clementine had been elected by her classmates to deliver the student address at graduation, an honor she had wanted since freshman year, and she spent most of April drafting her speech. She wanted it to be honest, rather than a collection of the inspirational clichés she had heard at every graduation she had attended. So she decided to write about what the past four years had actually meant to her class, including the parts that were difficult.",
+				"One subject seemed impossible to leave out. In January, the school board had voted to eliminate the high school's music and theater programs, citing budget shortfalls, and the decision had devastated a large portion of her class. Clementine herself had played the cello in the orchestra since ninth grade, and the orchestra had been where she found her closest friends. Students had organized petitions, spoken at board meetings, and staged a concert on the school's front steps in protest, but the board had not reversed its decision. For many of her classmates, it was the defining event of their final year.",
+				"Her draft devoted two paragraphs to the cuts, describing what the programs had meant to students who did not fit comfortably anywhere else, criticizing the board for reaching its decision without adequately consulting the community, and urging the younger students in the audience to continue campaigning for the programs' restoration. She was proud of those paragraphs, which she considered the most honest portion of the speech.",
+				"School policy required that graduation speeches be reviewed in advance by the principal, Dr. Fairweather. Two days after Clementine submitted her draft, she was called to his office. Dr. Fairweather complimented the speech as thoughtful and well written, and then he informed her that the two paragraphs about the arts cuts would need to be removed. Graduation, he explained, was a ceremony for celebrating students and their families, not a platform for political arguments, and several board members would be seated on the stage.",
+				"Clementine was stunned and then angry. She asked whether he was censoring her. Dr. Fairweather replied, carefully, that he was not preventing her from expressing her views anywhere else, but that the graduation ceremony was a school event, organized and presented by the school, and that the school had the authority to determine what was said at its own official events. He was, she later learned, largely correct about the law. Courts had generally held that while students retain significant free-speech rights at school, schools may exercise greater control over speech that appears to carry the school's endorsement, such as a speech delivered at an official ceremony.",
+				"That night, Clementine weighed her options. She could refuse to deliver the speech entirely, which would constitute a powerful statement but would also forfeit the honor her classmates had bestowed on her. Alternatively, she could deliver the approved version and then deviate from it at the podium, articulating what she had originally intended, as students at other schools had occasionally done. That option was undeniably tempting, since it would be dramatic and many of her classmates would cheer. But it would also mean breaking an agreement she had made and transforming a celebration into a confrontation that families who had come to honor their graduates had not chosen. She doubted that this was fair to them, or that it would persuade anyone who did not already agree with her.",
+				"She telephoned her former orchestra director, Mr. Haverford, who had lost his position when the programs were eliminated and was now teaching in a neighboring district. She expected him to encourage defiance; instead, he asked what she actually wanted the speech to accomplish. If her purpose was to express anger, he observed, she was entitled to it, but if her purpose was to help restore the programs, she might consider who would be listening, and what might move them rather than merely make them defensive.",
+				"Clementine thought about that question for a long time. Then she returned to Dr. Fairweather's office with a revised version. She had removed the direct criticism of the board and the call to keep fighting. In their place, she had written a single paragraph describing, specifically and without accusation, what music and theater had given her class: the friendships formed in rehearsal rooms, the students who had discovered they were brave enough to sing in front of strangers, and the concert on the front steps, which had been, she wrote, the most beautiful sound she had heard in four years. She ended the paragraph by saying that she hoped the students who came after them would have the same chance.",
+				"Dr. Fairweather read the revision twice, slowly. He acknowledged that it remained, in a sense, a commentary on the cuts, and that some listeners might interpret it as criticism, but he observed that it was not an attack, that it was undeniably true, and that he would therefore approve it.",
+				"On graduation day, Clementine delivered the speech in the stadium before more than two thousand people, and when she reached the paragraph about music and theater, she sensed the crowd growing perceptibly quieter. As she spoke the final sentence, several classmates who had played in the orchestra rose to their feet, one after another, until nearly fifty students in caps and gowns were standing silently among the rows. Nobody had orchestrated it. The applause that followed lasted longer than any other moment of the ceremony.",
+				"Clementine never knew whether her speech influenced what happened next. But in September, after months of community pressure, the board voted to restore the orchestra and the spring musical, funded partly by donations from families who had attended the graduation. When a local reporter asked one board member what had changed her mind, she mentioned the student who had described the concert on the front steps without blaming anyone, and the fifty graduates who had stood up in silence.",
+				"Years later, Clementine still thought about the choice she had made. She did not believe that compromise was always right, and she knew there were situations in which speaking defiantly was necessary, whatever the cost. But she had learned that being heard was different from being loud, and that the most powerful argument was sometimes not an accusation but an honest description of what had been lost."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did the school board eliminate the music and theater programs?",
+					"correct": "It cited budget shortfalls.",
+					"wrong": [
+						"Too few students joined them.",
+						"The teachers asked to end them.",
+						"The stage needed costly repairs."
+					],
+					"explanation": "The board voted to eliminate the programs, citing budget shortfalls.",
+					"evidence": [
+						"the school board had voted to eliminate the high school's music and theater programs, citing budget shortfalls"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Clementine believe the paragraphs about the cuts belonged in her speech?",
+					"correct": "The cuts were the defining event of her class's final year.",
+					"wrong": [
+						"The principal had asked her to talk about the board.",
+						"She wanted to embarrass the board members on stage.",
+						"She had nothing else to say about high school."
+					],
+					"explanation": "She wanted an honest speech, and for many classmates, the cuts were the defining event of senior year.",
+					"evidence": [
+						"For many of her classmates, it was the defining event of their final year"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What reason did Dr. Fairweather give for removing the two paragraphs?",
+					"correct": "Graduation was for celebrating students, not for political arguments.",
+					"wrong": [
+						"The paragraphs contained false information about the board.",
+						"The speech was much too long for the ceremony.",
+						"Students were not allowed to mention the orchestra."
+					],
+					"explanation": "He explained that graduation celebrated students and families and was not a platform for political arguments.",
+					"evidence": [
+						"Graduation, he explained, was a ceremony for celebrating students and their families, not a platform for political arguments"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Courts allow schools more control over speech that seems to carry the school's endorsement. What does endorsement mean?",
+					"correct": "Official approval or support",
+					"wrong": [
+						"Strong disagreement",
+						"Legal punishment",
+						"Written permission to leave"
+					],
+					"explanation": "A speech at an official ceremony can appear to be approved by the school, which gives the school more authority over it.",
+					"evidence": [
+						"speech that appears to carry the school's endorsement, such as a speech delivered at an official ceremony"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Clementine decide against changing the speech at the podium?",
+					"correct": "It would break her agreement and might not persuade anyone new.",
+					"wrong": [
+						"She was afraid her classmates would not cheer for her.",
+						"The principal would turn off her microphone.",
+						"She had forgotten the original version of the speech."
+					],
+					"explanation": "Departing from the approved text would break an agreement, upset families, and probably not persuade anyone who disagreed.",
+					"evidence": [
+						"it would also mean breaking an agreement she had made",
+						"or that it would persuade anyone who did not already agree with her"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Clementine do right after talking with Mr. Haverford?",
+					"correct": "She wrote a revised paragraph describing what the arts had given her class.",
+					"wrong": [
+						"She refused to deliver the speech at all.",
+						"She organized a concert on the front steps.",
+						"She delivered the speech in the stadium."
+					],
+					"explanation": "After thinking about his question, she returned to Dr. Fairweather with a revised version.",
+					"evidence": [
+						"Then she returned to Dr. Fairweather's office with a revised version"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the board member mention the speech when explaining her change of mind?",
+					"correct": "The speech described the loss honestly without blaming anyone, which moved her.",
+					"wrong": [
+						"The speech threatened the board with a lawsuit.",
+						"The speech included a promise of donations from the class.",
+						"The speech accused the board of breaking the law."
+					],
+					"explanation": "She mentioned the student who described the concert without blaming anyone and the graduates who stood in silence.",
+					"evidence": [
+						"she mentioned the student who had described the concert on the front steps without blaming anyone"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Clementine found that an honest, unaccusing description could persuade more than an angry protest.",
+					"wrong": [
+						"Students should never speak about school decisions in public.",
+						"Principals should approve every graduation speech without changes.",
+						"The orchestra was restored only because the principal demanded it."
+					],
+					"explanation": "Faced with censorship, Clementine rewrote her speech to describe what was lost, which moved the audience and influenced the board.",
+					"evidence": [
+						"being heard was different from being loud",
+						"the most powerful argument was sometimes not an accusation but an honest description of what had been lost"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-match",
+			"title": "The Match",
+			"paragraphs": [
+				"Jerome joined the bone marrow donor registry on his eighteenth birthday, mostly because a volunteer had set up a table in the school cafeteria that week and the process required nothing more than filling out a form and rubbing four cotton swabs against the inside of his cheeks. The volunteer explained that the registry matched patients with blood cancers and other serious blood disorders to unrelated donors whose immune systems were genetically similar enough that a transplant might succeed. Most people who joined, she added, would never be contacted. Jerome dropped his swabs into an envelope, collected a free granola bar, and forgot about it almost immediately.",
+				"Eleven months later, during the spring of his first year at a community college, he received a phone call informing him that he had been identified as a potential match for a patient with leukemia. The coordinator on the phone, a calm, precise woman named Ms. Mbeki, explained that the patient was a forty-three-year-old man whose identity, under the registry's rules, could not be revealed. Additional blood tests would be needed to confirm the match. Then she asked a question that Jerome had not prepared for: was he still willing to donate if he turned out to be the best match?",
+				"He said yes immediately, and then spent the evening wondering what he had agreed to. He knew almost nothing about the process. When he told his parents, their reaction was less enthusiastic than he had expected. His mother, a nurse, asked a series of pointed questions about risks and recovery. His father, who had always been wary of hospitals, said bluntly that he did not like the idea of his son undergoing a medical procedure for a stranger, no matter how admirable the intention.",
+				"Jerome decided to learn everything he could before making a final decision, and the coordinator arranged an information session with a physician. He learned that there were two main methods of donation. The more common method, used in the majority of cases, involved collecting blood-forming stem cells from the donor's bloodstream. For several days beforehand, the donor received injections of a medication that increased the number of stem cells in the blood, which often caused aching bones, headaches, and fatigue. The collection itself resembled donating plasma: blood was drawn from one arm, passed through a machine that separated out the stem cells, and returned through the other arm over several hours. The less common method involved withdrawing liquid marrow from the back of the pelvic bone with a needle, under anesthesia, and typically left the donor sore for a week or more.",
+				"The physician was frank about the risks. Serious complications were rare, she said, but no medical procedure was entirely without risk, and Jerome should not proceed unless he was genuinely comfortable. She also explained something that changed his thinking considerably. The patient's chances of finding a matching donor depended heavily on ancestry, because the immune markers that determine compatibility are inherited and vary among populations. Patients from groups that were underrepresented in the registry often had far lower odds of finding any suitable unrelated donor at all. Jerome, whose family had roots in both West Africa and the Caribbean, belonged to one of those groups. If he declined, the physician said gently, there might be no one else.",
+				"That evening, Jerome shared what he had learned with his parents. His mother read the information carefully and posed several more questions, and gradually her concern evolved into something closer to pride. His father remained uneasy, and the conversation grew tense, until his father finally asked him directly why he would accept any risk at all for a man he would never meet. Jerome considered the question for a long moment before answering that if his father were the one who was sick, he would hope that some stranger somewhere had made the same decision.",
+				"His father did not reply. But the following week, he drove Jerome to the confirmatory blood tests and sat in the waiting room for two hours, reading the registry's brochures with an expression of intense concentration.",
+				"The tests confirmed the match, and Jerome was scheduled for the more common type of donation in May. The days of injections proved more difficult than he had anticipated: his lower back and hips ached persistently, as though he had influenza, and he struggled to concentrate during his final examinations. On the morning of the collection, he sat in a reclining chair at the hospital for nearly six hours, with tubes in both arms, watching the machine beside him gradually fill a bag with a pale, peach-colored liquid that represented, as one nurse remarked cheerfully, someone else's second chance. His mother remained beside him the entire time, and his father arrived at lunchtime and stayed until the end.",
+				"Within a few days, the aches faded completely. The registry's rules permitted donors and recipients to exchange anonymous letters during the first year, and about two months after the donation, Jerome received a short card forwarded by the coordinator. It was written in careful, shaky handwriting. The patient described himself only as a father of two young daughters and a high school science teacher. He wrote that the transplant had been difficult but that his doctors were optimistic, and that he thought of the stranger who had helped him every single day. He said that he hoped someday to thank him in person.",
+				"Under the registry's policies, if both people agreed, donors and recipients could exchange contact information after a year had passed. Thirteen months after the donation, Jerome received an email from the coordinator asking whether he consented. He did. Three weeks later, at a small gathering organized by the registry, he met a tall, thin man with a careful smile who embraced him without saying anything for a long time, while two small girls stared up at Jerome with frank curiosity.",
+				"Jerome's father attended that gathering too. Afterward, in the parking lot, he admitted that he had been wrong to try to discourage his son, and that he had joined the registry himself the previous month, only to learn that, at fifty-two, he was too old to be accepted. So instead, he had begun volunteering at registration drives, standing behind folding tables in college cafeterias and shopping malls, explaining patiently to curious young people that the process required nothing more than a form and four cotton swabs, and that most of them would never be contacted, but that one of them might be."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did joining the registry require?",
+					"correct": "Filling out a form and swabbing the inside of his cheeks",
+					"wrong": [
+						"Giving a large amount of blood at the hospital",
+						"Getting several injections over a few days",
+						"Passing a physical exam with a doctor"
+					],
+					"explanation": "The process required only filling out a form and rubbing four cotton swabs against the inside of his cheeks.",
+					"evidence": [
+						"the process required nothing more than filling out a form and rubbing four cotton swabs against the inside of his cheeks"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Jerome forget about the registry almost immediately?",
+					"correct": "Joining was easy, and he was told most people are never contacted.",
+					"wrong": [
+						"He did not believe the registry was a real program.",
+						"His parents told him not to think about it.",
+						"He thought he had been rejected by the registry."
+					],
+					"explanation": "The volunteer said most people who joined would never be contacted, and joining took almost no effort.",
+					"evidence": [
+						"Most people who joined, she added, would never be contacted"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How does the more common method of donation work?",
+					"correct": "Blood is drawn, stem cells are separated by a machine, and the rest is returned.",
+					"wrong": [
+						"Liquid marrow is taken from the pelvic bone under anesthesia.",
+						"The donor swallows medicine that the patient later receives.",
+						"Doctors remove a small piece of bone from the donor's arm."
+					],
+					"explanation": "Blood is drawn from one arm, passed through a machine that separates the stem cells, and returned through the other arm.",
+					"evidence": [
+						"blood was drawn from one arm, passed through a machine that separated out the stem cells, and returned through the other arm"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the physician's explanation about ancestry change Jerome's thinking?",
+					"correct": "As part of an underrepresented group, he might be the patient's only possible match.",
+					"wrong": [
+						"It showed that he was likely to have serious complications.",
+						"It meant the patient was probably one of his relatives.",
+						"It proved that the donation would certainly succeed."
+					],
+					"explanation": "Patients from underrepresented groups have lower odds of finding a donor, and if Jerome declined, there might be no one else.",
+					"evidence": [
+						"If he declined, the physician said gently, there might be no one else"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The physician was \"frank about the risks.\" What does frank mean?",
+					"correct": "Open and honest",
+					"wrong": [
+						"Worried and nervous",
+						"Unclear and confusing",
+						"Cheerful and joking"
+					],
+					"explanation": "She told him plainly that serious complications were rare but that no procedure was free of risk.",
+					"evidence": [
+						"The physician was frank about the risks"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Jerome's father do the week after their tense conversation?",
+					"correct": "He drove Jerome to his blood tests and read the registry's brochures.",
+					"wrong": [
+						"He refused to speak to Jerome for a month.",
+						"He joined the registry and was accepted as a donor.",
+						"He met the patient and his two daughters."
+					],
+					"explanation": "The following week, his father drove him to the tests and read the brochures in the waiting room.",
+					"evidence": [
+						"the following week, he drove Jerome to the confirmatory blood tests"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How did Jerome's father change by the end of the story?",
+					"correct": "He went from opposing the donation to recruiting new donors himself.",
+					"wrong": [
+						"He became a doctor at the hospital where Jerome donated.",
+						"He stayed completely against the registry the whole time.",
+						"He decided that Jerome should never donate again."
+					],
+					"explanation": "Once wary, he admitted he had been wrong, tried to join, and began volunteering at registration drives.",
+					"evidence": [
+						"he had begun volunteering at registration drives"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Jerome made an informed choice to help a stranger, and it changed his family as well.",
+					"wrong": [
+						"Bone marrow donation is too risky for young people to consider.",
+						"Most people who join the registry are asked to donate within a year.",
+						"Jerome regretted donating because the injections were painful."
+					],
+					"explanation": "Jerome researched the risks, chose to donate to a stranger, and his father came to support and promote the registry.",
+					"evidence": [
+						"if his father were the one who was sick, he would hope that some stranger somewhere had made the same decision",
+						"he had begun volunteering at registration drives"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-video",
+			"title": "The Video",
+			"paragraphs": [
+				"The video appeared on a Wednesday night and spread through the senior class within hours. It showed Mr. Haldane, a popular history teacher, apparently seated at his classroom desk, speaking directly to the camera in a mocking tone and making contemptuous remarks about several students by name, describing them as hopeless and saying they would never amount to anything. By Thursday morning, it had been shared hundreds of times. Several of the students mentioned in the video were in tears, parents were calling the school, and the principal had placed Mr. Haldane on administrative leave while the matter was investigated.",
+				"Rosamund watched the video three times on Thursday morning before she realized why it disturbed her in a way that seemed separate from what it said. She was taking an elective in digital media that semester, and the class had spent two weeks studying synthetic media, including deepfakes, videos in which artificial intelligence is used to make a real person appear to say or do things they never said or did. Watching closely, Rosamund noticed small inconsistencies. The teacher's mouth moved slightly out of rhythm with certain words. The edges of his hair shimmered unnaturally when he turned his head. And the classroom behind him was the one he had used the previous year, before the school's renovation.",
+				"Then she remembered something that turned her suspicion into dread. Two weeks earlier, at lunch, her friend Damaris had shown their table a program she had downloaded that could generate convincing videos of anyone, using only a few minutes of footage. Damaris had made a short, harmless clip of the school mascot singing, and everyone had laughed. Damaris had also, Rosamund recalled, been furious with Mr. Haldane for weeks, ever since he had given her a failing grade on a research paper and reported her for copying several paragraphs from a website.",
+				"Rosamund did not want to believe it, since she and Damaris had been friends since sixth grade. But that evening, when she confronted Damaris directly, her friend's prolonged silence answered the question before any words did. Damaris eventually admitted that she had created the video, insisting that she had intended it as a private joke for a few friends and that someone else had posted it publicly without her permission. She seemed genuinely terrified, and she begged Rosamund not to tell anyone, explaining that she could be suspended or expelled and that her college acceptance might be revoked.",
+				"For two days, Rosamund said nothing, and those were among the most miserable days of her life. She understood her friend's fear, and she believed, at least partially, that Damaris had not intended the video to circulate so widely. But she also recognized that the consequences were spreading regardless of intention: Mr. Haldane remained on leave, rumors about him multiplied, and the students named in the video had been publicly humiliated by words their teacher had never spoken. Many people in the school now believed something false, a belief that would not evaporate simply because Rosamund remained silent.",
+				"She thought about something her digital media teacher had said during their unit on synthetic media. The most dangerous effect of convincing fake videos, the teacher had argued, was not only that people would believe false things, but that eventually people would stop believing true things, dismissing genuine evidence as possibly fake. When truth becomes impossible to verify, she had said, people tend to believe whatever they already wanted to believe. Rosamund had found the idea abstract at the time. It no longer felt abstract at all.",
+				"On Saturday, Rosamund went to Damaris's house and told her that she could not keep the secret any longer. She offered Damaris until Monday morning to approach the principal herself, warning that otherwise Rosamund would go instead. Damaris wept and accused her of betrayal, and Rosamund wept too, explaining that she was not trying to punish her, that she would accompany her if she wished, but that she could not allow a man's career and several students' dignity to be destroyed by something she knew to be fabricated.",
+				"On Monday morning, Damaris went to the principal's office, with her parents and with Rosamund waiting outside. She confessed. The school's technology staff, working with an outside expert, confirmed that the video had been artificially generated, and the principal sent a message to every family in the school explaining that the video was fabricated and that Mr. Haldane had said none of the things it showed. He returned to his classroom the following week.",
+				"Damaris was suspended for two weeks, and the school notified the college that had admitted her, as its policies required. Her acceptance was not revoked, but she was required to submit a letter explaining what had happened and what she had learned. The consequences were serious, and Rosamund felt the weight of her own role in them acutely; for several weeks, she and Damaris did not speak.",
+				"The most surprising conversation came from Mr. Haldane himself. He asked Rosamund to stay after class and thanked her, quietly. Then he told her that he had asked the principal not to expel Damaris. He explained that he was angry, but that he also believed people could learn from even serious mistakes, and that a lifetime of punishment for one terrible decision would not repair any of the harm. He added that he had been relieved not only for himself, but for the students who had been named in the video, because they now knew that their teacher had never thought those cruel things about them.",
+				"In the spring, Damaris and Rosamund cautiously began speaking again. It was not the friendship it had been, and Rosamund was uncertain whether it ever would be. But one afternoon, Damaris confided that she now understood why Rosamund had acted, and that she was ashamed of how long that understanding had taken. Rosamund reflected on everything that had happened, and on how effortlessly a convincing lie had nearly become accepted truth. Technology had made the deception possible, she realized, but what ultimately undid it was something far older: a person who knew the truth and refused to let it remain hidden."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did the video appear to show?",
+					"correct": "Mr. Haldane mocking several students by name",
+					"wrong": [
+						"Damaris copying paragraphs from a website",
+						"The school mascot singing a song",
+						"The principal placing a teacher on leave"
+					],
+					"explanation": "The video appeared to show the teacher making contemptuous remarks about several students by name.",
+					"evidence": [
+						"making contemptuous remarks about several students by name"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is a deepfake?",
+					"correct": "A video using artificial intelligence to make someone appear to say things they never said",
+					"wrong": [
+						"A video that has been deleted from the internet",
+						"A recording made secretly in a classroom",
+						"A video that is shared by many people at once"
+					],
+					"explanation": "Rosamund's class studied deepfakes, videos in which AI makes a real person appear to say or do things they never did.",
+					"evidence": [
+						"videos in which artificial intelligence is used to make a real person appear to say or do things they never said or did"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was the classroom in the background an important clue?",
+					"correct": "It was the room he used before the renovation, so the footage was old or altered.",
+					"wrong": [
+						"It showed that he had been teaching a different subject.",
+						"It proved that the video had been filmed by Damaris.",
+						"It showed that the school had never been renovated."
+					],
+					"explanation": "The background was his previous year's classroom, which did not match the present, suggesting the video was assembled from old footage.",
+					"evidence": [
+						"the classroom behind him was the one he had used the previous year, before the school's renovation"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Rosamund suspect Damaris?",
+					"correct": "Damaris had a program to make such videos and was angry at the teacher.",
+					"wrong": [
+						"Damaris had been named in the video as a hopeless student.",
+						"Damaris had posted the video from her own account.",
+						"Damaris had told everyone she planned to make the video."
+					],
+					"explanation": "Damaris had shown off a video-generating program and had been furious with the teacher since he reported her for copying.",
+					"evidence": [
+						"Damaris had shown their table a program she had downloaded that could generate convincing videos of anyone",
+						"been furious with Mr. Haldane for weeks"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "According to Rosamund's teacher, what was the most dangerous effect of convincing fake videos?",
+					"correct": "People might stop believing true things, dismissing real evidence as fake.",
+					"wrong": [
+						"People would spend too much time watching videos online.",
+						"Teachers would no longer be allowed to use video in class.",
+						"Videos would become too expensive for ordinary people to make."
+					],
+					"explanation": "The teacher argued that people would eventually stop believing true things and would dismiss genuine evidence as possibly fake.",
+					"evidence": [
+						"eventually people would stop believing true things, dismissing genuine evidence as possibly fake"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after Damaris confessed to the principal?",
+					"correct": "Experts confirmed the video was fake, and the principal told every family.",
+					"wrong": [
+						"Rosamund gave Damaris until Monday to come forward.",
+						"Damaris showed her friends a video of the mascot.",
+						"Mr. Haldane was placed on leave."
+					],
+					"explanation": "After the confession, technology staff and an outside expert confirmed the video was generated, and the principal informed families.",
+					"evidence": [
+						"The school's technology staff, working with an outside expert, confirmed that the video had been artificially generated"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mr. Haldane ask the principal not to expel Damaris?",
+					"correct": "He believed people can learn from serious mistakes and that endless punishment repairs nothing.",
+					"wrong": [
+						"He did not believe that Damaris had made the video.",
+						"He wanted Damaris to stay in his history class.",
+						"He was afraid of what her parents might do."
+					],
+					"explanation": "He was angry but believed people could learn from mistakes, and that lifelong punishment would not repair the harm.",
+					"evidence": [
+						"he also believed people could learn from even serious mistakes"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Rosamund chose truth over loyalty, showing that people must still stand up against convincing lies.",
+					"wrong": [
+						"Artificial intelligence should be banned from all schools.",
+						"Damaris was expelled and lost her college acceptance.",
+						"Mr. Haldane really said the things in the video."
+					],
+					"explanation": "Rosamund recognized the fake and, despite her friendship, made sure the truth came out, undoing a lie technology had made possible.",
+					"evidence": [
+						"a person who knew the truth and refused to let it remain hidden"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-manhattan-project",
+			"title": "The Manhattan Project and the Scientists' Dilemma",
+			"paragraphs": [
+				"In August 1939, shortly before the Second World War began in Europe, Albert Einstein signed a letter to President Franklin Roosevelt. Drafted largely by the Hungarian physicist Leo Szilard, the letter warned that recent discoveries in nuclear physics might make it possible to build \"extremely powerful bombs of a new type,\" and that Nazi Germany might already be pursuing such a weapon. The letter urged the United States to begin its own research. Few documents in history have had consequences so far-reaching.",
+				"The scientific foundation had been laid only months earlier, when researchers in Germany discovered nuclear fission, the splitting of a uranium atom into smaller pieces, which releases a tremendous amount of energy. Physicists soon realized that if each fission released particles capable of splitting additional atoms, a chain reaction might occur, releasing energy on a scale never before achieved. Whether such a reaction could be controlled for power, or unleashed as a weapon, was uncertain, but the possibility alarmed scientists who knew that Germany possessed both talented physicists and access to uranium.",
+				"After the United States entered the war in December 1941, the research expanded into an enormous secret program known as the Manhattan Project, directed by Army General Leslie Groves. The physicist J. Robert Oppenheimer was appointed to lead the central laboratory, built on a remote mesa at Los Alamos, New Mexico. There, many of the world's leading scientists assembled to design the bomb, including several who had fled persecution in Europe. Meanwhile, vast industrial facilities were constructed at Oak Ridge, Tennessee, and Hanford, Washington, to produce the rare forms of uranium and plutonium the weapons required. At its peak, the project employed more than one hundred and twenty thousand people, most of whom had no idea what they were building.",
+				"A critical milestone came on December 2, 1942, beneath the stands of a sports field at the University of Chicago, where a team led by the Italian physicist Enrico Fermi achieved the first controlled, self-sustaining nuclear chain reaction. The success demonstrated that the underlying physics worked. Over the following two and a half years, the project overcame immense engineering challenges, and on July 16, 1945, scientists detonated the first atomic bomb in the New Mexico desert, in a test code-named Trinity. The explosion produced a flash brighter than many suns and a mushroom cloud that rose miles into the sky. Oppenheimer later recalled that the moment brought to his mind a line from the Hindu scripture the Bhagavad Gita: \"Now I am become Death, the destroyer of worlds.\"",
+				"By the time the bomb was ready, the circumstances had changed dramatically. Germany had surrendered in May 1945, and it had become clear that the German atomic program had never come close to success. The weapon that many scientists had worked to build as a defense against Nazi Germany was now available for use against Japan, which was still at war. Some of the scientists began to question whether it should be used at all, or at least whether it should be used without warning.",
+				"In June 1945, a group of scientists in Chicago, led by the physicist James Franck, submitted a report to the government arguing that the bomb should first be demonstrated on an uninhabited area, in the presence of international observers, before being used against a city. They warned that a surprise attack would provoke a dangerous arms race and damage the moral standing of the United States. In July, Szilard circulated a petition, signed by about seventy scientists, urging the president not to use the bomb without first giving Japan an opportunity to surrender. Neither the report nor the petition changed the decision. Military and political leaders, including President Harry Truman, reached a different conclusion. They believed that using the bomb would end the war more quickly. It would also avoid an invasion of Japan that they expected would cost enormous numbers of lives.",
+				"On August 6, 1945, an American bomber dropped an atomic bomb on the Japanese city of Hiroshima. Three days later, a second bomb destroyed much of Nagasaki. The bombs killed tens of thousands of people instantly, and by the end of the year, deaths from injuries, burns, and radiation sickness had brought the total to well over one hundred thousand, the great majority of them civilians. Japan announced its surrender on August 15. Historians continue to debate whether the bombings were necessary to end the war, whether alternatives such as a demonstration or modified surrender terms might have succeeded, and how the decision should be judged.",
+				"Many of the scientists who built the bomb spent the rest of their lives grappling with its consequences. Some, believing they had prevented a far bloodier invasion, defended the decision. Others became leading advocates for international control of nuclear weapons. Oppenheimer himself became an influential government adviser after the war, but he opposed the development of the far more powerful hydrogen bomb, and in 1954, in a controversial hearing shaped partly by political suspicion and personal rivalries, his security clearance was revoked. In 2022, the United States Department of Energy formally vacated that decision, acknowledging that the process had been flawed.",
+				"The Manhattan Project also left a lasting physical legacy. Communities near the Trinity test site and the production facilities were exposed to radioactive contamination, and some residents and workers suffered serious illnesses, often without being informed of the risks. The cleanup of the Hanford site, among the most contaminated places in the country, continues today and is expected to last decades.",
+				"Perhaps the most enduring legacy of the Manhattan Project is the set of questions it raised about the responsibilities of scientists. Should scientists pursue knowledge regardless of how it might be used? Once they have created a powerful technology, do they have the right, or the duty, to influence decisions about its use? The physicists at Los Alamos had worked under extraordinary pressure, motivated by the genuine fear that their enemies would build the weapon first. Yet many discovered that, once their work was complete, the decisions about how to use it were no longer theirs to make. That lesson continues to resonate as scientists today develop technologies, from genetic engineering to artificial intelligence, whose ultimate uses are difficult to predict and impossible to fully control."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did the letter Einstein signed in 1939 warn about?",
+					"correct": "Powerful new bombs might be possible, and Germany might be building one.",
+					"wrong": [
+						"Japan was preparing to attack the United States.",
+						"Nuclear power plants were too dangerous to build.",
+						"The war in Europe would end within a year."
+					],
+					"explanation": "The letter warned that physics might allow extremely powerful bombs and that Nazi Germany might be pursuing them.",
+					"evidence": [
+						"might make it possible to build \"extremely powerful bombs of a new type,\"",
+						"Nazi Germany might already be pursuing such a weapon"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is a chain reaction in nuclear physics?",
+					"correct": "A process in which each fission causes more atoms to split",
+					"wrong": [
+						"A series of explosions set off by separate fuses",
+						"A reaction that only happens in very cold places",
+						"A way of joining small atoms into larger ones"
+					],
+					"explanation": "Physicists realized that if each fission released particles that split more atoms, a chain reaction might occur.",
+					"evidence": [
+						"if each fission released particles capable of splitting additional atoms, a chain reaction might occur"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did most of the project's workers not know what they were building?",
+					"correct": "The program was kept secret, so most workers were told only their own tasks.",
+					"wrong": [
+						"The workers did not speak the same language as the scientists.",
+						"The bomb was designed by computers instead of people.",
+						"Most workers left before the bomb was completed."
+					],
+					"explanation": "The project was a huge secret program, and most of its more than one hundred twenty thousand workers had no idea of its purpose.",
+					"evidence": [
+						"an enormous secret program",
+						"most of whom had no idea what they were building"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What happened on December 2, 1942?",
+					"correct": "Fermi's team achieved the first controlled, self-sustaining chain reaction.",
+					"wrong": [
+						"The first atomic bomb was tested in the New Mexico desert.",
+						"Einstein signed a letter to President Roosevelt.",
+						"General Groves was appointed to lead the project."
+					],
+					"explanation": "Under the stands of a sports field in Chicago, Fermi's team achieved the first controlled, self-sustaining nuclear chain reaction.",
+					"evidence": [
+						"a team led by the Italian physicist Enrico Fermi achieved the first controlled, self-sustaining nuclear chain reaction"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Germany's surrender change how some scientists felt about the bomb?",
+					"correct": "They had built it to counter Germany, which had never come close to making one.",
+					"wrong": [
+						"They believed Germany had stolen their designs.",
+						"They wanted to use the bomb against Germany instead.",
+						"They thought the war had ended everywhere in the world."
+					],
+					"explanation": "Many had worked out of fear of a Nazi bomb, but Germany surrendered without one, so using it against Japan raised new questions.",
+					"evidence": [
+						"The weapon that many scientists had worked to build as a defense against Nazi Germany was now available for use against Japan"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Szilard do after the Franck Report was submitted in June 1945?",
+					"correct": "He circulated a petition urging the president to give Japan a chance to surrender.",
+					"wrong": [
+						"He drafted the letter that Einstein signed.",
+						"He led the first chain reaction in Chicago.",
+						"He lost his security clearance in a hearing."
+					],
+					"explanation": "In July, after the June Franck Report, Szilard circulated a petition signed by about seventy scientists.",
+					"evidence": [
+						"In July, Szilard circulated a petition"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the Department of Energy vacate the decision about Oppenheimer in 2022?",
+					"correct": "It acknowledged that the 1954 hearing process had been flawed.",
+					"wrong": [
+						"It discovered that Oppenheimer had built the hydrogen bomb.",
+						"It found that Oppenheimer had never worked at Los Alamos.",
+						"It decided to give him a new government job."
+					],
+					"explanation": "The 1954 hearing was shaped by political suspicion and rivalries, and in 2022 the department acknowledged the process was flawed.",
+					"evidence": [
+						"acknowledging that the process had been flawed"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "The Manhattan Project built the atomic bomb and raised lasting questions about scientists' responsibility.",
+					"wrong": [
+						"The atomic bomb was built quickly by a few scientists working alone.",
+						"Every scientist who worked on the bomb supported using it.",
+						"The Manhattan Project had no effects after the war ended."
+					],
+					"explanation": "The passage traces the project from Einstein's letter to the bombings and their aftermath, ending with questions about science and responsibility.",
+					"evidence": [
+						"the set of questions it raised about the responsibilities of scientists"
+					]
+				}
+			]
+		},
+		{
+			"id": "after-the-black-death",
+			"title": "After the Black Death",
+			"paragraphs": [
+				"In October 1347, a fleet of trading ships arrived at the port of Messina, in Sicily, carrying sailors who were sick and dying. The disease they brought, a plague that contemporaries called the Great Mortality and that later generations would call the Black Death, spread across Europe over the following four years with terrifying speed. By the time the first great wave subsided in 1351, it had killed an estimated thirty to fifty percent of Europe's population, perhaps twenty-five million people or more. No other recorded event has killed such a large proportion of Europe's people in so short a time.",
+				"Modern scientists have identified the cause as a bacterium called Yersinia pestis, which circulated among rodents and was transmitted to humans primarily through the bites of infected fleas. In some cases, the infection spread to the lungs and could then pass directly from person to person through coughing. Medieval people had no knowledge of bacteria, and their explanations ranged from corrupted air to the alignment of the planets to divine punishment. Physicians of the time could do little to treat the disease, and the measures that sometimes worked, such as isolating the sick and restricting travel, were applied inconsistently.",
+				"The immediate human toll was devastating, and the catastrophe also produced terrible injustice. In many parts of Europe, frightened communities searched for someone to blame, and Jewish communities were accused, falsely, of causing the plague by poisoning wells. In cities such as Strasbourg, Basel, and Mainz, thousands of Jews were murdered by their neighbors, and many communities were destroyed entirely, despite a papal declaration that the accusations were false, since Jews were dying of the plague like everyone else. This persecution remains one of the darkest consequences of the pandemic.",
+				"Yet historians have also found that the Black Death transformed European society in ways that extended far beyond the years of the epidemic itself, and some of those changes were unexpected. The most significant concerned labor. Before the plague, much of Europe had been crowded, with more workers than there was land to farm, which kept wages low and allowed landowners to demand heavy labor from the peasants who worked their estates. After the plague, the situation was suddenly reversed. With so many people dead, there were far fewer workers, and land that had once been scarce was now abundant.",
+				"Surviving laborers recognized their new bargaining power. Peasants demanded higher wages for their work, and many abandoned estates where conditions were harsh in search of better terms elsewhere. Landowners, facing fields with no one to harvest them, often had little choice but to pay more. In parts of England, wages for agricultural workers rose sharply within a generation, in some places roughly doubling.",
+				"The ruling classes responded by attempting to force the old order back into place. In 1349, the English crown issued an ordinance, followed in 1351 by the Statute of Labourers, which attempted to fix wages at their pre-plague levels and to prevent workers from leaving their employers in search of better pay. Similar laws were introduced elsewhere in Europe. These efforts were widely resented and difficult to enforce, and they contributed to mounting tension between the classes that would erupt decades later.",
+				"In 1381, that tension exploded in England in the uprising known as the Peasants' Revolt. Triggered partly by a deeply unpopular tax, the revolt drew on long-standing grievances over wages, restrictions on movement, and the obligations of serfdom, the system that bound many peasants to the land and to the service of their lords. The rebels marched on London, and although the revolt was suppressed within weeks and many of its leaders were executed, it reflected a profound change in how ordinary people understood their own value and their relationship to those who ruled them.",
+				"Over the following century, serfdom gradually declined in much of Western Europe. Landowners increasingly rented land to tenants for money rather than demanding labor, and peasants who had once been bound to a single estate gained greater freedom of movement. Living standards for many surviving workers improved. Historical records suggest that ordinary people in the decades after the plague ate more meat, drank more ale, and enjoyed better housing than their grandparents had. These changes did not occur evenly, however. In parts of Eastern Europe, landowners responded to the labor shortage by tightening control over peasants rather than loosening it, and serfdom there persisted for centuries.",
+				"Some historians have argued that the Black Death contributed to even broader changes. With labor expensive, there was a stronger incentive to develop tools and techniques that could accomplish more work with fewer people. The deaths of so many clergy weakened the institutional church in some regions, and the inability of religious authorities to explain or stop the plague may have encouraged new forms of questioning. Some scholars have connected these developments to the later flowering of the Renaissance, though such connections are difficult to prove, and historians debate how much weight to assign to the plague among many other causes.",
+				"The Black Death also left a deep mark on European art and culture. Images of death became common in paintings, sculptures, and manuscripts, including the famous motif of the Dance of Death, in which skeletons lead people of every social rank, from kings to peasants, in a procession toward the grave. The message was unmistakable: death made no distinction between the powerful and the powerless.",
+				"The history of the Black Death offers a sobering lesson about how societies respond to catastrophe. A pandemic can expose and intensify existing prejudices, leading to scapegoating and violence against vulnerable groups. Yet it can also overturn assumptions that once seemed permanent, shifting the balance of power between groups and opening possibilities that no one could have predicted. The survivors of the fourteenth century lived in a world that the plague had broken, and from its fragments, slowly and unevenly, they built something new."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "About how much of Europe's population did the Black Death kill?",
+					"correct": "An estimated thirty to fifty percent",
+					"wrong": [
+						"About five percent",
+						"Nearly ninety percent",
+						"Less than one percent"
+					],
+					"explanation": "The passage says it killed an estimated thirty to fifty percent of Europe's population by 1351.",
+					"evidence": [
+						"it had killed an estimated thirty to fifty percent of Europe's population"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why were Jewish communities falsely blamed for the plague?",
+					"correct": "Frightened communities looked for someone to blame for a disaster they could not explain.",
+					"wrong": [
+						"Jewish doctors were the only people treating the sick.",
+						"Jewish communities had brought the plague on trading ships.",
+						"The pope had declared that Jews had poisoned the wells."
+					],
+					"explanation": "Medieval people could not explain the disease, and frightened communities searched for scapegoats, accusing Jews falsely.",
+					"evidence": [
+						"frightened communities searched for someone to blame"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did workers gain bargaining power after the plague?",
+					"correct": "So many people had died that workers became scarce and land became plentiful.",
+					"wrong": [
+						"The king passed laws that raised every worker's wages.",
+						"New farming machines made workers more valuable.",
+						"Landowners decided to share their land with peasants."
+					],
+					"explanation": "With so many dead, there were far fewer workers, so landowners had to compete for laborers.",
+					"evidence": [
+						"With so many people dead, there were far fewer workers, and land that had once been scarce was now abundant"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did the Statute of Labourers try to do?",
+					"correct": "Fix wages at pre-plague levels and stop workers from leaving their employers.",
+					"wrong": [
+						"Double the wages of farm workers across all of England.",
+						"Give land to every peasant who had survived the plague.",
+						"End the system of serfdom throughout Western Europe."
+					],
+					"explanation": "The statute attempted to fix wages at pre-plague levels and prevent workers from leaving in search of better pay.",
+					"evidence": [
+						"attempted to fix wages at their pre-plague levels and to prevent workers from leaving their employers in search of better pay"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What was serfdom?",
+					"correct": "A system that bound peasants to the land and to their lords' service",
+					"wrong": [
+						"A tax paid by merchants to the king",
+						"A type of church service held during the plague",
+						"A law that set the price of bread and ale"
+					],
+					"explanation": "The passage defines serfdom as the system that bound many peasants to the land and to the service of their lords.",
+					"evidence": [
+						"serfdom, the system that bound many peasants to the land and to the service of their lords"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these happened last?",
+					"correct": "The Peasants' Revolt in England",
+					"wrong": [
+						"The arrival of plague ships in Messina",
+						"The first great wave of the plague ending",
+						"The issue of the Statute of Labourers"
+					],
+					"explanation": "The ships arrived in 1347, the first wave ended in 1351, the statute came in 1351, and the revolt was in 1381.",
+					"evidence": [
+						"In 1381, that tension exploded in England in the uprising known as the Peasants' Revolt"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why didn't serfdom decline in Eastern Europe as it did in the West?",
+					"correct": "Eastern landowners responded to the labor shortage by tightening control over peasants.",
+					"wrong": [
+						"The plague never reached any part of Eastern Europe.",
+						"Eastern peasants chose to remain serfs for higher wages.",
+						"Eastern kings passed laws that ended serfdom much earlier."
+					],
+					"explanation": "In parts of Eastern Europe, landowners tightened their control instead of loosening it, so serfdom lasted for centuries.",
+					"evidence": [
+						"In parts of Eastern Europe, landowners responded to the labor shortage by tightening control over peasants rather than loosening it"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "The Black Death caused great suffering and injustice but also reshaped European society.",
+					"wrong": [
+						"The Black Death had no lasting effect once the epidemic ended.",
+						"The Black Death was caused by the alignment of the planets.",
+						"The Black Death led directly and only to the Renaissance."
+					],
+					"explanation": "The passage describes the plague's toll and persecution, then the changes in labor, serfdom, culture and power that followed.",
+					"evidence": [
+						"the Black Death transformed European society",
+						"from its fragments, slowly and unevenly, they built something new"
+					]
+				}
+			]
+		},
+		{
+			"id": "where-is-everybody",
+			"title": "Where Is Everybody? The Fermi Paradox",
+			"paragraphs": [
+				"One day in the summer of 1950, the physicist Enrico Fermi was eating lunch with several colleagues at the Los Alamos laboratory in New Mexico. The conversation turned to a recent wave of reported flying saucer sightings and to the question of whether intelligent beings might exist elsewhere in the universe. After listening for a while and apparently performing some rapid calculations in his head, Fermi reportedly asked a simple question that has puzzled scientists ever since: \"Where is everybody?\"",
+				"The question, which became known as the Fermi paradox, arises from a striking contrast between two lines of reasoning. On one hand, the universe appears to offer enormous opportunities for life. Our galaxy, the Milky Way, contains somewhere between one hundred billion and four hundred billion stars, many of them far older than the Sun. Astronomers now know that most stars have planets. A significant fraction of those planets may be rocky, and they may lie at distances from their stars where liquid water could exist. If even a tiny fraction of such planets developed intelligent civilizations, the galaxy should contain many of them.",
+				"On the other hand, there is time. The Milky Way is about thirteen billion years old, while humans have existed for only a few hundred thousand years and have possessed advanced technology for barely a century. A civilization that arose even a few million years before ours, a brief moment on cosmic timescales, could potentially have spread across the entire galaxy, even traveling far slower than light. Calculations suggest that a civilization expanding gradually from star to star could reach every corner of the Milky Way in a few million years. Yet we see no unmistakable signs of anyone: no signals, no visitors, no evidence of large-scale engineering among the stars. This apparent silence is what makes the question a paradox.",
+				"In 1961, the astronomer Frank Drake proposed a way to organize the problem. His famous equation estimates the number of civilizations in our galaxy capable of communicating with us by multiplying a series of factors: the rate at which stars form, the fraction of stars with planets, the number of potentially habitable planets per system, the fractions on which life, intelligence, and communication technology arise, and the length of time such civilizations remain detectable. The equation does not provide an answer, because most of its factors remain unknown. Its value lies in clarifying exactly what we would need to know.",
+				"Scientists and philosophers have proposed dozens of possible solutions to the paradox, and they fall into several broad categories. One possibility is that intelligent life is far rarer than optimistic estimates assume. This idea is sometimes called the Rare Earth hypothesis. It suggests that the conditions that allowed complex life on Earth may be extraordinarily uncommon. Those conditions include a stable star, a large moon, plate tectonics, and a long history without catastrophic disasters. Simple microbial life might be widespread, while intelligent life is vanishingly rare.",
+				"A related and more unsettling idea is known as the Great Filter. The economist Robin Hanson proposed that somewhere along the path from lifeless chemistry to a civilization spreading among the stars, there must be at least one step that is extremely difficult to pass. If that filter lies behind us, perhaps at the origin of life itself or at the development of complex cells, then humanity may be extraordinarily fortunate. But if the filter lies ahead, perhaps in a tendency for technological civilizations to destroy themselves, then the silence of the universe may be a warning about our own future.",
+				"Other proposed solutions suggest that civilizations may exist but remain hidden from us. They might communicate using methods we have not thought to look for, or they might deliberately avoid contact, a notion sometimes called the zoo hypothesis, in which advanced civilizations observe Earth without interfering, much as people observe animals in a nature reserve. Distances may simply be too vast and travel too difficult for any civilization to undertake. Or civilizations might be detectable only briefly, broadcasting signals for a few centuries before falling silent, so that the chance of two civilizations overlapping in time and space is small.",
+				"Still another possibility is that we have barely begun to look. Since 1960, scientists involved in the Search for Extraterrestrial Intelligence, known as SETI, have used radio telescopes to listen for artificial signals from other stars. These searches have found nothing conclusive. But the possible search is immense, covering many frequencies, directions, and distances. Some researchers have estimated that the portion examined so far is comparable to scooping a single glass of water from the ocean and concluding that the ocean contains no fish.",
+				"The Fermi paradox is unusual among scientific questions, because it concerns not something we have observed but the apparent absence of something we expected to observe. Absence is notoriously difficult to interpret. The silence might mean that we are alone, that others are hidden or distant, or simply that we have not yet searched carefully enough. Each answer carries profoundly different implications.",
+				"Perhaps that is why the question continues to fascinate. If we are alone in the galaxy, then the existence of conscious beings capable of contemplating the universe may be extraordinarily rare and precious, which would make the survival of our own civilization all the more significant. If we are not alone, then the discovery of another civilization would transform humanity's understanding of its place in the cosmos. Either possibility, as several scientists have observed, is equally astonishing. Fermi's lunchtime question, asked casually more than seventy years ago, remains one of the deepest and most consequential questions that human beings have ever posed."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What question did Enrico Fermi reportedly ask at lunch in 1950?",
+					"correct": "\"Where is everybody?\"",
+					"wrong": [
+						"\"How old is the universe?\"",
+						"\"Are flying saucers real?\"",
+						"\"How many stars are there?\""
+					],
+					"explanation": "After the conversation about life elsewhere, Fermi reportedly asked, \"Where is everybody?\"",
+					"evidence": [
+						"Where is everybody?"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the age of the galaxy make the silence puzzling?",
+					"correct": "An older civilization would have had ample time to spread across the galaxy.",
+					"wrong": [
+						"The galaxy is too young for any life to have formed yet.",
+						"Older stars are too cold to have planets with water.",
+						"Signals from long ago would be too loud to miss."
+					],
+					"explanation": "A civilization only a few million years older could have spread everywhere, yet we see no signs of anyone.",
+					"evidence": [
+						"could potentially have spread across the entire galaxy",
+						"Yet we see no unmistakable signs of anyone"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What is the purpose of the Drake equation?",
+					"correct": "To organize the factors that would determine how many communicating civilizations exist",
+					"wrong": [
+						"To calculate exactly how many civilizations are in the galaxy",
+						"To measure how fast a spaceship could travel between stars",
+						"To prove that life exists only on Earth"
+					],
+					"explanation": "The equation multiplies factors to estimate communicating civilizations; its value lies in clarifying what we need to know.",
+					"evidence": [
+						"Its value lies in clarifying exactly what we would need to know"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The Rare Earth hypothesis suggests intelligent life may be \"vanishingly rare.\" What does vanishingly rare mean?",
+					"correct": "So uncommon that it almost never occurs",
+					"wrong": [
+						"Common but hard to see",
+						"Disappearing because of pollution",
+						"Found only on rocky planets"
+					],
+					"explanation": "The hypothesis holds that the conditions for complex life may be extraordinarily uncommon, so intelligent life would be extremely scarce.",
+					"evidence": [
+						"while intelligent life is vanishingly rare"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why would a Great Filter ahead of us be \"more unsettling\" than one behind us?",
+					"correct": "It could mean civilizations like ours usually fail before spreading to the stars.",
+					"wrong": [
+						"It would prove that life on Earth began by accident.",
+						"It would mean aliens are planning to visit Earth soon.",
+						"It would show that the Drake equation is completely wrong."
+					],
+					"explanation": "If the difficult step lies ahead, such as civilizations destroying themselves, the universe's silence may be a warning about our future.",
+					"evidence": [
+						"then the silence of the universe may be a warning about our own future"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What does the zoo hypothesis suggest?",
+					"correct": "Advanced civilizations observe Earth without interfering.",
+					"wrong": [
+						"Earth was created as a zoo by another civilization.",
+						"Animals on Earth came from other planets.",
+						"Humans will one day keep aliens in zoos."
+					],
+					"explanation": "The zoo hypothesis proposes that advanced civilizations watch Earth without interfering, like people observing animals in a reserve.",
+					"evidence": [
+						"advanced civilizations observe Earth without interfering"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What point does the comparison to scooping a glass of water from the ocean make?",
+					"correct": "SETI has searched so little that finding nothing proves very little.",
+					"wrong": [
+						"The ocean contains more life than outer space does.",
+						"Radio telescopes work better when they are underwater.",
+						"SETI has already searched almost every possible signal."
+					],
+					"explanation": "The searched portion is tiny compared with everything that could be searched, so the lack of signals is weak evidence.",
+					"evidence": [
+						"the portion examined so far is comparable to scooping a single glass of water from the ocean"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "The silence of a vast, old galaxy raises a profound question with many possible answers.",
+					"wrong": [
+						"Scientists have proven that humans are alone in the universe.",
+						"Fermi discovered evidence of an alien civilization in 1950.",
+						"The Drake equation has solved the Fermi paradox."
+					],
+					"explanation": "The passage explains why the absence of other civilizations is puzzling and surveys the major proposed explanations and their implications.",
+					"evidence": [
+						"This apparent silence is what makes the question a paradox",
+						"Each answer carries profoundly different implications"
+					]
+				}
+			]
+		}
+	]
+}

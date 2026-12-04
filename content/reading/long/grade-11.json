@@ -1,0 +1,1065 @@
+{
+	"grade": 11,
+	"stories": [
+		{
+			"id": "two-stars",
+			"title": "Two Stars",
+			"paragraphs": [
+				"For two years, Philomena had written the restaurant column for the Eastbrook High School newspaper, and in that time she had developed a modest reputation, both at school and, unexpectedly, in town. Her reviews were short, specific, and fair, and because the paper was posted online, several local restaurant owners had begun to read them. One had even framed her four-star review of his dumpling shop and hung it beside the cash register, a gesture that delighted Philomena more than any grade she had ever received.",
+				"So when Mrs. Pellegrino, who had been her mother's closest friend since college, opened a small Italian restaurant downtown in October, everyone assumed that Philomena would review it, and that the review would be glowing. Mrs. Pellegrino had been planning the restaurant for years. She had left a secure job at an insurance company, invested most of her savings, and spoken about the project at so many dinner parties that Philomena could have recited the menu before it was printed. When Philomena's mother mentioned the review, she did so casually, but with an expectation that was impossible to miss.",
+				"Philomena visited the restaurant three times, as she always did before writing, ordering different dishes on each visit and paying for every meal herself so that no one could question her independence. The experience was disappointing in ways she found difficult to ignore. The bread was excellent and the tiramisu was extraordinary, but the pasta was consistently overcooked, the sauces were bland, and on two of her three visits, the food arrived nearly forty minutes after she ordered, while the overwhelmed single server apologized to every table in turn. By any honest standard, it was a two-star restaurant, perhaps two and a half on a generous evening.",
+				"She drafted the review on a Sunday night and then sat staring at it, miserable. Every sentence was accurate, yet together they felt like a betrayal. She imagined Mrs. Pellegrino reading the review in her empty dining room, and she imagined her mother's face. It occurred to her that she could simply decline to review the restaurant at all, or that she could write a vague, cheerful piece emphasizing the tiramisu and the friendly atmosphere while omitting everything else. No one would object, and she would preserve two friendships.",
+				"She took the problem to her journalism adviser, Mr. Quaye, who had worked for twenty years as a newspaper editor before becoming a teacher. He listened patiently, read the draft twice, and then asked her a question she had not anticipated: whom, exactly, was the review for? Philomena began to answer that it was for Mrs. Pellegrino, and then she stopped, because she realized that was not true. The review was for readers, for families deciding where to spend a scarce evening out, for people who trusted her judgment precisely because she had never shaded it to please anyone.",
+				"Mr. Quaye then made a second observation, which turned out to be equally important. Honesty, he said, did not require cruelty, and a fair review should help the restaurant as well as the reader, if the owner was willing to listen. He pointed out that her draft described the problems vividly but offered nothing about what was working or why the problems might be occurring. The long waits, for example, were almost certainly a staffing issue rather than a sign of indifference, and a thoughtful reviewer could say so.",
+				"Philomena rewrote the review over the following week. She gave the restaurant two stars, as her standards required, and she described the overcooked pasta and the long waits plainly. But she also praised the bread and the tiramisu with genuine enthusiasm, noted that the restaurant had been open only six weeks, and observed that a single server could not possibly manage a full dining room. She ended by writing that the restaurant's best dishes suggested a kitchen capable of much more, and that she intended to return in the spring.",
+				"Before the review was published, she did something she had never done before. She called Mrs. Pellegrino and told her, directly, what the review would say. The conversation was the most uncomfortable of her life. Mrs. Pellegrino was silent for a long time, and when she finally spoke, her voice was tight with hurt. She said that she had expected more loyalty from someone she had known since infancy, and she ended the call abruptly. That evening, Philomena's mother barely spoke to her at dinner.",
+				"For three weeks, the silence between the two families persisted, and Philomena wondered repeatedly whether she had made a terrible mistake. Then, one afternoon in December, Mrs. Pellegrino appeared unexpectedly at their front door, holding a white bakery box. Inside was a tiramisu. She explained, somewhat stiffly, that after the initial sting faded, she had reread the review several times and recognized that every criticism was accurate. She had hired a second server, retrained her cook on the pasta, and reduced the menu to dishes the kitchen could prepare consistently. Several customers, she added, had come in specifically because the review had praised the tiramisu, and some of them had become regulars.",
+				"Then she said something that Philomena would remember for a long time. Her friends, she said, had all told her the food was wonderful, and none of them had been telling the truth, which meant that none of them had actually helped her. The review had hurt, but it was the first honest information she had received since opening, and she had needed it more than she had needed praise.",
+				"Philomena returned to the restaurant in April, as promised, and visited three times. The pasta was perfectly cooked, the food arrived promptly, and the tiramisu was still extraordinary. She awarded the restaurant three and a half stars and wrote the review with unreserved pleasure. Mrs. Pellegrino framed it and hung it beside the register, next to a smaller frame that held the original two-star review. When customers asked about the second frame, she told them it was there to remind her what honest friends sound like."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why did Philomena pay for every meal herself?",
+					"correct": "So that no one could question her independence",
+					"wrong": [
+						"Because the restaurant did not accept checks",
+						"Because her mother refused to pay for her",
+						"So that she could order more dishes than usual"
+					],
+					"explanation": "She paid for every meal so that no one could question whether her review was independent.",
+					"evidence": [
+						"paying for every meal herself so that no one could question her independence"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the accurate draft feel to Philomena like a betrayal?",
+					"correct": "It criticized a close family friend who had risked her savings on the restaurant.",
+					"wrong": [
+						"It contained several mistakes about the menu and the prices.",
+						"Mr. Quaye had told her that the review was too harsh.",
+						"She had promised Mrs. Pellegrino a four-star review."
+					],
+					"explanation": "Mrs. Pellegrino was her mother's closest friend and had invested her savings, so honest criticism felt disloyal.",
+					"evidence": [
+						"Every sentence was accurate, yet together they felt like a betrayal",
+						"invested most of her savings"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mr. Quaye's question \"whom was the review for?\" change Philomena's thinking?",
+					"correct": "She realized the review served readers who trusted her honesty, not the owner.",
+					"wrong": [
+						"She realized she should stop writing restaurant reviews entirely.",
+						"She realized the review was mainly for her journalism grade.",
+						"She realized Mrs. Pellegrino had asked her not to write it."
+					],
+					"explanation": "She stopped mid-answer because the review was really for readers who relied on her never shading her judgment.",
+					"evidence": [
+						"The review was for readers",
+						"people who trusted her judgment precisely because she had never shaded it to please anyone"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Mr. Quaye say about honesty and cruelty?",
+					"correct": "Honesty does not require cruelty, and a fair review can help the restaurant too.",
+					"wrong": [
+						"Cruelty is necessary to make a review interesting to read.",
+						"A reviewer should never mention a restaurant's problems.",
+						"Honest reviews should only be written about strangers."
+					],
+					"explanation": "He said honesty did not require cruelty and that a fair review should help the restaurant as well as the reader.",
+					"evidence": [
+						"Honesty, he said, did not require cruelty, and a fair review should help the restaurant as well as the reader"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Mr. Quaye says the long waits were \"a staffing issue rather than a sign of indifference.\" What does indifference mean?",
+					"correct": "A lack of interest or concern",
+					"wrong": [
+						"A difference in prices",
+						"Great skill and care",
+						"A shortage of ingredients"
+					],
+					"explanation": "He meant that the waits came from too few workers, not from the owner not caring about her customers.",
+					"evidence": [
+						"a staffing issue rather than a sign of indifference"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Philomena do right before the review was published?",
+					"correct": "She called Mrs. Pellegrino to tell her what it would say.",
+					"wrong": [
+						"She visited the restaurant for the first time.",
+						"She returned in April and gave three and a half stars.",
+						"She received a tiramisu at her front door."
+					],
+					"explanation": "Before publication, she called Mrs. Pellegrino directly and told her what the review would say.",
+					"evidence": [
+						"Before the review was published, she did something she had never done before"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Mrs. Pellegrino mean when she said her friends had not actually helped her?",
+					"correct": "Their kind but false praise gave her no information she could use to improve.",
+					"wrong": [
+						"Her friends had refused to eat at her new restaurant.",
+						"Her friends had given her money she could not repay.",
+						"Her friends had written bad reviews of her food online."
+					],
+					"explanation": "Her friends all said the food was wonderful, which was untrue, so only the honest review told her what to fix.",
+					"evidence": [
+						"none of them had been telling the truth, which meant that none of them had actually helped her"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "An honest review, delivered fairly, turned out to be the most helpful kind of friendship.",
+					"wrong": [
+						"Restaurant critics should never review places owned by friends.",
+						"Mrs. Pellegrino's restaurant failed because of Philomena's review.",
+						"High school newspapers should not publish restaurant reviews."
+					],
+					"explanation": "Philomena chose honesty with care over flattery, and Mrs. Pellegrino came to value it as what honest friends sound like.",
+					"evidence": [
+						"it was there to remind her what honest friends sound like"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-ninth-floor",
+			"title": "The Ninth Floor",
+			"paragraphs": [
+				"In the spring of 1911, Lucia Benvenuti was sixteen years old and had worked for nearly two years at the Triangle Waist Company, which occupied the top three floors of a ten-story building near Washington Square in New York City. The company made shirtwaists, the fashionable blouses that young working women wore throughout the city, and it employed about five hundred people, most of them young immigrant women from Italy and from Jewish communities in Eastern Europe. Lucia worked on the eighth floor, cutting thread from finished garments. Her closest friend, Rivka Halpern, a seventeen-year-old from a village near Minsk, operated a sewing machine on the ninth.",
+				"The work was exhausting and poorly paid. In busy seasons, the girls worked from early morning until evening six days a week, sometimes longer, for wages of only a few dollars, and they were charged for the needles and thread they used and fined for minor mistakes. Supervisors timed their visits to the toilets. Two winters earlier, thousands of shirtwaist workers across the city, including Rivka, had gone on strike, demanding shorter hours, higher wages, and safer conditions. Many smaller shops had agreed to the union's demands, but the Triangle's owners had refused to recognize the union, and the girls had returned to work with few of their demands met.",
+				"One of the workers' complaints concerned the doors. The owners kept some exits locked during working hours, explaining that they wished to prevent theft and unauthorized breaks. Rivka had grumbled about it often, observing that if a fire ever started, the women would be trapped like birds in a cage. Lucia had laughed at the time, because the remark had seemed like one of Rivka's dramatic exaggerations.",
+				"On Saturday, March 25, a few minutes before the end of the working day, Lucia was gathering her shawl when someone shouted that there was a fire. It had started in a bin of fabric scraps beneath a cutting table on the eighth floor, and it spread with terrifying speed through the piles of cotton and the tissue-paper patterns hanging overhead. Lucia was swept along with the crowd toward the stairs and the elevators, and in the confusion, she managed to reach the street, coughing, her hands blistered, her shawl lost somewhere behind her.",
+				"On the sidewalk, she turned and looked up. Smoke was pouring from the windows of the eighth, ninth, and tenth floors. The workers on the tenth floor, she later learned, escaped across the roof to a neighboring building. The ninth floor was another matter. Warning had reached it late, one of its stairways was blocked by flames, and the door to the other was locked. The single fire escape, flimsy and poorly maintained, collapsed under the weight of those who crowded onto it. Firefighters arrived quickly, but their ladders reached only to the sixth floor, and their hoses could not reach high enough to help. Trapped by the flames, dozens of young women jumped from the windows, and none of them survived the fall.",
+				"Lucia searched the crowd outside for Rivka until long after dark, and then she went to the pier on the East River where the victims were brought for identification, waiting in a line that stretched for blocks among families clutching photographs. On the third day, she located Rivka's family, and she learned that her friend had died on the ninth floor, along with one hundred and forty-five other workers, most of them young women, some only fourteen years old.",
+				"For weeks afterward, Lucia could scarcely speak. She did not return to the factory, which reopened in a different building within days; instead, she sat at home, staring at nothing, while her mother moved quietly around her. She kept remembering Rivka's words about birds in a cage, and how she had laughed. The grief was overwhelming, but beneath it, gradually, she began to feel something else, something harder and more durable. The fire had not been simply an accident. The locked door, the broken fire escape, the ladders that were too short, and the owners who had refused every demand for safety were all choices, and people had made them.",
+				"On April 5, Lucia joined a funeral procession organized by the unions and women's groups to honor the victims. More than one hundred thousand people marched in a cold, steady rain, while hundreds of thousands more lined the streets in silence. Lucia walked among strangers who spoke Yiddish, Italian, and English, all of them carrying the same grief. For the first time since the fire, she did not feel completely alone.",
+				"In the months that followed, the city's anger turned into action. The state of New York established a commission to investigate factory conditions, and its investigators, including a young social reformer named Frances Perkins, who had witnessed the fire from the street, visited hundreds of factories across the state. Their reports led to dozens of new laws requiring fire drills, sprinklers, unlocked doors that opened outward, and limits on working hours for women and children. Years later, Frances Perkins became the first woman to serve in a president's cabinet, and she described the day of the fire as the day a new approach to workers' rights began.",
+				"The owners of the Triangle Waist Company were tried for manslaughter in December 1911, but the jury found them not guilty, because the prosecution could not prove that they had known the particular door was locked at the time. Lucia, who attended part of the trial, walked out of the courtroom shaking with fury. Years later, in a civil settlement, the owners paid the families about seventy-five dollars for each life lost.",
+				"Lucia eventually returned to garment work, but she also joined the union, and in time, she became one of its organizers. She spent decades talking with frightened young workers, many of them newly arrived immigrants, about their rights, about fire exits and working hours, and about the strength they possessed when they acted together. She never told them much about the fire. But she always kept a photograph of Rivka on the table beside her, and when a young woman asked who the girl in the photograph was, Lucia would answer simply that she was the reason they were meeting."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Who made up most of the Triangle Waist Company's workers?",
+					"correct": "Young immigrant women from Italy and Eastern European Jewish communities",
+					"wrong": [
+						"Older men who had worked as tailors in Europe",
+						"Children whose parents owned the factory",
+						"Experienced union organizers from other cities"
+					],
+					"explanation": "The passage says most of the about five hundred workers were young immigrant women from Italy and Jewish communities in Eastern Europe.",
+					"evidence": [
+						"most of them young immigrant women from Italy and from Jewish communities in Eastern Europe"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Lucia later regret laughing at Rivka's remark about birds in a cage?",
+					"correct": "The locked doors trapped workers just as Rivka had warned.",
+					"wrong": [
+						"Rivka had been joking and was hurt that Lucia laughed.",
+						"Lucia had been the one who locked the doors each day.",
+						"The owners overheard the remark and fired Rivka for it."
+					],
+					"explanation": "Rivka warned that locked doors would trap the women in a fire, and on the ninth floor, a locked door did exactly that.",
+					"evidence": [
+						"if a fire ever started, the women would be trapped like birds in a cage",
+						"the door to the other was locked"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why couldn't the firefighters reach the ninth floor?",
+					"correct": "Their ladders reached only to the sixth floor.",
+					"wrong": [
+						"The streets were blocked by the crowd.",
+						"They arrived long after the fire had ended.",
+						"The building's owners would not let them in."
+					],
+					"explanation": "Firefighters arrived quickly, but their ladders reached only the sixth floor and their hoses could not reach high enough.",
+					"evidence": [
+						"their ladders reached only to the sixth floor"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Lucia come to believe about the cause of the deaths?",
+					"correct": "They resulted from choices people made, not simply from an accident.",
+					"wrong": [
+						"They were caused by a lightning strike nobody could prevent.",
+						"They happened because the workers had panicked.",
+						"They were the fault of the firefighters who arrived late."
+					],
+					"explanation": "She realized the locked door, broken fire escape, short ladders and refused safety demands were all choices.",
+					"evidence": [
+						"The fire had not been simply an accident",
+						"were all choices, and people had made them"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says the fire escape was \"flimsy and poorly maintained.\" What does flimsy mean?",
+					"correct": "Weak and easily broken",
+					"wrong": [
+						"Tall and hard to reach",
+						"New and freshly painted",
+						"Hidden and hard to find"
+					],
+					"explanation": "The fire escape collapsed under the weight of the people on it, showing how weak it was.",
+					"evidence": [
+						"The single fire escape, flimsy and poorly maintained, collapsed under the weight of those who crowded onto it"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened after the state established a commission to investigate factories?",
+					"correct": "Its reports led to new laws requiring fire drills, sprinklers, and unlocked doors.",
+					"wrong": [
+						"Workers across the city went on strike for higher wages.",
+						"The fire started in a bin of fabric scraps.",
+						"Lucia found Rivka's family at the East River pier."
+					],
+					"explanation": "The commission visited hundreds of factories, and its reports led to dozens of new safety laws.",
+					"evidence": [
+						"Their reports led to dozens of new laws requiring fire drills, sprinklers, unlocked doors that opened outward"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Lucia walk out of the courtroom shaking with fury?",
+					"correct": "The owners were found not guilty despite the deaths.",
+					"wrong": [
+						"The judge would not let her speak about Rivka.",
+						"The trial was held in a language she did not know.",
+						"She was ordered to leave for talking too loudly."
+					],
+					"explanation": "The jury acquitted the owners because the prosecution could not prove they knew the door was locked, which angered her.",
+					"evidence": [
+						"the jury found them not guilty"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Lucia turned her grief over a preventable tragedy into a lifetime of fighting for workers' safety.",
+					"wrong": [
+						"The Triangle fire was an accident that no one could have prevented.",
+						"Lucia blamed herself for her friend's death and quit working.",
+						"The shirtwaist strike of 1909 succeeded at the Triangle factory."
+					],
+					"explanation": "After losing Rivka in a fire caused by unsafe choices, Lucia became a union organizer, and Rivka was the reason they met.",
+					"evidence": [
+						"she became one of its organizers",
+						"she was the reason they were meeting"
+					]
+				}
+			]
+		},
+		{
+			"id": "first-light",
+			"title": "First Light",
+			"paragraphs": [
+				"Wynton had been photographing galaxies from his backyard for almost three years, ever since his grandmother gave him her old eight-inch telescope and a secondhand camera designed for astronomy. Most of his friends found the hobby baffling. It required staying awake until two or three in the morning in the cold, adjusting equipment in the dark, and capturing faint smudges of light that, to an untrained eye, looked like nothing at all. But Wynton found the work absorbing in a way that nothing else was. He loved knowing that the light reaching his camera from a distant galaxy had left it millions of years before any human being existed.",
+				"Over time, he had developed a routine. On every clear night, he photographed the same list of about forty bright galaxies, saving each image in carefully labeled folders. He did this partly for practice and partly because he had read that amateur astronomers occasionally discovered supernovae, the enormous explosions that occur when certain stars die, by comparing new images of galaxies with older ones. A supernova can briefly outshine an entire galaxy of billions of stars, and it appears in photographs as a new point of light where none had been before. Professional observatories search for them systematically with automated telescopes, but the sky is vast, and amateurs still make discoveries.",
+				"On a frigid night in February, Wynton photographed a spiral galaxy in the constellation Leo and noticed something unusual on his screen. Near one of the galaxy's spiral arms sat a small, sharp point of light that he did not remember seeing before. He opened an image of the same galaxy from three weeks earlier and placed the two side by side. In the earlier image, the spot was empty. In the new one, the point of light was unmistakable.",
+				"His heart began to pound, but he forced himself to slow down, because he knew from his reading that most apparent discoveries turn out to be something else. The new point might be an asteroid passing in front of the galaxy, a satellite, a flaw in his camera's sensor, or a known variable star. He checked each possibility methodically. He took a second image twenty minutes later and confirmed that the point had not moved, which ruled out an asteroid or satellite. He shifted the telescope slightly and photographed the galaxy again, confirming that the point moved with the galaxy rather than staying fixed on the sensor. He searched an online database of asteroids and known variable stars and found nothing at that position.",
+				"By three in the morning, he had eliminated every alternative he could think of. Following instructions he had read months earlier, he submitted a report to the Transient Name Server, the international system that astronomers use to register new discoveries of objects such as supernovae. He entered the position, the time of observation, and the brightness of the new point, attached his images, and pressed the button to submit. Then he sat in the cold for a long time, staring at the confirmation message, before finally going inside to sleep.",
+				"When he woke up, he discovered two things almost simultaneously. The first was that his report had been accepted and assigned an official designation. The second was that a professional survey telescope in California had detected the same object and submitted its own report, roughly four hours before his.",
+				"Wynton's disappointment was immediate and intense. For a few hours, he had believed that he was the discoverer of a supernova, and now the credit belonged to a robotic telescope operated by a large university team. He spent the morning in a gloomy silence, feeling foolish for having hoped so much.",
+				"That afternoon, however, an email arrived from an astronomer named Dr. Saanvi Raghunathan, a member of the professional team. She explained that their automated system detected thousands of possible new objects each night, and that their small team could not follow up on all of them quickly. Wynton's report, she wrote, had been particularly useful, because his images were sharp, his measurements were precise, and he had already ruled out the most common sources of false alarms. His earlier images also established when the supernova had first appeared, which their system had not yet recorded. She asked whether he would be willing to continue photographing the galaxy every clear night and sharing his measurements, so that her team could track how the supernova's brightness changed over time.",
+				"Wynton read the email four times. Then he wrote back immediately to say yes.",
+				"For the next three months, he photographed the galaxy on every clear night, measuring the supernova as it brightened, peaked, and slowly faded. A spectrum taken by a large professional telescope confirmed that it was a particular type of supernova, produced when a white dwarf star explodes, and the kind that astronomers use to measure distances across the universe. In June, Dr. Raghunathan's team published a short scientific paper describing the supernova, and among the list of authors, between two professors and a graduate student, was Wynton's name.",
+				"He had expected to feel that the official discovery credit was the only thing that mattered. Instead, he found that what he valued most was something he had not anticipated at all: the experience of contributing, carefully and accurately, to work that was larger than himself. The discovery report had been a single moment. The months of measurements had been part of building knowledge, alongside people who cared about getting it right as much as he did.",
+				"When his friends asked him, half joking, whether he was upset that a robot had beaten him, Wynton found that he could laugh about it. Science, he told them, was not really a race, or at least not only a race. A robot had found the supernova first, but it had needed a person in a cold backyard to help understand it."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What is a supernova, according to the story?",
+					"correct": "An enormous explosion that occurs when certain stars die",
+					"wrong": [
+						"A new galaxy that forms out of dust",
+						"An asteroid passing in front of a galaxy",
+						"A flaw in a camera's sensor"
+					],
+					"explanation": "The story explains that supernovae are enormous explosions that occur when certain stars die.",
+					"evidence": [
+						"supernovae, the enormous explosions that occur when certain stars die"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Wynton photograph the same forty galaxies on every clear night?",
+					"correct": "Comparing new images with old ones could reveal a new point of light.",
+					"wrong": [
+						"His grandmother told him to repeat the same pictures.",
+						"His telescope could only point at those forty galaxies.",
+						"He wanted to sell the photographs to an observatory."
+					],
+					"explanation": "He had read that amateurs discover supernovae by comparing new images of galaxies with older ones.",
+					"evidence": [
+						"by comparing new images of galaxies with older ones"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did Wynton rule out an asteroid or satellite?",
+					"correct": "He took another image twenty minutes later and saw the point had not moved.",
+					"wrong": [
+						"He asked his grandmother to look through the telescope.",
+						"He checked whether the point was brighter than the galaxy.",
+						"He waited three weeks to see whether it was still there."
+					],
+					"explanation": "Asteroids and satellites move, so a second image twenty minutes later showing no movement ruled them out.",
+					"evidence": [
+						"He took a second image twenty minutes later and confirmed that the point had not moved, which ruled out an asteroid or satellite"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The story says Wynton \"checked each possibility methodically.\" What does methodically mean?",
+					"correct": "In a careful, orderly, step-by-step way",
+					"wrong": [
+						"In a hurried and careless way",
+						"In a secret way, telling no one",
+						"In an excited, joyful way"
+					],
+					"explanation": "He went through each possible explanation one at a time, testing and ruling it out.",
+					"evidence": [
+						"He checked each possibility methodically"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Wynton learn when he woke up after submitting his report?",
+					"correct": "A professional telescope had reported the same object four hours earlier.",
+					"wrong": [
+						"His camera's sensor had a flaw that made a false spot.",
+						"The object was an asteroid passing in front of the galaxy.",
+						"Dr. Raghunathan had published a paper about the supernova."
+					],
+					"explanation": "He learned his report was accepted, and that a professional survey had reported the object about four hours before him.",
+					"evidence": [
+						"a professional survey telescope in California had detected the same object and submitted its own report, roughly four hours before his"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Wynton's report useful to the professional team even though it was not first?",
+					"correct": "It was precise, had ruled out false alarms, and showed when the supernova appeared.",
+					"wrong": [
+						"It was the only report anyone had sent about the galaxy.",
+						"It proved the professional telescope had made an error.",
+						"It included a spectrum taken by a large telescope."
+					],
+					"explanation": "Dr. Raghunathan said his images were sharp, his measurements precise, false alarms were ruled out, and earlier images dated the supernova.",
+					"evidence": [
+						"he had already ruled out the most common sources of false alarms",
+						"His earlier images also established when the supernova had first appeared"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Wynton mean when he said the robot \"needed a person in a cold backyard\"?",
+					"correct": "Discovery was only the start, and careful human observation helped explain the supernova.",
+					"wrong": [
+						"The robotic telescope could not work without his help to point it.",
+						"He had secretly operated the California telescope himself.",
+						"Robots should not be allowed to discover supernovae."
+					],
+					"explanation": "The robot detected it first, but Wynton's months of measurements helped the team understand how the supernova changed.",
+					"evidence": [
+						"A robot had found the supernova first, but it had needed a person in a cold backyard to help understand it"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Wynton learned that careful contribution to shared knowledge mattered more than being first.",
+					"wrong": [
+						"Amateur astronomers can no longer discover anything new.",
+						"Wynton gave up astronomy after losing the discovery credit.",
+						"Supernovae are only found by robotic telescopes."
+					],
+					"explanation": "Disappointed at not being first, Wynton found greater value in contributing measurements to a published study.",
+					"evidence": [
+						"the experience of contributing, carefully and accurately, to work that was larger than himself"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-walkout",
+			"title": "The Walkout",
+			"paragraphs": [
+				"The plan had seemed simple when Thea and her friends first discussed it in the environmental club: on a Friday in late September, at ten o'clock in the morning, students across their high school would walk out of class and gather on the front lawn for thirty minutes, joining thousands of young people around the world in a coordinated protest calling for stronger action on climate change. They designed posters, created a group chat that quickly grew to more than two hundred members, and drafted a short speech, which Thea, as president of the club, agreed to deliver.",
+				"Then, on the Monday before the walkout, the principal, Dr. Ellery, sent an email to every family in the school. She wrote that she respected students' right to hold opinions about public issues, but that leaving class without permission was a violation of school policy, regardless of the cause. Students who walked out would receive an unexcused absence and a lunch detention. She added that the school would gladly host an assembly on climate change after school hours, where students could express their views without missing instruction.",
+				"The email divided the club almost immediately. Some members argued that the consequences were minor and that they should proceed exactly as planned. Others insisted that an after-school assembly was a reasonable compromise and that defying the principal would undermine their credibility. A few worried privately about their parents' reactions, or about how a detention might appear on a college application. Within two days, the group chat had shrunk to about one hundred and forty members, and Thea found herself lying awake at night, uncertain what to do.",
+				"Her uncertainty sharpened when her history teacher, Mr. Lindahl, assigned a reading that week, entirely by coincidence, on civil disobedience. The class read excerpts from Martin Luther King Jr.'s \"Letter from Birmingham Jail,\" written in 1963 after he was arrested for leading a protest that a court had prohibited. Thea was struck by one passage in particular, in which King argued that a person who breaks an unjust law must do so openly, lovingly, and with a willingness to accept the penalty. Breaking a rule secretly, or trying to escape its consequences, was different from breaking it in order to call attention to an injustice.",
+				"Thea raised the question in class, cautiously, without mentioning the walkout. Was it fair, she asked, to compare a school attendance policy to the laws King had challenged? Mr. Lindahl answered carefully. The comparison had real limits, he said: attendance rules were not unjust in themselves, and the stakes faced by civil rights protesters, who risked violence, imprisonment, and even death, were incomparably greater than a lunch detention. But the underlying principle, he suggested, might still be worth considering. If someone believed an issue was important enough to justify breaking a rule, the most honest approach was to break it openly and accept the consequences, rather than to demand that the rule be suspended for them.",
+				"That conversation clarified something for Thea. She had been treating the detention as an unfair obstacle that the school ought to remove. Now she began to see it differently: as a cost, perhaps a small one, that made the protest meaningful precisely because it was not free. A walkout that carried no consequences, she realized, would demonstrate very little about how much the students cared.",
+				"At the next club meeting, Thea proposed a plan that satisfied almost no one completely but that most members eventually accepted. They would walk out as scheduled, without asking for an exemption from the penalty. They would inform the principal in advance, respectfully, of exactly what they intended to do and why. They would make the walkout entirely voluntary, ensuring that no one felt pressured to participate, and they would also attend the after-school assembly the principal had offered, so that students who chose not to walk out could still participate.",
+				"Thea delivered the letter to Dr. Ellery herself. The principal read it in silence and then looked at Thea for a long moment. She said that she disagreed with the decision and would enforce the policy as announced, but that she respected the honesty of the approach, and she thanked Thea for informing her rather than surprising her. As Thea left the office, she realized she had expected either anger or approval, and instead had received something more complicated and, in a strange way, more respectful.",
+				"On Friday at ten o'clock, one hundred and twelve students walked out of their classrooms and gathered on the front lawn. It was fewer than Thea had hoped and more than she had feared. She delivered her speech, which she had rewritten twice, and it focused less on outrage than on specific, local proposals: solar panels on the school's flat roof, a district plan to replace aging diesel buses, and a request that students be included on the committee overseeing the district's energy budget. At ten-thirty, as promised, the students returned to class.",
+				"That afternoon, every participant received a lunch detention, Thea included. She served it in a classroom with forty other students, and she was surprised to find the atmosphere almost cheerful. Several students who had not walked out came to the assembly the following week, and two of them joined the environmental club.",
+				"In November, the district's school board invited student representatives to present proposals to its energy committee, and Thea was among them. Whether the walkout had influenced that decision, she never learned with certainty. But when she presented the proposal for solar panels, one board member remarked that she remembered reading about the students who had walked out and accepted the consequences, and that she had found their approach unusually serious. The board approved a feasibility study for the solar panels the following spring.",
+				"Looking back, Thea did not believe that the walkout had been entirely right, nor that the principal had been entirely wrong. Both had acted on principles they took seriously. What she had learned was that taking a stand meant more than declaring an opinion. It meant thinking carefully about the costs, accepting them openly, and treating people who disagreed with her as people to persuade rather than obstacles to defeat."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What penalty did the principal say students who walked out would receive?",
+					"correct": "An unexcused absence and a lunch detention",
+					"wrong": [
+						"Suspension from school for three days",
+						"A failing grade in every class missed",
+						"Removal from the environmental club"
+					],
+					"explanation": "Dr. Ellery wrote that students who walked out would receive an unexcused absence and a lunch detention.",
+					"evidence": [
+						"Students who walked out would receive an unexcused absence and a lunch detention"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the group chat shrink after the principal's email?",
+					"correct": "Some students were worried about consequences and disagreed about defying the principal.",
+					"wrong": [
+						"The principal deleted the group chat from the school system.",
+						"Students lost interest in climate change after the email.",
+						"The club decided to cancel the walkout entirely."
+					],
+					"explanation": "The email divided the club; some saw the compromise as reasonable, and others worried about parents and college applications.",
+					"evidence": [
+						"The email divided the club almost immediately",
+						"A few worried privately about their parents' reactions"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "According to King's letter, how must a person break an unjust law?",
+					"correct": "Openly, lovingly, and with a willingness to accept the penalty",
+					"wrong": [
+						"Secretly, so that no one can punish them for it",
+						"Only after asking permission from the authorities",
+						"Quickly, before anyone has time to stop them"
+					],
+					"explanation": "Thea was struck by King's argument that someone breaking an unjust law must do so openly, lovingly, and accepting the penalty.",
+					"evidence": [
+						"must do so openly, lovingly, and with a willingness to accept the penalty"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Mr. Lindahl say the comparison to civil rights protests had real limits?",
+					"correct": "Attendance rules are not unjust, and civil rights protesters risked far more.",
+					"wrong": [
+						"King had never written about breaking any rules at all.",
+						"Climate change is less important than civil rights.",
+						"Students are not allowed to discuss protests in class."
+					],
+					"explanation": "He said attendance rules were not unjust in themselves and that civil rights protesters faced violence, prison and death.",
+					"evidence": [
+						"attendance rules were not unjust in themselves",
+						"were incomparably greater than a lunch detention"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The principal said she would hold the assembly so students could speak \"without missing instruction.\" Later the board approved a feasibility study. What is a feasibility study?",
+					"correct": "An investigation into whether a plan can practically be done",
+					"wrong": [
+						"A class that teaches students about solar energy",
+						"A vote by students on what the school should buy",
+						"A report on how many students walked out"
+					],
+					"explanation": "Before installing solar panels, the board approved a study to examine whether the plan would work.",
+					"evidence": [
+						"The board approved a feasibility study for the solar panels the following spring"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Thea do right after the club accepted her plan?",
+					"correct": "She delivered a letter to the principal explaining their intentions.",
+					"wrong": [
+						"She served a lunch detention with forty students.",
+						"She presented a solar panel plan to the school board.",
+						"She read excerpts from \"Letter from Birmingham Jail.\""
+					],
+					"explanation": "After the club agreed to inform the principal in advance, Thea delivered the letter herself.",
+					"evidence": [
+						"Thea delivered the letter to Dr. Ellery herself"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Thea come to see the detention as something that made the protest meaningful?",
+					"correct": "Accepting a real cost showed how much the students cared about the issue.",
+					"wrong": [
+						"She wanted to prove that detentions were harmless and silly.",
+						"She hoped the detention would be cancelled at the last minute.",
+						"She believed the principal would be punished for giving it."
+					],
+					"explanation": "Thea realized that a walkout with no consequences would demonstrate very little about how much students cared.",
+					"evidence": [
+						"A walkout that carried no consequences, she realized, would demonstrate very little about how much the students cared"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Taking a stand means accepting its costs openly and respecting those who disagree.",
+					"wrong": [
+						"School rules should never be broken for any reason.",
+						"The walkout forced the principal to cancel all detentions.",
+						"Climate protests always succeed when enough students join."
+					],
+					"explanation": "Thea chose to protest openly, accept the penalty, and work with the school, learning that persuasion matters more than defeating opponents.",
+					"evidence": [
+						"taking a stand meant more than declaring an opinion"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-shift-lead",
+			"title": "The Shift Lead",
+			"paragraphs": [
+				"When the manager of Fairmont Market asked Esperanza to become the evening shift lead, she assumed at first that he was joking. She was seventeen and had worked at the grocery store for fourteen months, mostly as a cashier and occasionally stocking shelves. The shift lead supervised the six or seven employees who worked from four o'clock until closing, assigned their tasks, handled customer complaints, and counted the registers at the end of the night. It came with a raise of two dollars an hour and a small brass name tag that read \"Shift Lead\" beneath her name.",
+				"Her excitement lasted until she reviewed the evening schedule and saw the name Bartholomew Szczepanski. Everyone at the store called him Mr. Bart. He was fifty-eight years old and had worked at Fairmont Market for twelve years, first in the produce department and later in nearly every role the store offered. He knew where every product was shelved, which suppliers delivered late, and how to fix the temperamental receipt printer at register three with a single precise tap. Esperanza had always assumed that if anyone deserved to be shift lead, it was Mr. Bart.",
+				"Her first week was miserable. She was so anxious about seeming bossy that she gave instructions apologetically, phrasing every assignment as a question and thanking people excessively. When a customer demanded a refund for a melon that had obviously been dropped in a parking lot, she was so flustered that she refunded it without a word. Worst of all, she found herself unable to assign tasks to Mr. Bart at all. Whenever something needed doing, she did it herself rather than ask him, and by Thursday she was exhausted, the closing tasks were unfinished, and the registers were counted forty minutes late.",
+				"Mr. Bart observed all this without comment until Friday evening, when they were alone in the back room, breaking down cardboard boxes. Then he remarked, quite casually, that he had noticed she was avoiding him, and he asked whether she thought he resented her for getting the job.",
+				"Esperanza, mortified, admitted that she did, explaining that it seemed obvious he should have been promoted and that she felt ridiculous giving instructions to someone who knew considerably more than she did.",
+				"Mr. Bart was quiet for a moment. Then he explained something she had not known. The manager had offered him the shift lead position twice in the past five years, and he had declined it both times. His wife had a chronic illness, he said, and on the days when she needed him, he had to be able to leave early or switch shifts without worrying about responsibility for the entire store. He liked his work, and he was good at it, but he had chosen not to be in charge, and he did not regret that choice.",
+				"He added something else, which Esperanza thought about for weeks. Knowing more than someone, he said, did not mean you should be their boss, and being someone's boss did not mean you had to know more than they did. A good shift lead did not need to be the most experienced person in the store. She needed to see the whole evening at once, to make decisions when decisions were needed, and to use the knowledge of the people around her rather than pretending she had it all herself. Her mistake was not that she lacked his experience. It was that she was trying to do everyone's job instead of her own.",
+				"Esperanza went home that night and thought carefully about what he had said. The following week, she changed her approach. She began each shift with a brief meeting at the customer service desk, assigning tasks clearly and directly, without apologizing, and asking the team whether anyone saw problems she had missed. She assigned Mr. Bart to the tasks he did best, and she began asking his advice openly in front of the others, which, to her surprise, made her seem more confident rather than less. When the next customer arrived with a suspiciously battered melon, she politely explained the store's policy and offered a discount on a new one instead.",
+				"The evenings improved steadily. The closing tasks were completed on time, the registers balanced, and the atmosphere in the store grew noticeably more relaxed. One evening in March, during a sudden snowstorm, half of the evening staff called in to say they could not make it, and the store was suddenly overwhelmed with customers buying bread, milk, and batteries. Esperanza reorganized the remaining employees in minutes, opening extra registers, sending one person to restock the shelves, and assigning Mr. Bart to manage the line that had snaked into the frozen food aisle. That night, the store sold more than it had on any single evening that winter, and nobody left without being served.",
+				"Afterward, as they counted the registers together, Mr. Bart remarked that she had handled the storm better than some managers he had worked under during his twelve years at the store. Esperanza laughed and pointed out that she could not have managed it without him, and he nodded, as though that were obviously true and not remotely a problem, explaining that this was precisely the point.",
+				"Esperanza kept the brass name tag after she left for college the following fall. She never became especially interested in groceries, but she often thought about the lessons she had learned in that back room among the flattened cardboard boxes. Authority, she had discovered, was not the same as superiority, and the best leaders she later encountered were the ones who knew exactly what they did not know and who were unafraid to ask the people around them."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What were the shift lead's responsibilities?",
+					"correct": "Supervising the evening staff, handling complaints, and counting registers",
+					"wrong": [
+						"Ordering all the food the store would sell each week",
+						"Hiring and firing every employee in the store",
+						"Fixing the store's printers and computers"
+					],
+					"explanation": "The shift lead supervised the evening employees, assigned tasks, handled complaints and counted the registers.",
+					"evidence": [
+						"The shift lead supervised the six or seven employees who worked from four o'clock until closing"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was Esperanza's excitement short-lived?",
+					"correct": "She would be supervising Mr. Bart, whom she thought deserved the job more.",
+					"wrong": [
+						"She discovered the raise was much smaller than promised.",
+						"Her friends at school made fun of her new name tag.",
+						"She learned she would have to work every single weekend."
+					],
+					"explanation": "Seeing Mr. Bart's name on the schedule, she felt he was the one who deserved to be shift lead.",
+					"evidence": [
+						"Esperanza had always assumed that if anyone deserved to be shift lead, it was Mr. Bart"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why had Mr. Bart turned down the shift lead job?",
+					"correct": "He needed to be free to leave when his wife needed him.",
+					"wrong": [
+						"He thought the raise was too small to bother with.",
+						"He planned to retire from the store very soon.",
+						"He did not like working the evening shift at all."
+					],
+					"explanation": "His wife had a chronic illness, and he needed to be able to leave early or switch shifts without responsibility for the store.",
+					"evidence": [
+						"His wife had a chronic illness, he said, and on the days when she needed him, he had to be able to leave early or switch shifts"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "According to Mr. Bart, what was Esperanza's real mistake?",
+					"correct": "She tried to do everyone's job instead of leading and using their knowledge.",
+					"wrong": [
+						"She did not know enough about where products were shelved.",
+						"She gave orders that were much too harsh and bossy.",
+						"She refused to work late enough to finish closing."
+					],
+					"explanation": "He said her mistake was not lacking experience, but trying to do everyone's job instead of her own.",
+					"evidence": [
+						"she was trying to do everyone's job instead of her own"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Esperanza was \"mortified\" when Mr. Bart noticed her avoiding him. What does mortified mean?",
+					"correct": "Deeply embarrassed",
+					"wrong": [
+						"Extremely angry",
+						"Very bored",
+						"Completely calm"
+					],
+					"explanation": "She was ashamed that he had noticed her behavior, and she admitted her feelings awkwardly.",
+					"evidence": [
+						"Esperanza, mortified, admitted that she did"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What did Esperanza change the week after her talk with Mr. Bart?",
+					"correct": "She began each shift with a meeting and assigned tasks clearly.",
+					"wrong": [
+						"She asked the manager to give the job to Mr. Bart.",
+						"She stopped assigning any tasks to Mr. Bart.",
+						"She refunded a damaged melon without a word."
+					],
+					"explanation": "The following week, she started each shift with a brief meeting, assigned tasks directly, and asked the team for input.",
+					"evidence": [
+						"She began each shift with a brief meeting at the customer service desk"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did asking Mr. Bart's advice in front of others make Esperanza seem more confident?",
+					"correct": "It showed she was secure enough to use others' knowledge openly.",
+					"wrong": [
+						"It made the other workers think Mr. Bart was in charge.",
+						"It let her avoid making any decisions on her own.",
+						"It proved she knew more about the store than he did."
+					],
+					"explanation": "Openly seeking his advice showed she was leading by using the team's knowledge rather than pretending to know everything.",
+					"evidence": [
+						"she began asking his advice openly in front of the others, which, to her surprise, made her seem more confident rather than less"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the story?",
+					"correct": "Esperanza learned that good leadership means using others' strengths, not knowing everything.",
+					"wrong": [
+						"Older workers should always be promoted before younger ones.",
+						"Grocery stores are the hardest places to work in a snowstorm.",
+						"Mr. Bart secretly wanted Esperanza's job for himself."
+					],
+					"explanation": "With Mr. Bart's advice, Esperanza stopped trying to do everything and led by drawing on her team's knowledge.",
+					"evidence": [
+						"Authority, she had discovered, was not the same as superiority"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-dreyfus-affair",
+			"title": "The Dreyfus Affair",
+			"paragraphs": [
+				"In September 1894, a cleaning woman who secretly worked for French military intelligence retrieved a torn document from a wastebasket in the German embassy in Paris. Pieced together, the handwritten note, later known as the bordereau, listed several secret French military documents that its unnamed author was offering to sell to Germany. France had lost a war to Germany two decades earlier, and fear of German spies was intense. The army urgently wanted to identify the traitor.",
+				"Suspicion quickly fell on Captain Alfred Dreyfus, a thirty-five-year-old artillery officer assigned to the army's general staff. The evidence against him was extraordinarily weak. Handwriting experts disagreed about whether his writing matched the bordereau, and Dreyfus had no apparent motive, since he came from a wealthy family and had an exemplary military record. But Dreyfus was Jewish, the only Jewish officer on the general staff, and in a period of widespread antisemitism in France, many of his fellow officers were prepared to believe the worst about him.",
+				"Dreyfus was tried by a military court behind closed doors in December 1894. The judges were shown a secret file of supposed evidence that neither Dreyfus nor his lawyer was allowed to see or answer, a serious violation of legal principles. He was convicted of treason and sentenced to life imprisonment. In January 1895, in a public ceremony in the courtyard of a military school, his insignia were torn from his uniform and his sword was broken, while crowds outside shouted insults against him and against Jews. Throughout the ceremony, Dreyfus repeated that he was innocent. He was then shipped to Devil's Island, a tiny, isolated prison colony off the coast of South America, where he was held in solitary confinement for more than four years.",
+				"In 1896, the new head of military intelligence, Lieutenant Colonel Georges Picquart, discovered evidence pointing to a different officer, Major Ferdinand Walsin Esterhazy, a heavily indebted man whose handwriting matched the bordereau almost exactly. Picquart, who was not personally sympathetic toward Jews, nonetheless believed that the army had a duty to correct its mistake. When he reported his findings to his superiors, however, they refused to reopen the case, fearing the embarrassment of admitting that the army had convicted an innocent man. Picquart was transferred to a dangerous post in North Africa to keep him quiet. Meanwhile, another officer, Major Hubert-Joseph Henry, forged additional documents to strengthen the case against Dreyfus.",
+				"Dreyfus's family, especially his brother Mathieu, campaigned tirelessly to prove his innocence, and gradually a small group of journalists, politicians, and intellectuals took up the cause. In January 1898, Esterhazy was tried by a military court and acquitted in a matter of minutes. Two days later, the celebrated novelist Émile Zola published an open letter to the President of France on the front page of a Paris newspaper under the headline \"J'Accuse...!\" (\"I Accuse...!\"). In it, Zola directly accused the army's leaders of covering up the truth and of knowingly convicting an innocent man.",
+				"Zola's letter transformed the case into a national crisis. France divided into two hostile camps. The Dreyfusards, who supported Dreyfus, argued that justice and individual rights mattered more than the reputation of any institution, even the army. The anti-Dreyfusards argued that questioning the army endangered national security and that the honor of the nation outweighed the fate of one man, and many of them openly expressed antisemitic views. The conflict split families, ended friendships, and led to riots in several cities. Zola himself was convicted of libel and fled to England to avoid imprisonment.",
+				"The case began to unravel in August 1898, when an army officer examining the file discovered that one of the key documents against Dreyfus was a crude forgery made by Major Henry. Henry was arrested and confessed. Shortly afterward, Esterhazy fled the country, and the pressure to reopen the case became overwhelming.",
+				"In 1899, Dreyfus was brought back from Devil's Island, gaunt and prematurely aged, for a second military trial in the city of Rennes. Astonishingly, despite the evidence of forgery, the military judges convicted him again, this time \"with extenuating circumstances,\" and sentenced him to ten years. The verdict provoked outrage in France and around the world. Days later, the President of France offered Dreyfus a pardon, which he accepted, exhausted and in poor health, although accepting it meant that he was officially still guilty.",
+				"It took seven more years for full justice. In 1906, France's highest court overturned the Rennes verdict and declared Dreyfus innocent. He was restored to the army, promoted to the rank of major, and awarded the Legion of Honor, France's highest decoration. Picquart was also restored and later became minister of war. Dreyfus went on to serve his country again during the First World War, despite everything it had done to him.",
+				"The Dreyfus Affair left a lasting mark on France and beyond. It strengthened the forces in French politics that favored individual rights and the separation of religion from government, contributing to a 1905 law that formally separated church and state. It also exposed the depth of antisemitism in European society, a warning that would prove tragically significant in the decades that followed. Some historians believe the affair influenced Theodor Herzl, a journalist who covered Dreyfus's degradation, in developing his ideas about a Jewish homeland, though Herzl's own accounts suggest his thinking had multiple sources.",
+				"Above all, the affair raised questions that remain relevant today. What happens when an institution values its reputation more than the truth? What responsibility do individuals have when they discover an injustice committed by their own side? Picquart risked his career to expose a mistake made by the army he served, and Zola risked his freedom to accuse powerful men in public. Their actions suggest that justice sometimes depends less on systems than on the willingness of particular people to speak when silence would be easier."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What was the bordereau?",
+					"correct": "A torn note offering to sell secret French military documents to Germany",
+					"wrong": [
+						"A letter written by Zola to the President of France",
+						"A forged document made by Major Henry",
+						"A list of prisoners held on Devil's Island"
+					],
+					"explanation": "The bordereau was a handwritten note, found torn in the German embassy, offering to sell secret French documents.",
+					"evidence": [
+						"listed several secret French military documents that its unnamed author was offering to sell to Germany"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did suspicion fall on Dreyfus despite such weak evidence?",
+					"correct": "Antisemitism led many officers to believe the worst about a Jewish officer.",
+					"wrong": [
+						"He had confessed to selling secrets to Germany.",
+						"He was heavily in debt and needed money.",
+						"He had been seen entering the German embassy."
+					],
+					"explanation": "Dreyfus had no motive and the handwriting evidence was disputed, but he was Jewish, and many officers were ready to believe the worst.",
+					"evidence": [
+						"But Dreyfus was Jewish",
+						"many of his fellow officers were prepared to believe the worst about him"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why was Dreyfus's first trial a serious violation of legal principles?",
+					"correct": "The judges saw a secret file that Dreyfus and his lawyer could not see or answer.",
+					"wrong": [
+						"The trial was held in Germany instead of France.",
+						"Dreyfus was not allowed to wear his uniform in court.",
+						"The judges were all journalists rather than officers."
+					],
+					"explanation": "The judges were shown secret supposed evidence that neither Dreyfus nor his lawyer was allowed to see or answer.",
+					"evidence": [
+						"a secret file of supposed evidence that neither Dreyfus nor his lawyer was allowed to see or answer"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the army's leaders refuse to reopen the case when Picquart reported his findings?",
+					"correct": "They feared the embarrassment of admitting they had convicted an innocent man.",
+					"wrong": [
+						"They had proof that Esterhazy was a loyal officer.",
+						"They believed Picquart had forged the new evidence.",
+						"They did not think Esterhazy's handwriting matched."
+					],
+					"explanation": "Picquart's superiors refused, fearing the embarrassment of admitting the army had convicted the wrong man.",
+					"evidence": [
+						"fearing the embarrassment of admitting that the army had convicted an innocent man"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "Zola was convicted of libel. What is libel?",
+					"correct": "Publishing false statements that damage someone's reputation",
+					"wrong": [
+						"Helping a prisoner escape from jail",
+						"Refusing to serve in the army",
+						"Selling military secrets to another country"
+					],
+					"explanation": "Zola publicly accused army leaders in print, and he was convicted for what the court treated as damaging their reputations.",
+					"evidence": [
+						"Zola himself was convicted of libel"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happened right after Major Henry's forgery was discovered?",
+					"correct": "Henry was arrested and confessed, and Esterhazy fled.",
+					"wrong": [
+						"Dreyfus was sent to Devil's Island.",
+						"Zola published \"J'Accuse...!\"",
+						"Picquart was transferred to North Africa."
+					],
+					"explanation": "After the forgery was found in August 1898, Henry was arrested and confessed, and Esterhazy fled the country.",
+					"evidence": [
+						"Henry was arrested and confessed. Shortly afterward, Esterhazy fled the country"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was accepting the pardon in 1899 a difficult choice for Dreyfus?",
+					"correct": "It freed him but left him officially guilty of a crime he did not commit.",
+					"wrong": [
+						"It meant he would have to leave France forever.",
+						"It required him to admit that Zola had lied.",
+						"It forced him to return to Devil's Island."
+					],
+					"explanation": "Dreyfus was exhausted and ill, but accepting the pardon meant he was still officially guilty.",
+					"evidence": [
+						"although accepting it meant that he was officially still guilty"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "An innocent man was convicted through prejudice, and justice came when people spoke out.",
+					"wrong": [
+						"Dreyfus was a spy who was eventually forgiven by France.",
+						"The army quickly corrected its mistake once it was discovered.",
+						"The affair had no lasting effect on France or Europe."
+					],
+					"explanation": "The passage traces Dreyfus's wrongful conviction, the army's cover-up, and how Picquart, Zola and others brought about his exoneration.",
+					"evidence": [
+						"justice sometimes depends less on systems than on the willingness of particular people to speak when silence would be easier"
+					]
+				}
+			]
+		},
+		{
+			"id": "rachel-carson",
+			"title": "Rachel Carson and Silent Spring",
+			"paragraphs": [
+				"In 1962, a quiet, scholarly marine biologist named Rachel Carson published a book that changed how millions of people understood their relationship with the natural world. Silent Spring opened with an imaginary American town where, one spring, no birds sang. The orchards blossomed, but no bees moved among the flowers. The silence, Carson revealed, had been caused not by disease or disaster but by people, through the widespread use of chemical pesticides. The book became a bestseller, provoked a furious response from the chemical industry, and helped launch the modern environmental movement.",
+				"Carson was born in 1907 on a small farm in western Pennsylvania, where she spent much of her childhood exploring the surrounding woods and streams. She studied biology in college and earned a master's degree in zoology, an unusual achievement for a woman at the time. Unable to afford further study during the Great Depression, she took a job with the United States Bureau of Fisheries, writing radio scripts and educational materials, and eventually rose to become chief editor of publications for the federal Fish and Wildlife Service. Her gift was explaining complex science in clear and often lyrical language, and in 1951 her book The Sea Around Us became an enormous bestseller.",
+				"Carson's attention turned to pesticides in the late 1950s. After the Second World War, a powerful insecticide called DDT, which had been used during the war to control mosquitoes and lice that spread disease, became widely available for farming and household use. It was cheap and effective, and it was sprayed in enormous quantities over farms, forests, suburbs, and even beaches, sometimes from airplanes, often with little thought about its broader effects. Many people regarded it as a modern miracle.",
+				"Carson spent four years researching the effects of DDT and similar chemicals, corresponding with scientists, reviewing studies, and gathering reports from people who had witnessed dead birds and fish after spraying campaigns. Her research revealed troubling patterns. Pesticides did not kill only their intended targets; they also killed beneficial insects, birds, and fish. Some chemicals did not break down quickly but persisted in soil and water for years. And because they accumulated in the fatty tissues of living things, they became more concentrated as they moved up the food chain, a process now called biomagnification. A small amount in the water might become a larger amount in fish, and a much larger amount in the birds that ate the fish.",
+				"Carson also warned about a problem that farmers and public health officials were only beginning to recognize. When pesticides were used heavily, insects that happened to be resistant to them survived and reproduced, so that over time, entire populations of insects became resistant and the chemicals stopped working. She argued that overuse would therefore undermine the very purpose the chemicals were meant to serve.",
+				"Importantly, Carson did not call for banning all pesticides. She acknowledged that chemicals had a role to play, particularly in controlling insects that spread disease. Her argument was that they were being used carelessly and excessively, without adequate testing or understanding of their effects, and that the public had a right to know about the risks. As she later put it, the question was whether any civilization could wage relentless war on life without destroying itself.",
+				"The reaction to Silent Spring was immediate and intense. Chemical companies launched aggressive campaigns to discredit the book and its author. Some critics dismissed her as hysterical or unqualified, and some attacks relied on prejudice against her as an unmarried woman scientist. One chemical company published a parody describing a world overrun by insects after pesticides were abandoned. But Carson had documented her claims carefully, and much of the scientific community supported her work.",
+				"What most readers did not know was that Carson was seriously ill while she wrote the book and defended it. She had been diagnosed with breast cancer, and she kept her illness largely private, fearing that critics would claim that her personal situation had biased her conclusions. In 1963, already weakened, she testified before Congress, calling for new policies to protect human health and the environment. That same year, a scientific advisory committee appointed by President John F. Kennedy issued a report that largely supported her findings.",
+				"Rachel Carson died in 1964, at the age of fifty-six, less than two years after Silent Spring was published. She did not live to see the most significant changes her work helped to inspire. In 1970, the United States established the Environmental Protection Agency, and in 1972, the use of DDT on crops in the United States was banned. Other countries adopted similar restrictions. Populations of birds such as the bald eagle and the peregrine falcon, which had declined sharply in part because DDT caused them to lay eggs with dangerously thin shells, gradually recovered in the following decades.",
+				"Carson's legacy remains a subject of debate. Some critics have argued that later restrictions on DDT hindered efforts to fight malaria in poorer countries, and they have blamed her for those consequences. Historians and public health experts have generally responded that Carson never advocated a complete ban, that DDT remained available for controlling malaria in many places, and that insect resistance, which she had warned about, was a major reason the chemical became less effective.",
+				"Today, Rachel Carson is widely regarded as one of the most influential writers of the twentieth century. Her work showed that scientific knowledge, communicated clearly and honestly, can change public understanding and public policy. It also demonstrated that the natural world is deeply interconnected, so that actions taken in one place can have consequences far beyond what anyone intended. Her central insight, that human beings are part of nature rather than separate from it, has shaped environmental thinking ever since."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "How did Silent Spring begin?",
+					"correct": "With an imaginary town where, one spring, no birds sang",
+					"wrong": [
+						"With the story of Carson's childhood on a farm",
+						"With a list of pesticides and how they were made",
+						"With a report about mosquitoes in the war"
+					],
+					"explanation": "The book opened with an imaginary American town where no birds sang one spring.",
+					"evidence": [
+						"Silent Spring opened with an imaginary American town where, one spring, no birds sang"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did many people regard DDT as a modern miracle?",
+					"correct": "It was cheap and effective, and it had controlled disease-spreading insects in the war.",
+					"wrong": [
+						"It was the first chemical ever used to grow crops.",
+						"Scientists had proven that it was completely harmless.",
+						"It made birds and fish grow larger and healthier."
+					],
+					"explanation": "DDT had controlled mosquitoes and lice during the war, and it was cheap and effective, so people welcomed it.",
+					"evidence": [
+						"It was cheap and effective",
+						"used during the war to control mosquitoes and lice that spread disease"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is biomagnification?",
+					"correct": "Chemicals becoming more concentrated as they move up the food chain",
+					"wrong": [
+						"Insects becoming resistant to pesticides over time",
+						"Chemicals breaking down quickly in soil and water",
+						"Scientists using microscopes to study small animals"
+					],
+					"explanation": "The passage defines biomagnification as chemicals becoming more concentrated as they move up the food chain.",
+					"evidence": [
+						"they became more concentrated as they moved up the food chain, a process now called biomagnification"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Carson argue that overusing pesticides would undermine their purpose?",
+					"correct": "Heavy use would breed resistant insects, so the chemicals would stop working.",
+					"wrong": [
+						"Pesticides would become too expensive for farmers to buy.",
+						"Governments would ban pesticides if too many were used.",
+						"Too many pesticides would make crops grow too quickly."
+					],
+					"explanation": "Resistant insects survived and reproduced under heavy use, until whole populations were resistant and the chemicals failed.",
+					"evidence": [
+						"entire populations of insects became resistant and the chemicals stopped working"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Did Carson call for banning all pesticides?",
+					"correct": "No, she argued they were used carelessly and needed testing and public disclosure.",
+					"wrong": [
+						"Yes, she wanted every pesticide in the world banned at once.",
+						"Yes, but only pesticides used on farms in the United States.",
+						"No, she believed pesticides were completely safe for people."
+					],
+					"explanation": "The passage says Carson did not call for banning all pesticides; she objected to careless, excessive, untested use.",
+					"evidence": [
+						"Carson did not call for banning all pesticides"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Carson keep her illness largely private?",
+					"correct": "She feared critics would say her illness had biased her conclusions.",
+					"wrong": [
+						"She did not know she was ill until after the book was published.",
+						"She thought her illness had been caused by DDT.",
+						"Her publisher asked her not to tell anyone about it."
+					],
+					"explanation": "She feared critics would claim that her personal situation had biased her findings.",
+					"evidence": [
+						"fearing that critics would claim that her personal situation had biased her conclusions"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these happened after Rachel Carson died?",
+					"correct": "The Environmental Protection Agency was established.",
+					"wrong": [
+						"Carson testified before Congress.",
+						"The Sea Around Us became a bestseller.",
+						"A Kennedy advisory committee supported her findings."
+					],
+					"explanation": "Carson died in 1964; the EPA was established in 1970.",
+					"evidence": [
+						"In 1970, the United States established the Environmental Protection Agency"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Carson's careful, clear writing about pesticides changed public understanding and policy.",
+					"wrong": [
+						"Rachel Carson wanted to ban all chemicals used by farmers.",
+						"Silent Spring was ignored until many years after Carson's death.",
+						"DDT is the only cause of the decline of bald eagles."
+					],
+					"explanation": "The passage shows how Carson's research and writing on pesticides sparked debate, new laws, and modern environmentalism.",
+					"evidence": [
+						"scientific knowledge, communicated clearly and honestly, can change public understanding and public policy"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-placebo-effect",
+			"title": "The Power of Expectation: The Placebo Effect",
+			"paragraphs": [
+				"Imagine that you have a headache, and a doctor gives you a pill. Within half an hour, the pain fades. Now imagine learning that the pill contained nothing but sugar. Your headache was real, and its relief was real, yet the pill itself had no medicine in it at all. This puzzling phenomenon, in which people feel better after receiving a treatment that has no active ingredient, is called the placebo effect, and it has fascinated and frustrated scientists and doctors for well over a century.",
+				"The word placebo comes from Latin and means \"I shall please.\" For centuries, doctors occasionally gave patients harmless substances, such as sugar pills or colored water, to comfort them or to satisfy their desire for treatment. But serious scientific study of the placebo effect began only in the twentieth century. One influential figure was an American anesthesiologist named Henry Beecher. According to an often-repeated story, while serving as a military doctor during the Second World War, Beecher ran short of morphine and observed a nurse inject a wounded soldier with a simple salt solution while telling him it was a powerful painkiller. The soldier's pain reportedly eased. In 1955, Beecher published an influential paper arguing that placebos could produce real benefits in a significant proportion of patients.",
+				"Beecher's work helped establish one of the most important tools in modern medicine: the placebo-controlled trial. To test whether a new drug truly works, researchers divide volunteers randomly into two groups. One group receives the real drug, and the other receives a placebo that looks identical. Ideally, neither the volunteers nor the researchers who interact with them know who received which, an arrangement called a double-blind trial. If the drug group improves significantly more than the placebo group, researchers can conclude that the drug itself, and not merely the expectation of being treated, is responsible.",
+				"Later researchers found that some of Beecher's conclusions were exaggerated. Part of the improvement he attributed to placebos was actually caused by other factors. Many illnesses improve on their own over time, and symptoms naturally rise and fall, so that a patient who seeks treatment at the worst point is likely to feel somewhat better later regardless of treatment. Separating the true placebo effect from these natural changes turned out to be surprisingly difficult.",
+				"Nevertheless, modern research has confirmed that the placebo effect is real, though more limited than early researchers believed. It is strongest for symptoms that people experience subjectively, such as pain, nausea, fatigue, and anxiety. Placebos do not shrink tumors, cure infections, or repair broken bones. But they can measurably change how strongly people experience certain symptoms.",
+				"How can an inactive pill reduce pain? Researchers believe that expectation plays a central role. When people expect a treatment to help, their brains can release natural pain-relieving chemicals called endorphins. In a famous experiment in 1978, researchers gave patients recovering from dental surgery a drug that blocks the effects of endorphins, and the patients who had been responding to placebos lost much of their pain relief. This finding suggested that placebo pain relief involves real changes in the brain's chemistry, rather than simply imagination.",
+				"Studies have also revealed how strongly the details of a treatment shape its effect. In some experiments, two placebo pills worked better than one, injections worked better than pills, and pills described as expensive worked better than identical pills described as cheap. The color of a pill, the confidence of the doctor, and the length and warmth of a medical appointment can all influence how much patients improve. These findings suggest that the context of care, and not just the chemistry of a medicine, contributes to healing.",
+				"The placebo effect also has a darker twin, called the nocebo effect. When people expect a treatment to cause harm or side effects, they sometimes experience those effects, even when the treatment is inactive. In clinical trials, volunteers receiving placebos frequently report side effects such as headaches, dizziness, or nausea, especially when they have been warned that the real drug might cause them. The nocebo effect shows that expectation can work in both directions.",
+				"The placebo effect raises difficult ethical questions. If a sugar pill can reduce someone's pain, should a doctor prescribe it? Most medical ethicists argue that deceiving patients violates their right to make informed decisions about their own care. However, some recent research has explored a surprising alternative. In a 2010 study, patients with a chronic digestive condition were given placebo pills and told openly that the pills contained no medicine. Many still reported significant improvement. Researchers are now studying whether such \"open-label\" placebos might offer benefits without requiring deception.",
+				"The placebo effect is sometimes treated as a nuisance, an obstacle that researchers must eliminate to see whether a drug really works. But it also reveals something profound about human beings: the mind and body are not separate systems, and what people believe and expect can influence how they feel. Understanding that connection more fully may help doctors provide better care, not by replacing real medicine, but by paying closer attention to the human relationships and expectations that surround it."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What is the placebo effect?",
+					"correct": "Feeling better after a treatment that has no active ingredient",
+					"wrong": [
+						"Getting sick from a medicine taken in the wrong amount",
+						"A medicine that works only when injected",
+						"A drug that cures infections very quickly"
+					],
+					"explanation": "The passage defines it as people feeling better after receiving a treatment with no active ingredient.",
+					"evidence": [
+						"in which people feel better after receiving a treatment that has no active ingredient, is called the placebo effect"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is a double-blind trial?",
+					"correct": "A study in which neither volunteers nor researchers know who gets the real drug",
+					"wrong": [
+						"A study in which every volunteer receives two different drugs",
+						"A study testing medicines for people who cannot see",
+						"A study that is repeated twice to check the results"
+					],
+					"explanation": "The passage explains that in a double-blind trial, neither the volunteers nor the researchers interacting with them know who received which.",
+					"evidence": [
+						"neither the volunteers nor the researchers who interact with them know who received which, an arrangement called a double-blind trial"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why do researchers compare a new drug with a placebo instead of with no treatment at all?",
+					"correct": "It shows whether the drug works beyond the effect of expecting treatment.",
+					"wrong": [
+						"Placebos are cheaper than giving people nothing at all.",
+						"Volunteers refuse to take part unless they get a pill.",
+						"No treatment at all is against the law in medical studies."
+					],
+					"explanation": "If the drug group improves more than the placebo group, the drug itself, not merely expectation, is responsible.",
+					"evidence": [
+						"the drug itself, and not merely the expectation of being treated, is responsible"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why were some of Beecher's conclusions later found to be exaggerated?",
+					"correct": "Some improvement came from illnesses getting better naturally, not from the placebo.",
+					"wrong": [
+						"He had made up the story about the wounded soldier.",
+						"His patients had secretly been given real medicine.",
+						"He studied only a handful of patients in one hospital."
+					],
+					"explanation": "Many illnesses improve on their own, and symptoms rise and fall, so part of the improvement was not a placebo effect.",
+					"evidence": [
+						"Many illnesses improve on their own over time"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did the 1978 dental surgery experiment suggest?",
+					"correct": "Placebo pain relief involves real chemical changes in the brain.",
+					"wrong": [
+						"Placebos work better than real medicine for dental pain.",
+						"Endorphins cause pain rather than relieving it.",
+						"Dental patients cannot experience the placebo effect."
+					],
+					"explanation": "Blocking endorphins took away much of the placebo relief, suggesting real changes in brain chemistry.",
+					"evidence": [
+						"placebo pain relief involves real changes in the brain's chemistry, rather than simply imagination"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What do the experiments with expensive pills and injections suggest?",
+					"correct": "Beliefs about a treatment shape how much it helps, apart from its chemistry.",
+					"wrong": [
+						"Expensive medicines always contain stronger ingredients.",
+						"Pills are useless and injections are always better.",
+						"Patients cannot tell the difference between any treatments."
+					],
+					"explanation": "Identical inactive treatments worked differently depending on how they were presented, so expectations and context matter.",
+					"evidence": [
+						"the context of care, and not just the chemistry of a medicine, contributes to healing"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these was studied most recently, according to the passage?",
+					"correct": "Open-label placebos given to patients who knew the pills were inactive",
+					"wrong": [
+						"Beecher's paper on the benefits of placebos",
+						"The dental surgery experiment with endorphins",
+						"The wartime story of the nurse and the salt solution"
+					],
+					"explanation": "The open-label placebo study was in 2010; the dental study was in 1978, and Beecher's paper in 1955.",
+					"evidence": [
+						"In a 2010 study, patients with a chronic digestive condition were given placebo pills and told openly that the pills contained no medicine"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "The placebo effect is real but limited, and it shows how expectations affect how people feel.",
+					"wrong": [
+						"Placebos can cure almost any disease if patients believe in them.",
+						"The placebo effect is imaginary and has been proven false.",
+						"Doctors should always give patients sugar pills instead of medicine."
+					],
+					"explanation": "The passage explains what placebos can and cannot do, how expectation works, and the ethical and scientific questions they raise.",
+					"evidence": [
+						"modern research has confirmed that the placebo effect is real, though more limited than early researchers believed",
+						"what people believe and expect can influence how they feel"
+					]
+				}
+			]
+		}
+	]
+}
