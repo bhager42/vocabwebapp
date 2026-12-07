@@ -2568,3 +2568,318 @@ reported speech; from grade 11 on, drafts were written that way from the start.
 #### Grade 12 long stories as a whole
 
 - **Length:** 938 to 1,097 words. **Level:** fiction 11.4 to 12.2, nonfiction 12.1 to 12.8.
+
+### Grades 3 to 5: more nonfiction
+
+Eight more nonfiction passages per grade, at the parent's request, so grades 3 to 5 each have
+sixteen long stories (5 fiction, 11 nonfiction). Written and reviewed by Claude, 2026-12-05. Not
+yet read by the parent. Every planned topic was searched for in the text of all stories first;
+one plan (leafcutter ants) was dropped because the regular grade 4 "Termite Towers" already
+covers fungus-farming insects, and two (the Roanoke colony and hurricanes) were dropped because
+they cannot be told well at grades 3 to 5 without danger or death. Within the batch, Charles
+Darwin was in two grade 4 passages, so he was cut from the flytrap passage. The people named are
+real, so their names were not changed; no invented names are used. Facts were checked from what
+Claude knows of standard sources; where a well-known story is uncertain, the passage says so
+("the story goes", "one story says", "some people believe").
+
+**Grade 3** (two parts, as before)
+
+#### giant-pandas: Giant Pandas: Big Bears, Big Appetites (nonfiction)
+
+- **Holds together:** part 1 is body and bamboo; part 2 is family life, cubs and conservation.
+- **Facts checked:** wild pandas only in the mountains of central China; big males about 250
+  pounds; bamboo nearly all the diet, now and then a small animal; a meat-eater's gut; 12 or more
+  hours a day eating, 20 to 40 pounds; the wrist bone used like a thumb; bleats, honks, huffs and
+  barks; a newborn about 4 ounces (a stick of butter), about 1/900 of the mother; crawling at about
+  three months; with the mother 18 months to 2 years; dozens of reserves and bamboo corridors; the
+  2014 count of about 1,864; moved from endangered to vulnerable in 2016.
+- **Answers:** Q3 (why nap where it ate) joins "do not travel far" with "starts eating again". Q7
+  joins the daily amount (part 1) with less food when forests were cut (part 2).
+- **Part 1 stands alone:** Q1 to Q3 need only part 1.
+- **Grade:** 3.5.
+
+#### how-crayons-are-made: How Crayons Are Made (nonfiction)
+
+- **Facts checked:** paraffin wax and pigment; the 1903 box of eight (red, orange, yellow, green,
+  blue, purple, brown, black) for a nickel, by cousins Edwin Binney and C. Harold Smith; Alice
+  Binney, a teacher, named it from the French "craie" (chalk) and part of "oleaginous" (oily); the
+  main plant near Easton, Pennsylvania; melting, mixing, molds with over a thousand holes cooled by
+  water, scraped wax reused, rejects remelted, labels, sorting.
+- **Answers:** Q3 (why a nickel mattered) joins the cost of older crayons with the cheap box. Q7
+  joins melting (part 1) with hardening in the mold (part 2).
+- **Wrong answers:** Q8's "factories are only in Pennsylvania" is not supported; the passage says
+  one of the biggest is there.
+- **Changed:** Q8's first evidence moved to part 1 (both were in part 2), and the 1903 sentence was
+  split to bring the level from 4.2 to 3.8.
+
+#### fireflies-little-lights: Fireflies: Little Lights in the Night (nonfiction)
+
+- **Facts checked:** fireflies are beetles; the lantern and cold light; males flash and females
+  answer; over 2,000 kinds with their own patterns and colors; distasteful to predators; larvae
+  glow ("glowworms"), live a year or more in damp soil and eat snails, slugs and worms; adults fly
+  a few weeks; the synchronous fireflies of the Great Smoky Mountains, about two weeks a year,
+  with a lottery for visitors (called a drawing here); light, paving and pesticides as threats.
+- **Answers:** Q7 (why larvae glow) is given as "may", matching what scientists think.
+- **Theme:** the adults' short life is told as a short summer, not as dying.
+- **Grade:** 3.4.
+
+#### loggerhead-sea-turtles: The Long Swim Home: Loggerhead Sea Turtles (nonfiction)
+
+- **Facts checked:** shell about three feet, weight over 200 pounds; named for the large head;
+  crushing jaws; resting dives of hours; about 100 ping-pong-ball eggs, soft-shelled; three or four
+  more nests a season; about two months under the sand; warmer nests make more females; the egg
+  tooth; mass emergence called a boil; hatchlings crawl to the brightest horizon and lights
+  mislead them; floating seaweed and the "lost years"; females return 20 to 30 years later, maybe
+  by the Earth's magnetic field; volunteers mark nests.
+- **Theme:** predators on hatchlings are left out.
+- **Answers:** Q5 (why look early) rests on tracks being fresh; Q7 joins the mother's job on the
+  beach (part 1) with females returning where they hatched (part 2).
+- **Grade:** 3.2.
+
+#### camels-built-for-the-desert: Camels: Built for the Desert (nonfiction)
+
+- **Facts checked:** dromedary (one hump) and Bactrian (two, central Asia, cold winters); the hump
+  is fat and sags when used; a week or more without water in the heat; little sweating; the nose
+  takes back water from the breath; about 30 gallons in about 13 minutes; thorny and salty plants;
+  two rows of lashes; a clear third eyelid; closing nostrils; furry ears; two toes on a wide pad;
+  chest and knee pads; the Bactrian winter coat shed in clumps; caravans, "ships of the desert".
+- **Answers:** Q5 (why camels went where horses could not) rests on the spreading pads; "humps hold
+  water" is ruled out in part 1.
+- **Grade:** 3.9.
+
+#### the-first-teddy-bears: How the Teddy Bear Got Its Name (nonfiction)
+
+- **Facts checked:** Roosevelt president 1901 to 1909, disliked "Teddy", sickly as a boy; the
+  November 1902 Mississippi hunt; guides tied an old black bear to a tree while he was at camp; he
+  refused to shoot it as unsporting; Clifford Berryman's cartoon, the bear drawn smaller and cuter
+  later; Morris and Rose Michtom's Brooklyn shop, "Teddy's bear" in the window, the toy company that
+  followed; the letter to Roosevelt is told as "the story goes"; Steiff, Richard Steiff's bear and
+  the order for 3,000 at the 1903 Leipzig fair.
+- **Theme:** what then happened to the bear in the woods (it was put down) is left out; the
+  passage says only that Roosevelt would not shoot it.
+- **Grade:** 3.5.
+
+#### snowflakes-up-close: Snowflakes Up Close (nonfiction)
+
+- **Facts checked:** crystals form on dust or pollen in clouds below freezing; six sides from how
+  water molecules fit; plates, needles, columns and branched stars depending on temperature and
+  moisture; each flake's path differs; Wilson Bentley, born 1865 in Jericho, Vermont, a microscope
+  at fifteen, a costly camera, the first photograph on January 15, 1885 at nineteen, black velvet,
+  a thin stick, an unheated shed, over 5,000 photographs, "Snowflake Bentley", the 1931 book.
+- **Theme:** Bentley's death soon after the book is left out.
+- **Grade:** read at 4.2 at first; sentences were split and it reads at 3.7.
+
+#### giraffes-life-up-high: Giraffes: Life Up High (nonfiction)
+
+- **Facts checked:** males about 18 feet; necks about six feet with seven bones, each up to about
+  ten inches; acacia leaves; a tongue about 18 inches, dark, perhaps against sunburn; thick saliva;
+  about 75 pounds of leaves a day; water mostly from leaves; splayed legs to drink; a heart about
+  two feet long and about 25 pounds; unique patches; ossicones and necking; calves drop about five
+  feet at birth, stand within about an hour, about six feet tall; little sleep; other animals
+  watch giraffes for danger.
+- **Grade:** 3.9.
+
+#### Grade 3 additions as a whole
+
+- **Length:** 612 to 734 words, each part 295 to 379. **Level:** 3.2 to 3.9.
+
+**Grade 4**
+
+#### the-venus-flytrap: The Venus Flytrap: A Plant That Eats Bugs (nonfiction)
+
+- **Facts checked:** wild only in the coastal plain of the Carolinas, nearly all within about 90
+  miles of Wilmington; North Carolina's state carnivorous plant since 2005; poor, nitrogen-short
+  soil; trap halves with stiff edge spikes and three trigger hairs each; two touches within about
+  20 seconds; closing in about a tenth of a second; small insects can escape the cage; sealing and
+  digestion over about a week or more; a trap reopens only a few times; flowers on tall stalks;
+  fire keeps the habitat open; digging wild plants a felony in North Carolina since 2014.
+- **Changed:** a paragraph on Darwin was cut, because the earthworm passage in this batch tells of
+  him too, and one main-idea wrong answer that named him was replaced.
+- **Grade:** 4.0.
+
+#### louis-braille: Louis Braille: Reading with Fingertips (nonfiction)
+
+- **Facts checked:** born 1809 in Coupvray near Paris; father a harness maker; the workshop accident
+  at three and blindness by five; the village school; the Royal Institute for Blind Youth at ten;
+  the embossed-letter books; Charles Barbier's twelve-dot night writing in 1821; the six-dot cell
+  by 1824 at fifteen, 63 patterns; the stylus; organ and music notation; the 1829 book; the
+  director's ban and secret use; France's adoption in 1854.
+- **Theme:** the injury is told in one plain sentence, and his death (before 1854) is left out.
+- **Grade:** 4.3.
+
+#### the-first-balloon-flights: Up, Up and Away: The First Balloon Flights (nonfiction)
+
+- **Facts checked:** the Montgolfier brothers, paper makers of Annonay; the 1782 fire story is told
+  as "the story goes"; the small box rising to the ceiling; their smoke theory; the June 4, 1783
+  public flight (over a mile up, about ten minutes); Versailles on September 19, 1783, blue and
+  gold, a sheep, a duck and a rooster, about eight minutes, about two miles, the rooster's hurt
+  wing; Pilâtre de Rozier and d'Arlandes on November 21, 1783, about 25 minutes, wet sponges, over
+  five miles; the hydrogen flight ten days later; modern burners and steering by height.
+- **Grade:** 4.7.
+
+#### earthworms-under-your-feet: Earthworms: Helpers Under Your Feet (nonfiction)
+
+- **Facts checked:** over a hundred segments; breathing through moist skin and mucus; light-sensing
+  skin; two muscle layers and bristles; five pairs of aortic arches; castings; burrows that let air
+  and water in; nightcrawlers dragging leaves, burrows up to six feet; Darwin's forty years of worm
+  study, the piano test (they felt the vibration, not the sound), slow burial of stones, the 1881
+  book; why worms come up after rain is still debated.
+- **Grade:** 3.5.
+
+#### wood-frogs-frozen-solid: Frozen Solid: The Wood Frog's Winter Trick (nonfiction)
+
+- **Facts checked:** a dark mask; the most northern North American frog, past the Arctic Circle;
+  winters under leaf litter; ice in cells tears them; the liver floods the body with glucose; ice
+  outside cells; up to about two-thirds of body water frozen; no heartbeat or breathing; Alaskan
+  frogs frozen about seven months and surviving near 0°F; thawing and the heart restarting; a
+  duck-like call; vernal pools without fish; clumps of eggs laid together; tadpoles out in about
+  two months; interest from organ preservation.
+- **Theme:** the frozen frog is described without suggesting it has died.
+- **Grade:** 3.9.
+
+#### the-story-of-the-pencil: The Pencil: A Simple Tool with a Long Story (nonfiction)
+
+- **Facts checked:** graphite, not lead; the Borrowdale find in northern England in the 1500s,
+  shepherds marking sheep, "black lead"; wrapped sticks, then wood holders; Conté's 1795
+  graphite-and-clay process; more clay makes harder leads; a number 2 is the middle grade; baked
+  and waxed leads; incense cedar from California; slats, grooves and the sandwich; six-sided
+  pencils do not roll; Lipman's 1858 eraser patent; erasers less common in Europe; the 35-mile
+  line and 45,000 words.
+- **Uncertain:** the yellow-paint story (Chinese graphite and the royal color) is widely told but
+  not certain, so the passage begins it with "The story goes like this."
+- **Grade:** 4.8.
+
+#### elephant-families: Elephant Families (nonfiction)
+
+- **Facts checked:** matriarch-led herds of related females; three species; over ten feet at the
+  shoulder; a trunk with no bones and tens of thousands of muscles, used as a snorkel; about two
+  gallons in the trunk; mud against sun and insects; ears cool the blood; about 16 hours and 300
+  pounds of food and about 50 gallons of water a day; matriarchs remember water in droughts; calves
+  about 250 pounds; months to master the trunk; allomothers; low rumbles felt through feet; males
+  leave at about 12 to 15; greeting and comforting behavior.
+- **Theme:** poaching was drafted and taken out; the threat is given as lost land.
+- **Grade:** read at 5.2 at first; sentences were split and it reads at 4.9.
+
+#### the-great-wall-of-china: The Great Wall of China (nonfiction)
+
+- **Facts checked:** many walls over about two thousand years; the 2012 total of about 13,170
+  miles; northern herding peoples and raids; walls of the warring kingdoms; Qin Shi Huang joining
+  walls after 221 BC; rammed earth, and sand, gravel and reeds in the desert; Ming brick and stone
+  from 1368 to 1644; sticky-rice lime mortar; beacon towers with fire by night and smoke by day,
+  numbers telling the size of a force; not visible from orbit to the eye.
+- **Uncertain:** the goats carrying bricks is told as "In one story".
+- **Theme:** workers' deaths are left out.
+- **Grade:** read at 5.1 at first; it now reads at 4.4.
+
+#### Grade 4 additions as a whole
+
+- **Length:** 731 to 837 words. **Level:** 3.5 to 4.9.
+
+**Grade 5**
+
+#### sequoyah-and-the-talking-leaves: Sequoyah and the Talking Leaves (nonfiction)
+
+- **Facts checked:** "talking leaves"; born around 1770 in what is now Tennessee; a silversmith who
+  spoke no English; work begun around 1809; word symbols first, then syllables; 86 symbols (later
+  85), some shaped like Latin letters with other sounds; his daughter Ayoka; shown to the leaders
+  around 1821; fast spread; the Cherokee Phoenix from 1828 in both languages, the first Native
+  American newspaper; one of the few people known to have invented a writing system alone; the
+  silver medal; the Capitol statue; the three tribes, including the Eastern Band in North Carolina;
+  Cherokee immersion schooling; the syllabary on phones and computers.
+- **Uncertain:** the wife burning his work, and the form of the test with Ayoka, are told as
+  stories; the sequoia tree's name is given as "no one knows for sure".
+- **Theme:** the forced removal of the 1830s is left out; Sequoyah's move west came earlier.
+- **Grade:** read at 7.0 at first. Sentences were split and "Sequoyah" and "syllabary" were often
+  replaced by "he" and "his symbols"; it reads at 5.6.
+
+#### building-the-statue-of-liberty: Building the Statue of Liberty (nonfiction)
+
+- **Facts checked:** Laboulaye's 1865 idea; Bartholdi's 1871 visit and the island at the harbor
+  mouth; the torch, the tablet dated July 4, 1776, and the broken chain; about 151 feet; copper
+  about 3/32 inch thick (two pennies); Eiffel's iron frame and flexible bars; about 300 hammered
+  sheets; the US paying for the pedestal and work stopping for lack of money; Pulitzer's campaign
+  in The World, over 120,000 donors, most under a dollar, over $100,000 in about five months;
+  over 200 crates, arrival in June 1885; rivets; October 28, 1886, President Cleveland, "Liberty
+  Enlightening the World"; the patina over about thirty years; Ellis Island 1892 to 1954; "The
+  New Colossus" placed in 1903; 354 steps to the crown.
+- **Grade:** read at 6.6 at first; it now reads at 5.5.
+
+#### driving-on-mars: Driving on Mars: The Story of the Mars Rovers (nonfiction)
+
+- **Facts checked:** minutes of signal delay each way; rusted iron dust; Sojourner in 1997,
+  microwave-sized, airbag landing, about the length of a football field; Spirit and Opportunity in
+  January 2004, 90-sol missions, dust-clearing winds, over six and almost fifteen years,
+  Opportunity's 28 miles; the "blueberries"; Spirit's broken wheel and silica soil; Curiosity in
+  2012, nearly a ton, a heat-powered generator, the sky crane, the ancient lake in Gale Crater;
+  Perseverance in Jezero in February 2021, the delta and sealed samples; Ingenuity on April 19,
+  2021, five planned flights and seventy-two made; Spirit stuck in 2009 and silent in 2010; the
+  2018 dust storm and Opportunity's end in 2019.
+- **Theme:** the rovers going silent is told plainly, as machines.
+- **Grade:** read at 6.3 at first; it now reads at 5.1.
+
+#### benjamin-banneker: Benjamin Banneker: Clockmaker, Astronomer and Surveyor (nonfiction)
+
+- **Facts checked:** born free in 1731 near Baltimore; the borrowed watch and wooden clock that ran
+  about forty years; little schooling, taught to read by his grandmother; the Ellicotts and
+  George's loan of books and a telescope in 1788; the 1789 eclipse prediction, correcting a book;
+  the 1791 survey of the ten-mile square with Andrew Ellicott, his work in the observatory tent,
+  about three months, boundary stones still standing; almanacs for 1792 to 1797; his notes on the
+  17-year cicadas; the 1791 letter to Jefferson and Jefferson's reply, printed together.
+- **Theme:** slavery is named plainly and the letter's argument is given without anything graphic.
+  The story that he redrew the city plan from memory is a legend and is left out.
+- **Grade:** read at 6.3 at first; it now reads at 5.6.
+
+#### super-sniffers: Super Sniffers: How a Dog's Nose Works (nonfiction)
+
+- **Facts checked:** 10,000 to 100,000 times better than ours; the sugar-in-a-million-gallons
+  comparison; about 300 million receptors against about 6 million; split airflow to a smelling
+  area; side slits for breathing out; a wet nose catches scent; each nostril smells separately; a
+  trail's direction from its fading scent; airport beagles; scat-detection dogs, including one
+  that found orca droppings from a boat in Washington state; diabetes alert dogs; reward-based
+  training; unique nose prints.
+- **Grade:** read at 4.05 at first, just above the bottom of the range; three pairs of short
+  sentences were joined, and it reads at 4.4.
+
+#### why-the-ocean-rises-and-falls: Why the Ocean Rises and Falls (nonfiction)
+
+- **Facts checked:** high tides about 12 hours 25 minutes apart; the Moon as the main cause; the
+  near and far bulges (explained simply as the Moon pulling the near ocean most and the far ocean
+  least); the Sun's effect a little under half the Moon's; spring tides at new and full moon, neap
+  tides at the quarters; the Bay of Fundy's range of over fifty feet; Mont-Saint-Michel and its
+  bridge; tide pools; tide mills; tide tables; the Moon about 239,000 miles away.
+- **Grade:** 4.1.
+
+#### the-life-of-an-aluminum-can: Around and Around: The Life of an Aluminum Can (nonfiction)
+
+- **Facts checked:** back on the shelf in as little as about 60 days; aluminum the most common
+  metal in the crust but never found pure; bauxite, alumina and electrolytic smelting; about 95
+  percent less energy to recycle; one can's savings running a TV about three hours; sorting
+  centers, magnets for steel and eddy currents for aluminum; bales; shredding, burning off
+  coatings, melting above 1,220°F; ingots over 25 feet and 20 tons; rolling to can sheet; can
+  bodies drawn from one piece; about three-quarters of all aluminum ever made still in use; under
+  half of US cans recycled; higher rates in deposit states.
+- **Grade:** 5.7.
+
+#### wolves-return-to-yellowstone: The Wolves Come Home to Yellowstone (nonfiction)
+
+- **Facts checked:** fourteen wolves from Canada in January 1995 and seventeen in 1996; about ten
+  weeks in pens; no packs by the 1920s; the first national park in 1872; elk browsing willows and
+  aspens; the ranchers' fears and the compensation fund; packs led by a breeding pair; over a
+  hundred wolves within a few years; one beaver colony on the northern range in 1996 and nine by
+  2009; scavengers at kills; "trophic cascade"; the scientific debate (drought, bears, cougars,
+  hunting, and willows that cannot recover without beaver ponds); about a hundred wolves in about
+  ten packs today; guard dogs, flags and fences.
+- **Theme:** wolves hunting elk is mentioned without description; the removal of wolves is told as
+  "the government wanted wolves gone".
+- **Grade:** 4.4.
+
+#### Grade 5 additions as a whole
+
+- **Length:** 866 to 1,009 words. **Level:** 4.1 to 5.7.
+
+#### For the parent's review
+
+- The new passages lean on real history and science; the parent may want to check that the
+  grade 5 history (Sequoyah, Banneker) handles slavery and Cherokee history at the right level.
+- Grade 3 to 5 nonfiction now outnumbers fiction 11 to 5 among long stories; if the app should
+  balance them, that is a change to how long stories are picked, not to the content.

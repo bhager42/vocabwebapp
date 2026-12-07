@@ -1090,6 +1090,1103 @@
 					]
 				}
 			]
+		},
+		{
+			"id": "the-venus-flytrap",
+			"title": "The Venus Flytrap: A Plant That Eats Bugs",
+			"paragraphs": [
+				"A fly buzzes across a sunny, wet meadow and lands on what looks like a pair of open leaves, green on the outside and red on the inside. It smells something sweet and walks toward the middle. Its leg brushes against a tiny hair. Then its leg brushes another one. Snap! In a fraction of a second, the two halves slam shut. The fly is trapped inside a Venus flytrap.",
+				"The Venus flytrap is one of the most famous plants in the world. People grow it in pots on windowsills in many countries. But in the wild, it grows in only one small area: the wet, sandy lowlands near the coast of North and South Carolina. Almost all wild flytraps grow within about ninety miles of the city of Wilmington, North Carolina. In 2005, North Carolina named it the state's official carnivorous plant.",
+				"A carnivorous plant is a plant that eats animals, mostly insects and spiders. That may sound strange. Plants make their own food from sunlight, air and water, and the Venus flytrap does this too. So why does it need to eat bugs?",
+				"The answer is in the soil. Plants need more than sunlight to grow. They also need nutrients, such as nitrogen, which they usually take in from the soil through their roots. The soil where flytraps grow is wet, sandy and poor. It has very few nutrients. Bugs, however, are full of them. By catching insects, the flytrap gets the nutrients its soil cannot give it.",
+				"Each trap is the end of a leaf. It has two halves, joined in the middle like the covers of a book. Around the edges are long, stiff spikes. They look like teeth, but they are not sharp. On the inside of each half are three tiny trigger hairs.",
+				"The trigger hairs are how the plant knows when something is inside. But the flytrap does not snap shut the moment one hair is touched. A raindrop or a blowing bit of dirt could touch a hair, and closing a trap takes a lot of energy. So the plant waits. If two hairs are touched within about twenty seconds, or the same hair is touched twice, the trap closes. That second touch tells the plant that something is moving around inside.",
+				"The trap closes in about a tenth of a second. That is one of the fastest movements of any plant. At first, it does not close all the way. The spikes on the edges cross each other like the fingers of two hands, making a cage. A very small insect can squeeze out between the bars. Scientists think this saves the plant work. A tiny bug would not give it enough food to be worth the effort.",
+				"If the insect is big enough, it struggles to get out. Each time it touches the trigger hairs again, the plant gets another signal. The trap squeezes tighter and tighter until the two halves are sealed shut. Now the trap becomes a stomach.",
+				"Inside the sealed trap, the plant makes juices that slowly break down the insect's soft body. The plant soaks up the nutrients. This takes about a week or more, depending on the size of the meal. Then the trap opens again. All that is left of the insect is its hard outer shell, which the wind or rain carries away.",
+				"A single trap can only open and close a few times before it turns black and falls off. But the plant keeps growing new leaves with new traps. In the spring, a flytrap also grows a tall stem with white flowers on top. The flowers stand high above the traps. Scientists think this keeps the bees and other insects that visit the flowers from getting caught.",
+				"Today, wild flytraps are in trouble. Many of the wet, sunny places where they grew have been drained and turned into houses, roads and farms. Flytraps also need fire. Long ago, fires sparked by lightning burned through the area every few years. The fires cleared away taller bushes and trees that would shade the low flytraps. When fires are stopped, the flytraps are crowded out.",
+				"People are working to protect them. North Carolina and nature groups look after places where flytraps grow. They even set careful, planned fires to keep the land open and sunny. Since 2014, it has been against the law in North Carolina to dig up wild flytraps. Flytraps grown in greenhouses are easy to buy, so there is no need to take them from the wild."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Where do Venus flytraps grow in the wild?",
+					"correct": "Near the coast of North and South Carolina",
+					"wrong": [
+						"In deserts all over the world",
+						"On windowsills in many countries",
+						"In the mountains of western North Carolina"
+					],
+					"explanation": "The passage says that in the wild, flytraps grow only in the wet, sandy lowlands near the coast of North and South Carolina. People grow them on windowsills, but that is not in the wild.",
+					"evidence": [
+						"the wet, sandy lowlands near the coast of North and South Carolina"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What does carnivorous mean in this passage?",
+					"correct": "Eating animals for food",
+					"wrong": [
+						"Making food from sunlight",
+						"Growing only near the coast",
+						"Having bright red leaves"
+					],
+					"explanation": "The passage says a carnivorous plant is a plant that eats animals, mostly insects and spiders.",
+					"evidence": [
+						"A carnivorous plant is a plant that eats animals, mostly insects and spiders"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why does the Venus flytrap catch insects?",
+					"correct": "To get nutrients its soil does not have",
+					"wrong": [
+						"Because it cannot use sunlight",
+						"To keep bugs away from its flowers",
+						"To store water in its leaves"
+					],
+					"explanation": "The soil where flytraps grow has very few nutrients, and bugs are full of them. The flytrap does make food from sunlight, too.",
+					"evidence": [
+						"By catching insects, the flytrap gets the nutrients its soil cannot give it"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What would most likely happen if one raindrop hit one trigger hair?",
+					"correct": "The trap would stay open.",
+					"wrong": [
+						"The trap would snap shut.",
+						"The trap would turn black.",
+						"The trap would start making juices."
+					],
+					"explanation": "The trap closes only when two hairs are touched, or one hair is touched twice. A single touch from one raindrop is not enough.",
+					"evidence": [
+						"If two hairs are touched within about twenty seconds, or the same hair is touched twice, the trap closes"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the author say the trap \"becomes a stomach\"?",
+					"correct": "It breaks down food so the plant can use it.",
+					"wrong": [
+						"It is shaped like a round belly.",
+						"It grows bigger after each meal.",
+						"It makes a growling sound when empty."
+					],
+					"explanation": "Like a stomach, the sealed trap makes juices that break down the insect, and the plant soaks up the nutrients.",
+					"evidence": [
+						"Now the trap becomes a stomach",
+						"the plant makes juices that slowly break down the insect's soft body"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these happens last when a flytrap catches an insect?",
+					"correct": "The trap opens, and the shell blows away.",
+					"wrong": [
+						"Two trigger hairs are touched.",
+						"The spikes cross to make a cage.",
+						"The trap squeezes and seals shut."
+					],
+					"explanation": "After the plant has soaked up the nutrients, the trap opens again, and the wind or rain carries away the insect's shell.",
+					"evidence": [
+						"Then the trap opens again",
+						"which the wind or rain carries away"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why do people set planned fires where flytraps grow?",
+					"correct": "To clear away plants that would shade the flytraps",
+					"wrong": [
+						"To get rid of insects that eat flytraps",
+						"To warm the soil during the winter",
+						"To make room for new houses and roads"
+					],
+					"explanation": "Lightning fires once cleared away taller bushes and trees. Without fire, flytraps are shaded and crowded out, so people set planned fires to do the same job.",
+					"evidence": [
+						"The fires cleared away taller bushes and trees that would shade the low flytraps",
+						"They even set careful, planned fires to keep the land open and sunny"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "A rare plant traps insects to get the nutrients it needs.",
+					"wrong": [
+						"Flytraps grow wild only in North and South Carolina.",
+						"Flytraps grow white flowers on tall stems in spring.",
+						"Raindrops cannot make a flytrap close."
+					],
+					"explanation": "Most of the passage explains how and why the flytrap catches insects, and the end tells how people protect this rare plant. The other answers are details.",
+					"evidence": [
+						"By catching insects, the flytrap gets the nutrients its soil cannot give it",
+						"Today, wild flytraps are in trouble"
+					]
+				}
+			]
+		},
+		{
+			"id": "louis-braille",
+			"title": "Louis Braille: Reading with Fingertips",
+			"paragraphs": [
+				"Close your eyes and run your fingertips over a page in a book. You will feel nothing but smooth paper. Now imagine a page covered with tiny raised bumps. To millions of people who are blind, those bumps are words. They are reading braille, a system of raised dots that was invented by a teenage boy about two hundred years ago.",
+				"Louis Braille was born in 1809 in a small village near Paris, France. His father made leather harnesses and saddles for horses. When Louis was three years old, he was playing in his father's workshop, where he was not supposed to be. A sharp tool slipped and hurt one of his eyes. The eye became infected, and the infection spread to his other eye. By the time he was five, Louis was completely blind.",
+				"In those days, most blind children did not go to school. Many people believed they could not learn. But Louis's parents wanted him to have a full life. His father carved him a smooth wooden cane to help him find his way around the village. Louis went to the village school with the other children and learned by listening. He was one of the best students in his class. Still, he could not read or write.",
+				"When Louis was ten, he won a place at a special school in Paris, the Royal Institute for Blind Youth. It was one of the first schools for blind children in the world. Louis was thrilled. At last, he thought, he would be able to read books on his own.",
+				"But reading at the school was very hard. The books were printed with large letters pressed up from the page, so students could feel their shapes. Each letter had to be big, so only a few words fit on a page. The books were huge and heavy, and the school had only a few of them. Feeling the curvy shapes of letters one at a time was slow, and it was easy to mix them up. And there was no way for students to write in those letters themselves.",
+				"When Louis was twelve, an army captain named Charles Barbier visited the school. Barbier had invented a way of writing with raised dots, which he called night writing. He hoped soldiers could use it to pass messages in the dark without lighting a lamp. Night writing used up to twelve dots for each sound. It was clever, but it was hard to learn, and it had no way to show spelling or punctuation.",
+				"Louis saw that raised dots were a great idea. Dots were much easier for fingers to feel than curvy letters. But twelve dots were too many. A fingertip could not feel all of them at once. So Louis began working on his own system. He worked at night and during school vacations. He tried idea after idea.",
+				"By 1824, when he was fifteen, he had it. Louis's system used a small group of six dot spaces, in two columns of three, like the six on a domino. Each letter was a different pattern of raised dots in those six spaces. The letter A was one dot in the top left. The letter B was two dots, one above the other. Six spaces gave sixty-three different patterns, enough for every letter, number and punctuation mark. Best of all, a whole group fit under a single fingertip.",
+				"Louis's classmates loved the new system. They could read much faster with it. They could also write, using a pointed tool called a stylus to press dots into thick paper. For the first time, they could take notes in class, write letters and keep diaries.",
+				"Louis also loved music. He became a skilled organ player and played in churches in Paris. He worked out a way to write music with his dots, too, so blind musicians could read music.",
+				"When Louis grew up, he became a teacher at the same school. In 1829, he wrote a book explaining his system. But not everyone wanted to use it. Some teachers who could see did not like the dots, because they could not read them by looking. For a time, a director at the school even forbade students from using braille. The students kept using it anyway, in secret.",
+				"Over time, the dots won. In 1854, France made braille the official system for blind people. Soon it spread to other countries and to many languages. Today, braille is used all over the world. You can find it on elevator buttons, signs outside rooms and boxes of medicine. Blind people also use small machines that connect to computers and show braille by pushing tiny pins up and down.",
+				"Louis Braille was only a boy when he set out to solve a problem that kept him from reading. The answer he found has opened up books, letters and learning to millions of people. And it all fits under the tip of a finger."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "How old was Louis when he became completely blind?",
+					"correct": "Five",
+					"wrong": [
+						"Three",
+						"Ten",
+						"Fifteen"
+					],
+					"explanation": "Louis hurt his eye at three, and by the time he was five he was completely blind.",
+					"evidence": [
+						"By the time he was five, Louis was completely blind"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the school have only a few books?",
+					"correct": "Each book was big and took a lot to make.",
+					"wrong": [
+						"Blind students did not like books.",
+						"Barbier took most of the books away.",
+						"The books were only about soldiers."
+					],
+					"explanation": "The letters had to be big, so only a few words fit on a page. That made each book huge and heavy, and hard to make in large numbers.",
+					"evidence": [
+						"Each letter had to be big, so only a few words fit on a page",
+						"The books were huge and heavy"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What was wrong with Barbier's night writing?",
+					"correct": "It used too many dots to feel at once.",
+					"wrong": [
+						"It could only be read in daylight.",
+						"It used curvy letters instead of dots.",
+						"It could only be written by soldiers."
+					],
+					"explanation": "Night writing used up to twelve dots for each sound, and a fingertip could not feel all of them at once.",
+					"evidence": [
+						"But twelve dots were too many",
+						"A fingertip could not feel all of them at once"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How did Louis's own life help him invent braille?",
+					"correct": "He knew how hard the old books were to read.",
+					"wrong": [
+						"He had been a soldier who wrote at night.",
+						"He had read printed books as a young boy.",
+						"He had built many tools in his father's shop."
+					],
+					"explanation": "Louis had hoped to read on his own at the school, but the raised-letter books were slow and hard. He knew the problem from the inside.",
+					"evidence": [
+						"At last, he thought, he would be able to read books on his own",
+						"But reading at the school was very hard"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these happened first?",
+					"correct": "Charles Barbier visited Louis's school.",
+					"wrong": [
+						"Louis wrote a book about his system.",
+						"France made braille the official system.",
+						"Louis became a teacher at the school."
+					],
+					"explanation": "Barbier visited when Louis was twelve. Louis's book came in 1829, and France made braille official in 1854.",
+					"evidence": [
+						"When Louis was twelve, an army captain named Charles Barbier visited the school"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says a director forbade students from using braille. What does forbade mean?",
+					"correct": "Did not allow",
+					"wrong": [
+						"Taught carefully",
+						"Paid money for",
+						"Wrote down"
+					],
+					"explanation": "After the director forbade braille, the students had to use it in secret, so they were not allowed to use it.",
+					"evidence": [
+						"a director at the school even forbade students from using braille",
+						"The students kept using it anyway, in secret"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does it show that the students kept using braille in secret?",
+					"correct": "It was too useful for them to give up.",
+					"wrong": [
+						"They wanted to trick their parents.",
+						"They did not know about the rule.",
+						"They liked raised letters better."
+					],
+					"explanation": "Braille let the students read faster and write for themselves. It mattered so much that they kept using it even when it was not allowed.",
+					"evidence": [
+						"They could read much faster with it",
+						"The students kept using it anyway, in secret"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "A blind teenager invented a dot system that lets blind people read and write.",
+					"wrong": [
+						"Louis Braille was a skilled organ player who played in Paris.",
+						"Charles Barbier invented night writing for soldiers.",
+						"Braille can be found on many elevator buttons."
+					],
+					"explanation": "The passage tells how Louis Braille, who was blind, created braille as a teenager and how it spread. The other answers are details.",
+					"evidence": [
+						"a system of raised dots that was invented by a teenage boy",
+						"By 1824, when he was fifteen, he had it"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-first-balloon-flights",
+			"title": "Up, Up and Away: The First Balloon Flights",
+			"paragraphs": [
+				"For thousands of years, people watched birds and wished they could fly. Some people built wings out of feathers and wood and tried to flap them. None of these ideas worked. The first time people really left the ground and floated through the sky, they did not use wings at all. They rode under a giant bag of hot air.",
+				"The balloon was the idea of two brothers in France, Joseph and Étienne Montgolfier. Their family owned a paper-making business in a town called Annonay. Joseph liked to tinker and think up inventions. One evening in 1782, the story goes, he was watching a fire. He noticed bits of ash and smoke floating up above the flames. He wondered whether a bag filled with the same hot smoke would rise, too.",
+				"Joseph made a small box of thin wood covered with cloth and held it over a fire. It floated up to the ceiling! He wrote to his brother right away. The two of them began building bigger and bigger balloons out of cloth and paper.",
+				"The brothers thought the smoke itself carried the balloon up. Today we know they had it wrong. It was not the smoke that mattered. It was the heat. When air gets hot, it spreads out. A bag full of hot air holds less air, so it weighs less than the same amount of cooler air around it. The cooler, heavier air pushes underneath and lifts the bag up, the way water pushes up a beach ball.",
+				"On June 4, 1783, the brothers showed their invention to the people of Annonay. They built a fire under a huge cloth-and-paper balloon. It filled with hot air and rose more than a mile into the sky. It stayed up for about ten minutes before drifting down in a field more than a mile away. The crowd could hardly believe it.",
+				"News of the flight spread quickly, all the way to the king of France. The king wanted to see it for himself. So on September 19, 1783, the brothers brought a balloon to the king's palace at Versailles, near Paris. It was painted blue and gold. Hanging below it was a basket with three passengers: a sheep, a duck and a rooster.",
+				"Why animals? No one knew if it was safe for a living creature to go so high. Some people worried that the air up there might be impossible to breathe. The sheep was chosen because its body was thought to be somewhat like a person's. The duck was used to flying high, and the rooster was a bird that did not.",
+				"With the king, the queen and a huge crowd watching, the balloon rose into the sky. It flew for about eight minutes and came down gently in a forest about two miles away. When people reached the basket, they found the animals safe. The sheep was calmly nibbling. Only the rooster seemed to have a hurt wing, and people guessed that the sheep had stepped on it.",
+				"Now it was time for people to fly. On November 21, 1783, two men climbed aboard a big Montgolfier balloon in Paris. One was a science teacher named Jean-François Pilâtre de Rozier. The other was a soldier, the Marquis d'Arlandes. They stood on a round walkway around the bottom of the balloon. In the middle hung an iron basket with a fire in it, and the men fed it with straw to keep the air hot.",
+				"The balloon rose over the rooftops of Paris. The two men floated over the river and the city for about twenty-five minutes. At one point, sparks from the fire burned small holes in the cloth, and the men used wet sponges to put them out. Finally, they landed safely in a field more than five miles away. For the first time, people had flown.",
+				"Balloons quickly became a sensation. People painted them on plates, wore them on hats and sent them up on holidays. Only ten days after the first flight with people, another Frenchman flew a balloon filled with a light gas called hydrogen instead of hot air.",
+				"Hot-air balloons today work the same way the Montgolfier balloons did, but they are made of strong nylon cloth instead of paper. Instead of a straw fire, a burner sends up a roaring flame from tanks of propane gas. The pilot and passengers ride in a basket below.",
+				"A balloon pilot cannot steer the way a driver steers a car. The balloon goes wherever the wind blows it. But winds often blow in different directions at different heights. To change direction, the pilot heats the air to go up, or lets it cool to go down, until the balloon finds a wind going the right way.",
+				"Today, people gather at balloon festivals to watch hundreds of colorful balloons rise into the morning sky. Each one floats up for the same reason that a small cloth box once rose to the ceiling in Joseph Montgolfier's room: hot air rises."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What business did the Montgolfier family own?",
+					"correct": "A paper-making business",
+					"wrong": [
+						"A balloon shop",
+						"A farm with sheep and ducks",
+						"A cloth store in Paris"
+					],
+					"explanation": "The passage says the family owned a paper-making business in Annonay.",
+					"evidence": [
+						"Their family owned a paper-making business"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the first balloon at Annonay come back down after about ten minutes?",
+					"correct": "The air inside it cooled off.",
+					"wrong": [
+						"The smoke inside it ran out.",
+						"A bird poked a hole in it.",
+						"The crowd pulled it down with ropes."
+					],
+					"explanation": "Heat is what lifts a balloon. With no fire carried along, the air inside slowly cooled, and the balloon drifted down. The smoke idea was the brothers' mistake.",
+					"evidence": [
+						"It was not the smoke that mattered. It was the heat",
+						"It stayed up for about ten minutes before drifting down"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says balloons became a sensation. What does sensation mean here?",
+					"correct": "Something that causes great excitement",
+					"wrong": [
+						"A feeling of being cold",
+						"A dangerous kind of fire",
+						"A tool for measuring wind"
+					],
+					"explanation": "People painted balloons on plates and wore them on hats. Everyone was excited about them.",
+					"evidence": [
+						"Balloons quickly became a sensation",
+						"People painted them on plates, wore them on hats and sent them up on holidays"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What passengers rode in the basket at Versailles?",
+					"correct": "A sheep, a duck and a rooster",
+					"wrong": [
+						"The king and the queen",
+						"Two men from Paris",
+						"A dog, a cat and a horse"
+					],
+					"explanation": "The passage says the basket held three passengers: a sheep, a duck and a rooster.",
+					"evidence": [
+						"a sheep, a duck and a rooster"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What do the wet sponges on the first flight with people show?",
+					"correct": "Flying with an open fire could be risky.",
+					"wrong": [
+						"The men wanted to clean the balloon.",
+						"The men were thirsty during the flight.",
+						"It was raining over Paris that day."
+					],
+					"explanation": "Sparks from the fire burned holes in the cloth. The men had brought wet sponges because they knew the fire could cause trouble.",
+					"evidence": [
+						"sparks from the fire burned small holes in the cloth, and the men used wet sponges to put them out"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these flights came first?",
+					"correct": "The balloon flight at Annonay",
+					"wrong": [
+						"The flight with a sheep, a duck and a rooster",
+						"The flight of two men over Paris",
+						"The flight of a balloon filled with hydrogen"
+					],
+					"explanation": "The Annonay flight was on June 4, 1783. The animals flew in September, the two men in November, and the hydrogen balloon ten days after that.",
+					"evidence": [
+						"On June 4, 1783, the brothers showed their invention to the people of Annonay"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does a balloon go up when the pilot turns up the burner?",
+					"correct": "Hotter air makes the balloon lighter than the air around it.",
+					"wrong": [
+						"The flame pushes the basket like a rocket.",
+						"Propane gas is lighter than hydrogen.",
+						"The burner makes the wind blow upward."
+					],
+					"explanation": "The burner heats the air inside. Hot air weighs less than the same amount of cooler air, so the cooler air around it pushes the balloon up.",
+					"evidence": [
+						"A bag full of hot air holds less air, so it weighs less than the same amount of cooler air around it",
+						"the pilot heats the air to go up"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Two brothers found that hot air could lift a balloon, and soon people flew.",
+					"wrong": [
+						"A sheep, a duck and a rooster flew at the palace of Versailles.",
+						"Balloons today are made of strong nylon cloth.",
+						"Balloon pilots ride in baskets below the balloon."
+					],
+					"explanation": "The passage tells how the Montgolfier brothers' hot-air balloon led to the first flights, and how balloons still work the same way. The other answers are details.",
+					"evidence": [
+						"The balloon was the idea of two brothers in France",
+						"For the first time, people had flown"
+					]
+				}
+			]
+		},
+		{
+			"id": "earthworms-under-your-feet",
+			"title": "Earthworms: Helpers Under Your Feet",
+			"paragraphs": [
+				"Dig a shovelful of dirt from a garden, and you may see a pink, wiggly earthworm squirming to get back underground. It might not look like much. But an earthworm is one of the hardest workers in the garden. Day and night, worms are digging, eating and mixing the soil under our feet. Farmers and gardeners are glad they do.",
+				"An earthworm's body is a long tube made of many rings, called segments. A grown worm may have more than one hundred of them. It has no arms, no legs, no eyes and no ears. It does not even have lungs. Yet it is very good at what it does.",
+				"Earthworms breathe through their skin. Oxygen from the air passes right through the thin, damp skin and into the worm's body. This only works if the skin stays moist. If a worm dries out, it cannot breathe. That is why worms live in damp soil and stay out of the hot sun. A slimy coating, called mucus, helps keep the worm's skin wet.",
+				"Without eyes, how does a worm know where it is? Its skin can sense light. If a worm is out in the open, it can tell that it is light and wriggles back toward the dark. Its skin can also feel the tiniest shaking in the ground.",
+				"To move, a worm uses two sets of muscles. One set squeezes the body to make it long and thin. The other set squeezes to make it short and fat. Each segment also has tiny bristles that work like the spikes on a soccer shoe. A worm pushes its front end forward, grips the soil with its bristles and pulls the back end along. Stretch, grip, pull. That is how a worm tunnels through the ground.",
+				"Inside, an earthworm is surprising, too. It has no single heart. Instead, it has five pairs of tube-shaped parts that squeeze to push blood around its body. Some people call them its five hearts.",
+				"Earthworms eat dirt, but what they are really after is what is mixed into it: bits of dead leaves, old roots and other things that were once alive. A worm swallows soil and food as it tunnels. In its gut, the food is broken down. What comes out the other end is called a casting. Castings are dark, crumbly and full of the nutrients plants need to grow. They are like a natural plant food.",
+				"Worms do something else for the soil. As they tunnel, they leave behind a network of tiny tubes. Air flows down into the tubes. When it rains, water soaks down through them instead of running off the top. Plant roots grow along them easily. Soil with lots of worms is soft and loose. Soil without worms can be hard and packed down.",
+				"Some kinds of earthworms dig straight down, as deep as six feet. At night they come up to the top, grab a fallen leaf and drag it down into their burrow to eat. In the morning, you may see leaves poking up out of the ground, as if someone had planted them stem first.",
+				"One scientist who loved worms was Charles Darwin. Darwin is famous for his ideas about how living things change over time, but he also studied earthworms for about forty years. He kept worms in pots in his house. He tested whether they could hear by playing music near them. They paid no attention to a whistle or a piano. But when he set a pot of worms on top of the piano and played a note, the worms quickly pulled back into their burrows. They could not hear the music, but they could feel the piano shaking.",
+				"Darwin also measured how much soil worms bring up from below. He found that over many years, worms could slowly bury stones and even the ruins of old buildings by piling castings on top of them. In 1881, he wrote a whole book about earthworms. Many people bought it.",
+				"Have you ever seen lots of worms on a sidewalk after a heavy rain? Scientists are still not sure why this happens. One idea is that rain makes the soil too wet. Another idea is that wet ground lets worms travel to new places without drying out. If you see one stuck on the pavement, you can gently move it back to the soil.",
+				"Next time you dig in a garden, look for earthworms. If you find plenty, that is a good sign. It means the soil is healthy, and the plants growing there have some of the best helpers in the world."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "How does an earthworm breathe?",
+					"correct": "Through its skin",
+					"wrong": [
+						"Through its lungs",
+						"Through its mouth",
+						"Through its bristles"
+					],
+					"explanation": "The passage says earthworms breathe through their skin. They do not have lungs.",
+					"evidence": [
+						"Earthworms breathe through their skin"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why is a worm on a hot, dry sidewalk in trouble?",
+					"correct": "Its skin could dry out, and then it could not breathe.",
+					"wrong": [
+						"It cannot find any leaves to eat there.",
+						"Its bristles get too hot to grip.",
+						"It loses some of its segments."
+					],
+					"explanation": "A worm breathes through damp skin. In the hot sun its skin can dry out, and a dry worm cannot breathe.",
+					"evidence": [
+						"If a worm dries out, it cannot breathe",
+						"stay out of the hot sun"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage talks about castings. What is a casting?",
+					"correct": "Waste that comes out of a worm",
+					"wrong": [
+						"A tunnel that a worm digs",
+						"A ring on a worm's body",
+						"A leaf a worm drags underground"
+					],
+					"explanation": "The passage says what comes out the other end of the worm is called a casting.",
+					"evidence": [
+						"What comes out the other end is called a casting"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "When a worm moves, what does it do right after pushing its front end forward?",
+					"correct": "It grips the soil with its bristles.",
+					"wrong": [
+						"It pulls its back end along.",
+						"It drags a leaf into its burrow.",
+						"It breathes in through its mouth."
+					],
+					"explanation": "A worm pushes its front end forward, then grips the soil with its bristles, and then pulls its back end along.",
+					"evidence": [
+						"A worm pushes its front end forward, grips the soil with its bristles and pulls the back end along"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why might hard, packed soil be bad for a garden in a rainstorm?",
+					"correct": "The rain would run off instead of soaking in.",
+					"wrong": [
+						"The soil would turn into castings.",
+						"Worms would come up to drink the rain.",
+						"The plants would grow too fast."
+					],
+					"explanation": "Worm tunnels let rain soak down. Soil without worms is hard and packed, so the water runs off the top and the roots do not get it.",
+					"evidence": [
+						"When it rains, water soaks down through them instead of running off the top",
+						"Soil without worms can be hard and packed down"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What happened when Darwin set a pot of worms on top of a piano and played a note?",
+					"correct": "The worms pulled back into their burrows.",
+					"wrong": [
+						"The worms crawled toward the music.",
+						"The worms did not move at all.",
+						"The worms tried to dig into the piano."
+					],
+					"explanation": "The passage says the worms quickly pulled back into their burrows, because they could feel the piano shaking.",
+					"evidence": [
+						"the worms quickly pulled back into their burrows"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does Darwin's work with worms show about him?",
+					"correct": "He thought worms were worth careful study.",
+					"wrong": [
+						"He did not care much about plants.",
+						"He wanted to sell worms to farmers.",
+						"He studied worms for only a short time."
+					],
+					"explanation": "Darwin studied worms for about forty years, kept them in his house, tested them and wrote a whole book about them.",
+					"evidence": [
+						"he also studied earthworms for about forty years",
+						"he wrote a whole book about earthworms"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Earthworms are simple animals that do important work for the soil.",
+					"wrong": [
+						"Charles Darwin kept worms in pots in his house.",
+						"Worms have five pairs of tube-shaped parts instead of a heart.",
+						"Worms come out onto sidewalks after heavy rain."
+					],
+					"explanation": "The passage explains how worms' bodies work and how their eating and tunneling help the soil. The other answers are details.",
+					"evidence": [
+						"But an earthworm is one of the hardest workers in the garden",
+						"It means the soil is healthy"
+					]
+				}
+			]
+		},
+		{
+			"id": "wood-frogs-frozen-solid",
+			"title": "Frozen Solid: The Wood Frog's Winter Trick",
+			"paragraphs": [
+				"Imagine finding a frog in the woods in the middle of winter. It is as hard as a rock. Its eyes are cloudy and white. Its heart is not beating, and it is not breathing. If you tapped it, it might clink like an ice cube. It would be easy to think nothing could ever wake it up. But wait until spring. When the weather warms, the frog thaws, takes a breath and hops away. This is the amazing wood frog.",
+				"Wood frogs are small brown frogs, about two or three inches long. Each one has a dark stripe across its eyes, like a mask. They live in forests across much of North America. They live farther north than any other frog on the continent, even past the Arctic Circle in Alaska and Canada. Winters there are long and very, very cold.",
+				"Most frogs get through the winter by hiding where it does not freeze. Some sink to the bottom of a pond, below the ice. Others dig deep into the mud. Wood frogs do not dig deep. They crawl under a blanket of dead leaves on the forest floor. Snow piles on top. But when the temperature drops far enough, the cold seeps in, and the frog freezes.",
+				"For most animals, freezing is very dangerous. Ice crystals are sharp. If ice forms inside the tiny cells that make up a body, it can tear them apart. That is why a frozen strawberry is mushy after it thaws. Its cells were broken by ice.",
+				"The wood frog has a way to stop this from happening. As soon as ice starts to form on its skin, the frog's body springs into action. Its liver quickly makes large amounts of sugar and sends it through the blood to every cell in its body. The sugar works like antifreeze. It keeps the inside of each cell from freezing, even when the frog is very cold.",
+				"Ice still forms, but it forms in the spaces between the cells and in the frog's belly, not inside the cells themselves. Water is pulled out of the cells and freezes around them. In the end, up to about two-thirds of the water in the frog's body may turn to ice. Its heart stops. Its blood stops flowing. The frog stays like this for weeks or even months.",
+				"Scientists who study wood frogs in Alaska found that some frogs there stay frozen for about seven months of the year. Some of them came through temperatures close to zero degrees Fahrenheit.",
+				"Then spring comes. As the air warms, the frog slowly thaws. Its heart flutters and starts to beat again. Within about a day, the frog is breathing, moving and hopping. Scientists still do not fully understand what makes the heart start beating again.",
+				"Wood frogs are among the very first frogs to wake up in spring. Sometimes there is still snow on the ground and ice at the edges of ponds. The males head to the water and start calling. Their call does not sound like a normal frog croak. It sounds more like a group of ducks quacking.",
+				"Wood frogs lay their eggs in special ponds called vernal pools. A vernal pool forms in spring from melted snow and rain. By late summer, it usually dries up. Because the pool dries up every year, no fish can live in it. That is good news for frog eggs and tadpoles, because fish would gobble them up.",
+				"Each female lays a big clump of eggs, sometimes more than a thousand. Many females lay their clumps right next to each other, which may help keep the eggs warm. The tadpoles that hatch must grow fast. They need to grow legs, lose their tails and hop out onto land before the pool dries up. In about two months, they do.",
+				"Scientists are interested in wood frogs for another reason, too. When doctors move a body part, such as a heart or a kidney, from one person to another, they must keep it cold. But they cannot freeze it, because ice would harm the cells. If scientists can learn exactly how wood frogs freeze safely, it might someday help doctors keep these body parts healthy longer.",
+				"So if you take a walk in the woods in winter, remember: under the leaves and snow, a little frozen frog may be waiting for spring."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Where do wood frogs spend the winter?",
+					"correct": "Under dead leaves on the forest floor",
+					"wrong": [
+						"At the bottom of a pond",
+						"Deep in the mud",
+						"Inside hollow trees"
+					],
+					"explanation": "The passage says wood frogs do not dig deep. They crawl under a blanket of dead leaves on the forest floor.",
+					"evidence": [
+						"They crawl under a blanket of dead leaves on the forest floor"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the author mention a frozen strawberry?",
+					"correct": "To show how ice can damage cells",
+					"wrong": [
+						"To explain what wood frogs eat",
+						"To show that frogs like cold fruit",
+						"To tell how a frog's liver makes sugar"
+					],
+					"explanation": "A strawberry is mushy after it thaws because ice broke its cells. It is an everyday example of what freezing can do to a body.",
+					"evidence": [
+						"That is why a frozen strawberry is mushy after it thaws",
+						"Its cells were broken by ice"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says the sugar works like antifreeze. What does antifreeze do?",
+					"correct": "Keeps something from freezing",
+					"wrong": [
+						"Helps something freeze faster",
+						"Makes something taste sweet",
+						"Warms something up like a fire"
+					],
+					"explanation": "Right after it says the sugar works like antifreeze, the passage says the sugar keeps the inside of each cell from freezing.",
+					"evidence": [
+						"The sugar works like antifreeze",
+						"It keeps the inside of each cell from freezing"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "About how much of the water in a frozen wood frog's body turns to ice?",
+					"correct": "Up to about two-thirds",
+					"wrong": [
+						"None of it",
+						"All of it",
+						"About one-tenth"
+					],
+					"explanation": "The passage says up to about two-thirds of the water in the frog's body may turn to ice.",
+					"evidence": [
+						"up to about two-thirds of the water in the frog's body may turn to ice"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these happens first when a wood frog freezes?",
+					"correct": "Ice starts to form on its skin.",
+					"wrong": [
+						"Its heart stops beating.",
+						"Its blood stops flowing.",
+						"Its heart flutters and starts again."
+					],
+					"explanation": "As soon as ice starts to form on its skin, the frog's body sends sugar to its cells. The heart and blood stop later, and the heart starts again in spring.",
+					"evidence": [
+						"As soon as ice starts to form on its skin, the frog's body springs into action"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why is it helpful that wood frogs head to the ponds so early in spring?",
+					"correct": "Their tadpoles need time to grow before the pool dries.",
+					"wrong": [
+						"They want to eat the snow by the pond.",
+						"The ponds are warmest early in spring.",
+						"They are hiding from the ducks."
+					],
+					"explanation": "Vernal pools dry up by late summer, and the tadpoles must grow legs and leave first. Starting early gives them more time.",
+					"evidence": [
+						"Wood frogs are among the very first frogs to wake up in spring",
+						"hop out onto land before the pool dries up"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What would most likely happen to a frog of another kind if it froze the way a wood frog does?",
+					"correct": "Ice inside its cells could harm it.",
+					"wrong": [
+						"It would start to call like a duck.",
+						"It would make extra sugar in its liver.",
+						"It would thaw faster than a wood frog."
+					],
+					"explanation": "For most animals, freezing is dangerous because ice inside cells tears them. Only the wood frog's sugar trick keeps the ice out of its cells.",
+					"evidence": [
+						"For most animals, freezing is very dangerous",
+						"If ice forms inside the tiny cells that make up a body, it can tear them apart"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Wood frogs get through winter by freezing and thawing out in spring.",
+					"wrong": [
+						"Wood frogs sound like ducks when they call.",
+						"Vernal pools dry up by the end of summer.",
+						"Doctors must keep body parts cold before moving them."
+					],
+					"explanation": "Most of the passage explains how the wood frog freezes safely and wakes in spring. The other answers are details.",
+					"evidence": [
+						"When the weather warms, the frog thaws, takes a breath and hops away",
+						"The wood frog has a way to stop this from happening"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-story-of-the-pencil",
+			"title": "The Pencil: A Simple Tool with a Long Story",
+			"paragraphs": [
+				"Look in almost any backpack, and you will probably find one: a yellow pencil with a pink eraser on the end. Pencils are so ordinary that we hardly think about them. But each pencil is made from materials found in different places, and its story goes back almost five hundred years.",
+				"The first thing to know is that a pencil has no lead in it. The dark center that makes the marks is a mineral called graphite. Graphite is a soft, gray-black form of carbon. When you rub it on paper, tiny flakes of it slide off and stick to the paper. That is the mark you see.",
+				"So why do people call it pencil lead? Almost five hundred years ago, people in northern England found a large lump of a strange black mineral in the ground. It left dark marks on everything it touched. Shepherds used it to mark their sheep. People thought it was a kind of lead, a gray metal that also leaves marks, so they called it black lead. The name stuck, even after scientists learned that it was graphite.",
+				"At first, people simply cut the graphite into sticks. The sticks were messy and broke easily, so people wrapped them in string or sheepskin. Later, woodworkers began putting the graphite sticks inside wooden holders. That was the beginning of the wooden pencil.",
+				"The graphite from England was very pure, but there was not much of it. Other countries had to find another way. In 1795, a French inventor named Nicolas-Jacques Conté found one. He ground graphite into powder, mixed it with clay and water and shaped the mixture into thin rods. Then he baked them in an oven. The baked rods were strong and wrote smoothly. Pencil leads are still made this way today.",
+				"Conté also discovered something useful. By changing the amount of clay, he could make the lead harder or softer. More clay makes a harder lead that draws light, thin lines. More graphite makes a softer lead that draws darker lines. That is why many pencils have numbers or letters on them. A number 2 pencil is in the middle. It is not too hard and not too soft, so it is good for writing.",
+				"Today, pencils are made in factories. First, the graphite and clay are mixed and pressed into long, thin strings, which are cut to the right length. The leads are baked in a very hot oven until they are hard. Then they are soaked in hot wax, which helps them glide across paper.",
+				"The wood usually comes from cedar trees. Cedar is soft and has a straight grain, so it is easy to sharpen. Many pencils are made from incense cedar trees that grow in the mountains of California. The wood is cut into thin, flat boards called slats. Each slat is as long as a pencil and wide enough to make several pencils.",
+				"A machine cuts long grooves into each slat. Then a lead is laid in every groove. Glue is spread on, and a second grooved slat is pressed on top, like the top piece of bread on a sandwich. Now the leads are sealed between two layers of wood.",
+				"When the glue is dry, machines cut the sandwich apart into separate pencils. Each pencil is shaped, either with six sides or round. Six-sided pencils are popular for a good reason: they do not roll off a desk as easily. Then the pencils are painted, usually with several coats.",
+				"Why are so many pencils yellow? The story goes like this. In the late 1800s, some of the best graphite in the world came from Asia, near China. In China, the color yellow was a sign of royalty and respect. One pencil company painted its fine pencils yellow to show that they were special. People came to think of yellow pencils as good pencils, and other companies began painting theirs yellow, too.",
+				"Last comes the eraser. In 1858, an American named Hymen Lipman got a patent for a pencil with an eraser attached to one end. Today, a small metal band holds the eraser in place. Most pencils sold in the United States have erasers, but many pencils sold in Europe still do not.",
+				"A single pencil can do a lot. One pencil can draw a line about thirty-five miles long or write about forty-five thousand words. It works upside down, it never runs out of ink, and its mistakes can be erased. Not bad for a stick of wood with a little gray mineral inside."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What is the dark center of a pencil made of?",
+					"correct": "Graphite",
+					"wrong": [
+						"Lead",
+						"Coal",
+						"Ink"
+					],
+					"explanation": "The passage says a pencil has no lead in it. The dark center is a mineral called graphite.",
+					"evidence": [
+						"The dark center that makes the marks is a mineral called graphite"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Conté need to find a new way to make pencil leads?",
+					"correct": "His country could not get enough pure graphite.",
+					"wrong": [
+						"Clay cost too much in France.",
+						"English pencils were too soft.",
+						"Pencils had to be painted yellow."
+					],
+					"explanation": "England had the pure graphite, and there was not much of it, so other countries such as France had to find another way.",
+					"evidence": [
+						"The graphite from England was very pure, but there was not much of it",
+						"Other countries had to find another way"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says the wood is cut into slats. What are slats?",
+					"correct": "Thin, flat pieces of wood",
+					"wrong": [
+						"Long grooves in a pencil",
+						"Metal bands that hold erasers",
+						"Rods made of baked clay"
+					],
+					"explanation": "The passage says the wood is cut into thin, flat boards called slats.",
+					"evidence": [
+						"The wood is cut into thin, flat boards called slats"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "An artist wants to draw very dark shadows. Which pencil would work best?",
+					"correct": "One with a soft lead that has more graphite",
+					"wrong": [
+						"One with a hard lead that has more clay",
+						"One that is painted bright yellow",
+						"One with a six-sided shape"
+					],
+					"explanation": "More graphite makes a softer lead that draws darker lines. More clay makes light, thin lines.",
+					"evidence": [
+						"More graphite makes a softer lead that draws darker lines"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which step comes right after the leads are laid in the grooves?",
+					"correct": "Glue is spread, and a second slat is pressed on top.",
+					"wrong": [
+						"The pencils are painted yellow.",
+						"The leads are baked in a hot oven.",
+						"The sandwich is cut into pencils."
+					],
+					"explanation": "After a lead is laid in every groove, glue is spread on and a second grooved slat is pressed on top.",
+					"evidence": [
+						"Glue is spread on, and a second grooved slat is pressed on top"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why are many pencils made with six sides?",
+					"correct": "They do not roll off a desk as easily.",
+					"wrong": [
+						"They are easier to sharpen.",
+						"They hold more graphite.",
+						"They are cheaper to paint."
+					],
+					"explanation": "The passage says six-sided pencils do not roll off a desk as easily.",
+					"evidence": [
+						"they do not roll off a desk as easily"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did other companies start painting their pencils yellow?",
+					"correct": "Buyers had come to think yellow meant a good pencil.",
+					"wrong": [
+						"Yellow paint was the cheapest kind.",
+						"A law said pencils had to be yellow.",
+						"Yellow pencils were easier to find in the dark."
+					],
+					"explanation": "One company painted its fine pencils yellow, and people began to link yellow with good pencils. Other companies wanted their pencils to look good too.",
+					"evidence": [
+						"People came to think of yellow pencils as good pencils, and other companies began painting theirs yellow, too"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Pencils are made of graphite, clay and wood, and took centuries to develop.",
+					"wrong": [
+						"Hymen Lipman was the first person to put an eraser on a pencil.",
+						"Shepherds once used graphite to mark their sheep.",
+						"Six-sided pencils do not roll off desks easily."
+					],
+					"explanation": "The passage tells what a pencil is made of, how it changed over hundreds of years, and how it is made today. The other answers are details.",
+					"evidence": [
+						"its story goes back almost five hundred years",
+						"Today, pencils are made in factories"
+					]
+				}
+			]
+		},
+		{
+			"id": "elephant-families",
+			"title": "Elephant Families",
+			"paragraphs": [
+				"Out on the grassy plains of Africa, a line of elephants walks slowly toward a water hole. In front is a large, older female. Behind her come her sisters, her daughters, their babies and a few young males. They are all one family, called a herd. The oldest female is the leader.",
+				"Elephants are the largest animals that live on land. A big African elephant can stand more than ten feet tall at the shoulder and weigh as much as three cars. There are three kinds of elephants: two kinds in Africa and one in Asia. African elephants have very large ears. Asian elephants are a bit smaller, and so are their ears.",
+				"An elephant's trunk is its nose and upper lip joined together. It may be the handiest nose in the world. The trunk has no bones but tens of thousands of muscles. An elephant uses it to breathe, smell, eat, drink and lift heavy logs. It can also pick up something as small as a peanut. When an elephant swims, it can even hold its trunk up out of the water to breathe, like a snorkel.",
+				"To drink, an elephant sucks water into its trunk, curls the trunk toward its mouth and squirts the water in. A trunk can hold about two gallons of water at once. On a hot day, an elephant also sprays water, mud or dust over its back. The mud dries into a crust that protects its skin from the sun and from biting insects.",
+				"An elephant's big ears help it stay cool. The ears are thin, and lots of blood flows through them. When an elephant flaps its ears, the moving air cools the blood. Then the cooler blood flows back into the body.",
+				"Elephants eat grass, leaves, bark, roots and fruit. Because plants are not very rich food, they must eat a lot. A grown elephant may spend sixteen hours a day eating. It can eat about three hundred pounds of food in a day and drink about fifty gallons of water.",
+				"The leader of the herd is called the matriarch. She is usually the oldest and most experienced female. Over many years, she has learned where to find water and food, even in dry seasons when water holes disappear. She remembers paths she walked long ago. When something seems wrong, the herd looks to her to decide what to do.",
+				"A baby elephant, called a calf, weighs about two hundred and fifty pounds when it is born. It can stand up soon after birth. But it cannot do much with its trunk at first. Young calves wave their trunks around and even trip over them. It can take months for a calf to learn to control its trunk. Until then, it drinks by kneeling down at the water and using its mouth.",
+				"In an elephant family, everyone helps raise the young. Aunts, older sisters and cousins all watch over the calves. They help a calf climb up a muddy riverbank and stand around it to shade it from the sun. If a calf calls out in alarm, the grown-ups rush to its side. Scientists call these helpers allomothers, a word that means \"other mothers.\"",
+				"Elephants talk to each other in many ways. They trumpet, roar, squeal and rumble. Some of their rumbles are so low that people cannot hear them. These low sounds travel a long way, even through the ground. Scientists think elephants may feel these rumbles through the skin on their feet and trunks. This may let them stay in touch with other herds that are miles away.",
+				"Young males stay with the family until they are about twelve to fifteen years old. Then they leave and join other males or travel alone. The females stay with their mothers, sisters and aunts their whole lives.",
+				"Elephants seem to have strong feelings, too. When family members meet after time apart, they greet each other with loud rumbles, flapping ears and trunks wrapped together. Elephants also comfort each other. When one elephant is upset, others may touch it gently with their trunks and make soft, calming sounds.",
+				"Today, people use much of the land where elephants used to roam. Elephants need lots of room to find enough food and water. Many countries now protect elephants in parks. Rangers watch over the herds. Scientists study them to learn how to help. Thanks to this work, many elephant families can keep walking together to the water hole, led by a wise old matriarch."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Who leads an elephant herd?",
+					"correct": "The oldest female",
+					"wrong": [
+						"The biggest male",
+						"The youngest calf",
+						"The fastest runner"
+					],
+					"explanation": "The passage says the oldest female is the leader of the herd.",
+					"evidence": [
+						"The oldest female is the leader"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says the leader of the herd is called the matriarch. What is a matriarch?",
+					"correct": "A female who leads a family",
+					"wrong": [
+						"A baby elephant",
+						"A young male who travels alone",
+						"An elephant's trunk and lip"
+					],
+					"explanation": "The matriarch is the herd's leader, usually its oldest and most experienced female.",
+					"evidence": [
+						"The leader of the herd is called the matriarch",
+						"She is usually the oldest and most experienced female"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What does the dried mud on an elephant's back do?",
+					"correct": "Protects its skin from the sun and insects",
+					"wrong": [
+						"Keeps its ears warm at night",
+						"Helps it hold water in its trunk",
+						"Makes it look bigger to others"
+					],
+					"explanation": "The passage says the mud dries into a crust that protects the skin from the sun and from biting insects.",
+					"evidence": [
+						"The mud dries into a crust that protects its skin from the sun and from biting insects"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why is an older matriarch especially important in a very dry year?",
+					"correct": "She remembers where water can still be found.",
+					"wrong": [
+						"She is the biggest elephant in the herd.",
+						"She can drink more water than the others.",
+						"She is the only one that can hear rumbles."
+					],
+					"explanation": "Over many years she has learned where to find water, even when water holes disappear. Her memory can lead the herd to water.",
+					"evidence": [
+						"she has learned where to find water and food, even in dry seasons when water holes disappear",
+						"She remembers paths she walked long ago"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does it show that elephants touch an upset family member with their trunks?",
+					"correct": "They seem to care about each other.",
+					"wrong": [
+						"They are trying to push it away.",
+						"They want to take its food.",
+						"They are checking if it is wet."
+					],
+					"explanation": "The passage says elephants comfort each other with gentle touches and calming sounds, which shows care.",
+					"evidence": [
+						"Elephants also comfort each other",
+						"others may touch it gently with their trunks and make soft, calming sounds"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How might elephants stay in touch with herds that are miles away?",
+					"correct": "By feeling low rumbles through their feet",
+					"wrong": [
+						"By flapping their ears in the wind",
+						"By spraying dust high into the air",
+						"By trumpeting from the tops of hills"
+					],
+					"explanation": "Scientists think elephants may feel low rumbles through the skin on their feet and trunks.",
+					"evidence": [
+						"Scientists think elephants may feel these rumbles through the skin on their feet and trunks"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why do scientists call the aunts and sisters \"other mothers\"?",
+					"correct": "They help care for calves the way a mother does.",
+					"wrong": [
+						"They are the calf's real mother.",
+						"They have no calves of their own.",
+						"They lead the herd to water."
+					],
+					"explanation": "Aunts, sisters and cousins watch over calves, shade them and run to them when they call, just as a mother would.",
+					"evidence": [
+						"In an elephant family, everyone helps raise the young",
+						"If a calf calls out in alarm, the grown-ups rush to its side"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Elephants live in close families that work together and care for each other.",
+					"wrong": [
+						"An elephant's trunk has tens of thousands of muscles.",
+						"Elephants eat about three hundred pounds of food a day.",
+						"African elephants have bigger ears than Asian elephants."
+					],
+					"explanation": "The passage describes elephants' bodies, but its focus is the family: the matriarch leads, everyone helps raise the young, and they comfort each other. The other answers are details.",
+					"evidence": [
+						"They are all one family, called a herd",
+						"In an elephant family, everyone helps raise the young"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-great-wall-of-china",
+			"title": "The Great Wall of China",
+			"paragraphs": [
+				"One of the largest things people have ever built stretches across northern China. It crosses mountains, deserts and grasslands. It climbs up steep mountain ridges and dips down into valleys. In some places, it is wide enough for five horses to walk side by side. It is the Great Wall of China.",
+				"The Great Wall is not really one wall. It is many walls, built and rebuilt over about two thousand years. Some parts run side by side, and some branch off in different directions. In 2012, China finished years of careful measuring. All the parts of the wall added together are more than thirteen thousand miles long. That is more than four times the distance across the United States.",
+				"Why would anyone build such an enormous wall? For thousands of years, Chinese farmers lived next to groups of people from the grasslands to the north. These groups raised horses, sheep and cattle. They moved from place to place to find fresh grass. They were excellent riders. Sometimes they rode south to raid Chinese towns and farms. Chinese rulers built walls to keep them out.",
+				"The first walls were built more than 2,500 years ago. At that time, China was split into many small kingdoms. Each kingdom built walls to protect itself from its neighbors and from the riders to the north. Then, in 221 BC, a ruler named Qin Shi Huang took over the other kingdoms. He became the first emperor of all China. He ordered workers to join many of the old northern walls into one long line.",
+				"Those early walls looked very different from the wall people visit today. They were mostly made of packed earth. Workers built wooden frames, filled them with dirt and pounded the dirt until it was as hard as stone. In the desert, where there was little dirt or wood, they used layers of sand, pebbles and reeds.",
+				"Over the centuries, many emperors repaired the wall, built new parts and let other parts fall apart. Most of the wall that visitors see today was built by the Ming dynasty. The Ming were a family of emperors who ruled China from 1368 to 1644. The Ming builders used bricks and large cut stones, which made their wall much stronger.",
+				"Building the wall was enormous work. Soldiers, farmers and prisoners did the job. They carried heavy stones and bricks up steep mountains, often by hand or on their backs. Donkeys and goats helped carry loads, too. In one story, workers tied bricks to the horns of goats and sent them up the slopes.",
+				"The Ming builders had a clever trick for holding their bricks together. They made a mortar, a kind of glue for bricks, by mixing lime with soup made from sticky rice. Scientists have studied this mortar and found that the rice made it stronger and helped it last. Some of it is still holding the wall together after hundreds of years.",
+				"The wall was more than just a barrier. Watchtowers were built along it, often within sight of one another. Soldiers lived in the towers and kept watch. If they saw riders coming, they lit a fire on top of the tower. In the daytime, they made smoke instead. The next tower saw the signal and lit its own fire. In this way, the message raced from tower to tower across the land, faster than any horse could carry it.",
+				"The number of fires or columns of smoke could tell how many riders were coming. Soldiers in faraway forts could get ready before the riders arrived.",
+				"Did the wall work? Sometimes it did, and sometimes it did not. It slowed down raiders and gave soldiers time to prepare. But a wall is only as strong as the people guarding it, and riders sometimes found gaps or got through where guards were few.",
+				"You may have heard that you can see the Great Wall from space with your own eyes. That is not true. The wall is very long, but it is narrow, and its color is a lot like the land around it. Astronauts have said they could not pick it out from orbit without a camera.",
+				"Today, the Great Wall is one of the most visited places in the world. Millions of people come every year to walk along its stones and climb its towers. Some parts have been carefully repaired. Others are crumbling away, worn down by wind, rain and time. China is working to protect what is left. After all, it took many hands and many centuries to build."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "About how long are all the parts of the Great Wall added together?",
+					"correct": "More than thirteen thousand miles",
+					"wrong": [
+						"About five hundred miles",
+						"About two thousand miles",
+						"Exactly as long as the United States is wide"
+					],
+					"explanation": "The passage says all the parts added together are more than thirteen thousand miles long.",
+					"evidence": [
+						"more than thirteen thousand miles long"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did builders in the desert use sand, pebbles and reeds?",
+					"correct": "Those were the materials they could find there.",
+					"wrong": [
+						"Those materials were the strongest of all.",
+						"The emperor liked the color of sand.",
+						"Sand was easy to carry up mountains."
+					],
+					"explanation": "In the desert there was little dirt or wood, so workers used what was around them.",
+					"evidence": [
+						"In the desert, where there was little dirt or wood, they used layers of sand, pebbles and reeds"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says the Ming made a mortar. What is mortar?",
+					"correct": "A kind of glue that holds bricks together",
+					"wrong": [
+						"A tower where soldiers keep watch",
+						"A kind of soup eaten by workers",
+						"A tool for cutting large stones"
+					],
+					"explanation": "The passage says mortar is a kind of glue for bricks.",
+					"evidence": [
+						"They made a mortar, a kind of glue for bricks"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Who built most of the wall that visitors see today?",
+					"correct": "The Ming dynasty",
+					"wrong": [
+						"Qin Shi Huang",
+						"The riders from the north",
+						"Builders in 2012"
+					],
+					"explanation": "The passage says most of the wall visitors see today was built by the Ming dynasty.",
+					"evidence": [
+						"Most of the wall that visitors see today was built by the Ming dynasty"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these happened first?",
+					"correct": "Small kingdoms built their own walls.",
+					"wrong": [
+						"Qin Shi Huang joined walls into one line.",
+						"The Ming used sticky rice in their mortar.",
+						"China measured all the parts of the wall."
+					],
+					"explanation": "The earliest walls were built by small kingdoms. Qin Shi Huang joined them in 221 BC, the Ming came much later, and the measuring was in 2012.",
+					"evidence": [
+						"Each kingdom built walls to protect itself"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why were watchtowers built within sight of one another?",
+					"correct": "So each tower could see the next tower's signal",
+					"wrong": [
+						"So soldiers could visit their friends",
+						"So the wall would look taller",
+						"So workers could pass bricks along"
+					],
+					"explanation": "A warning moved by fire or smoke from one tower to the next. That only works if each tower can see the next one.",
+					"evidence": [
+						"Watchtowers were built along it, often within sight of one another",
+						"The next tower saw the signal and lit its own fire"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why has the Ming part of the wall lasted longer than the early walls?",
+					"correct": "It was built of brick and stone with strong mortar.",
+					"wrong": [
+						"It was built in the desert, where it never rains.",
+						"It was made of packed earth and reeds.",
+						"It is much shorter than the early walls."
+					],
+					"explanation": "The early walls were packed earth. The Ming used bricks and cut stones, held by a sticky rice mortar that helped it last.",
+					"evidence": [
+						"The Ming builders used bricks and large cut stones, which made their wall much stronger",
+						"the rice made it stronger and helped it last"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "The Great Wall was built over many centuries to protect China from raids.",
+					"wrong": [
+						"Astronauts cannot see the wall from space without a camera.",
+						"The Ming used sticky rice to make their mortar.",
+						"Goats may have helped carry bricks up the mountains."
+					],
+					"explanation": "The passage tells why the wall was built, how it was built and changed over two thousand years, and how it was used. The other answers are details.",
+					"evidence": [
+						"It is many walls, built and rebuilt over about two thousand years",
+						"Chinese rulers built walls to keep them out"
+					]
+				}
+			]
 		}
 	]
 }

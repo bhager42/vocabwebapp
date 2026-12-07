@@ -1164,6 +1164,1165 @@
 					]
 				}
 			]
+		},
+		{
+			"id": "giant-pandas",
+			"title": "Giant Pandas: Big Bears, Big Appetites",
+			"paragraphs": [
+				"High in the misty mountains of China, a big black-and-white bear sits in a forest of bamboo. It holds a green stalk in its paws and crunches it like a carrot. This is a giant panda. In the wild, giant pandas live in only one part of the world. They live in the cool, wet mountains in the middle of China.",
+				"A grown panda is about as long as a grown-up person is tall. A big male can weigh about 250 pounds, which is more than most grown-up people weigh. Its fur is thick and oily, so it stays warm and dry in the rain and snow. Its legs, ears and shoulders are black. Its face and belly are white. It also has black patches around its eyes, like a pair of sunglasses.",
+				"Pandas eat bamboo, and almost nothing else. Bamboo is a kind of giant grass with tall, hard stems. A panda eats the leaves, the stems and the young shoots that poke up out of the ground. Now and then, a panda may eat a small animal. But almost all of its food is bamboo.",
+				"Bamboo is not very good food for a bear. It is tough, and it does not give much energy. A panda's stomach is built like the stomach of a meat-eater, so it cannot get much out of the plants it eats. To get enough, a panda has to eat a lot. It may spend twelve hours or more each day eating. In one day, it can eat twenty to forty pounds of bamboo.",
+				"Pandas have a special trick for holding bamboo. A bone in each front wrist sticks out like an extra thumb. The panda uses this bump and its other fingers to grip a stalk tightly. Then it strips off the leaves and chews the stem with its big, flat back teeth. Its strong jaws can crush stems that are as hard as wood.",
+				"Because bamboo gives so little energy, pandas try not to waste any. They move slowly and do not travel far. When they are not eating, they are usually resting or sleeping. A panda will often take a nap right where it ate its last meal. Then it wakes up and starts eating again.",
+				"Most of the year, a grown panda lives alone. Each panda has its own part of the forest. It rubs its smell on trees and rocks to tell other pandas, \"I live here.\" Pandas also talk to each other with sounds. They can bleat like a goat, honk, huff and even bark.",
+				"A mother panda usually has one cub at a time. A newborn cub is tiny. It is pink, it has almost no fur, and its eyes are shut. It is about the size of a stick of butter. Its mother is about nine hundred times heavier! She holds her cub gently in her paw and keeps it warm against her chest. For the first few days, she hardly ever puts it down.",
+				"The cub grows quickly. After a few weeks, its black-and-white fur grows in. At about three months, it starts to crawl. Soon it is climbing trees, wrestling with sticks and rolling down hills. The cub stays with its mother for about a year and a half to two years. Then it goes off to find a part of the forest of its own.",
+				"Not long ago, giant pandas were in danger of disappearing from the wild. People had cut down many of the bamboo forests where pandas lived. Roads and farms split the forests into small pieces. With less bamboo, there was less food and fewer safe places for pandas.",
+				"China has worked hard to help. It set aside dozens of protected places, called reserves, where the forests cannot be cut down. Workers planted new bamboo to link one forest to another, so pandas can travel to find food and other pandas. Scientists go into the mountains to count the pandas and see how they are doing. The last big count found more than eighteen hundred pandas living in the wild.",
+				"The hard work is paying off. In 2016, scientists said that giant pandas were no longer endangered. Pandas still need care, because their forests are small and far apart. But today, more pandas are munching bamboo in the misty mountains of China than there were a few years ago."
+			],
+			"partTwoStarts": 6,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "What do giant pandas eat almost all the time?",
+					"correct": "Bamboo",
+					"wrong": [
+						"Fish",
+						"Berries",
+						"Insects"
+					],
+					"explanation": "The passage says pandas eat bamboo, and almost nothing else.",
+					"evidence": [
+						"Pandas eat bamboo, and almost nothing else"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 1,
+					"prompt": "The passage says bamboo is tough. What does tough mean here?",
+					"correct": "Hard to bite and chew",
+					"wrong": [
+						"Easy to find",
+						"Sweet and juicy",
+						"Brave and strong"
+					],
+					"explanation": "Bamboo has hard stems, and the panda needs strong jaws and big, flat teeth to crush and chew them.",
+					"evidence": [
+						"It is tough, and it does not give much energy",
+						"Its strong jaws can crush stems that are as hard as wood"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Why does a panda often nap right where it ate its last meal?",
+					"correct": "Its food is close by when it wakes up.",
+					"wrong": [
+						"It is too heavy to climb trees.",
+						"Other pandas guard the best trees.",
+						"It cannot see well in the dark."
+					],
+					"explanation": "Pandas try not to waste energy, so they do not travel far. Napping by its food means the panda can start eating again right away.",
+					"evidence": [
+						"They move slowly and do not travel far",
+						"Then it wakes up and starts eating again"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "How big is a newborn panda cub?",
+					"correct": "About the size of a stick of butter",
+					"wrong": [
+						"About the size of a house cat",
+						"About the size of a basketball",
+						"About the size of its mother's head"
+					],
+					"explanation": "The passage says a newborn cub is about the size of a stick of butter.",
+					"evidence": [
+						"It is about the size of a stick of butter"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "What does the passage suggest about a newborn panda cub?",
+					"correct": "It needs its mother to stay warm and safe.",
+					"wrong": [
+						"It can find bamboo by itself.",
+						"It already has black-and-white fur.",
+						"It is ready to live alone in the forest."
+					],
+					"explanation": "The cub has almost no fur and its eyes are shut, so its mother holds it and keeps it warm against her chest.",
+					"evidence": [
+						"it has almost no fur, and its eyes are shut",
+						"keeps it warm against her chest"
+					]
+				},
+				{
+					"kind": "sequence",
+					"part": 2,
+					"prompt": "Which of these does a young panda do first?",
+					"correct": "It starts to crawl.",
+					"wrong": [
+						"It climbs trees.",
+						"It leaves its mother.",
+						"It finds its own part of the forest."
+					],
+					"explanation": "At about three months the cub starts to crawl. Climbing comes soon after, and it leaves its mother when it is about a year and a half to two years old.",
+					"evidence": [
+						"At about three months, it starts to crawl",
+						"Soon it is climbing trees"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the passage. Why do pandas need large bamboo forests?",
+					"correct": "They must eat a huge amount of bamboo every day.",
+					"wrong": [
+						"They build their homes from bamboo stems.",
+						"Bamboo keeps their fur black and white.",
+						"Their cubs sleep inside hollow bamboo."
+					],
+					"explanation": "Part 1 says a panda eats twenty to forty pounds of bamboo a day. Part 2 says that when forests were cut down, there was less food for pandas.",
+					"evidence": [
+						"In one day, it can eat twenty to forty pounds of bamboo",
+						"With less bamboo, there was less food"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the passage. What is the main idea of the whole passage?",
+					"correct": "Pandas depend on bamboo, and people are helping protect their forests.",
+					"wrong": [
+						"Panda cubs are much smaller than their mothers.",
+						"Pandas can make sounds such as honks and barks.",
+						"Bamboo is a kind of giant grass with hard stems."
+					],
+					"explanation": "Part 1 explains how pandas live on bamboo. Part 2 tells about panda families and how China is protecting the bamboo forests. The wrong answers are true details, not the main idea.",
+					"evidence": [
+						"Pandas eat bamboo, and almost nothing else",
+						"China has worked hard to help"
+					]
+				}
+			]
+		},
+		{
+			"id": "how-crayons-are-made",
+			"title": "How Crayons Are Made",
+			"paragraphs": [
+				"Open a new box of crayons, and you will see rows of bright, pointed tips. Red, blue, green, purple and many more colors are lined up and ready to go. Have you ever wondered how these colorful sticks are made? It all starts with two simple things: wax and color.",
+				"The wax in most crayons is called paraffin wax. It is the same kind of wax that is used in many candles. At room temperature, it is hard and smooth. When it gets hot, it melts into a clear liquid, a lot like water. When it cools down, it turns hard again. This is what makes it so useful for making crayons.",
+				"The color comes from a powder called pigment. Pigments are made from rocks and other things that have strong colors. A tiny bit of pigment can color a lot of wax. Some pigments are as bright as a fire truck. Others are as soft as a pale blue sky.",
+				"Long ago, children did not have crayons like ours. There were wax crayons in Europe, but many of them were messy or cost too much for children to use at school. In 1903, two cousins in the United States made a box of eight crayons. Their names were Edwin Binney and Harold Smith. They sold each box for a nickel. The eight colors were red, orange, yellow, green, blue, purple, brown and black.",
+				"Edwin's wife, Alice, was a teacher, and she helped name the new crayons. She put together the French word for chalk and part of a word that means oily. That is how the name Crayola was made. Teachers liked the new crayons because they were safe, clean and cheap. Soon children all over the country were coloring with them.",
+				"Today, crayon makers make millions of crayons each day. One of the biggest is near Easton, Pennsylvania. The way crayons are made there is not so different from the way it was done long ago. Machines do much of the work, but the steps are almost the same.",
+				"First, the wax is heated in huge tanks until it melts. Then workers pour the hot wax into a big mixing pot and add the pigment. The wax and pigment are stirred and stirred. They are mixed until the color is the same all the way through. Each color has its own recipe, so every red crayon matches every other red crayon.",
+				"Next, the colored wax is poured onto a long, flat mold. The mold has more than a thousand small holes in it. Each hole is shaped like a crayon, with a pointed tip at the bottom. The wax runs into the holes and fills them up.",
+				"Then the wax must cool and harden. Cold water flows under the mold to cool it down. In just a few minutes, the wax turns solid. Workers scrape off the extra wax on top so it can be melted and used again. Then the mold pushes the new crayons up and out of their holes.",
+				"Workers check the crayons closely. Any crayon that is broken, chipped or bent goes back to be melted down. The good ones move along to a machine that wraps each one in a paper label. The label shows the name of the crayon's color. It also keeps fingers clean and helps keep the crayon from breaking.",
+				"Last, another machine sorts the crayons and drops them into boxes. Each box gets one crayon of every color. A box of twenty-four has twenty-four different colors. The boxes are closed, packed into big boxes and sent off to stores. In a few days, the crayons may be in a classroom near you.",
+				"Crayon makers have come up with hundreds of colors since that first box of eight. There are crayons that sparkle, crayons that glow and crayons that smell like fruit. Yet most crayons are still made from the same two simple things: wax and color."
+			],
+			"partTwoStarts": 6,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "What two things are crayons made from?",
+					"correct": "Wax and color",
+					"wrong": [
+						"Chalk and water",
+						"Paper and glue",
+						"Clay and paint"
+					],
+					"explanation": "The passage says crayons start with two simple things: wax and color.",
+					"evidence": [
+						"It all starts with two simple things: wax and color"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 1,
+					"prompt": "The passage says the color in crayons comes from pigment. What is pigment?",
+					"correct": "A powder that gives something its color",
+					"wrong": [
+						"A kind of clear, hard wax",
+						"A paper label on a crayon",
+						"A tank where wax is melted"
+					],
+					"explanation": "The passage says the color comes from a powder called pigment.",
+					"evidence": [
+						"The color comes from a powder called pigment"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Why did it matter that the 1903 box cost only a nickel?",
+					"correct": "Schools and families could afford to buy it.",
+					"wrong": [
+						"Nickels were the only coins people had.",
+						"It made the colors look brighter.",
+						"Only artists were allowed to buy crayons."
+					],
+					"explanation": "Before then, many crayons cost too much for children to use at school. A cheap box meant many more children could have crayons.",
+					"evidence": [
+						"many of them were messy or cost too much for children to use at school",
+						"They sold each box for a nickel"
+					]
+				},
+				{
+					"kind": "sequence",
+					"part": 2,
+					"prompt": "What happens right after the pigment is stirred into the melted wax?",
+					"correct": "The colored wax is poured into a mold.",
+					"wrong": [
+						"The crayons get paper labels.",
+						"The wax is heated in huge tanks.",
+						"The crayons are sorted into boxes."
+					],
+					"explanation": "After the wax and pigment are stirred, the next step is pouring the colored wax onto a mold.",
+					"evidence": [
+						"Next, the colored wax is poured onto a long, flat mold"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "How is the wax in the mold cooled down?",
+					"correct": "Cold water flows under the mold.",
+					"wrong": [
+						"Fans blow air over the top.",
+						"Workers put it in a freezer.",
+						"It sits outside all night."
+					],
+					"explanation": "The passage says cold water flows under the mold to cool it down.",
+					"evidence": [
+						"Cold water flows under the mold to cool it down"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "Why are broken crayons melted down instead of thrown away?",
+					"correct": "So the wax is not wasted",
+					"wrong": [
+						"So the crayons smell like fruit",
+						"So the boxes will be lighter",
+						"So the labels come off easily"
+					],
+					"explanation": "Broken crayons and extra wax are melted and used again, so none of the wax goes to waste.",
+					"evidence": [
+						"goes back to be melted down",
+						"so it can be melted and used again"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the passage. Why is paraffin wax a good choice for crayons?",
+					"correct": "It melts to pour into molds, then hardens again.",
+					"wrong": [
+						"It gives every crayon a bright red color.",
+						"It is the only wax that smells like fruit.",
+						"It makes the paper labels stick on."
+					],
+					"explanation": "Part 1 says the wax melts when hot and turns hard when it cools. Part 2 shows the factory using both: melted wax is poured into molds, then it cools and turns solid.",
+					"evidence": [
+						"When it gets hot, it melts into a clear liquid",
+						"In just a few minutes, the wax turns solid"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the passage. What is the main idea of the whole passage?",
+					"correct": "Crayons are made by mixing melted wax with color and molding it.",
+					"wrong": [
+						"The first box of crayons had eight colors.",
+						"Crayon factories are only in Pennsylvania.",
+						"Some crayons sparkle, glow or smell like fruit."
+					],
+					"explanation": "Part 1 tells what crayons are made of and how they began. Part 2 walks through melting, mixing, molding and packing. The other answers are details.",
+					"evidence": [
+						"It all starts with two simple things: wax and color",
+						"Each hole is shaped like a crayon"
+					]
+				}
+			]
+		},
+		{
+			"id": "fireflies-little-lights",
+			"title": "Fireflies: Little Lights in the Night",
+			"paragraphs": [
+				"On a warm summer evening, tiny lights begin to blink above the grass. One flashes here, and another flashes there. Soon the whole yard is twinkling. These lights come from fireflies. In some places, people call them lightning bugs.",
+				"Even though they are called fireflies, these insects are not flies at all. They are beetles. Like other beetles, a firefly has a hard pair of wings that covers a soft pair underneath. When it flies, it lifts the hard wings out of the way and flaps the soft ones.",
+				"A firefly makes its light at the end of its belly. This part is called the lantern. Inside the lantern, special chemicals mix with air. When they mix, they give off light. A light bulb gets hot when it shines, but a firefly's light stays cool. Almost none of its energy is lost as heat. Scientists call this cold light.",
+				"Fireflies use their lights to talk to each other. Most of the flashing fireflies you see in the air are males. Each male flashes a pattern that says, \"Here I am!\" A female waits in the grass or on a leaf. When she sees a pattern she likes, she flashes back. The male follows her flashes to find her.",
+				"There are more than two thousand kinds of fireflies in the world. Each kind has its own pattern. One kind may make one long flash. Another may make three quick blinks in a row. Some fireflies glow yellow, some glow green, and a few glow orange. The patterns help fireflies find others of their own kind.",
+				"Fireflies also use light to stay safe. Fireflies taste bad to many birds and other hungry animals. An animal that has tasted one does not want to try another. When it sees the glow, it remembers the bad taste and stays away.",
+				"A firefly does not start life with wings. It hatches from a tiny egg in damp soil. The young firefly is called a larva. It looks a little like a worm with a flat, armored back. Even the larvae can glow! That is why some people call them glowworms.",
+				"Firefly larvae live on the ground for a year or more. They hide under leaves and in rotting logs, where it is cool and damp. They hunt for snails, slugs and worms. At last, a larva rests in a little room of soil and changes its body. A few weeks later, it crawls out as a grown-up firefly with wings.",
+				"A grown-up firefly's summer is short. Most fly and flash for only a few weeks. During that time, they find mates, and the females lay eggs in the soil. Then a new group of larvae begins to grow.",
+				"In a few special places, fireflies do something amazing. In the Great Smoky Mountains, in Tennessee and North Carolina, one kind of firefly flashes all together. For about two weeks each summer, thousands of them blink at the same time. Then the whole forest goes dark. Then it lights up again! So many visitors want to see this show that the park holds a drawing to choose who gets to come.",
+				"In many places, people are seeing fewer fireflies than they used to. Bright lights at night make it hard for fireflies to see each other's flashes. When fields and forests are paved over, fireflies lose the damp places where their larvae live. Bug spray can harm them, too.",
+				"You can help fireflies in your own yard. Turn off outdoor lights at night. Leave a pile of leaves or a patch of tall grass where larvae can hide. Then sit outside on a summer night and watch the little lights blink on."
+			],
+			"partTwoStarts": 6,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "What kind of insect is a firefly?",
+					"correct": "A beetle",
+					"wrong": [
+						"A fly",
+						"A bee",
+						"A moth"
+					],
+					"explanation": "The passage says fireflies are not flies at all. They are beetles.",
+					"evidence": [
+						"They are beetles"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 1,
+					"prompt": "The passage says a firefly makes cold light. What does cold light mean?",
+					"correct": "Light that gives off almost no heat",
+					"wrong": [
+						"Light that shines only in winter",
+						"Light that is blue like ice",
+						"Light that goes out when it rains"
+					],
+					"explanation": "A light bulb gets hot, but a firefly's light stays cool, because almost none of its energy is lost as heat.",
+					"evidence": [
+						"Almost none of its energy is lost as heat",
+						"Scientists call this cold light"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Why does a female firefly flash back to only some of the males?",
+					"correct": "She is looking for a male of her own kind.",
+					"wrong": [
+						"She is too tired to flash again.",
+						"She only flashes when birds are near.",
+						"She wants to scare the males away."
+					],
+					"explanation": "Each kind of firefly has its own pattern, and the patterns help fireflies find their own kind. She answers the pattern that matches.",
+					"evidence": [
+						"When she sees a pattern she likes, she flashes back",
+						"The patterns help fireflies find others of their own kind"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "What do firefly larvae eat?",
+					"correct": "Snails, slugs and worms",
+					"wrong": [
+						"Leaves and grass",
+						"Flower nectar",
+						"Seeds and berries"
+					],
+					"explanation": "The passage says the larvae hunt for snails, slugs and worms.",
+					"evidence": [
+						"They hunt for snails, slugs and worms"
+					]
+				},
+				{
+					"kind": "sequence",
+					"part": 2,
+					"prompt": "Which of these happens first in a firefly's life?",
+					"correct": "It hatches from an egg in the soil.",
+					"wrong": [
+						"It flashes to find a mate.",
+						"It changes its body in a little room of soil.",
+						"It flies with its new wings."
+					],
+					"explanation": "A firefly starts life by hatching from a tiny egg in damp soil. It changes its body and grows wings much later.",
+					"evidence": [
+						"It hatches from a tiny egg in damp soil"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "Why might there be fewer fireflies where a field was paved over for a parking lot?",
+					"correct": "The damp ground where larvae lived is gone.",
+					"wrong": [
+						"Cars flash lights that fireflies like.",
+						"Fireflies are afraid of loud sounds.",
+						"Parking lots are too cold for fireflies."
+					],
+					"explanation": "Larvae live in damp places on the ground. Paving over a field takes those places away.",
+					"evidence": [
+						"When fields and forests are paved over, fireflies lose the damp places where their larvae live"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the passage. Larvae are not looking for mates. What might their glow be for?",
+					"correct": "Warning hungry animals to stay away",
+					"wrong": [
+						"Helping them find flowers",
+						"Keeping the soil warm",
+						"Helping them dig faster"
+					],
+					"explanation": "Part 1 says fireflies taste bad, and animals that see the glow stay away. Part 2 says the larvae glow too, so their glow may work the same way.",
+					"evidence": [
+						"When it sees the glow, it remembers the bad taste and stays away",
+						"Even the larvae can glow"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the passage. What is the main idea of the whole passage?",
+					"correct": "Fireflies make light to talk and stay safe, and people can help them.",
+					"wrong": [
+						"Fireflies live only in the Great Smoky Mountains.",
+						"Firefly larvae are sometimes called glowworms.",
+						"Bug spray is bad for many insects."
+					],
+					"explanation": "Part 1 explains how and why fireflies glow. Part 2 tells how they grow and how people can protect them. The other answers are details or are not in the passage.",
+					"evidence": [
+						"Fireflies use their lights to talk to each other",
+						"You can help fireflies in your own yard"
+					]
+				}
+			]
+		},
+		{
+			"id": "loggerhead-sea-turtles",
+			"title": "The Long Swim Home: Loggerhead Sea Turtles",
+			"paragraphs": [
+				"On a dark summer night, a big shape crawls slowly out of the ocean onto a quiet beach. It is a loggerhead sea turtle. Her shell is about three feet long, and she weighs more than a grown man. She has come to the beach for one important job. She is going to lay her eggs.",
+				"Loggerheads are named for their large heads. Their strong jaws can crush the hard shells of crabs, clams and other animals they eat. Loggerheads spend almost their whole lives in the sea. Their front legs are shaped like flat paddles, called flippers, which make them strong swimmers. On land, though, a sea turtle is slow and clumsy.",
+				"Sea turtles breathe air, just like people do. A loggerhead swims to the top of the water to take a breath. Then it dives back down. When it is resting, it can stay underwater for hours.",
+				"The mother turtle crawls up the beach, past where the waves reach. She uses her back flippers to dig a deep hole in the sand. Then she lays her eggs in it, one after another. She lays about one hundred eggs. Each one is round and white and about the size of a ping-pong ball. The shells are soft and leathery, so they do not crack when they drop into the nest.",
+				"When she is done, the mother fills the hole with sand and pats it down with her flippers. She flings more sand around to hide the spot. Then she crawls back to the sea. She will not come back to take care of her eggs. The warm sand will do that job for her. Over the summer, she may dig three or four more nests on the same beach.",
+				"The eggs stay under the sand for about two months. The sun warms the sand, and the sand keeps the eggs warm. The warmth does something surprising. It helps decide whether each baby will be a male or a female. Warmer nests make more females. Cooler nests make more males.",
+				"At last, the babies, called hatchlings, are ready. Each hatchling breaks open its shell with a tiny, sharp tooth on the tip of its beak. This egg tooth falls off soon after. The hatchlings do not climb out one at a time. They wait for each other and then dig upward together, which makes the work easier.",
+				"Most hatchlings come out at night, when the sand is cool. They pop out of the nest all at once. People call this a boil, because the sand seems to bubble with tiny turtles. Then they race toward the water. Each one is small enough to fit in your hand.",
+				"How do the hatchlings know which way to go? On a natural beach at night, the sky over the ocean is brighter than the land behind the beach. The moon and stars shine on the water. The hatchlings crawl toward the brightest light, and that leads them to the sea.",
+				"Bright lights from houses, hotels and streets can confuse them. A hatchling may crawl toward a porch light instead of the ocean. That is why many beach towns ask people to turn off outdoor lights and close their curtains during nesting season.",
+				"Once they reach the water, the hatchlings swim and swim. They swim far out to sea, where they hide in floating mats of seaweed. They grow there for years. People know very little about this part of their lives. Scientists sometimes call it the lost years.",
+				"When a female is grown, she does something amazing. She swims back to the same area where she hatched to lay her own eggs. This may happen twenty or thirty years after she left. Scientists think sea turtles may use the Earth's magnetic pull like a map to find their way home.",
+				"Volunteers help these turtles. In the summer, they walk the beaches early in the morning to look for turtle tracks. When they find a nest, they put a fence or tape around it so nobody steps on it. Then they wait to cheer for the hatchlings as they head for the sea."
+			],
+			"partTwoStarts": 6,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "Why are loggerheads called loggerheads?",
+					"correct": "They have large heads.",
+					"wrong": [
+						"They sleep on floating logs.",
+						"They eat bits of wood.",
+						"They are as heavy as a log."
+					],
+					"explanation": "The passage says loggerheads are named for their large heads.",
+					"evidence": [
+						"Loggerheads are named for their large heads"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 1,
+					"prompt": "The passage says that on land, a sea turtle is clumsy. What does clumsy mean?",
+					"correct": "Moving in an awkward way",
+					"wrong": [
+						"Fast and graceful",
+						"Hungry for food",
+						"Hard to see"
+					],
+					"explanation": "Sea turtles are strong swimmers, but on land they are slow and move awkwardly.",
+					"evidence": [
+						"On land, though, a sea turtle is slow and clumsy"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Why does the mother dig her nest past where the waves reach?",
+					"correct": "So the waves will not wash the eggs away",
+					"wrong": [
+						"So she can be close to the houses",
+						"So the sand will be colder",
+						"So the eggs will hatch sooner"
+					],
+					"explanation": "The eggs stay in the sand for about two months. A nest the waves can reach could be washed away.",
+					"evidence": [
+						"The mother turtle crawls up the beach, past where the waves reach",
+						"The eggs stay under the sand for about two months"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "On a natural beach, how do hatchlings find their way to the sea?",
+					"correct": "They crawl toward the brightest light.",
+					"wrong": [
+						"They follow their mother's tracks.",
+						"They listen for the sound of waves.",
+						"They smell the salty water."
+					],
+					"explanation": "The sky over the ocean is brightest, so crawling toward the brightest light leads them to the sea.",
+					"evidence": [
+						"The hatchlings crawl toward the brightest light"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "Why do volunteers look for turtle tracks early in the morning?",
+					"correct": "Tracks from the night are still fresh then.",
+					"wrong": [
+						"Hatchlings are easier to count then.",
+						"Mother turtles come out to eat then.",
+						"The sand is warmest early in the day."
+					],
+					"explanation": "Turtles come up the beach in the dark. Early in the morning, before people walk on the beach, their tracks are still easy to see.",
+					"evidence": [
+						"they walk the beaches early in the morning to look for turtle tracks"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "How long after she hatched might a female come back to lay her eggs?",
+					"correct": "Twenty or thirty years",
+					"wrong": [
+						"Two months",
+						"One year",
+						"Five years"
+					],
+					"explanation": "The passage says this may happen twenty or thirty years after she left.",
+					"evidence": [
+						"This may happen twenty or thirty years after she left"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the passage. Why is it important to keep a nesting beach safe for many years?",
+					"correct": "Turtles that hatch there come back to nest there.",
+					"wrong": [
+						"Turtles spend their whole lives on that beach.",
+						"Mother turtles stay to guard their nests.",
+						"Hatchlings eat the seaweed on the sand."
+					],
+					"explanation": "Part 1 shows a mother coming to the beach to lay eggs. Part 2 says females swim back to where they hatched to lay their own eggs, many years later.",
+					"evidence": [
+						"She has come to the beach for one important job",
+						"She swims back to the same area where she hatched to lay her own eggs"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the passage. What is the main idea of the whole passage?",
+					"correct": "Loggerheads lay eggs on beaches, and their babies head out to sea.",
+					"wrong": [
+						"Loggerheads have strong jaws for crushing crabs.",
+						"Porch lights make beaches hard to see at night.",
+						"Scientists know all about the lost years."
+					],
+					"explanation": "Part 1 tells how a mother lays her eggs in the sand. Part 2 follows the hatchlings to the sea and back. The other answers are details or are not true.",
+					"evidence": [
+						"She is going to lay her eggs",
+						"Then they race toward the water"
+					]
+				}
+			]
+		},
+		{
+			"id": "camels-built-for-the-desert",
+			"title": "Camels: Built for the Desert",
+			"paragraphs": [
+				"The desert is a hard place to live. In the daytime, the sun beats down, and the sand can be too hot to touch. Water is hard to find, and there may be no rain for months. Strong winds blow sand through the air. Yet one large animal walks across the desert as if it were no trouble at all. It is the camel.",
+				"There are two main kinds of camels. The dromedary camel has one hump on its back. It lives in hot deserts in the Middle East and northern Africa. The Bactrian camel has two humps. It lives in the deserts of central Asia, where summers are hot and winters are freezing cold.",
+				"Many people think a camel's hump is full of water. It is not! The hump is full of fat. When food is hard to find, the camel's body uses the fat for energy. If a camel goes a long time without eating, its hump gets smaller and may flop over to one side. After the camel eats well again, the hump stands up tall.",
+				"Camels are famous for going a long time without a drink. In the heat, a camel can go a week or more with no water at all. It can do this because its body is very careful with water. A camel hardly sweats until its body gets very hot. Even its nose helps. When the camel breathes out, its nose catches some of the water in its breath and keeps it.",
+				"When a camel does find water, it drinks a lot, and it drinks fast. A very thirsty camel can drink about thirty gallons in about thirteen minutes. That is almost enough water to fill a bathtub! Most animals would get sick from drinking that much so quickly, but a camel's body can handle it.",
+				"Camels also eat plants that many animals will not touch. They can eat dry grass, thorny bushes and salty plants. Their tough lips let them pull leaves off thorny branches without getting hurt.",
+				"A camel's body is built for the desert from head to toe. Start with its eyes. A camel has two rows of very long eyelashes on each eye. These lashes help keep sand out. It also has a thin, clear third eyelid. This eyelid slides across the eye like a windshield wiper to wipe sand away.",
+				"A camel's nose helps in a sandstorm, too. It can squeeze its nostrils shut to keep the blowing sand out. Its ears are small and have fur on the inside, which also blocks sand. Even in a strong wind, a camel can keep on walking.",
+				"Next, look at the feet. A camel has two toes on each foot, with a wide, leathery pad underneath. When the camel steps down, the pad spreads out. This keeps the camel from sinking into soft sand, the way snowshoes keep a person from sinking into snow.",
+				"Camels have thick pads of tough skin on their chests and knees, too. When a camel lies down on the hot ground, it rests on these pads. That keeps the rest of its body up off the hot sand.",
+				"Even a camel's fur helps. Its coat keeps out the heat of the sun during the day and keeps the camel warm on cold desert nights. Bactrian camels grow an extra-thick coat for the freezing winter. In the spring, it falls off in big clumps.",
+				"For thousands of years, people have counted on camels. Camels carried people and goods across deserts where horses could not go. Long lines of camels, called caravans, traveled for weeks between faraway towns. That is why camels are sometimes called the ships of the desert. Today, many families in desert places still keep camels for their milk, their wool and for travel."
+			],
+			"partTwoStarts": 6,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "What is inside a camel's hump?",
+					"correct": "Fat",
+					"wrong": [
+						"Water",
+						"Bones",
+						"Air"
+					],
+					"explanation": "The passage says the hump is not full of water. It is full of fat.",
+					"evidence": [
+						"The hump is full of fat"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "How is a dromedary camel different from a Bactrian camel?",
+					"correct": "It has one hump instead of two.",
+					"wrong": [
+						"It has three humps instead of one.",
+						"It lives where winters are freezing.",
+						"It has no hump at all."
+					],
+					"explanation": "The dromedary camel has one hump, and the Bactrian camel has two.",
+					"evidence": [
+						"The dromedary camel has one hump on its back",
+						"The Bactrian camel has two humps"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "What might it mean if a camel's hump is flopped over to one side?",
+					"correct": "The camel has not had much food lately.",
+					"wrong": [
+						"The camel just drank a lot of water.",
+						"The camel is about to run fast.",
+						"The camel is getting ready for winter."
+					],
+					"explanation": "The hump holds fat. When a camel goes a long time without eating, its body uses the fat and the hump gets smaller and flops over.",
+					"evidence": [
+						"If a camel goes a long time without eating, its hump gets smaller and may flop over to one side"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "How does a camel's third eyelid help it?",
+					"correct": "It wipes sand away from the eye.",
+					"wrong": [
+						"It helps the camel see at night.",
+						"It keeps the eye warm in winter.",
+						"It makes the camel's eyes look bigger."
+					],
+					"explanation": "The passage says the third eyelid slides across the eye like a windshield wiper to wipe sand away.",
+					"evidence": [
+						"slides across the eye like a windshield wiper to wipe sand away"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "Why could camels carry goods where horses could not go?",
+					"correct": "Their wide foot pads keep them from sinking in sand.",
+					"wrong": [
+						"They have longer legs than horses.",
+						"They can sleep while they walk.",
+						"Their humps hold extra water."
+					],
+					"explanation": "A camel's pads spread out like snowshoes, so it does not sink into soft desert sand. The hump holds fat, not water.",
+					"evidence": [
+						"This keeps the camel from sinking into soft sand",
+						"Camels carried people and goods across deserts where horses could not go"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 2,
+					"prompt": "The passage says long lines of camels were called caravans. What is a caravan?",
+					"correct": "A group that travels together a long way",
+					"wrong": [
+						"A small boat for crossing rivers",
+						"A tent where camels sleep",
+						"A pad of skin on a camel's knee"
+					],
+					"explanation": "Caravans were long lines of camels that traveled for weeks between faraway towns.",
+					"evidence": [
+						"Long lines of camels, called caravans, traveled for weeks between faraway towns"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the passage. Why were camels able to travel for weeks between desert towns?",
+					"correct": "They can go days without water and walk on soft sand.",
+					"wrong": [
+						"They drink only a little water at a time.",
+						"They can rest in big cities along the way.",
+						"Horses carried the camels' heavy loads."
+					],
+					"explanation": "Part 1 says a camel can go a week or more without water. Part 2 says its feet keep it from sinking into soft sand.",
+					"evidence": [
+						"In the heat, a camel can go a week or more with no water at all",
+						"This keeps the camel from sinking into soft sand"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the passage. What is the main idea of the whole passage?",
+					"correct": "A camel's body has many ways to live well in the desert.",
+					"wrong": [
+						"Camels carry water inside their humps.",
+						"Bactrian camels lose their coats in the spring.",
+						"Camels are the only animals in the desert."
+					],
+					"explanation": "Part 1 explains how camels handle heat, thirst and hunger. Part 2 goes from head to toe through the body parts that help them in sand and wind.",
+					"evidence": [
+						"A camel's body is built for the desert from head to toe",
+						"Yet one large animal walks across the desert as if it were no trouble at all"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-first-teddy-bears",
+			"title": "How the Teddy Bear Got Its Name",
+			"paragraphs": [
+				"Many children have a teddy bear. It might sit on a bed or ride along on trips. But have you ever wondered why it is called a teddy bear? The answer goes back more than one hundred years, to a president and a hunting trip.",
+				"Theodore Roosevelt was the president of the United States from 1901 to 1909. Many people called him Teddy, though he did not like that nickname very much. Roosevelt loved the outdoors. He liked to ride horses, hike in the mountains and study animals and birds. When he was a boy, he was often sick, so he worked hard to grow strong. He also liked to hunt.",
+				"In November 1902, Roosevelt went on a bear hunt in the state of Mississippi. He and a group of hunters rode through the swampy woods with their dogs. The weather was hot, and the ground was muddy. They searched for days. But the president did not find a single bear.",
+				"The guides on the trip wanted to help. One day, while the president was back at camp, their dogs chased an old black bear. The guides caught the bear and tied it to a tree. Then they sent for Roosevelt to come and shoot it.",
+				"When Roosevelt saw the tired bear tied to the tree, he said no. He did not think it was fair to shoot an animal that could not get away. A real hunter, he believed, should never do such a thing. He would not shoot the bear. Some of the other hunters were surprised.",
+				"Newspapers soon told the story all over the country. An artist named Clifford Berryman drew a cartoon about it. In the cartoon, the president holds up his hand and turns away from the bear. Later, Berryman drew the bear again and again. He made it small and round, with big eyes and fuzzy ears. People loved the cute little bear.",
+				"In Brooklyn, New York, a man named Morris Michtom saw the cartoon. He and his wife, Rose, had a small shop where they sold candy and other things. Rose was good at sewing. She decided to make a toy bear, soft and cuddly like the one in the cartoon.",
+				"Rose made the bear out of soft, fuzzy cloth. She gave it shiny button eyes. Its arms and legs could move. The Michtoms put the bear in their shop window with a sign. The sign said \"Teddy's bear.\"",
+				"People noticed the bear right away. Many wanted one of their own, so Rose made more. The story goes that Morris wrote a letter to the president to ask if he could use the name Teddy. People say Roosevelt wrote back and said yes. Soon the Michtoms were so busy making bears that they started a toy company.",
+				"At almost the same time, a toy maker in Germany was making bears, too. Margarete Steiff had a company that made stuffed animals. Her nephew Richard liked to draw the bears at the zoo. The company made a toy bear whose arms and legs could move. In 1903, a buyer from America saw the bear at a big toy fair. He ordered three thousand of them!",
+				"Before long, children all over America wanted a teddy bear. Some bears were big, and some were small. Some were brown, and some were white. A few even had music boxes inside. Teddy bears became one of the best-loved toys in the world.",
+				"Today, teddy bears come in every color and size. Some people even collect old ones. The next time you hug a teddy bear, think about the president who would not shoot the bear in the woods. His choice helped give the world one of its favorite toys."
+			],
+			"partTwoStarts": 6,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "Where did Roosevelt go on a bear hunt in 1902?",
+					"correct": "Mississippi",
+					"wrong": [
+						"New York",
+						"Germany",
+						"Brooklyn"
+					],
+					"explanation": "The passage says Roosevelt went on a bear hunt in the state of Mississippi.",
+					"evidence": [
+						"Roosevelt went on a bear hunt in the state of Mississippi"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 1,
+					"prompt": "The passage says Teddy was Roosevelt's nickname. What is a nickname?",
+					"correct": "A short or friendly name used instead of a real name",
+					"wrong": [
+						"The name of the town where someone lives",
+						"A special title given only to presidents",
+						"A name for a kind of toy bear"
+					],
+					"explanation": "Theodore Roosevelt's real name was Theodore, but many people called him Teddy instead.",
+					"evidence": [
+						"Many people called him Teddy, though he did not like that nickname very much"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Why did the guides tie the bear to a tree?",
+					"correct": "So the president could finally get a bear",
+					"wrong": [
+						"So the bear could rest in the shade",
+						"So their dogs could play with it",
+						"So an artist could draw a picture of it"
+					],
+					"explanation": "The president had searched for days without finding a bear, and the guides wanted to help, so they caught one and sent for him.",
+					"evidence": [
+						"But the president did not find a single bear",
+						"The guides on the trip wanted to help"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "What did the sign in the Michtoms' window say?",
+					"correct": "Teddy's bear",
+					"wrong": [
+						"Bears for sale",
+						"The president's bear",
+						"Rose's bear"
+					],
+					"explanation": "The Michtoms put the bear in their window with a sign that said \"Teddy's bear.\"",
+					"evidence": [
+						"Teddy's bear"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "What does the order from the American buyer show?",
+					"correct": "Many Americans wanted to buy toy bears.",
+					"wrong": [
+						"The German bears cost very little.",
+						"Richard Steiff lived in America.",
+						"Toy fairs sold only bears."
+					],
+					"explanation": "A buyer orders a lot of something only when he thinks many people will buy it. Three thousand is a very big order.",
+					"evidence": [
+						"He ordered three thousand of them"
+					]
+				},
+				{
+					"kind": "sequence",
+					"part": 2,
+					"prompt": "Which of these happened first?",
+					"correct": "Morris Michtom saw the cartoon.",
+					"wrong": [
+						"Rose made more bears for shoppers.",
+						"The Michtoms started a toy company.",
+						"Children all over America wanted a teddy bear."
+					],
+					"explanation": "Morris saw the cartoon, and then Rose made the first bear. More bears, the company and bears all over America came after that.",
+					"evidence": [
+						"a man named Morris Michtom saw the cartoon"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the passage. How did newspapers help the teddy bear become popular?",
+					"correct": "Their stories and cartoons made people love the bear.",
+					"wrong": [
+						"They sold teddy bears in their offices.",
+						"They printed a pattern for sewing bears.",
+						"They gave a free bear to every child."
+					],
+					"explanation": "Part 1 says newspapers told the story and printed a cartoon of a cute bear. Part 2 says the cartoon gave Rose the idea for her toy.",
+					"evidence": [
+						"Newspapers soon told the story all over the country",
+						"a man named Morris Michtom saw the cartoon"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the passage. What is the main idea of the whole passage?",
+					"correct": "A story about a president and a bear led to a favorite toy.",
+					"wrong": [
+						"Theodore Roosevelt liked to ride horses and hike.",
+						"Margarete Steiff made stuffed animals in Germany.",
+						"Some people like to collect old teddy bears."
+					],
+					"explanation": "Part 1 tells the story of the bear hunt. Part 2 tells how that story turned into the teddy bear. The other answers are details.",
+					"evidence": [
+						"He would not shoot the bear",
+						"His choice helped give the world one of its favorite toys"
+					]
+				}
+			]
+		},
+		{
+			"id": "snowflakes-up-close",
+			"title": "Snowflakes Up Close",
+			"paragraphs": [
+				"Catch a snowflake on a dark mitten and look at it closely before it melts. You may see a tiny, lacy star with six points. Each point may have little branches, like a tree or a feather. Most people never stop to look at just one snowflake. But it is worth a look. How does something so small become so beautiful?",
+				"A snowflake begins high up in a cloud, where the air is below freezing. The cloud is full of water vapor. Water vapor is water in the form of a gas, and it is too small to see. The cloud also holds tiny specks of dust and pollen floating in the air.",
+				"When the air is cold enough, some of the water vapor freezes onto one of those specks. It makes a tiny piece of ice called an ice crystal. More water vapor freezes onto the crystal, and it begins to grow. It grows bigger and heavier, and soon it starts to fall.",
+				"Ice is made of tiny bits of water. They like to fit together in groups of six. That is why snowflakes almost always have six sides or six points. You will almost never find one with four points or eight. Next time it snows, try it. Count the points on a flake.",
+				"The shape of a snowflake depends on the air around it. In some air, flakes grow into flat plates with six sides. In other air, they grow into long, thin needles or tiny columns. Stars with lots of branches grow best when the air is very cold and damp.",
+				"As a snowflake falls, it passes through all kinds of air. The air may be colder or warmer. It may be wetter or drier. Each change makes it grow a little differently. No two snowflakes take exactly the same path to the ground. That is why people say that no two snowflakes are alike.",
+				"One man spent almost his whole life looking at snowflakes. His name was Wilson Bentley. He was born in 1865 and grew up on a farm in Jericho, Vermont, where there is plenty of snow. When he was fifteen, his mother gave him a microscope. He used it to look at drops of water and leaves and, best of all, snowflakes.",
+				"Wilson tried to draw the snowflakes he saw. But they melted too fast for him to finish. He wanted a better way to save their shapes. He decided to take photographs of them. In those days, a camera was a big wooden box, and taking a picture took a long time.",
+				"Wilson's parents spent a lot of money to buy him a camera. Wilson hooked it up to his microscope. For two winters, he tried again and again, but his pictures did not come out. Then, on January 15, 1885, when he was nineteen years old, he made the first clear photograph of a single snowflake.",
+				"Taking the pictures was hard work. Wilson stood outside in the snow holding a wooden tray covered with black velvet. When a good snowflake landed on it, he lifted the flake with a thin stick, so his warm fingers would not melt it. He worked in a cold shed with no heat. He even held his breath, so his warm breath would not melt the flake.",
+				"Over many years, Wilson took pictures of more than five thousand snowflakes. He never found two that were exactly the same. Some of his neighbors thought he was wasting his time. But scientists and teachers wanted to see his pictures. People began to call him Snowflake Bentley.",
+				"In 1931, a book of his snowflake pictures came out. People still look at those pictures today. Thanks to Wilson Bentley, anyone can see the beautiful shapes that are usually gone in a second."
+			],
+			"partTwoStarts": 6,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "Where does a snowflake begin?",
+					"correct": "High up in a cloud",
+					"wrong": [
+						"On the cold ground",
+						"Inside a mitten",
+						"At the bottom of a lake"
+					],
+					"explanation": "The passage says a snowflake begins high up in a cloud.",
+					"evidence": [
+						"A snowflake begins high up in a cloud"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 1,
+					"prompt": "The passage says a cloud is full of water vapor. What is water vapor?",
+					"correct": "Water in the form of a gas",
+					"wrong": [
+						"Water that has frozen solid",
+						"A speck of dust in the air",
+						"Rain falling from a cloud"
+					],
+					"explanation": "The passage says water vapor is water in the form of a gas, too small to see.",
+					"evidence": [
+						"Water vapor is water in the form of a gas"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Two snowflakes start in the same cloud. Why might they look different when they land?",
+					"correct": "They fell through different air on the way down.",
+					"wrong": [
+						"One of them has eight points.",
+						"One is made of dust instead of ice.",
+						"They landed on different mittens."
+					],
+					"explanation": "Each change in the air makes a flake grow a little differently, and no two flakes take the same path down.",
+					"evidence": [
+						"Each change makes it grow a little differently",
+						"No two snowflakes take exactly the same path to the ground"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "What did Wilson Bentley's mother give him?",
+					"correct": "A microscope",
+					"wrong": [
+						"A camera",
+						"A wooden tray",
+						"A book of pictures"
+					],
+					"explanation": "The passage says his mother gave him a microscope when he was fifteen.",
+					"evidence": [
+						"his mother gave him a microscope"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "Why did Wilson cover his tray with black velvet?",
+					"correct": "So the white snowflakes were easy to see",
+					"wrong": [
+						"So the tray would stay warm",
+						"So the snowflakes would stick together",
+						"So his neighbors would not see it"
+					],
+					"explanation": "White snowflakes stand out against something black, which made it easy to pick out a good one.",
+					"evidence": [
+						"holding a wooden tray covered with black velvet"
+					]
+				},
+				{
+					"kind": "sequence",
+					"part": 2,
+					"prompt": "Which of these did Wilson do first?",
+					"correct": "He tried to draw snowflakes.",
+					"wrong": [
+						"He hooked a camera to his microscope.",
+						"He photographed his first snowflake.",
+						"He made a book of pictures."
+					],
+					"explanation": "Wilson drew snowflakes first. When they melted too fast, he decided to photograph them.",
+					"evidence": [
+						"Wilson tried to draw the snowflakes he saw"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the passage. Why did Wilson never find two snowflakes that were exactly the same?",
+					"correct": "Each one grows differently on its way down.",
+					"wrong": [
+						"He only looked at very small snowflakes.",
+						"His camera changed their shapes.",
+						"Snow in Vermont is not made of ice."
+					],
+					"explanation": "Part 1 says each change in the air makes a flake grow differently. Part 2 says Wilson never found two that were the same.",
+					"evidence": [
+						"Each change makes it grow a little differently",
+						"He never found two that were exactly the same"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the passage. What is the main idea of the whole passage?",
+					"correct": "Snowflakes grow into beautiful shapes, and one man found a way to photograph them.",
+					"wrong": [
+						"Wilson Bentley grew up on a farm in Vermont.",
+						"Water vapor is too small for people to see.",
+						"Long ago, cameras were big wooden boxes."
+					],
+					"explanation": "Part 1 explains how snowflakes form and get their shapes. Part 2 tells how Wilson Bentley photographed them. The other answers are details.",
+					"evidence": [
+						"How does something so small become so beautiful?",
+						"he made the first clear photograph of a single snowflake"
+					]
+				}
+			]
+		},
+		{
+			"id": "giraffes-life-up-high",
+			"title": "Giraffes: Life Up High",
+			"paragraphs": [
+				"Imagine looking into a second-floor window without standing on anything. A giraffe could do it! Giraffes are the tallest animals in the world. A grown male can be about eighteen feet tall. That is about as tall as three grown-ups standing on each other's shoulders.",
+				"Giraffes live in Africa. They live in dry grasslands and open woods, where tall trees are spread far apart. Their long legs and long necks let them reach leaves that other animals cannot.",
+				"A giraffe's neck can be six feet long. You might think such a long neck has lots of bones. But a giraffe has only seven neck bones. That is the same number you have! Each of a giraffe's neck bones is just much, much longer than yours. One giraffe neck bone can be almost a foot long.",
+				"Giraffes eat leaves, and their favorite leaves come from acacia trees. Acacia trees have long, sharp thorns. But a giraffe does not mind. It wraps its long tongue around a branch and pulls the leaves into its mouth. Its tongue can be about a foot and a half long! Thick spit coats the tongue and helps protect it from the thorns.",
+				"A giraffe's tongue is dark purple or almost black. Scientists think the dark color may protect it from sunburn, since a giraffe spends so much time eating in the bright sun. A giraffe may eat for most of the day. A big one can eat about seventy-five pounds of leaves in a single day.",
+				"Giraffes get a lot of water from the leaves they eat, so they do not need to drink very often. That is a good thing, because drinking is hard for a giraffe! To reach water on the ground, it has to spread its front legs far apart or bend its knees. Then it lowers its long neck all the way down.",
+				"All of that height needs a strong heart. A giraffe's heart is about two feet long and can weigh about twenty-five pounds. It has to pump hard to push blood all the way up that long neck to the brain.",
+				"Each giraffe has its own pattern of brown patches. No two giraffes have exactly the same pattern, just as no two people have the same fingerprints. The patches help giraffes blend in with the light and shadows under trees. Scientists also use the patterns to tell one giraffe from another.",
+				"On top of its head, a giraffe has two short horns covered in skin and fur. These horns are called ossicones. Male giraffes sometimes swing their long necks and bump each other with them to see who is stronger. This contest is called necking.",
+				"A baby giraffe is called a calf. A mother giraffe stands up when her calf is born, so the calf drops about five feet to the ground! The fall does not hurt it. Within about an hour, the wobbly calf stands up on its long legs. Soon it is drinking milk from its mother. A newborn calf is already about six feet tall, which is taller than most grown-up people.",
+				"Giraffes do not sleep much. They rest for only a short time each day, often standing up. Sometimes they lie down with their legs tucked under their bodies. To nap, a giraffe may rest its head on its back, curving its neck like a big letter C.",
+				"A giraffe's height helps it in another way, too. From up high, it can see far across the grassland. Other animals, such as zebras, often stay near giraffes. When the giraffes stop eating and stare in one direction, the other animals know to watch out."
+			],
+			"partTwoStarts": 6,
+			"questions": [
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "How many bones are in a giraffe's neck?",
+					"correct": "Seven",
+					"wrong": [
+						"Seventy",
+						"Two",
+						"Seventeen"
+					],
+					"explanation": "The passage says a giraffe has only seven neck bones, the same number people have.",
+					"evidence": [
+						"a giraffe has only seven neck bones"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 1,
+					"prompt": "What helps protect a giraffe's tongue from thorns?",
+					"correct": "Thick spit",
+					"wrong": [
+						"Sharp teeth",
+						"Its dark color",
+						"Its long neck"
+					],
+					"explanation": "The passage says thick spit coats the tongue and helps protect it from the thorns.",
+					"evidence": [
+						"Thick spit coats the tongue and helps protect it from the thorns"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 1,
+					"prompt": "Why does the author compare a giraffe to three grown-ups standing on each other's shoulders?",
+					"correct": "To help readers picture how tall it is",
+					"wrong": [
+						"To show that giraffes like to climb",
+						"To explain how giraffes sleep",
+						"To tell how much giraffes eat"
+					],
+					"explanation": "Eighteen feet is hard to imagine. Picturing three grown-ups stacked up helps readers see how tall that is.",
+					"evidence": [
+						"That is about as tall as three grown-ups standing on each other's shoulders"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"part": 2,
+					"prompt": "The passage says a giraffe's patches help it blend in. What does blend in mean?",
+					"correct": "Be hard to see against what is around it",
+					"wrong": [
+						"Mix its food with its tongue",
+						"Stand out with bright colors",
+						"Grow taller than other animals"
+					],
+					"explanation": "The patches look like the light and shadows under trees, so a giraffe standing there is hard to spot.",
+					"evidence": [
+						"The patches help giraffes blend in with the light and shadows under trees"
+					]
+				},
+				{
+					"kind": "literal",
+					"part": 2,
+					"prompt": "About how long after it is born does a giraffe calf stand up?",
+					"correct": "About an hour",
+					"wrong": [
+						"About a week",
+						"About a day",
+						"About a minute"
+					],
+					"explanation": "The passage says that within about an hour, the wobbly calf stands up.",
+					"evidence": [
+						"Within about an hour, the wobbly calf stands up on its long legs"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": 2,
+					"prompt": "Why might zebras stay near giraffes?",
+					"correct": "Giraffes can spot danger from far away.",
+					"wrong": [
+						"Giraffes share their leaves with zebras.",
+						"Giraffes keep zebras warm at night.",
+						"Zebras like to rest under giraffes."
+					],
+					"explanation": "From up high, giraffes see far across the grassland. When they stare in one direction, other animals know to watch out.",
+					"evidence": [
+						"From up high, it can see far across the grassland",
+						"the other animals know to watch out"
+					]
+				},
+				{
+					"kind": "inference",
+					"part": "both",
+					"prompt": "Use both parts of the passage. Why does a giraffe need such a big, strong heart?",
+					"correct": "It must push blood up a very long neck.",
+					"wrong": [
+						"It must help the giraffe drink every day.",
+						"It must keep the giraffe's tongue dark.",
+						"It must give the giraffe its patches."
+					],
+					"explanation": "Part 1 says a giraffe's neck can be six feet long. Part 2 says the heart has to pump hard to get blood all the way up it.",
+					"evidence": [
+						"A giraffe's neck can be six feet long",
+						"It has to pump hard to push blood all the way up that long neck to the brain"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"part": "both",
+					"prompt": "Use both parts of the passage. What is the main idea of the whole passage?",
+					"correct": "A giraffe's great height shapes how it eats, drinks and lives.",
+					"wrong": [
+						"Giraffes and people have the same number of neck bones.",
+						"Baby giraffes are taller than most grown-ups.",
+						"Giraffes like the leaves of acacia trees best."
+					],
+					"explanation": "Part 1 shows how height helps giraffes eat and makes drinking hard. Part 2 shows how it affects their hearts, babies, sleep and safety. The other answers are details.",
+					"evidence": [
+						"Giraffes are the tallest animals in the world",
+						"A giraffe's height helps it in another way, too"
+					]
+				}
+			]
 		}
 	]
 }

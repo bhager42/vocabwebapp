@@ -1100,6 +1100,1115 @@
 					]
 				}
 			]
+		},
+		{
+			"id": "sequoyah-and-the-talking-leaves",
+			"title": "Sequoyah and the Talking Leaves",
+			"paragraphs": [
+				"In the early 1800s, a Cherokee man named Sequoyah saw white soldiers and traders do something odd. They made marks on paper. Later, another person could look at the marks and know just what the writer had been thinking. The Cherokee called these papers \"talking leaves.\" He began to wonder. If English speakers could put their words on paper, why couldn't the Cherokee?",
+				"Sequoyah was born around 1770 in a town in what is now Tennessee. Back then, Cherokee lands spread across parts of Tennessee, Georgia, Alabama and the Carolinas. They included the mountains of western North Carolina. He grew up speaking Cherokee. He never learned to speak, read or write English. As a young man, he became a silversmith. He made jewelry and other things out of silver. He was known as a clever and careful worker.",
+				"At that time, no one wrote in Cherokee. It was only spoken. People passed down their history, stories and laws by telling them aloud. Sequoyah believed that writing would make his people stronger. Letters could carry news between towns that were far apart. Laws could be written down so everyone knew them. Stories that elders told could be saved for children not yet born.",
+				"Around 1809, he set to work. His first idea was to make a picture, or symbol, for every Cherokee word. He drew symbol after symbol on pieces of bark and scraps of paper. But it soon became clear that this plan would not work. There were thousands and thousands of words. No one could ever remember a different symbol for every one of them.",
+				"Many people did not understand what he was doing. Some of his neighbors thought he was wasting his time. A few even worried that he was doing some kind of strange magic. One story says his wife got so upset that she threw his work into the fire, and he had to begin again. Still, Sequoyah did not give up.",
+				"Then he had a new idea. He listened carefully to the way Cherokee words were spoken. He noticed that every word was made from a small number of sounds, or syllables, put together in different ways. Instead of a symbol for every word, he decided to make a symbol for every syllable. That would take far fewer symbols.",
+				"He spent years listening to the sounds of his language and sorting them. In the end, he identified eighty-six syllables. He gave each one its own symbol. Some symbols looked like English letters he had seen in books. But he used them for very different sounds. Others he invented or changed. A list of symbols like this, where each symbol stands for a syllable, is called a syllabary.",
+				"Sequoyah taught his symbols to his young daughter, Ayoka. Around 1821, he showed them to the leaders of the Cherokee Nation. The story is told in different ways. In one, the leaders tested it by sending Ayoka away, out of hearing. Then they told Sequoyah some words to write down. When Ayoka returned, she looked at the paper and read the words aloud exactly. The leaders were amazed.",
+				"The new writing spread faster than anyone had dreamed. Each symbol matched a sound people already knew. So a Cherokee speaker could learn to read in just a few days or weeks. People taught each other in their homes and in the fields. Within a few years, thousands of Cherokee could read and write in their own language.",
+				"In 1828, the Cherokee Nation began printing a newspaper called the Cherokee Phoenix. It was printed in both English and Cherokee, using Sequoyah's symbols. It was the first newspaper ever printed by Native Americans. The Cherokee also used the new writing for laws, letters, songs and much more.",
+				"What Sequoyah did is amazing for another reason. He could not read any language when he began. He did not copy anyone else's system. Instead, he worked out on his own how sounds could be turned into symbols. Experts say it is very rare for one person to invent a whole way of writing. Sequoyah is one of the few people known to have done it.",
+				"Later, Sequoyah moved west to what is now Oklahoma. Many Cherokee people lived there. The Cherokee Nation honored him with a silver medal for his work. A statue of him stands in the United States Capitol in Washington, D.C. Some people think California's giant sequoia trees were named after him, but no one knows for sure.",
+				"Today, there are three Cherokee tribes in the United States. Two of them, the Cherokee Nation and the United Keetoowah Band, are in Oklahoma. The third, the Eastern Band of Cherokee Indians, is in western North Carolina. All three still use Sequoyah's syllabary. You can see it on road signs and buildings in the town of Cherokee, North Carolina. Some children there go to a school where lessons are in Cherokee. They learn to read and write with Sequoyah's symbols.",
+				"Cherokee writing has even moved onto computers. Today, it can be typed on phones and computers, so people can text and email in Cherokee. Writing that began as scratches on bark now zips around the world in a second.",
+				"At first, hardly anyone believed in Sequoyah's idea. In the end, his talking leaves helped his people keep their language, their stories and their history alive."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did the Cherokee call papers with writing on them?",
+					"correct": "Talking leaves",
+					"wrong": [
+						"Silver letters",
+						"Bark books",
+						"Phoenix pages"
+					],
+					"explanation": "The passage says the Cherokee called these papers \"talking leaves.\"",
+					"evidence": [
+						"talking leaves"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does the story about Sequoyah's work being thrown into the fire show about him?",
+					"correct": "He kept going even when things went badly.",
+					"wrong": [
+						"He did not care about his family.",
+						"He worked best with help from others.",
+						"He wanted to go back to making silver."
+					],
+					"explanation": "After losing his work, Sequoyah had to start over, and he did. The passage says he did not give up.",
+					"evidence": [
+						"she threw his work into the fire, and he had to begin again",
+						"Still, Sequoyah did not give up"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is a syllabary?",
+					"correct": "A set of symbols that each stand for a syllable",
+					"wrong": [
+						"A list of every word in a language",
+						"A newspaper printed in two languages",
+						"A picture drawn on a piece of bark"
+					],
+					"explanation": "The passage says a list of symbols where each symbol stands for a syllable is called a syllabary.",
+					"evidence": [
+						"A list of symbols like this, where each symbol stands for a syllable, is called a syllabary"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How many syllables did Sequoyah identify in the Cherokee language?",
+					"correct": "Eighty-six",
+					"wrong": [
+						"Twenty-six",
+						"Eight",
+						"Thousands"
+					],
+					"explanation": "The passage says he identified eighty-six syllables and gave each one a symbol.",
+					"evidence": [
+						"he identified eighty-six syllables"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the leaders send Ayoka out of hearing during the test?",
+					"correct": "To be sure she was reading, not repeating what she heard",
+					"wrong": [
+						"So she would not be bored by the meeting",
+						"So she could fetch more paper and ink",
+						"So she could practice the symbols alone"
+					],
+					"explanation": "If Ayoka could not hear the words, the only way she could know them was by reading the paper. That proved the writing worked.",
+					"evidence": [
+						"sending Ayoka away, out of hearing",
+						"she looked at the paper and read the words aloud exactly"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these happened last?",
+					"correct": "The Cherokee Phoenix was first printed.",
+					"wrong": [
+						"Sequoyah tried a symbol for every word.",
+						"Sequoyah showed the syllabary to the leaders.",
+						"Sequoyah began listening for syllables."
+					],
+					"explanation": "Sequoyah tried word symbols around 1809, then worked out syllables, and showed the leaders around 1821. The Phoenix came in 1828.",
+					"evidence": [
+						"In 1828, the Cherokee Nation began printing a newspaper called the Cherokee Phoenix"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why was a symbol for each syllable a better plan than a symbol for each word?",
+					"correct": "There are far fewer syllables than words to remember.",
+					"wrong": [
+						"Syllables are easier to draw on bark.",
+						"English was already written that way.",
+						"Every Cherokee word has one syllable."
+					],
+					"explanation": "There were thousands of words, too many symbols for anyone to remember. Every word was built from a small number of syllables, so far fewer symbols were needed.",
+					"evidence": [
+						"There were thousands and thousands of words",
+						"every word was made from a small number of sounds, or syllables"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Sequoyah invented a way to write Cherokee that his people still use.",
+					"wrong": [
+						"The Cherokee Phoenix was printed in English and Cherokee.",
+						"Sequoyah was a silversmith who made jewelry.",
+						"Some trees in California may be named after Sequoyah."
+					],
+					"explanation": "The passage tells how Sequoyah created the syllabary, how it spread, and how it is still used today. The other answers are details.",
+					"evidence": [
+						"he decided to make a symbol for every syllable",
+						"All three still use Sequoyah's syllabary"
+					]
+				}
+			]
+		},
+		{
+			"id": "building-the-statue-of-liberty",
+			"title": "Building the Statue of Liberty",
+			"paragraphs": [
+				"Every year, millions of people ride a ferry across New York Harbor. They go to visit a giant copper woman who holds a torch high above her head. She is the Statue of Liberty, one of the most famous landmarks in the world. But the statue did not start out in New York. It began as an idea in France. In the end, it took more than twenty years, two countries and over a hundred thousand ordinary people to bring it to life.",
+				"Many people say the idea came from a French professor named Édouard de Laboulaye. In 1865, he suggested that France give the United States a great monument. The gift would celebrate the friendship between the two countries. That friendship went back to the American Revolution, when France helped the colonies win their freedom from Britain. It would also celebrate liberty, or freedom, which both nations held dear.",
+				"A young sculptor named Frédéric Auguste Bartholdi liked the idea. In 1871, he sailed to New York to look for the perfect place for a statue. As his ship entered the harbor, he spotted a small island. He decided it was the ideal spot, because every ship arriving in New York would pass right by it.",
+				"Bartholdi designed a woman in a flowing robe, stepping forward. In her raised right hand she holds a torch, a symbol of light and knowledge. In her left arm she carries a tablet. On it is the date July 4, 1776, written in Roman numerals. That is the day the Declaration of Independence was adopted. At her feet lies a broken chain, a symbol of freedom from cruel rulers and from slavery.",
+				"Building a statue more than 150 feet tall was a huge challenge. A solid statue that size would be far too heavy. Instead, Bartholdi planned to make her skin out of thin sheets of copper. Each sheet was only about as thick as two pennies stacked together. But a thin copper skin could not stand up by itself. It needed something strong inside to hold it up and keep it steady in powerful winds.",
+				"For that job, Bartholdi turned to the engineer Gustave Eiffel, who would later build the Eiffel Tower in Paris. Eiffel designed a tall iron tower to stand inside the statue, like a skeleton. Long, bendable iron bars connected the tower to the copper skin. Metal grows a little in the heat and shrinks in the cold. The bars let the skin shift with the wind and the weather without cracking. It was a clever new idea.",
+				"To shape the copper, workers in Paris first built wooden molds of each part of the statue. Then they laid the copper sheets over the molds. They hammered them by hand until the sheets took the right shape. There were about three hundred copper pieces in all. The work took years. As the statue was put together, crowds came to watch the giant woman rise above the rooftops of Paris.",
+				"Meanwhile, Americans had their own job to do. France would pay for the statue. But the United States agreed to pay for the pedestal, the tall stone base she would stand on. Raising the money turned out to be hard. Many rich people were not interested. By 1885, work on the pedestal had stopped, because there was no money left.",
+				"A newspaper publisher named Joseph Pulitzer decided to help. Pulitzer had come to America as a poor young immigrant. He believed the statue belonged to all Americans, not just the rich. In his newspaper, The World, he asked everyone to give whatever they could, no matter how small. He promised to print the name of every person who gave, even if the gift was only a penny.",
+				"People responded. Children sent in their pocket money. Workers sent in a few cents from their pay. In about five months, more than 120,000 people gave money. Most of them gave less than a dollar. Together, they raised more than $100,000, enough to finish the pedestal.",
+				"Back in Paris, the finished statue was taken apart. Its pieces were packed into more than two hundred wooden crates and loaded onto a French ship. In June 1885, the ship arrived in New York Harbor. It took workers months to put the statue back together on her new pedestal. They fastened the copper pieces to Eiffel's iron tower with hundreds of thousands of metal pins called rivets.",
+				"On October 28, 1886, the statue was finally unveiled. Huge crowds gathered for a parade, and boats filled the harbor, blowing their whistles. President Grover Cleveland spoke at the ceremony. The official name of the statue was Liberty Enlightening the World.",
+				"When the statue was new, she was the color of a shiny new penny. But copper changes when it is out in the air and rain for a long time. Slowly, a thin layer called a patina formed on her surface. Over about thirty years, she turned the soft blue-green color she is today. The patina is not damage. It actually protects the copper underneath.",
+				"Over the years, the statue came to mean something new. Nearby was Ellis Island. Between 1892 and 1954, millions of immigrants arrived there from other countries. For many of them, the statue was one of the first things they saw in their new country. A poem by Emma Lazarus, \"The New Colossus,\" was placed inside the pedestal in 1903. In it, the statue welcomes people from other lands: \"Give me your tired, your poor, your huddled masses yearning to breathe free.\"",
+				"Today, visitors who are willing to climb 354 steps can stand inside her crown and look out over the harbor. The statue began as an idea in France. Now it is a symbol of freedom and welcome for people all over the world."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Gustave Eiffel design for the statue?",
+					"correct": "An iron tower inside to hold it up",
+					"wrong": [
+						"The copper crown on her head",
+						"The stone pedestal she stands on",
+						"The torch in her right hand"
+					],
+					"explanation": "Eiffel designed a tall iron tower to stand inside the statue, like a skeleton, to hold up the copper skin.",
+					"evidence": [
+						"Eiffel designed a tall iron tower to stand inside the statue, like a skeleton"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Pulitzer promise to print the name of everyone who gave, even for a penny?",
+					"correct": "So people who gave a little would feel part of it",
+					"wrong": [
+						"So he could ask them for money again",
+						"Because the law said he had to",
+						"So rich people would give less"
+					],
+					"explanation": "Pulitzer believed the statue belonged to all Americans. Printing every name, however small the gift, showed that every gift counted.",
+					"evidence": [
+						"he believed the statue belonged to all Americans, not just the rich",
+						"He promised to print the name of every person who gave, even if the gift was only a penny"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says a patina formed on the statue. What is a patina?",
+					"correct": "A thin layer that forms on metal over time",
+					"wrong": [
+						"A tablet carried in the statue's arm",
+						"A wooden mold for shaping copper",
+						"A tall stone base for a statue"
+					],
+					"explanation": "The passage says a thin layer called a patina slowly formed on the copper, turning it blue-green.",
+					"evidence": [
+						"Slowly, a thin layer called a patina formed on her surface"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Who agreed to pay for the pedestal?",
+					"correct": "The United States",
+					"wrong": [
+						"France",
+						"Gustave Eiffel",
+						"Bartholdi"
+					],
+					"explanation": "France paid for the statue, and the United States agreed to pay for the pedestal.",
+					"evidence": [
+						"the United States agreed to pay for the pedestal"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these happened first?",
+					"correct": "Bartholdi sailed to New York to choose a spot.",
+					"wrong": [
+						"Pulitzer asked his readers to give money.",
+						"The statue was packed into wooden crates.",
+						"Emma Lazarus's poem was placed in the pedestal."
+					],
+					"explanation": "Bartholdi sailed to New York in 1871. Pulitzer's appeal and the crates came in the 1880s, and the poem was placed in 1903.",
+					"evidence": [
+						"In 1871, he sailed to New York to look for the perfect place for a statue"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does the story of the pedestal money show?",
+					"correct": "Many small gifts together can pay for something big.",
+					"wrong": [
+						"Only rich people cared about the statue.",
+						"France paid for the statue and the pedestal.",
+						"The pedestal cost less than a dollar to build."
+					],
+					"explanation": "Most of the 120,000 people gave less than a dollar, but together they raised more than $100,000, enough to finish the pedestal.",
+					"evidence": [
+						"Most of them gave less than a dollar",
+						"enough to finish the pedestal"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did the statue's island make it a good symbol of welcome?",
+					"correct": "People arriving by ship would see it first.",
+					"wrong": [
+						"Few people would be able to visit it.",
+						"Its rock was the best for a pedestal.",
+						"It was the only land France owned."
+					],
+					"explanation": "Bartholdi chose the island because every ship would pass it, and for many immigrants the statue was one of the first things they saw in America.",
+					"evidence": [
+						"every ship arriving in New York would pass right by it",
+						"the statue was one of the first things they saw in their new country"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "The statue was a gift from France that took many people and years to build.",
+					"wrong": [
+						"Gustave Eiffel later built a famous tower in Paris.",
+						"The statue turned blue-green over about thirty years.",
+						"Visitors can climb many steps to reach her crown."
+					],
+					"explanation": "The passage follows the statue from an idea in France, through its design, building and the pedestal campaign, to its unveiling. The other answers are details.",
+					"evidence": [
+						"It began as an idea in France",
+						"it took more than twenty years, two countries and over a hundred thousand ordinary people to bring it to life"
+					]
+				}
+			]
+		},
+		{
+			"id": "driving-on-mars",
+			"title": "Driving on Mars: The Story of the Mars Rovers",
+			"paragraphs": [
+				"Imagine trying to drive a car that is tens of millions of miles away. You cannot see the road with your own eyes. Every command you send takes several minutes to arrive, and the answer takes several minutes more to come back. If the car gets stuck, no one can go and push it out. This is what it is like to drive a rover on Mars.",
+				"Mars is the fourth planet from the Sun, the next one out past Earth. It is often called the Red Planet. Its dusty ground contains a lot of iron that has rusted, which gives it a reddish color. Mars is a cold, dry desert with very thin air that people cannot breathe. But long ago, scientists think, it may have been warmer and wetter, with rivers and lakes. If so, a big question follows: did tiny living things ever exist there?",
+				"Sending people to Mars to find out would be very hard and risky. So, starting in the 1990s, NASA, the United States space agency, sent robot explorers called rovers. A rover is a robot car that can drive around on another world. It carries cameras and science tools to study the rocks, soil and air.",
+				"The first rover was a tiny one named Sojourner. It landed in 1997 and was about the size of a microwave oven. Its lander bounced to a stop on Mars wrapped in giant airbags. Then Sojourner rolled down a ramp onto the ground. It moved only about the length of a football field in all. But it proved that a rover could work on Mars.",
+				"In January 2004, two larger twin rovers landed on opposite sides of Mars. They were named Spirit and Opportunity. Each was about the size of a golf cart. Each one ran on solar panels, which turn sunlight into power. Scientists hoped each rover would last about ninety Martian days. That is a little more than three Earth months.",
+				"The rovers surprised everyone. Mars is covered in fine, reddish dust. Engineers expected the dust to pile up on the solar panels until the rovers ran out of power. But every so often, gusts of wind blew the dust away. It was as if a giant hand had wiped the panels clean. Spirit kept working for more than six years. Opportunity lasted almost fifteen years and drove more than twenty-eight miles, farther than a marathon.",
+				"Their discoveries were exciting. Opportunity found tiny, round, gray stones that scientists nicknamed \"blueberries.\" Stones like these form in water. So they were strong proof that water once soaked the ground there. Spirit had a broken wheel. As it dragged the wheel along, it scraped up bright white soil. It turned out to be a material that on Earth is often found near hot springs.",
+				"In 2012, NASA landed a much bigger rover named Curiosity. It is about the size of a small car and weighs nearly a ton. Instead of solar panels, it has a special machine that turns heat into power. Curiosity was too heavy for airbags. So engineers invented a new way to land it, called a sky crane. A rocket-powered platform hovered above the ground, lowered the rover on long cables and then flew away. Many engineers were nervous that it would not work. But it did, perfectly.",
+				"Curiosity landed in a huge crater. It found that the crater once held a lake. The lake could have been a good home for tiny living things, if there were any. It also found the kinds of chemicals that life on Earth uses. For years afterward, it kept exploring. It slowly climbed a mountain in the middle of the crater. It studied the mountain's layers of rock like the pages of a history book.",
+				"Next came Perseverance, which landed in February 2021 in a crater called Jezero. Long ago, a river flowed into a lake there. It left behind a delta, a fan-shaped pile of mud and sand. On Earth, deltas are good at saving signs of life. Perseverance drills into rocks and seals the samples in small tubes. Someday, a future mission may bring those tubes back to Earth for scientists to study.",
+				"Perseverance brought a passenger: a small helicopter named Ingenuity. Flying on Mars is very hard, because the air is so thin that there is little to push against. Ingenuity's blades had to spin extremely fast. On April 19, 2021, Ingenuity lifted off, hovered for less than a minute and landed. It was the first powered flight ever on another planet. Engineers had hoped for five flights. Ingenuity made seventy-two.",
+				"Driving a rover is slow, careful work. Messages take a long time to travel between Earth and Mars. So drivers cannot steer a rover live, the way you would play a video game. Instead, a team on Earth studies pictures from the rover, plans a route and sends a whole list of commands at once. Newer rovers can also steer themselves part of the way. They use cameras to spot rocks and holes and find a safe path.",
+				"Even with all this care, things go wrong. In 2009, Spirit got stuck in soft sand. For months, engineers tried to wiggle it free, but it would not budge. Spirit kept studying the ground around it until it stopped sending messages in 2010. In 2018, a giant dust storm covered all of Mars and blocked the sunlight Opportunity needed. The rover went silent. Engineers sent more than a thousand messages trying to wake it, but it never answered.",
+				"The rovers are machines, but many people who worked with them came to care about them almost like friends. Opportunity's mission ended in 2019. Team members gathered to share memories, and people around the world said goodbye.",
+				"Each rover has added a chapter to the story of Mars. Together, they have shown that Mars was once wetter and more welcoming than it is today. Whether anything ever lived there is still a mystery. But the rovers, and the people who drive them from millions of miles away, are getting closer to finding out."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Why is Mars called the Red Planet?",
+					"correct": "Its ground has rusted iron in it.",
+					"wrong": [
+						"It is the hottest planet.",
+						"Its sky glows red at night.",
+						"It is covered with red plants."
+					],
+					"explanation": "The passage says the dusty ground contains a lot of iron that has rusted, which gives it a reddish color.",
+					"evidence": [
+						"its dusty ground contains a lot of iron that has rusted"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does Opportunity's fifteen years on Mars show?",
+					"correct": "It worked far longer than anyone planned.",
+					"wrong": [
+						"Its engineers made a mistake in their math.",
+						"A Martian day lasts fifteen Earth years.",
+						"It was the first rover to land on Mars."
+					],
+					"explanation": "Scientists hoped it would last about ninety Martian days, a little more than three months. It lasted almost fifteen years.",
+					"evidence": [
+						"Scientists hoped each rover would last about ninety Martian days",
+						"Opportunity lasted almost fifteen years"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is a delta?",
+					"correct": "A fan-shaped pile of mud and sand left by a river",
+					"wrong": [
+						"A rover that steers itself",
+						"A crater with no water in it",
+						"A tube that holds rock samples"
+					],
+					"explanation": "The passage says a river flowing into a lake left behind a delta, a fan-shaped pile of mud and sand.",
+					"evidence": [
+						"a delta, a fan-shaped pile of mud and sand"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How did Curiosity land on Mars?",
+					"correct": "A sky crane lowered it on cables.",
+					"wrong": [
+						"It bounced down inside airbags.",
+						"It rolled off a lander on a ramp.",
+						"A helicopter carried it down."
+					],
+					"explanation": "Curiosity was too heavy for airbags, so a rocket-powered sky crane lowered it on long cables.",
+					"evidence": [
+						"lowered the rover on long cables"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why would sending a rover one command at a time be a poor plan?",
+					"correct": "Each message takes minutes to reach Mars and come back.",
+					"wrong": [
+						"The rover can only hear commands at night.",
+						"Each command uses up a solar panel.",
+						"Mars has no way to receive radio signals."
+					],
+					"explanation": "With minutes of waiting for every message and answer, driving step by step would take forever. That is why the team sends a whole list at once.",
+					"evidence": [
+						"Every command you send takes several minutes to arrive, and the answer takes several minutes more to come back",
+						"sends a whole list of commands at once"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these happened first?",
+					"correct": "Sojourner landed on Mars.",
+					"wrong": [
+						"Curiosity landed with a sky crane.",
+						"Ingenuity made its first flight.",
+						"Spirit got stuck in soft sand."
+					],
+					"explanation": "Sojourner landed in 1997. Spirit got stuck in 2009, Curiosity landed in 2012, and Ingenuity flew in 2021.",
+					"evidence": [
+						"It landed in 1997"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did team members say goodbye to Opportunity almost as if it were a friend?",
+					"correct": "They had worked with it for many years.",
+					"wrong": [
+						"It could understand what they said.",
+						"It had sent them a goodbye message.",
+						"They planned to build an exact copy."
+					],
+					"explanation": "Opportunity worked for almost fifteen years, and the people who drove it every day came to care about it.",
+					"evidence": [
+						"Opportunity lasted almost fifteen years",
+						"many people who worked with them came to care about them almost like friends"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Robot rovers have explored Mars and found signs that it once had water.",
+					"wrong": [
+						"Ingenuity was the first helicopter to fly on another planet.",
+						"Spirit got stuck in soft sand in 2009.",
+						"Curiosity turns heat into power with a special machine."
+					],
+					"explanation": "The passage follows each rover and what it found, ending with what they have shown together. The other answers are details.",
+					"evidence": [
+						"sent robot explorers called rovers",
+						"Together, they have shown that Mars was once wetter and more welcoming than it is today"
+					]
+				}
+			]
+		},
+		{
+			"id": "benjamin-banneker",
+			"title": "Benjamin Banneker: Clockmaker, Astronomer and Surveyor",
+			"paragraphs": [
+				"In the early 1750s, a young farmer in Maryland borrowed a pocket watch and carefully studied how it worked. He looked at every tiny gear and spring, drew each piece and figured out how they fit together. Then he did something remarkable. Using a pocketknife and blocks of wood, he carved almost every part of a clock by hand. The clock kept good time and struck the hours for about forty years. The farmer's name was Benjamin Banneker.",
+				"Benjamin Banneker was born in 1731 near Baltimore, Maryland. At that time, most Black people in America were enslaved. Benjamin was born free, because his mother was free. His family owned a small tobacco farm, and Benjamin worked on it for most of his life.",
+				"Benjamin had very little schooling. As a boy, he went to a one-room school for a short time. His grandmother taught him to read. Mostly, though, Benjamin taught himself. He loved numbers and puzzles, and he was known for solving hard math problems in his head. His wooden clock made him famous in the area. Clocks were rare on farms in Maryland, and people came from miles around to see it.",
+				"When Benjamin was in his fifties, a new family moved nearby. The Ellicotts built flour mills along the river. George Ellicott, a young man who loved astronomy, became Benjamin's friend. In 1788, George lent him several books about astronomy, a telescope and some drawing tools.",
+				"Astronomy is the study of the stars, planets and other objects in space. Benjamin was fascinated. He stayed up late into the night, wrapped in a cloak, watching the sky through the telescope. Then he slept for part of the day. Some neighbors thought he had become lazy. In fact, he was working harder than ever. Teaching himself from the books, he learned to figure out where the Sun, Moon and planets would be in the sky on any day of the year.",
+				"In 1789, Benjamin used his math to predict a solar eclipse. That is a time when the Moon passes between the Earth and the Sun and blocks some of its light. One of the books he had borrowed was wrong about the eclipse. Benjamin's own math was right.",
+				"In 1791, Benjamin got the chance of a lifetime. The United States had decided to build a new capital city along the Potomac River. A surveyor named Andrew Ellicott, George's cousin, was hired to mark the borders of the land. It was a square ten miles long on each side. He hired Benjamin as his assistant.",
+				"A surveyor measures land and marks its exact borders. To do this, the team needed to know just where they were. In those days, that meant watching the stars. Benjamin worked in a tent full of tools, using a large telescope to track the stars at night. He kept the team's clocks set to the correct time. The work was cold and tiring. But Benjamin, who was almost sixty, did it carefully for about three months. Many of the stones the team set along the borders of what became Washington, D.C., are still there today.",
+				"After he returned home, Benjamin began another big project: an almanac. An almanac was a yearly book that many families depended on. It listed the times of sunrise and sunset, the phases of the Moon, the dates of eclipses and the tides. It also had weather predictions, recipes, poems and advice. Farmers used almanacs to decide when to plant their crops.",
+				"Making an almanac took months of careful math. Benjamin did all of it himself. His first almanac was published for the year 1792, and it sold well. He went on to publish almanacs for six years in a row. They were printed in several cities and read by many thousands of people. Benjamin also kept careful notes about nature. He noticed that swarms of insects called cicadas came out of the ground about every seventeen years, and he wrote about them. Scientists today know that he was right.",
+				"At the time, many people wrongly believed that Black people were not as smart as white people. Benjamin knew this. He wanted to prove them wrong. In 1791, he sent a copy of his almanac calculations to Thomas Jefferson. Jefferson had written the Declaration of Independence and was then the secretary of state. With it, Benjamin sent a long letter.",
+				"In the letter, Benjamin reminded Jefferson that he had written that \"all men are created equal.\" Yet Jefferson himself, and many others, held people in slavery. Benjamin asked Jefferson to live up to his own words. He urged him to help end the false ideas that kept so many people from freedom.",
+				"Jefferson wrote back. He praised the almanac. He said he hoped to see more proof that Black people had the same abilities as anyone else. He even sent the almanac to a group of scientists in France. Still, Jefferson did not free the people he enslaved. Benjamin's letter and Jefferson's reply were printed together, and many people read them.",
+				"Benjamin Banneker spent most of his life on a small farm. With few books, little schooling and no one to teach him, he became a clockmaker, an astronomer, a surveyor and an author. He used his knowledge to argue for freedom and fairness. Today, schools, parks and a museum in Maryland are named in his honor."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What did Benjamin Banneker carve out of wood as a young man?",
+					"correct": "A clock",
+					"wrong": [
+						"A telescope",
+						"A pocket watch",
+						"A boundary stone"
+					],
+					"explanation": "He studied a borrowed pocket watch and then carved almost every part of a clock by hand.",
+					"evidence": [
+						"he carved almost every part of a clock by hand"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What does Benjamin's prediction of the eclipse show?",
+					"correct": "He had become a skilled astronomer on his own.",
+					"wrong": [
+						"He had studied at a big university.",
+						"He had copied his answer from a book.",
+						"He had help from a team of scientists."
+					],
+					"explanation": "Benjamin taught himself from borrowed books, and his own math was right even where one of the books was wrong.",
+					"evidence": [
+						"Teaching himself from the books",
+						"Benjamin's own math was right"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is an almanac?",
+					"correct": "A yearly book of facts about the sky, weather and more",
+					"wrong": [
+						"A tool for measuring land",
+						"A letter to an important leader",
+						"A tent for watching the stars"
+					],
+					"explanation": "The passage says an almanac was a yearly book listing sunrise and sunset, the Moon, eclipses, tides, weather and more.",
+					"evidence": [
+						"An almanac was a yearly book that many families depended on"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What did Benjamin do for the survey of the new capital?",
+					"correct": "He tracked the stars and kept the clocks right.",
+					"wrong": [
+						"He carved the stones for the borders.",
+						"He drew the streets of the new city.",
+						"He chose where the river would run."
+					],
+					"explanation": "Benjamin used a large telescope to track the stars at night and kept the team's clocks set to the correct time.",
+					"evidence": [
+						"using a large telescope to track the stars at night",
+						"He kept the team's clocks set to the correct time"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did Benjamin send his almanac to Thomas Jefferson?",
+					"correct": "To show that a Black man could do difficult science",
+					"wrong": [
+						"To ask Jefferson for a job in the capital",
+						"To sell copies of it in France",
+						"To fix mistakes in Jefferson's books"
+					],
+					"explanation": "Many people wrongly believed Black people were less intelligent. Benjamin wanted to prove them wrong, so he sent his calculations as evidence.",
+					"evidence": [
+						"He wanted to prove them wrong",
+						"he sent a copy of his almanac calculations to Thomas Jefferson"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these happened first?",
+					"correct": "George Ellicott lent Benjamin books and a telescope.",
+					"wrong": [
+						"Benjamin helped survey the new capital.",
+						"Benjamin's first almanac was published.",
+						"Benjamin wrote a letter to Thomas Jefferson."
+					],
+					"explanation": "George lent the books in 1788. The survey and the letter came in 1791, and the first almanac was for 1792.",
+					"evidence": [
+						"In 1788, George lent him several books about astronomy"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "What did Benjamin mean when he asked Jefferson to live up to his own words?",
+					"correct": "Jefferson should act on his belief that all people are equal.",
+					"wrong": [
+						"Jefferson should write a longer declaration.",
+						"Jefferson should keep a promise to visit.",
+						"Jefferson should check the math in his books."
+					],
+					"explanation": "Jefferson had written that all men are created equal, yet he held people in slavery. Benjamin asked him to make his actions match those words.",
+					"evidence": [
+						"all men are created equal",
+						"Benjamin asked Jefferson to live up to his own words"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "A mostly self-taught man became a scientist and spoke out for fairness.",
+					"wrong": [
+						"George Ellicott lent Benjamin books about the stars.",
+						"Washington, D.C., is a square ten miles on each side.",
+						"Benjamin Banneker carved a clock out of wood."
+					],
+					"explanation": "The passage follows Banneker from his wooden clock to astronomy, surveying and almanacs, and his letter to Jefferson. The other answers are details.",
+					"evidence": [
+						"Mostly, though, Benjamin taught himself",
+						"He used his knowledge to argue for freedom and fairness"
+					]
+				}
+			]
+		},
+		{
+			"id": "super-sniffers",
+			"title": "Super Sniffers: How a Dog's Nose Works",
+			"paragraphs": [
+				"When you walk into a kitchen where soup is cooking, you might say, \"Mmm, I smell soup.\" A dog walking into the same kitchen might notice the carrots, the onions, the celery, the salt and the pepper. It might even smell the person who chopped them. A dog's sense of smell is so strong that scientists are still finding out what it can do.",
+				"Just how strong is it? Scientists think a dog's sense of smell is somewhere between ten thousand and one hundred thousand times better than a person's. One expert put it this way: you might notice a teaspoon of sugar stirred into a cup of coffee, but a dog could notice a teaspoon of sugar in a million gallons of water. That is enough water to fill two very large swimming pools.",
+				"Part of the secret is inside the nose. Smells are made of tiny bits that float through the air. When those bits reach the back of the nose, they land on special cells called scent receptors, which send messages to the brain. A person has about six million scent receptors. A dog has about three hundred million. The part of a dog's brain that makes sense of smells is also much bigger, for its size, than the same part of a person's brain.",
+				"The way a dog breathes helps, too. When a dog sniffs, the air inside its nose splits into two paths. One path carries air to the lungs for breathing. The other carries air to a special area at the back of the nose that is just for smelling. In a person, smelling and breathing share the same path, so smells are washed out with every breath. A dog's smelling area keeps collecting smells, sniff after sniff.",
+				"Have you ever noticed the slits on the sides of a dog's nose? When a dog breathes out, the air leaves through those side slits instead of going straight back out the front. That way, the old air does not blow away the new smells in front of the dog's nose. The swirling air even helps pull fresh smells in. A dog can sniff in and out several times a second without breaking the stream of smells.",
+				"A dog's wet nose helps as well. The damp surface helps catch bits of smell from the air, the way sticky tape catches dust. Dogs often lick their noses to keep them wet.",
+				"Dogs can even tell which way a smell is coming from. Each nostril takes in air on its own. If a smell is stronger in the left nostril, the dog knows the source is somewhere to its left. By moving its head back and forth, a dog can follow a trail of smells, like following a path of footprints.",
+				"A trail of smells also changes over time, growing weaker as it gets older. A trained dog can tell the newer part of a trail from the older part. That way, it knows which way a person was walking.",
+				"Because their noses are so powerful, dogs do many important jobs. Search-and-rescue dogs find hikers who are lost in the woods. Other dogs work at airports, where they sniff bags for things that are not allowed. Fresh fruit or meat from another country might carry plant or animal diseases. The United States has a team of beagles at airports for just this job.",
+				"Some dogs help scientists. These dogs are trained to find the droppings of rare animals, such as bears, whales or tiny turtles. Scientists study the droppings to learn what the animals eat and how healthy they are, without ever having to catch or bother them. One dog in the state of Washington learned to ride at the front of a boat and sniff the air over the ocean. He could find droppings from orca whales floating on the water a mile away.",
+				"Some dogs can even sniff out sickness. Scientists have trained dogs to notice the smell of certain illnesses on a person's breath or skin. Some dogs live with people who have diabetes. This is an illness that can make the amount of sugar in the blood rise or fall too far. These dogs learn to notice the change in a person's smell and warn them. Sometimes they warn the person before the person feels sick at all.",
+				"How do dogs learn these jobs? Training usually works like a game. The dog learns that when it finds a certain smell and shows its trainer, it gets a reward, such as a treat or its favorite toy. For many working dogs, a game of tug-of-war is the best prize of all. Over many weeks, the dog practices finding the smell in harder and harder places.",
+				"Here is one more amazing fact. Every dog's nose has its own pattern of ridges and bumps, just like a human fingerprint. No two dogs have exactly the same nose print. Some people have even suggested using nose prints to help find the owners of lost pets.",
+				"To a dog, the world is full of things that people cannot notice. A walk around the block is like reading the news. Who passed by? What did they eat? Where were they going? So the next time a dog stops to sniff every tree and fence post, be patient. It is learning about its world in the way it knows best."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "About how many scent receptors does a dog have?",
+					"correct": "About three hundred million",
+					"wrong": [
+						"About six million",
+						"About ten thousand",
+						"About one hundred"
+					],
+					"explanation": "The passage says a person has about six million scent receptors, and a dog has about three hundred million.",
+					"evidence": [
+						"A dog has about three hundred million"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the author describe sugar in two very large swimming pools of water?",
+					"correct": "To help readers picture how sharp a dog's nose is",
+					"wrong": [
+						"To explain how well dogs can swim",
+						"To show that dogs like sweet foods",
+						"To tell how much water a dog drinks"
+					],
+					"explanation": "A teaspoon of sugar in that much water is almost nothing. The comparison helps readers imagine how tiny a smell a dog can notice.",
+					"evidence": [
+						"A dog could notice a teaspoon of sugar in a million gallons of water"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What are scent receptors?",
+					"correct": "Cells in the nose that sense smells",
+					"wrong": [
+						"Slits on the sides of a dog's nose",
+						"Tiny bits of smell floating in the air",
+						"Ridges and bumps on a nose print"
+					],
+					"explanation": "The passage says bits of smell land on special cells called scent receptors, which send messages to the brain.",
+					"evidence": [
+						"they land on special cells called scent receptors, which send messages to the brain"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "What happens to the air a dog breathes out?",
+					"correct": "It leaves through slits on the sides of the nose.",
+					"wrong": [
+						"It goes straight out the front of the nose.",
+						"It goes into the area just for smelling.",
+						"It is saved in the dog's lungs for later."
+					],
+					"explanation": "The passage says the air leaves through the side slits instead of going straight back out the front.",
+					"evidence": [
+						"the air leaves through those side slits instead of going straight back out the front"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why might a dog swing its head from side to side while following a trail?",
+					"correct": "To compare how strong the smell is in each nostril",
+					"wrong": [
+						"To shake water off its wet nose",
+						"To see the person it is following",
+						"To keep its ears out of the way"
+					],
+					"explanation": "Each nostril takes in air on its own. Moving its head lets the dog find which side the smell is stronger on, and follow it.",
+					"evidence": [
+						"Each nostril takes in air on its own",
+						"By moving its head back and forth, a dog can follow a trail of smells"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "In training, what happens right after a dog finds the smell and shows its trainer?",
+					"correct": "It gets a reward, such as a treat or a toy.",
+					"wrong": [
+						"It practices in a harder place.",
+						"It sniffs a person's breath.",
+						"It learns a brand-new smell."
+					],
+					"explanation": "When the dog finds the smell and shows its trainer, it gets a reward. Practicing in harder places comes later, over many weeks.",
+					"evidence": [
+						"it gets a reward, such as a treat or its favorite toy"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why can a dog keep picking up more and more smells as it sniffs, while a person cannot?",
+					"correct": "Its breathing does not wash smells out of its smelling area.",
+					"wrong": [
+						"It never breathes out through its nose.",
+						"A person's nose has no scent receptors.",
+						"It holds its breath the whole time it sniffs."
+					],
+					"explanation": "In a person, each breath washes smells out. A dog sends some air to a separate smelling area, which keeps collecting smells.",
+					"evidence": [
+						"In a person, smelling and breathing share the same path, so smells are washed out with every breath",
+						"A dog's smelling area keeps collecting smells, sniff after sniff"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Dogs' powerful noses let them notice smells people miss and do useful jobs.",
+					"wrong": [
+						"Every dog has its own nose print, like a fingerprint.",
+						"Beagles sniff for fruit and meat at airports.",
+						"Dogs lick their noses to keep them wet."
+					],
+					"explanation": "The passage explains how a dog's nose works and the jobs dogs do with it. The other answers are details.",
+					"evidence": [
+						"A dog's sense of smell is so strong that scientists are still finding out what it can do",
+						"Because their noses are so powerful, dogs do many important jobs"
+					]
+				}
+			]
+		},
+		{
+			"id": "why-the-ocean-rises-and-falls",
+			"title": "Why the Ocean Rises and Falls",
+			"paragraphs": [
+				"Spend a day at the beach, and you may notice something strange. In the morning, the waves reach far up the sand, almost to your towel. By afternoon, the water has pulled back. It leaves a wide strip of wet sand, seaweed and shells. A few hours later, the water creeps back up again. This slow rising and falling of the ocean is called the tide.",
+				"At most beaches, the water rises and falls about twice a day. When the water is at its highest, it is called high tide. When it is at its lowest, it is called low tide. In between, the water is always moving, either flowing in or ebbing out. High tides come about twelve hours and twenty-five minutes apart. So each day, the tides come a little later than the day before.",
+				"What makes the ocean move like this? The main cause is the Moon. Everything that has weight pulls on everything else with a force called gravity. The Earth's gravity keeps your feet on the ground and keeps the Moon circling around us. But the Moon pulls back on the Earth, too. Its pull is much weaker than the Earth's, but it is strong enough to tug on the oceans.",
+				"The Moon pulls hardest on the side of the Earth that faces it. The ocean on that side is pulled toward the Moon. It piles up into a gentle bulge of water. That bulge is a high tide.",
+				"Here is the surprising part. There is another bulge on the opposite side of the Earth, facing away from the Moon. Why? The Moon pulls on the whole Earth, but its pull is weaker on things that are farther away. The ocean on the near side is pulled the most. The solid Earth in the middle is pulled a bit less. The ocean on the far side is pulled the least, so it gets left behind in a second bulge.",
+				"As the Earth spins once each day, every beach passes through both bulges. When a beach moves into a bulge, the water rises, and it has high tide. When it moves between the bulges, the water drops, and it has low tide. That is why most places get two high tides and two low tides each day.",
+				"The Sun pulls on the oceans, too. It is much bigger than the Moon, but it is also much farther away. So its effect on the tides is less than half as strong as the Moon's. Still, it makes a difference. Twice a month, at the new moon and the full moon, the Sun, Moon and Earth line up. Their pulls work together, and the tides are extra high and extra low. These are called spring tides. The name has nothing to do with the season. It comes from the idea of the water springing up.",
+				"When we see a half moon, the Sun and Moon pull in different directions, at right angles to each other. Their pulls partly cancel out. Then high tide is not as high, and low tide is not as low. These gentler tides are called neap tides.",
+				"The shape of the coast makes a big difference, too. Out in the open ocean, the tide raises the water only a foot or two. But when the tide flows into a long, narrow bay, the water has nowhere to spread out. It piles up much higher. The Bay of Fundy in Canada has the highest tides in the world. There, the water can rise and fall more than fifty feet, about as tall as a five-story building, twice every day.",
+				"At low tide in the Bay of Fundy, boats sit on the mud at the bottom of the harbor, tipped on their sides. A few hours later, they are floating again, high above the mud. Visitors can walk on the ocean floor at low tide. Later, they can paddle a kayak over the very same spot.",
+				"In France, a famous old abbey called Mont-Saint-Michel sits on a rocky island near the coast. For hundreds of years, people could only walk to it across the sand at low tide. When the tide came in, the island was cut off by water. Travelers had to watch the tides carefully, because the water can rush in very fast across the flat sand. Today, a bridge connects the island to the land.",
+				"Tides make special homes for living things. At the edge of the sea, there is a zone that is underwater at high tide and out in the air at low tide. When the water goes out, it leaves little pools in the rocks, called tide pools. Sea stars, crabs, snails and sea anemones live in them. These animals must handle big changes every day: crashing waves, hot sun, cold water and changes in how salty the water is.",
+				"People have used the tides for hundreds of years. Long ago, some mills along the coast used the tide to grind grain. Water flowed into a pond at high tide and was trapped behind a gate. When the tide went out, the trapped water rushed out through a water wheel and turned it. Today, a few power plants use the tides to make electricity.",
+				"Fishermen, sailors and surfers all pay attention to the tides. Ships may need to wait for high tide to sail into a shallow harbor. People who dig for clams go out at low tide, when the mud flats are uncovered. Tide tables list the times of high and low tide for each day, and they help everyone plan ahead.",
+				"So the next time the water creeps up toward your beach towel, remember this. The Moon, almost a quarter of a million miles away, is gently tugging on the ocean."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What is the main cause of the tides?",
+					"correct": "The Moon's pull",
+					"wrong": [
+						"Strong winds",
+						"The Sun's heat",
+						"Ocean storms"
+					],
+					"explanation": "The passage says the main cause of the tides is the Moon.",
+					"evidence": [
+						"The main cause is the Moon"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says the water is either flowing in or ebbing out. What does ebbing mean?",
+					"correct": "Moving back away from the shore",
+					"wrong": [
+						"Rising up toward high tide",
+						"Freezing into ice",
+						"Crashing in big waves"
+					],
+					"explanation": "Ebbing is the opposite of flowing in. It is the water going back out as the tide falls.",
+					"evidence": [
+						"either flowing in or ebbing out"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "How often are there spring tides?",
+					"correct": "Twice a month",
+					"wrong": [
+						"Once a year, in spring",
+						"Every single day",
+						"Once every ten years"
+					],
+					"explanation": "Spring tides come twice a month, at the new moon and the full moon. The name has nothing to do with the season.",
+					"evidence": [
+						"Twice a month, at the new moon and the full moon"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "A boat in the Bay of Fundy is tipped on its side in the morning but floating that afternoon. Why?",
+					"correct": "The tide went out and then came back in.",
+					"wrong": [
+						"A storm knocked it over in the night.",
+						"Its owner fixed it during lunch.",
+						"The sun dried up the water under it."
+					],
+					"explanation": "At low tide, boats sit on the mud. A few hours later, the high tide lifts them up again.",
+					"evidence": [
+						"At low tide in the Bay of Fundy, boats sit on the mud at the bottom of the harbor",
+						"A few hours later, they are floating again"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why would a clam digger look at a tide table before going out?",
+					"correct": "To know when the mud flats will be uncovered",
+					"wrong": [
+						"To find out how many clams there are",
+						"To learn the price of clams that day",
+						"To see if it is going to rain"
+					],
+					"explanation": "Clam diggers go out at low tide, when the mud flats are uncovered. A tide table tells them when low tide will be.",
+					"evidence": [
+						"People who dig for clams go out at low tide, when the mud flats are uncovered",
+						"Tide tables list the times of high and low tide for each day"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "In a tide mill, what happened after water was trapped behind the gate at high tide?",
+					"correct": "The tide went out, and the water rushed through a wheel.",
+					"wrong": [
+						"The water flowed into the pond.",
+						"The grain was planted in a field.",
+						"The wheel was taken apart."
+					],
+					"explanation": "First the water flowed in and was trapped. Then, when the tide went out, the trapped water rushed out through the water wheel and turned it.",
+					"evidence": [
+						"When the tide went out, the trapped water rushed out through a water wheel and turned it"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "When it is high tide on the side of the Earth facing the Moon, what is happening on the side facing away?",
+					"correct": "It is high tide there as well.",
+					"wrong": [
+						"It is low tide there.",
+						"There is no tide at all there.",
+						"The water there is frozen."
+					],
+					"explanation": "There are two bulges of water, one facing the Moon and one on the opposite side. Both are high tides.",
+					"evidence": [
+						"There is another bulge on the opposite side of the Earth, facing away from the Moon"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Tides come mostly from the Moon's pull and affect coasts, animals and people.",
+					"wrong": [
+						"The Bay of Fundy has the highest tides in the world.",
+						"Spring tides have nothing to do with the season.",
+						"Tide pools are home to sea stars and crabs."
+					],
+					"explanation": "The passage explains what causes tides and then how tides shape coasts, sea life and people's work. The other answers are details.",
+					"evidence": [
+						"The main cause is the Moon",
+						"People have used the tides for hundreds of years"
+					]
+				}
+			]
+		},
+		{
+			"id": "the-life-of-an-aluminum-can",
+			"title": "Around and Around: The Life of an Aluminum Can",
+			"paragraphs": [
+				"You finish a can of sparkling water and toss it into the recycling bin. Where does it go next? If everything goes right, that very same metal could be back on a store shelf as a brand-new can in as little as two months. And it could make that trip again and again. The aluminum can is one of the world's great recycling success stories.",
+				"Aluminum is a light, silvery metal. It does not rust, it is easy to shape, and it keeps drinks cold and fresh. Aluminum is the most common metal in the Earth's crust. But you will never find a chunk of pure aluminum lying on the ground. It is always locked together with other materials inside rocks.",
+				"Getting new aluminum out of the ground takes a lot of work. Miners dig up a reddish rock called bauxite. Factories crush the bauxite and use chemicals to pull out a white powder. Then the powder goes to a special plant, where strong electric currents pull the aluminum free. This step uses a huge amount of electricity. Making new aluminum is one of the most power-hungry jobs in any factory.",
+				"Recycling skips all of that. Melting down an old can and making a new one uses about ninety-five percent less energy than making a can from new aluminum. The energy saved by recycling just one can could run a television for about three hours.",
+				"Here is how a can makes its trip. First, a recycling truck picks up the can from your bin, along with paper, plastic, glass and other metals. The truck takes everything to a sorting center. There, the mix of items rides along a maze of moving belts. Workers and machines pull out different materials one by one: cardboard, paper, plastic bottles and glass.",
+				"Steel cans, like many soup cans, are easy to pull out, because a big magnet grabs them. But aluminum is not magnetic. So how do machines find it? They use a clever trick. A spinning wheel full of strong magnets makes tiny electric currents flow inside any aluminum that passes over it. Those currents push back against the magnets, which shoves the aluminum away. The cans leap off the end of the belt into their own bin, while everything else just drops off.",
+				"The sorted cans are crushed and squeezed into giant blocks called bales. A single bale can hold tens of thousands of cans. Trucks carry the bales to an aluminum recycling plant.",
+				"At the plant, machines shred the cans into small chips about the size of potato chips. The chips are heated to burn off the paint, along with the thin plastic coating that lines the inside of every can. Then the clean chips go into a huge furnace. There they melt into glowing liquid metal, at more than twelve hundred degrees Fahrenheit.",
+				"The melted aluminum is poured into molds and cooled into enormous blocks called ingots. Some ingots are more than twenty-five feet long and weigh more than twenty tons. Each one holds the metal from more than a million cans.",
+				"Next, the ingots are heated and rolled through giant rollers again and again, like a rolling pin flattening dough. With each pass, the metal gets thinner and longer. In the end, a block that was about two feet thick becomes a sheet only as thick as a few sheets of paper. The sheet is wound into a coil as big as a car. One coil holds enough metal for hundreds of thousands of new cans.",
+				"The coils go to a can factory. There, machines punch out circles of metal and press each circle into a short cup. The cup is pushed through rings that stretch it into the tall, thin walls of a can. The body of a can is made from a single piece of metal, with no seams. Machines then trim the top, wash the can, print the label, coat the inside and shape the neck so the lid can fit. A factory can make thousands of cans every minute.",
+				"The new cans go to a drink company, where they are filled, sealed with lids and shipped to stores. Someone buys one, drinks it and tosses it into the recycling bin. And the trip begins again.",
+				"Unlike some materials, aluminum does not get weaker when it is recycled. Paper fibers get shorter each time paper is recycled, so paper can only be recycled a handful of times. Aluminum can be melted and reshaped over and over without losing its strength. That is why about three-quarters of all the aluminum ever made is still being used today, in cans, cars, airplanes, window frames and more.",
+				"Yet many cans never make it back. In the United States, fewer than half of aluminum drink cans are recycled. The rest end up buried in landfills, where the valuable metal goes to waste. Some states charge a small deposit, such as five or ten cents, on each can. People get the money back when they return the can. In those states, far more cans get recycled.",
+				"So the next time you finish a drink from a can, think about where it could go. With one toss into the right bin, that little can could be back in your hands in a couple of months, ready for its next trip around."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "What rock is new aluminum made from?",
+					"correct": "Bauxite",
+					"wrong": [
+						"Granite",
+						"Coal",
+						"Limestone"
+					],
+					"explanation": "The passage says miners dig up a reddish rock called bauxite to make new aluminum.",
+					"evidence": [
+						"Miners dig up a reddish rock called bauxite"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why might aluminum companies want people to recycle their cans?",
+					"correct": "Making cans from old ones takes far less energy.",
+					"wrong": [
+						"Old cans are shinier than new ones.",
+						"Bauxite can no longer be found anywhere.",
+						"Recycled cans keep drinks much colder."
+					],
+					"explanation": "Making new aluminum uses a huge amount of electricity. Recycled cans skip that and use about ninety-five percent less energy, which saves money.",
+					"evidence": [
+						"This step uses a huge amount of electricity",
+						"uses about ninety-five percent less energy than making a can from new aluminum"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "What is an ingot?",
+					"correct": "A large block of metal",
+					"wrong": [
+						"A spinning wheel of magnets",
+						"A coil of thin metal",
+						"A bundle of crushed cans"
+					],
+					"explanation": "The passage says the melted aluminum is cooled into enormous blocks called ingots.",
+					"evidence": [
+						"cooled into enormous blocks called ingots"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why can't a regular magnet pull aluminum cans off the belt?",
+					"correct": "Aluminum is not magnetic.",
+					"wrong": [
+						"Aluminum cans are too heavy.",
+						"The cans are covered in paint.",
+						"The belt moves too fast."
+					],
+					"explanation": "Steel cans are grabbed by a magnet, but the passage says aluminum is not magnetic, so a different trick is needed.",
+					"evidence": [
+						"But aluminum is not magnetic"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "What happens right after the cans are shredded into chips?",
+					"correct": "The paint and coating are burned off.",
+					"wrong": [
+						"The cans are squeezed into bales.",
+						"The metal is rolled into thin sheets.",
+						"The cans are filled and sealed."
+					],
+					"explanation": "After the cans are shredded, the chips are heated to burn off the paint and coating. Then they are melted.",
+					"evidence": [
+						"The chips are heated to burn off the paint"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why do states with can deposits recycle far more cans?",
+					"correct": "People get money back for each can they return.",
+					"wrong": [
+						"Those states have no landfills.",
+						"Cans in those states are made of steel.",
+						"People there drink less from cans."
+					],
+					"explanation": "A deposit means each can is worth a few cents when it comes back, which gives people a reason to return it.",
+					"evidence": [
+						"Some states charge a small deposit, such as five or ten cents, on each can",
+						"In those states, far more cans get recycled"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why does the author call the aluminum can a recycling success story?",
+					"correct": "It can be remade quickly and endlessly, saving energy.",
+					"wrong": [
+						"It is the only metal that can be recycled.",
+						"Every can in America gets recycled.",
+						"It is made partly from paper fibers."
+					],
+					"explanation": "A can can be back on the shelf in about two months, it can be recycled over and over without getting weaker, and recycling saves energy. Fewer than half are recycled, so not every can is.",
+					"evidence": [
+						"could be back on a store shelf as a brand-new can in as little as two months",
+						"Aluminum can be melted and reshaped over and over without losing its strength"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Aluminum cans can be recycled into new cans again and again, saving energy.",
+					"wrong": [
+						"Bauxite is a reddish rock that miners dig up.",
+						"A spinning wheel of magnets pushes aluminum off a belt.",
+						"Some states charge a deposit on each can."
+					],
+					"explanation": "The passage follows a can from the recycling bin back to the store shelf and explains why recycling aluminum matters. The other answers are details.",
+					"evidence": [
+						"The aluminum can is one of the world's great recycling success stories",
+						"And the trip begins again"
+					]
+				}
+			]
+		},
+		{
+			"id": "wolves-return-to-yellowstone",
+			"title": "The Wolves Come Home to Yellowstone",
+			"paragraphs": [
+				"In January 1995, a line of trucks drove slowly through the snow into Yellowstone National Park. In the back were large metal crates. Inside each crate was a gray wolf, brought all the way from the mountains of Canada. For the first time in about seventy years, wolf packs were coming back to Yellowstone.",
+				"Yellowstone spreads across parts of Wyoming, Montana and Idaho. It became the world's first national park in 1872. It is famous for its geysers, hot springs, canyons and wildlife. Bison, elk, bears and many other animals live there. For thousands of years, wolves lived there, too.",
+				"But many people in the 1800s and early 1900s saw wolves as a problem. Wolves sometimes went after cattle and sheep on ranches. At the time, the government wanted wolves gone, even inside national parks. By the 1920s, there were no wolf packs left in Yellowstone.",
+				"Without wolves, the park began to change in ways no one expected. Wolves had been the main hunters of elk. With no wolves around, the number of elk grew. The elk also acted differently. They could stand in open river valleys for as long as they liked, munching on young willow and aspen trees along the streams. Year after year, they nibbled the young trees down before the trees could grow tall.",
+				"Over time, many streams lost much of their willow and aspen. That mattered to other animals. Beavers need willows for food and to build their dams. With fewer willows, there were fewer beavers. Songbirds that nested in streamside trees lost their homes. Some scientists began to wonder whether bringing wolves back might help.",
+				"The idea was controversial. Many ranchers near the park worried that wolves would leave the park and go after their cattle and sheep. Other people argued that wolves belonged in Yellowstone and that the park was not complete without them. The arguing went on for years. Finally, the government decided to give it a try. Groups that wanted the wolves back even agreed to pay ranchers for any animals lost to wolves.",
+				"In 1995, fourteen wolves were brought to the park. The next year, seventeen more arrived. At first, the wolves were kept in large fenced pens for about ten weeks. This gave them time to get used to their new home, so they would not try to head back to Canada. Then the gates were opened, and the wolves were free to roam.",
+				"The wolves did well. They formed packs, which are family groups usually led by a mother and father wolf. They had pups. Within a few years, there were more than a hundred wolves in the park. Visitors came from all over the world hoping to see them. Many waited by the roads at dawn with telescopes.",
+				"Scientists watched closely to see what would happen. The number of elk went down, as wolves hunted them. The elk also changed how they acted. They became more watchful. They moved around more and spent less time standing still in open valleys.",
+				"In some places, scientists saw willows and aspens begin to grow taller again along the streams. With more willows, beavers came back. In the northern part of the park, there was only one beaver colony in 1996. By 2009, there were nine. The beavers' dams made ponds that became homes for fish, frogs, ducks and moose.",
+				"Wolves also helped feed other animals. When wolves finish a meal, they often leave leftovers behind. Ravens, eagles, magpies, coyotes and bears all come to share them. Some ravens even follow wolf packs, waiting for their turn.",
+				"Some people described these changes as a chain: wolves changed the elk, the elk changed the trees, and the trees changed the streams and everything living along them. Scientists call a chain of changes like this a trophic cascade. The word trophic has to do with food and eating. A cascade is a waterfall. So a trophic cascade is a series of changes that spills down through a food web, the way water spills down a waterfall.",
+				"But nature is complicated, and scientists still argue about how much of the change was caused by wolves. Other things changed in Yellowstone during the same years. There were dry years with little rain. Bears and mountain lions also hunted elk. Hunters outside the park took elk, too. And in some places, willows did not grow back at all, because there were no longer enough beavers to make the ponds and wet soil that willows need. Many scientists now think the wolves helped, but they were one part of a bigger story.",
+				"Today, about a hundred wolves live in Yellowstone, in around ten packs. Scientists put radio collars on some of them to track where they go. Wolves have also spread into the states around the park. Ranchers and wildlife workers are still finding ways for people, farm animals and wolves to share the land. They use guard dogs, flags and fences to keep wolves away from herds.",
+				"The return of the wolves taught people an important lesson. In nature, every living thing is connected to others, often in ways we cannot see right away. Taking away one animal, or bringing it back, can change a whole landscape."
+			],
+			"questions": [
+				{
+					"kind": "literal",
+					"prompt": "Where did the wolves brought to Yellowstone in 1995 come from?",
+					"correct": "Canada",
+					"wrong": [
+						"Wyoming",
+						"Idaho",
+						"Alaska"
+					],
+					"explanation": "The passage says each wolf was brought all the way from the mountains of Canada.",
+					"evidence": [
+						"brought all the way from the mountains of Canada"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did elk eat so many young willows when there were no wolves?",
+					"correct": "Nothing made them move on, so they stayed and ate.",
+					"wrong": [
+						"Willows were the only plants left in the park.",
+						"Beavers had cut down all the other trees.",
+						"The elk were trying to build dams."
+					],
+					"explanation": "Without wolves, the elk could stand in the valleys for as long as they liked, eating young trees year after year.",
+					"evidence": [
+						"They could stand in open river valleys for as long as they liked, munching on young willow and aspen trees along the streams"
+					]
+				},
+				{
+					"kind": "vocabulary",
+					"prompt": "The passage says bringing wolves back was controversial. What does controversial mean?",
+					"correct": "Causing strong disagreement",
+					"wrong": [
+						"Quick and easy to do",
+						"Liked by everyone",
+						"Costing very little"
+					],
+					"explanation": "Ranchers and others disagreed about the wolves, and the arguing went on for years.",
+					"evidence": [
+						"The idea was controversial",
+						"The arguing went on for years"
+					]
+				},
+				{
+					"kind": "literal",
+					"prompt": "Why were the wolves kept in fenced pens at first?",
+					"correct": "So they could get used to their new home",
+					"wrong": [
+						"So scientists could count their teeth",
+						"So they would stay away from visitors",
+						"So they could be trained to hunt"
+					],
+					"explanation": "The passage says the pens gave the wolves time to get used to their new home, so they would not head back to Canada.",
+					"evidence": [
+						"This gave them time to get used to their new home"
+					]
+				},
+				{
+					"kind": "sequence",
+					"prompt": "Which of these happened first?",
+					"correct": "Elk nibbled down the young willows along the streams.",
+					"wrong": [
+						"Wolves were brought from Canada.",
+						"Beaver colonies grew from one to nine.",
+						"Visitors waited by the roads to see wolves."
+					],
+					"explanation": "The elk ate the willows during the years with no wolves. The wolves came in 1995, and the beavers and visitors came after that.",
+					"evidence": [
+						"Year after year, they nibbled the young trees down before the trees could grow tall"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "How did the return of wolves help beavers?",
+					"correct": "Willows grew back, giving beavers food and building wood.",
+					"wrong": [
+						"Wolves chased bears away from beaver ponds.",
+						"Wolves dug ponds for the beavers to live in.",
+						"Wolves brought beavers with them from Canada."
+					],
+					"explanation": "Beavers need willows for food and dams. When elk changed their habits, willows grew taller in some places, and beavers came back.",
+					"evidence": [
+						"Beavers need willows for food and to build their dams",
+						"With more willows, beavers came back"
+					]
+				},
+				{
+					"kind": "inference",
+					"prompt": "Why did some groups agree to pay ranchers for animals lost to wolves?",
+					"correct": "To make ranchers more willing to accept the wolves",
+					"wrong": [
+						"Because the ranchers had asked for the wolves",
+						"To buy the ranchers' land for the park",
+						"Because the wolves belonged to the ranchers"
+					],
+					"explanation": "Ranchers worried about losing cattle and sheep. Paying for any losses made that worry smaller and helped the plan go ahead.",
+					"evidence": [
+						"Many ranchers near the park worried that wolves would leave the park and go after their cattle and sheep",
+						"Groups that wanted the wolves back even agreed to pay ranchers for any animals lost to wolves"
+					]
+				},
+				{
+					"kind": "main_idea",
+					"prompt": "What is the main idea of the passage?",
+					"correct": "Bringing wolves back to Yellowstone set off changes across the park.",
+					"wrong": [
+						"Yellowstone was the world's first national park.",
+						"Ravens and eagles eat the wolves' leftovers.",
+						"Wolves arrived at the park in metal crates."
+					],
+					"explanation": "The passage tells why wolves disappeared, why they were brought back, and the chain of changes that followed. The other answers are details.",
+					"evidence": [
+						"wolf packs were coming back to Yellowstone",
+						"Taking away one animal, or bringing it back, can change a whole landscape"
+					]
+				}
+			]
 		}
 	]
 }
