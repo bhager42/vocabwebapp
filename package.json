@@ -33,7 +33,7 @@
 		"@fontsource-variable/atkinson-hyperlegible-next": "5.3.0",
 		"@playwright/test": "1.65.2",
 		"@sveltejs/adapter-node": "6.0.6",
-		"@sveltejs/kit": "3.4.1",
+		"@sveltejs/kit": "3.5.0",
 		"@sveltejs/vite-plugin-svelte": "7.3.3",
 		"@types/better-sqlite3": "9.6.0",
 		"@types/node": "26.6.11",
@@ -45,7 +45,7 @@
 		"globals": "17.15.0",
 		"prettier": "3.10.2",
 		"prettier-plugin-svelte": "4.2.0",
-		"svelte": "5.60.0",
+		"svelte": "5.60.2",
 		"svelte-check": "4.7.9",
 		"typescript": "6.0.3",
 		"typescript-eslint": "8.74.0",
@@ -55,7 +55,7 @@
 	"dependencies": {
 		"better-sqlite3": "13.2.0",
 		"nodemailer": "10.6.3",
-		"valibot": "1.5.0"
+		"valibot": "1.6.0"
 	},
 	"engines": {
 		"node": ">=24"
