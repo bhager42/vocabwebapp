@@ -5,7 +5,7 @@
 ARG NODE_IMAGE=docker.io/library/node:26.14.0-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389
 # The image the app runs in, pinned the same way. It must carry the same major version
 # of Node as the build image, because better-sqlite3 is compiled code.
-ARG RUNTIME_IMAGE=gcr.io/distroless/nodejs26-debian13@sha256:8a1239acd648b2617d9efeef678e01ab92374afb0996f80458d2ed9175d2dedf
+ARG RUNTIME_IMAGE=gcr.io/distroless/nodejs26-debian13@sha256:f85ef9442fcc1358b379e2dd37e1514e08f02cf3df92bb3f87be946c05507b0b
 
 # ---- build: install everything, build, then drop dev dependencies ----
 FROM ${NODE_IMAGE} AS build
