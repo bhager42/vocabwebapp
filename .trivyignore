@@ -2,3 +2,11 @@
 # after the date the scan fails on it again, so it has to be looked at once more.
 # Trivy reads this file from the repository root.
 
+
+# glibc does not clear OUTPUT_CHARSET for setuid (AT_SECURE) programs, so a local user who can
+# run a setuid program could use it to gain privileges. Debian fixed it in 2.41-12+deb13u6
+# (DSA-6693-1), but on 2026-12-09 the newest distroless Node 26 image still had
+# 2.41-12+deb13u5. The app is not affected: the image has no setuid or setgid files, the
+# container runs as user 568 with every capability dropped and no-new-privileges set, and
+# nothing sets OUTPUT_CHARSET. Remove this entry once the base image has the fixed libc6.
+CVE-2026-136270 exp:2026-12-23
