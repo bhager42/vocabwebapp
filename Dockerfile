@@ -2,10 +2,10 @@
 
 # The image the app is built in: Node 26 LTS on Debian 13 slim, pinned by multi-arch index digest.
 # To update: pull the new tag, then replace both the tag and the digest.
-ARG NODE_IMAGE=docker.io/library/node:26.14.0-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389
+ARG NODE_IMAGE=docker.io/library/node:26.15.1-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e
 # The image the app runs in, pinned the same way. It must carry the same major version
 # of Node as the build image, because better-sqlite3 is compiled code.
-ARG RUNTIME_IMAGE=gcr.io/distroless/nodejs26-debian13@sha256:f85ef9442fcc1358b379e2dd37e1514e08f02cf3df92bb3f87be946c05507b0b
+ARG RUNTIME_IMAGE=gcr.io/distroless/nodejs26-debian13@sha256:351a33934f885827006929ac6195ad0b6dacd860f039285affa9ff7f23daa578
 
 # ---- build: install everything, build, then drop dev dependencies ----
 FROM ${NODE_IMAGE} AS build
