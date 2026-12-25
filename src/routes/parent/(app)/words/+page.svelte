@@ -48,7 +48,7 @@
 						<td>{list.grade}</td>
 						<td>{list.activeWords} of {list.words}</td>
 						<td>
-							<form method="POST" action="?/toggle" class="switch" use:enhance>
+							<form method="POST" action="?/toggle" class="switch" {@attach enhance()}>
 								<input type="hidden" name="id" value={list.id} />
 								<input type="hidden" name="active" value={String(!list.active)} />
 								<span>{list.active ? 'On' : 'Off'}</span>
@@ -67,7 +67,7 @@
 	<section class="narrow stack" aria-labelledby="new-heading">
 		<h2 id="new-heading">Make your own list</h2>
 		<p class="muted">For example, this week's words from school. You add the words next.</p>
-		<form method="POST" action="?/create" class="stack" use:enhance>
+		<form method="POST" action="?/create" class="stack" {@attach enhance()}>
 			<Field
 				label="Name of the list"
 				name="name"

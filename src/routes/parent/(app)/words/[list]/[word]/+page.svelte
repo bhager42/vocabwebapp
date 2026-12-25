@@ -29,9 +29,11 @@
 		method="POST"
 		action="?/save"
 		class="stack"
-		use:enhance={() =>
-			({ update }) =>
-				update({ reset: false })}
+		{@attach enhance(
+			() =>
+				({ update }) =>
+					update({ reset: false })
+		)}
 	>
 		{#if form && 'saved' in form}
 			<p class="notice notice-ok" role="status">Saved.</p>

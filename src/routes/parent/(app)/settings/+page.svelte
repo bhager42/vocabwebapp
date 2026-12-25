@@ -28,7 +28,12 @@
 
 	<section class="stack" aria-labelledby="password-heading">
 		<h2 id="password-heading">Change password</h2>
-		<form method="POST" action="?/password" class="stack" use:enhance={clearPasswordsOnFailure}>
+		<form
+			method="POST"
+			action="?/password"
+			class="stack"
+			{@attach enhance(clearPasswordsOnFailure)}
+		>
 			{#if form && 'passwordChanged' in form}
 				<p class="notice notice-ok" role="status">
 					Your password has been changed. Any other device that was signed in has been signed out.
@@ -85,9 +90,11 @@
 				method="POST"
 				action="?/summary"
 				class="stack"
-				use:enhance={() =>
-					({ update }) =>
-						update({ reset: false })}
+				{@attach enhance(
+					() =>
+						({ update }) =>
+							update({ reset: false })
+				)}
 			>
 				{#if form && 'emailSaved' in form}
 					<p class="notice notice-ok" role="status">
@@ -117,7 +124,7 @@
 			</form>
 
 			{#if data.email.to}
-				<form method="POST" action="?/testEmail" class="stack" use:enhance>
+				<form method="POST" action="?/testEmail" class="stack" {@attach enhance()}>
 					{#if form && 'testSent' in form}
 						<p class="notice notice-ok" role="status">
 							A test email was sent to {form.testSent}. It can take a minute to arrive.

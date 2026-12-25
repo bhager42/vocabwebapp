@@ -100,12 +100,12 @@
 		<form
 			method="POST"
 			action="?/delete"
-			use:enhance={({ cancel }) => {
+			{@attach enhance(({ cancel }) => {
 				if (!confirmDelete) {
 					cancel();
 					confirmDelete = true;
 				}
-			}}
+			})}
 		>
 			<Button variant="secondary">Delete session</Button>
 			<Dialog bind:open={confirmDelete} title="Delete this session?">

@@ -93,8 +93,8 @@
 	/>
 
 	{#if view.kind === 'question'}
-		{@const question = view.question}
-		<form method="POST" action="?/answer" class="stack-lg" use:enhance={sendAnswer}>
+		{const question = $derived(view.question)}
+		<form method="POST" action="?/answer" class="stack-lg" {@attach enhance(sendAnswer)}>
 			<input type="hidden" name="questionId" value={question.id} />
 
 			<div class="prompt">
@@ -158,7 +158,7 @@
 			{/if}
 		</form>
 	{:else if view.kind === 'feedback'}
-		{@const feedback = view.feedback}
+		{const feedback = $derived(view.feedback)}
 		<h1 class="visually-hidden">{feedback.correct ? 'Correct' : 'Not quite'}</h1>
 
 		<FeedbackPanel
@@ -188,7 +188,7 @@
 			</div>
 		{/if}
 
-		<form method="POST" action="?/next" use:enhance>
+		<form method="POST" action="?/next" {@attach enhance()}>
 			<Button size="lg" data-focus-here>{view.last ? 'See how you did' : 'Next'}</Button>
 		</form>
 	{/if}
@@ -198,12 +198,12 @@
 		method="POST"
 		action="?/quit"
 		class="quit"
-		use:enhance={({ cancel }) => {
+		{@attach enhance(({ cancel }) => {
 			if (!confirmQuit) {
 				cancel();
 				confirmQuit = true;
 			}
-		}}
+		})}
 	>
 		<Button variant="quiet">Stop for now</Button>
 		<Dialog bind:open={confirmQuit} title="Stop for now?">

@@ -52,7 +52,7 @@
 							</ol>
 						</div>
 					</details>
-					<form method="POST" action="?/toggle" class="switch" use:enhance>
+					<form method="POST" action="?/toggle" class="switch" {@attach enhance()}>
 						<input type="hidden" name="id" value={story.id} />
 						<input type="hidden" name="active" value={String(!story.active)} />
 						<span>{story.active ? 'On' : 'Off'}</span>
@@ -88,9 +88,9 @@
 	{/if}
 
 	{#each grades as grade (grade)}
-		{@const all = data.stories.filter((story) => story.grade === grade)}
-		{@const regular = all.filter((story) => !story.long)}
-		{@const long = all.filter((story) => story.long)}
+		{const all = $derived(data.stories.filter((story) => story.grade === grade))}
+		{const regular = $derived(all.filter((story) => !story.long))}
+		{const long = $derived(all.filter((story) => story.long))}
 		<section class="stack" aria-labelledby="grade-{grade}">
 			<h2 id="grade-{grade}">Grade {grade}</h2>
 			<p class="muted">

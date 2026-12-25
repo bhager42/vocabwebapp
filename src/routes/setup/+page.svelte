@@ -28,7 +28,7 @@
 			<code>SETUP_TOKEN</code> environment variable for the app and restart it.
 		</p>
 	{:else}
-		<form method="POST" class="stack" use:enhance={clearPasswordsOnFailure}>
+		<form method="POST" class="stack" {@attach enhance(clearPasswordsOnFailure)}>
 			{#if errors.form}
 				<p class="notice" role="alert">{errors.form}</p>
 			{/if}

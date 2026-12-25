@@ -17,7 +17,7 @@
 <div class="narrow stack-lg">
 	<h1>Add a child</h1>
 
-	<form method="POST" class="stack" use:enhance>
+	<form method="POST" class="stack" {@attach enhance()}>
 		<Field
 			label="First name"
 			name="name"

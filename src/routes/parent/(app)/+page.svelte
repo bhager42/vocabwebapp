@@ -78,7 +78,7 @@
 							<h3>{child.name}</h3>
 							<p class="muted">Grade {child.grade}</p>
 						</div>
-						<form method="POST" action="?/restore" use:enhance>
+						<form method="POST" action="?/restore" {@attach enhance()}>
 							<input type="hidden" name="id" value={child.id} />
 							<Button variant="secondary">
 								Restore <span class="visually-hidden">{child.name}</span>

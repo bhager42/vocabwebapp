@@ -80,7 +80,7 @@
 		{/if}
 
 		{#if view.kind === 'question'}
-			<form method="POST" action="?/answer" class="stack" use:enhance={sendAnswer}>
+			<form method="POST" action="?/answer" class="stack" {@attach enhance(sendAnswer)}>
 				<input type="hidden" name="questionId" value={view.question.id} />
 				<h2 class="prompt" tabindex="-1" data-focus-here>{view.question.prompt}</h2>
 				{#if form?.message}<p class="notice" role="alert">{form.message}</p>{/if}
@@ -92,7 +92,7 @@
 			</form>
 			<p class="muted">You can look back at the story as often as you like.</p>
 		{:else}
-			{@const feedback = view.feedback}
+			{const feedback = $derived(view.feedback)}
 			<h2 class="prompt">{view.prompt}</h2>
 			<FeedbackPanel
 				tone={feedback.correct ? 'correct' : 'retry'}
@@ -108,7 +108,7 @@
 					<ChoiceCard label={LETTERS[index]} state={choice.state}>{choice.text}</ChoiceCard>
 				{/each}
 			</div>
-			<form method="POST" action="?/next" use:enhance>
+			<form method="POST" action="?/next" {@attach enhance()}>
 				<Button size="lg" data-focus-here>{view.last ? 'See how you did' : 'Next question'}</Button>
 			</form>
 		{/if}

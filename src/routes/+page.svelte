@@ -14,7 +14,7 @@
 
 <div class="door stack-lg">
 	{#if data.child}
-		{@const child = data.child}
+		{const child = $derived(data.child)}
 		<header>
 			<h1>Hi, {child.name}!</h1>
 			<ul class="levels" aria-label="Your levels">
@@ -81,7 +81,7 @@
 	{:else}
 		<h1>What's your name?</h1>
 
-		<form method="POST" action="?/enter" class="stack" use:enhance>
+		<form method="POST" action="?/enter" class="stack" {@attach enhance()}>
 			<Field
 				label="Your first name"
 				name="name"

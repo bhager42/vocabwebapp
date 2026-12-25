@@ -73,7 +73,7 @@
 				<strong>{child.name} knows most of the grade {child.grade} words.</strong>
 				Moving up starts grade {data.moveUpTo} words; the earlier ones keep coming back for review.
 			</p>
-			<form method="POST" action="?/moveUp" use:enhance>
+			<form method="POST" action="?/moveUp" {@attach enhance()}>
 				<Button>Move up to grade {data.moveUpTo}</Button>
 			</form>
 		</div>

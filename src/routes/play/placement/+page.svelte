@@ -49,7 +49,7 @@
 			label="Part {view.round}, question {view.position} of {ROUND_SIZE}"
 		/>
 
-		<form method="POST" action="?/answer" class="stack-lg" use:enhance>
+		<form method="POST" action="?/answer" class="stack-lg" {@attach enhance()}>
 			<input type="hidden" name="questionId" value={view.id} />
 
 			<div class="prompt">

@@ -85,12 +85,14 @@
 					method="POST"
 					action="?/add"
 					class="stack-lg"
-					use:enhance={() =>
-						({ update }) =>
-							update({ reset: false })}
+					{@attach enhance(
+						() =>
+							({ update }) =>
+								update({ reset: false })
+					)}
 				>
 					{#each drafts as draft, index (index)}
-						{@const errors = draftErrors[index] ?? {}}
+						{const errors = $derived(draftErrors[index] ?? {})}
 						<fieldset class="stack">
 							<legend>{draft.word || `Word ${index + 1}`}</legend>
 							{#if 'note' in draft && draft.note}<p class="muted">{draft.note}</p>{/if}
@@ -218,7 +220,7 @@
 								</th>
 								<td>{entry.definition}</td>
 								<td>
-									<form method="POST" action="?/toggle" class="switch" use:enhance>
+									<form method="POST" action="?/toggle" class="switch" {@attach enhance()}>
 										<input type="hidden" name="id" value={entry.id} />
 										<input type="hidden" name="active" value={String(!entry.active)} />
 										<span>{entry.active ? 'On' : 'Off'}</span>
@@ -243,9 +245,11 @@
 				method="POST"
 				action="?/rename"
 				class="stack"
-				use:enhance={() =>
-					({ update }) =>
-						update({ reset: false })}
+				{@attach enhance(
+					() =>
+						({ update }) =>
+							update({ reset: false })
+				)}
 			>
 				<Field
 					label="Name of the list"
@@ -275,14 +279,14 @@
 			<form
 				method="POST"
 				action="?/delete"
-				use:enhance={({ cancel }) => {
+				{@attach enhance(({ cancel }) => {
 					if (!confirmDelete) {
 						cancel();
 						confirmDelete = true;
 					} else {
 						confirmDelete = false;
 					}
-				}}
+				})}
 			>
 				<Button variant="secondary">Delete list</Button>
 				<Dialog bind:open={confirmDelete} title="Delete “{list.name}”?">

@@ -33,7 +33,7 @@
 			<p>
 				{child.name} is archived and cannot practice. Their history is kept.
 			</p>
-			<form method="POST" action="?/restore" use:enhance>
+			<form method="POST" action="?/restore" {@attach enhance()}>
 				<Button variant="secondary">Restore {child.name}</Button>
 			</form>
 		</div>
@@ -44,9 +44,11 @@
 		method="POST"
 		action="?/save"
 		class="stack-lg"
-		use:enhance={() =>
-			({ update }) =>
-				update({ reset: false })}
+		{@attach enhance(
+			() =>
+				({ update }) =>
+					update({ reset: false })
+		)}
 	>
 		{#if form && 'saved' in form}
 			<p class="notice notice-ok" role="status">Saved.</p>
@@ -178,11 +180,11 @@
 				{form && 'quizStarted' in form ? 'Done. ' : ''}A quiz is waiting for {child.name}. They will
 				see it on the start page next time they open the app.
 			</p>
-			<form method="POST" action="?/cancelQuiz" use:enhance>
+			<form method="POST" action="?/cancelQuiz" {@attach enhance()}>
 				<Button variant="secondary">Cancel the quiz</Button>
 			</form>
 		{:else if !child.archived}
-			<form method="POST" action="?/startQuiz" use:enhance>
+			<form method="POST" action="?/startQuiz" {@attach enhance()}>
 				<Button variant="secondary">Give {child.name} a placement quiz</Button>
 			</form>
 		{/if}
@@ -200,7 +202,7 @@
 					{/each}
 				</ul>
 				{#if latest.resultGrade !== child.grade}
-					<form method="POST" action="?/applyQuiz" use:enhance>
+					<form method="POST" action="?/applyQuiz" {@attach enhance()}>
 						<input type="hidden" name="quiz" value={latest.id} />
 						<Button>Move {child.name} to grade {latest.resultGrade}</Button>
 					</form>
@@ -235,12 +237,12 @@
 			<form
 				method="POST"
 				action="?/archive"
-				use:enhance={({ cancel }) => {
+				{@attach enhance(({ cancel }) => {
 					if (!confirmArchive) {
 						cancel();
 						confirmArchive = true;
 					}
-				}}
+				})}
 			>
 				<Button variant="secondary">Archive {child.name}</Button>
 				<Dialog bind:open={confirmArchive} title="Archive {child.name}?">

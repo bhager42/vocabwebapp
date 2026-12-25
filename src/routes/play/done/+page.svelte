@@ -20,7 +20,7 @@
 	<!-- One star per question; the sentence underneath says the same thing in words. -->
 	<div class="stars" aria-hidden="true">
 		{#each summary.results as earned, index (index)}
-			<span class="star" class:earned><Icon name="star" /></span>
+			<span class={['star', { earned }]}><Icon name="star" /></span>
 		{/each}
 	</div>
 	<p class="lead">

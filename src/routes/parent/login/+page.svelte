@@ -22,7 +22,7 @@
 		</p>
 	{/if}
 
-	<form method="POST" class="stack" use:enhance={clearPasswordsOnFailure}>
+	<form method="POST" class="stack" {@attach enhance(clearPasswordsOnFailure)}>
 		{#if form?.message}
 			<p class="notice" role="alert">{form.message}</p>
 		{/if}

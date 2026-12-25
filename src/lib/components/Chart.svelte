@@ -116,8 +116,7 @@
 				{#each drawn as point (point.index)}
 					{#if point.value > 0}
 						<path
-							class="bar"
-							class:active={point.index === active}
+							class={['bar', { active: point.index === active }]}
 							d={barPath(point.x, Math.min(point.y, baseline - 2))}
 						/>
 					{/if}

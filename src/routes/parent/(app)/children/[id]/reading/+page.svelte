@@ -48,8 +48,8 @@
 			again, one at a time, next time they choose “Read a story”.
 		</p>
 	{:else if data.gradeEnd}
-		{@const end = data.gradeEnd}
-		{@const mistakes = end.withMistakes.length}
+		{const end = $derived(data.gradeEnd)}
+		{const mistakes = $derived(end.withMistakes.length)}
 		<div class="notice notice-info stack">
 			<p>
 				<strong>{child.name} has read all {end.stories} grade {end.grade} stories.</strong>
@@ -67,14 +67,14 @@
 			{/if}
 			<div class="end-actions">
 				{#if mistakes > 0}
-					<form method="POST" action="?/retest" use:enhance>
+					<form method="POST" action="?/retest" {@attach enhance()}>
 						<Button>
 							Read {mistakes === 1 ? 'that story' : `those ${mistakes} stories`} again
 						</Button>
 					</form>
 				{/if}
 				{#if data.nextGrade !== null}
-					<form method="POST" action="?/moveUp" use:enhance>
+					<form method="POST" action="?/moveUp" {@attach enhance()}>
 						<Button variant={mistakes > 0 ? 'secondary' : 'primary'}>
 							Move up to reading grade {data.nextGrade}
 						</Button>
@@ -99,7 +99,7 @@
 				Their last {data.readiness.stories} stories averaged {percent(data.readiness.share)}, with
 				{percent(data.readiness.inferenceShare)} on questions that need working out.
 			</p>
-			<form method="POST" action="?/moveUp" use:enhance>
+			<form method="POST" action="?/moveUp" {@attach enhance()}>
 				<Button>Move up to reading grade {data.moveUpTo}</Button>
 			</form>
 		</div>
